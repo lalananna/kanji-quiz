@@ -64,6 +64,27 @@ def wrap(d, text, f, maxw):
     if cur: lines.append(cur)
     return lines
 
+BREAK_AFTER = set("のがはにをでともへや、。」）？！")
+
+def balanced_wrap(d, text, f, maxw, max_lines=3):
+    """助詞や句読点のあとで区切り、行の長さがなるべくそろう折り返し（サムネ用）"""
+    import itertools
+    cuts = [i + 1 for i, ch in enumerate(text[:-1]) if ch in BREAK_AFTER and text[i + 1] not in "、。」）？！"]
+    best = None
+    for n in range(1, max_lines + 1):
+        for combo in itertools.combinations(cuts, n - 1):
+            idx = (0,) + combo + (len(text),)
+            lines = [text[a:b] for a, b in zip(idx, idx[1:])]
+            widths = [d.textlength(x, font=f) for x in lines]
+            if max(widths) > maxw:
+                continue
+            score = max(widths) - min(widths)
+            if best is None or score < best[0]:
+                best = (score, lines)
+        if best:
+            return best[1]
+    return wrap(d, text, f, maxw)
+
 def base(label=None, header="漢字クイズ", band=INK):
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
@@ -87,12 +108,41 @@ def kanji_block(d, kanji, y, size):
     d.rounded_rectangle([90, y - 40, W - 90, y + size + 80], 48, fill=CARD)
     centered(d, y, kanji, f, INK)
 
+def two_tone(d, y, parts, size):
+    """色違いの文字を1行に並べて中央ぞろえ。parts=[(文字, 色), ...]"""
+    f = font(SANS, size)
+    total = sum(d.textlength(t, font=f) for t, _ in parts)
+    while total > W - 100:
+        size -= 6; f = font(SANS, size)
+        total = sum(d.textlength(t, font=f) for t, _ in parts)
+    x = (W - total) / 2
+    for t, c in parts:
+        d.text((x, y), t, font=f, fill=c)
+        x += d.textlength(t, font=f)
+
+def pill(d, y, text, size, fill, color):
+    f = font(SANS_B, size)
+    while d.textlength(text, font=f) > W - 240:
+        size -= 4; f = font(SANS_B, size)
+    tw = d.textlength(text, font=f)
+    d.rounded_rectangle([(W - tw) / 2 - 44, y, (W + tw) / 2 + 44, y + size + 44], (size + 44) // 2, fill=fill)
+    centered(d, y + 14, text, f, color)
+
 def scene_intro(q):
+    """サムネも兼ねる最初の画面：第1問の漢字を大きく"""
     im, d = base()
-    centered(d, 520, "この漢字、", font(SANS, 120), INK)
-    centered(d, 680, "読める？", font(SANS, 170), ACCENT)
-    centered(d, 960, f"{q['title']}", font(SANS_B, 72), INK)
-    centered(d, 1070, f"全{len(q['questions'])}問", font(SANS_B, 72), INK)
+    two_tone(d, 450, [("この漢字、", INK), ("読める？", ACCENT)], 104)
+    kanji = q["questions"][0]["kanji"]
+    size = 400
+    f = font(SERIF, size)
+    while d.textlength(kanji, font=f) > W - 300:
+        size -= 20; f = font(SERIF, size)
+    top, bottom = 610, 1210
+    d.rounded_rectangle([80, top, W - 80, bottom], 60, fill=CARD, outline=INK, width=8)
+    bb = d.textbbox((0, 0), kanji, font=f)
+    d.text(((W - (bb[0] + bb[2])) / 2, (top + bottom) / 2 - (bb[1] + bb[3]) / 2), kanji, font=f, fill=INK)
+    pill(d, 1250, q["title"], 58, INK, BG)
+    centered(d, 1375, f"全{len(q['questions'])}問・答えは動画で", font(SANS_B, 54), ACCENT)
     return im
 
 def scene_ask(qq, n, total, count=None):
@@ -185,12 +235,32 @@ def draw_choices(d, qq, top, reveal=False, row=108, gap=22):
     return top + 3 * row + 2 * gap
 
 def scene_z_intro(q):
+    """サムネも兼ねる最初の画面：第1問の問題文を大きく"""
     im, d = zbase()
-    centered(d, 500, "知ってたら", font(SANS, 110), INK)
-    centered(d, 650, "話のネタに！", font(SANS, 150), ACCENT)
-    f = fit(d, q["title"], SANS_B, 72, W - 160)
-    centered(d, 930, q["title"], f, INK)
-    centered(d, 1040, f"3択クイズ 全{len(q['questions'])}問", font(SANS_B, 64), INK)
+    two_tone(d, 450, [("知ってたら", INK), ("話のネタ！", ACCENT)], 100)
+    text = q["questions"][0]["q"]
+    size = 92
+    while True:
+        f = font(SANS, size)
+        lines = balanced_wrap(d, text, f, W - 260)
+        if len(lines) <= 2 or (len(lines) == 3 and size <= 80) or size <= 60:
+            break
+        size -= 6
+    line = int(size * 1.35)
+    top, bottom = 610, 1210
+    d.rounded_rectangle([80, top, W - 80, bottom], 60, fill=CARD, outline=ZBAND, width=8)
+    y0 = (top + bottom) / 2 - line * len(lines) / 2 - 55
+    for i, ln in enumerate(lines):
+        centered(d, y0 + line * i, ln, f, INK)
+    # A・B・C の丸
+    fl = font(SANS, 54)
+    for i, L in enumerate(LETTERS):
+        cx, cy, r = W / 2 + (i - 1) * 150, bottom - 95, 46
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=ZBAND)
+        bb = d.textbbox((0, 0), L, font=fl)
+        d.text((cx - (bb[0] + bb[2]) / 2, cy - (bb[1] + bb[3]) / 2), L, font=fl, fill=(255, 255, 255))
+    pill(d, 1250, q["title"], 58, ZBAND, BG)
+    centered(d, 1375, f"3択クイズ 全{len(q['questions'])}問", font(SANS_B, 54), ACCENT)
     return im
 
 def scene_z_ask(qq, n, total, count=None):

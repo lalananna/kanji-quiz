@@ -179,6 +179,9 @@ def post(first_id):
                 "dueAt": utc(when),
                 "assets": [{"video": {"url": video_url}}],
             }
+            if c["service"] in ("instagram", "tiktok"):
+                # 表紙（カバー）は動画の最初の画面（サムネ用デザイン）を使う
+                inp["assets"][0]["video"]["metadata"] = {"thumbnailOffset": 500}
             if draft:
                 inp["saveToDraft"] = True
             if c["service"] == "youtube":
