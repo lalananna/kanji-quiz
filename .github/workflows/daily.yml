@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "draft=下書き（テスト用） / scheduled=予約投稿"
+        description: "draft=下書き（テスト用） / scheduled=予約投稿 / render_only=動画を作るだけ（投稿しない）"
         type: choice
-        options: [draft, scheduled]
+        options: [draft, scheduled, render_only]
         default: draft
 
 permissions:
@@ -21,7 +21,12 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports:
+          - 50021:50021
     steps:
       - uses: actions/checkout@v4
 
@@ -37,11 +42,22 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
           pip install -q -r requirements.txt
 
+      - name: ムキムキ用の写真をひらく
+        env:
+          BODY_KEY: ${{ secrets.BODY_KEY }}
+        run: python3 tools/unlock_assets.py
+
+      - name: 声のエンジンの起動を待つ
+        run: for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && exit 0; sleep 5; done; exit 1
+
       - name: 動画を作る
         id: render
+        env:
+          VOICEVOX_URL: http://127.0.0.1:50021
         run: python3 run_daily.py render
 
       - name: 動画を公開置き場に保存
+        if: ${{ inputs.mode != 'render_only' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,6 +66,7 @@ jobs:
           git pull --rebase -q && git push
 
       - name: 動画が公開されるまで待つ
+        if: ${{ inputs.mode != 'render_only' }}
         id: pages
         run: |
           owner=$(echo "${{ github.repository_owner }}" | tr 'A-Z' 'a-z')
@@ -66,6 +83,7 @@ jobs:
           exit 1
 
       - name: Buffer に予約投稿
+        if: ${{ inputs.mode != 'render_only' }}
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           PAGES_URL: ${{ steps.pages.outputs.url }}
@@ -74,7 +92,7 @@ jobs:
         run: python3 run_daily.py post ${{ steps.render.outputs.id }}
 
       - name: 投稿済みとして記録
-        if: ${{ (inputs.mode || vars.POST_MODE || 'scheduled') == 'scheduled' }}
+        if: ${{ (inputs.mode || vars.POST_MODE || 'scheduled') == 'scheduled' && inputs.mode != 'render_only' }}
         run: |
           python3 run_daily.py done ${{ steps.render.outputs.id }}
           git add posted.json
