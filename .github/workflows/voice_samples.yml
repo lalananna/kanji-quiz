@@ -1,0 +1,31 @@
+name: 声のサンプルを作る
+
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "読み上げる文"
+        default: "ぷよみだよ！きょうの雑学クイズ、いっしょに考えよう。正解は、ビー！すごいね、天才かも！"
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports:
+          - 50021:50021
+    steps:
+      - uses: actions/checkout@v4
+      - name: エンジンの起動を待つ
+        run: |
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && exit 0; sleep 5; done; exit 1
+      - name: かわいい声の候補で読み上げ
+        env:
+          TEXT: ${{ inputs.text }}
+        run: python3 tools/voice_samples.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-samples
+          path: voice_samples/
