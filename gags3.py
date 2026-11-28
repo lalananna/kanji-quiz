@@ -17,6 +17,32 @@ YEL, BLUE, GREEN, RED, BLACK, GRAY = (255, 214, 90), (110, 180, 255), (120, 200,
 BROWN, ORANGE, PURPLE, SKIN = (150, 100, 60), (255, 150, 60), (160, 110, 230), (240, 205, 170)
 NAMES = {}   # 日本語名（確認リール用）
 
+# ギャグは画面下の「ステージ」の中だけで動かす（問題文・選択肢・吹き出しの文字にかぶらないように）
+ST = (24, 1180, W - 24, 1700)   # ステージの枠
+SG = 1668                       # ステージの地面
+SCX = 300                       # ステージでのぷよみの位置
+STAMP = (730, 1262)             # 決め文字の位置
+STAGE_BG = (255, 244, 248)
+
+
+def staged(render, slot):
+    mask = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(mask).rounded_rectangle(ST, 48, fill=255)
+
+    def r(frame, tl, p, ctx):
+        sub = Image.new("RGB", (W, H), STAGE_BG)
+        out = render(sub, tl, p, dict(ctx, ground=SG, cx=SCX)).convert("RGB")
+        frame = frame.copy()
+        frame.paste(out, (0, 0), mask)
+        d = ImageDraw.Draw(frame)
+        d.rounded_rectangle(ST, 48, outline=COCOA, width=5)
+        if slot == "countdown":   # カウントダウンの数字は右上に小さく残す
+            n = str(max(1, min(3, 3 - int(tl))))
+            d.ellipse([W - 170, 1205, W - 50, 1325], fill=WHITE, outline=PINK, width=6)
+            d.text((W - 110, 1265), n, font=font(84), fill=PINK, anchor="mm")
+        return frame
+    return r
+
 
 def _fit3(fn):
     """カウントダウン用：音をぴったり3秒に収める"""
@@ -346,7 +372,7 @@ def make_costume(name, jp, slot, prop, word, line, style, bg):
             if bg:
                 frame = tint(frame, bg, 0.35)
             s = int(ctx["size"] * 1.25)
-            cx, g = W / 2 - 120, ctx["ground"]
+            cx, g = ctx["cx"], ctx["ground"]
             sp = char(ctx, ctx["t"], "smug", s)
             place(frame, sp, cx, g, s)
             d = ImageDraw.Draw(frame)
@@ -354,7 +380,7 @@ def make_costume(name, jp, slot, prop, word, line, style, bg):
             h = head(ctx, s, cx, g - (1 - k) * 900)
             prop(d, h, tl)
             if tl > 0.4:
-                paste_c(frame, stamp(p["word"], 120, PINK, WHITE, angle=-6), W / 2 + 140, 1130, ease_out((tl - 0.4) / 0.15))
+                paste_c(frame, stamp(p["word"], 110, PINK, WHITE, angle=-6, max_w=600), *STAMP, ease_out((tl - 0.4) / 0.15))
             return frame
     return Costume()
 
@@ -558,7 +584,7 @@ def make_mochi(name, jp, drawer, line):
 
         def render(self, frame, tl, p, ctx):
             d = ImageDraw.Draw(frame)
-            cx, g, s = W / 2 - 60, ctx["ground"], int(ctx["size"] * 1.3)
+            cx, g, s = ctx["cx"], ctx["ground"], int(ctx["size"] * 1.1)
             if tl < 0.3:
                 place(frame, char(ctx, ctx["t"], "think", s), cx, g, s)
                 poof(d, cx, g - s * 0.4, tl / 0.3)
@@ -567,7 +593,7 @@ def make_mochi(name, jp, drawer, line):
             face(d, cx, fy, s * 0.8, "happy" if int(tl * 2) % 3 else "dot")
             if tl < 0.55:
                 poof(d, cx, g - s * 0.4, 1 - (tl - 0.3) / 0.25)
-            paste_c(frame, stamp(f"{p['jp']}になった", 100, COCOA, WHITE, angle=-5), W / 2, 1140)
+            paste_c(frame, stamp(f"{p['jp']}になった", 96, COCOA, WHITE, angle=-5, max_w=600), *STAMP)
             return frame
     return Mochi()
 
@@ -690,7 +716,7 @@ def make_drop(name, jp, drawer, word, line, kind):
 
         def render(self, frame, tl, p, ctx):
             d = ImageDraw.Draw(frame)
-            s, cx, g = ctx["size"], ctx["cx"] + 80, ctx["ground"]
+            s, cx, g = ctx["size"], ctx["cx"] + 60, ctx["ground"]
             top = g - s * 0.78
             hit = tl >= 0.5
             sp = char(ctx, ctx["t"], "deadpan" if hit else "happy")
@@ -702,12 +728,12 @@ def make_drop(name, jp, drawer, word, line, kind):
                 ang_x = cx - s * 0.9 + (s * 0.6 if hit else s * 0.6 * tl / 0.5)
                 drawer(d, ang_x, top + s * 0.3, s)
             else:
-                drawer(d, cx, y, s * 1.1)
+                drawer(d, cx, y, s * 0.9)
             if hit:
                 for i in range(4):
                     a = tl * 5 + i * 1.57
                     sparkle(d, cx + math.cos(a) * s * 0.6, top - s * 0.1 + math.sin(a) * s * 0.15, 24, YEL)
-                paste_c(frame, stamp(p["word"], 130, COCOA, WHITE, angle=8), W / 2 + 120, 1120)
+                paste_c(frame, stamp(p["word"], 120, COCOA, WHITE, angle=8, max_w=600), *STAMP)
                 if tl < 0.7:
                     return shake(frame, 22, ctx["rng"])
             return frame
@@ -747,7 +773,7 @@ def scr_ko(im, d, tl, p, ctx):
     d.rectangle([580, 120, 1020, 170], fill=(240, 200, 40) if tl < 0.6 else (80, 80, 80))
     _frame_text(d, (W / 2, 145), "VS", 50, WHITE, "mm")
     if tl > 0.6:
-        paste_c(im, stamp("K.O.", 260, RED, WHITE, angle=-8), W / 2, 800, ease_out((tl - 0.6) / 0.2) + 0.05)
+        paste_c(im, stamp("K.O.", 260, RED, WHITE, angle=-8), W / 2, 700, ease_out((tl - 0.6) / 0.2) + 0.05)
 
 
 def scr_endroll(im, d, tl, p, ctx):
@@ -961,7 +987,7 @@ def scr_auction(im, d, tl, p, ctx):
     _frame_text(d, (W / 2, 1230), f"「{p['ans']}」", 70, YEL, "mm")
     _frame_text(d, (W / 2, 1360), f"現在 {price:,}円", 70, WHITE, "mm")
     if tl > 2.0:
-        paste_c(im, stamp("落札！", 160, RED, WHITE, angle=-8), W / 2, 800)
+        paste_c(im, stamp("落札！", 160, RED, WHITE, angle=-8), W / 2, 420)
 
 
 def scr_award(im, d, tl, p, ctx):
@@ -1045,10 +1071,26 @@ def make_screen(name, jp, slot, painter, line):
 
         def render(self, frame, tl, p, ctx):
             frame = frame.copy()
-            place(frame, char(ctx, ctx["t"], "smug"), ctx["cx"], ctx["ground"], ctx["size"])
+            if name in FILTERS:   # 画面全体にフィルターをかけるもの（文字の上には何も置かない）
+                place(frame, char(ctx, ctx["t"], "smug"), ctx["cx"], ctx["ground"], ctx["size"])
+            else:                 # それ以外は画面ごと切り替える
+                frame.paste(Image.new("RGB", (W, H), BACKDROP.get(name, (255, 236, 242))))
+                if name in CHAR_AT:
+                    x, g, s, mode = CHAR_AT[name]
+                    place(frame, char(ctx, ctx["t"], mode, s, mouth=abs(math.sin(tl * 9)) * 0.6), x, g, s)
             painter(frame, ImageDraw.Draw(frame), tl, p, ctx)
             return frame
     return Screen()
+
+
+FILTERS = {"s_silent", "s_cctv"}
+BACKDROP = {"s_news": (40, 70, 140), "s_ko": (60, 30, 80), "s_karaoke": (70, 40, 110), "s_replay": (30, 90, 60),
+            "s_auction": (110, 80, 50), "s_lost": (220, 235, 250), "s_alarm": (250, 240, 210)}
+CHAR_AT = {   # 画面の文字にかぶらない位置（x, 地面, 大きさ, 表情）
+    "s_news": (W / 2, 1180, 380, "talk"), "s_ko": (W / 2, 1650, 420, "angry"), "s_shopping": (W / 2, 1080, 400, "talk"),
+    "s_cooking": (W / 2, 1150, 420, "happy"), "s_purikura": (W / 2, 1080, 440, "happy"), "s_sns": (W / 2, 820, 380, "smug"),
+    "s_karaoke": (W / 2, 1150, 420, "talk"), "s_replay": (W / 2, 1320, 460, "deadpan"), "s_auction": (W / 2, 1100, 380, "smug"),
+    "s_alarm": (W / 2, 1720, 300, "burnt"), "s_lost": (W / 2, 1100, 360, "think")}
 
 
 for spec in SCREENS:
@@ -1067,7 +1109,7 @@ def mo_moonwalk(t, ctx):
 
 
 def mo_cartwheel(t, ctx):
-    return 150 + t * 260, ctx["ground"] - abs(math.sin(t * math.pi)) * 200, t * 360, "happy", "側転！"
+    return 150 + t * 260, ctx["ground"] - abs(math.sin(t * math.pi)) * 120, t * 360, "happy", "側転！"
 
 
 def mo_handstand(t, ctx):
@@ -1099,11 +1141,11 @@ def mo_shadowbox(t, ctx):
 
 
 def mo_spinjump(t, ctx):
-    return W / 2, ctx["ground"] - abs(math.sin(t * math.pi)) * 900, t * 1440, "happy", "トリプルアクセル"
+    return W / 2, ctx["ground"] - abs(math.sin(t * math.pi)) * 200, t * 1440, "happy", "トリプルアクセル"
 
 
 def mo_levitate(t, ctx):
-    return W / 2, ctx["ground"] - min(1, t) * 400 + math.sin(t * 3) * 20, 0, "smug", "浮いてる…"
+    return W / 2, ctx["ground"] - min(1, t) * 150 + math.sin(t * 3) * 15, 0, "smug", "浮いてる…"
 
 
 def mo_exercise(t, ctx):
@@ -1116,7 +1158,7 @@ def mo_robot(t, ctx):
 
 
 def mo_tightrope(t, ctx):
-    return 150 + t * 260, 1250, math.sin(t * 6) * 20, "think", "つなわたり"
+    return 150 + t * 260, SG - 110, math.sin(t * 6) * 20, "think", "つなわたり"
 
 
 def mo_skate(t, ctx):
@@ -1129,7 +1171,7 @@ def mo_jumprope(t, ctx):
 
 def mo_pendulum(t, ctx):
     a = math.sin(t * 4) * 0.8
-    return W / 2 + math.sin(a) * 600, 300 + math.cos(a) * 1100, -math.degrees(a), "happy", "ぶらーん"
+    return W / 2 + math.sin(a) * 300, ST[1] + math.cos(a) * 220 + 200, -math.degrees(a), "happy", "ぶらーん"
 
 
 MOTIONS = [("mv_sidestep", "反復横跳び", mo_sidestep), ("mv_moonwalk", "ムーンウォーク", mo_moonwalk), ("mv_cartwheel", "側転", mo_cartwheel),
@@ -1155,12 +1197,12 @@ def make_motion(name, jp, fn):
             d = ImageDraw.Draw(frame)
             x, y, rot, mode, word = fn(tl, ctx)
             if name == "mv_tightrope":
-                d.line([0, 1260, W, 1260], fill=BROWN, width=8)
+                d.line([0, SG - 100, W, SG - 100], fill=BROWN, width=8)
             if name == "mv_pendulum":
-                d.line([W / 2, 300, x, y - ctx["size"] * 0.75], fill=BROWN, width=8)
+                d.line([W / 2, ST[1], x, y - ctx["size"] * 0.75], fill=BROWN, width=8)
             if name == "mv_jumprope":
                 a = tl * 9 * 2
-                d.arc([x - 260, y - 450 + math.cos(a) * 200, x + 260, y + 60 + math.cos(a) * 60], 0, 180 if math.cos(a) > 0 else 360, fill=RED, width=8)
+                d.arc([x - 230, y - 300 + math.cos(a) * 60, x + 230, y + 40 + math.cos(a) * 20], 0, 180 if math.cos(a) > 0 else 360, fill=RED, width=8)
             if name == "mv_dogeza":
                 sp = char(ctx, ctx["t"], mode).resize((int(ctx["size"] * 2.4), int(ctx["size"] * 1.2)))
             elif name == "mv_seiza" or name == "mv_crawl":
@@ -1175,7 +1217,7 @@ def make_motion(name, jp, fn):
             if name == "mv_levitate":
                 d.ellipse([x - 200, y + 20, x + 200, y + 80], outline=(200, 180, 255), width=6)
             if word:
-                paste_c(frame, stamp(word, 100, COCOA, WHITE, angle=-5), W / 2, 330)
+                paste_c(frame, stamp(word, 84, COCOA, WHITE, angle=-5, max_w=640), W / 2 - 60, 1245)
             return frame
     return Motion()
 
@@ -1197,8 +1239,8 @@ def em_cry(d, h, t):
 
 
 def em_laugh(d, h, t):
-    for i in range(4):
-        d.text((h["cx"] - 400 + i * 220, h["top"] - 200 - (i % 2) * 80), "ワハハ", font=font(70), fill=COCOA)
+    for i, (x, y) in enumerate([(520, 1360), (790, 1420), (560, 1500), (820, 1570)]):
+        d.text((x + math.sin(t * 20 + i) * 8, y), "ワハハ", font=font(64), fill=COCOA)
 
 
 def em_blush(d, h, t):
@@ -1219,7 +1261,7 @@ def em_love(d, h, t):
 def em_sleep(d, h, t):
     for i in range(3):
         k = (t * 0.7 + i / 3) % 1
-        d.text((h["cx"] + 120 + k * 200, h["top"] - k * 400), "Z", font=font(int(50 + 60 * k)), fill=BLUE)
+        d.text((h["cx"] + 140 + k * 200, h["top"] - k * 160), "Z", font=font(int(50 + 60 * k)), fill=BLUE)
     r = 40 + 20 * math.sin(t * 3)
     d.ellipse([h["cx"] + 30, h["mouth"] - 40, h["cx"] + 30 + r, h["mouth"] - 40 + r], fill=(200, 230, 255), outline=BLUE)
 
@@ -1265,13 +1307,13 @@ def em_shy(d, h, t):
 def em_despair(d, h, t):
     for i in range(9):
         x = h["cx"] - 450 + i * 110
-        d.line([x, 200, x, 1700], fill=(60, 60, 140), width=6)
+        d.line([x, 1180, x, 1700], fill=(60, 60, 140), width=6)
 
 
 def em_bliss(d, h, t):
     for i in range(10):
         a = i * math.pi / 5 + t * 2
-        x, y = h["cx"] + math.cos(a) * 340, h["top"] - 100 + math.sin(a) * 120
+        x, y = h["cx"] + math.cos(a) * 250, h["top"] - 30 + math.sin(a) * 90
         for k in range(5):
             b = k * 2 * math.pi / 5
             d.ellipse([x + math.cos(b) * 20 - 16, y + math.sin(b) * 20 - 16, x + math.cos(b) * 20 + 16, y + math.sin(b) * 20 + 16], fill=(255, 170, 200))
@@ -1314,7 +1356,7 @@ def make_emotion(name, jp, fx, mode, word, line):
             if name == "e_blush":
                 pass
             s = int(ctx["size"] * 1.3)
-            cx, g = W / 2 - 80, ctx["ground"]
+            cx, g = ctx["cx"], ctx["ground"]
             sp = char(ctx, ctx["t"], mode, s, mouth=abs(math.sin(tl * 8)))
             if name == "e_blush":
                 red = Image.new("RGBA", sp.size, (255, 80, 90, 0))
@@ -1327,7 +1369,7 @@ def make_emotion(name, jp, fx, mode, word, line):
             place(frame, sp, cx, g, s)
             d = ImageDraw.Draw(frame)
             fx(d, head(ctx, s, cx, g), tl)
-            paste_c(frame, stamp(word, 110, COCOA, WHITE, angle=-6), W / 2 + 120, 1100)
+            paste_c(frame, stamp(word, 110, COCOA, WHITE, angle=-6, max_w=600), *STAMP)
             if name == "e_sneeze" and 0.9 < tl < 1.2:
                 return shake(frame, 25, ctx["rng"])
             return frame
@@ -1343,9 +1385,10 @@ for spec in EMOTIONS:
 # ============================================================
 def na_particles(d, t, seed, n, col, size, vx, vy, shape="circle"):
     r = random.Random(seed)
+    sh = ST[3] - ST[1]
     for i in range(n):
         x = (r.uniform(0, W) + t * vx * r.uniform(0.6, 1.4)) % W
-        y = (r.uniform(0, H) + t * vy * r.uniform(0.6, 1.4)) % H
+        y = ST[1] + (r.uniform(0, sh) + t * vy * r.uniform(0.6, 1.4) * 0.4) % sh
         s = size * r.uniform(0.6, 1.3)
         if shape == "petal":
             d.ellipse([x - s, y - s * 0.6, x + s, y + s * 0.6], fill=col)
@@ -1358,11 +1401,11 @@ def na_particles(d, t, seed, n, col, size, vx, vy, shape="circle"):
 
 
 def nat_sakura(f, d, t, ctx):
-    na_particles(d, t, 1, 90, (255, 190, 210), 14, -60, 220, "petal")
+    na_particles(d, t, 1, 50, (255, 190, 210), 14, -60, 220, "petal")
 
 
 def nat_momiji(f, d, t, ctx):
-    na_particles(d, t, 2, 70, [(230, 80, 40), (250, 160, 40), (200, 50, 40)], 18, 40, 200, "leaf")
+    na_particles(d, t, 2, 40, [(230, 80, 40), (250, 160, 40), (200, 50, 40)], 18, 40, 200, "leaf")
 
 
 def nat_shooting(f, d, t, ctx):
@@ -1370,7 +1413,7 @@ def nat_shooting(f, d, t, ctx):
     d = ImageDraw.Draw(f)
     for i in range(4):
         k = (t * 0.8 + i * 0.27) % 1
-        x, y = W - k * 1400 + i * 100, 200 + k * 700 + i * 80
+        x, y = W - k * 1400 + i * 120, ST[1] + 20 + k * 350 + i * 30
         d.line([x, y, x + 200, y - 100], fill=WHITE, width=5)
     return d
 
@@ -1379,7 +1422,7 @@ def nat_aurora(f, d, t, ctx):
     f.paste(tint(f, (10, 20, 40), 0.75))
     d = ImageDraw.Draw(f)
     for k in range(5):
-        pts = [(x, 400 + k * 60 + math.sin(x / 120 + t * 2 + k) * 80) for x in range(0, W + 40, 40)]
+        pts = [(x, ST[1] + 80 + k * 40 + math.sin(x / 120 + t * 2 + k) * 40) for x in range(0, W + 40, 40)]
         d.line(pts, fill=[(80, 255, 170), (120, 200, 255), (200, 120, 255)][k % 3], width=40)
     return d
 
@@ -1387,8 +1430,8 @@ def nat_aurora(f, d, t, ctx):
 def nat_sunset(f, d, t, ctx):
     f.paste(tint(f, (255, 130, 60), 0.45))
     d = ImageDraw.Draw(f)
-    r = 200
-    y = 900 + t * 120
+    r = 150
+    y = 1420 + t * 60
     d.ellipse([W / 2 - r, y - r, W / 2 + r, y + r], fill=(255, 90, 50))
     return d
 
@@ -1400,16 +1443,16 @@ def nat_fog(f, d, t, ctx):
 
 def nat_gust(f, d, t, ctx):
     for i in range(30):
-        y = (i * 71) % H
+        y = ST[1] + (i * 71) % (ST[3] - ST[1])
         x = (t * 2500 + i * 157) % (W + 600) - 300
         d.line([x, y, x + 260, y], fill=(230, 230, 240), width=5)
 
 
 def nat_bubbles(f, d, t, ctx):
     r = random.Random(5)
-    for i in range(40):
+    for i in range(22):
         x = r.uniform(0, W) + math.sin(t * 2 + i) * 30
-        y = (r.uniform(0, H) - t * 300 * r.uniform(0.5, 1.5)) % H
+        y = ST[1] + (r.uniform(0, 520) - t * 150 * r.uniform(0.5, 1.5)) % 520
         s = r.uniform(20, 60)
         d.ellipse([x - s, y - s, x + s, y + s], outline=(150, 200, 255), width=4)
         d.ellipse([x - s * 0.5, y - s * 0.6, x - s * 0.2, y - s * 0.3], fill=WHITE)
@@ -1421,7 +1464,7 @@ def nat_fireflies(f, d, t, ctx):
     r = random.Random(6)
     for i in range(40):
         x = r.uniform(0, W) + math.sin(t + i) * 60
-        y = r.uniform(300, H) + math.cos(t * 1.3 + i) * 40
+        y = r.uniform(ST[1] + 20, ST[3] - 20) + math.cos(t * 1.3 + i) * 30
         if math.sin(t * 4 + i) > 0:
             d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=(220, 255, 120))
     return d
@@ -1430,8 +1473,8 @@ def nat_fireflies(f, d, t, ctx):
 def nat_rainbow(f, d, t, ctx):
     k = min(1, t / 1.2)
     for i, col in enumerate([(255, 80, 80), (255, 160, 60), (255, 230, 80), (100, 210, 110), (90, 170, 255), (130, 110, 230), (190, 110, 220)]):
-        r = 800 - i * 40
-        d.arc([W / 2 - r, 1300 - r, W / 2 + r, 1300 + r], 180, 180 + 180 * k, fill=col, width=40)
+        r = 470 - i * 34
+        d.arc([W / 2 - r, 1700 - r, W / 2 + r, 1700 + r], 180, 180 + 180 * k, fill=col, width=40)
 
 
 def nat_shower(f, d, t, ctx):
@@ -1444,8 +1487,8 @@ def nat_shower(f, d, t, ctx):
 def nat_moon(f, d, t, ctx):
     f.paste(tint(f, (20, 20, 60), 0.7))
     d = ImageDraw.Draw(f)
-    d.ellipse([W / 2 - 280, 300, W / 2 + 280, 860], fill=(255, 245, 180))
-    for x, y, r in ((W / 2 - 80, 450, 50), (W / 2 + 100, 600, 70), (W / 2 - 30, 720, 40)):
+    d.ellipse([W - 400, 1260, W - 180, 1480], fill=(255, 245, 180))
+    for x, y, r in ((W - 320, 1320, 25), (W - 240, 1400, 35), (W - 300, 1440, 18)):
         d.ellipse([x - r, y - r, x + r, y + r], fill=(240, 225, 160))
     return d
 
@@ -1476,7 +1519,7 @@ def make_nature(name, jp, painter, word):
                 place(frame, sp, ctx["cx"] + 60 + math.sin(tl * 20) * 20, ctx["ground"], ctx["size"])
             else:
                 place(frame, char(ctx, ctx["t"], "smug" if name != "n_fog" else "think"), ctx["cx"], ctx["ground"], ctx["size"])
-            paste_c(frame, stamp(word, 100, WHITE, COCOA, angle=-5), W / 2, 330)
+            paste_c(frame, stamp(word, 84, WHITE, COCOA, angle=-5, max_w=640), W / 2 - 60, 1245)
             return frame
     return Nature()
 
@@ -1491,8 +1534,8 @@ for spec in NATURE:
 def cr_choir(t, ctx):
     out = []
     for row in range(3):
-        for i in range(5):
-            out.append((150 + i * 195 + row * 20, 900 + row * 260, 0, "talk", 150, abs(math.sin(t * 6 + i))))
+        for i in range(6):
+            out.append((140 + i * 165 + row * 20, 1400 + row * 130, 0, "talk", 110, abs(math.sin(t * 6 + i + row))))
     return out, "ぷよみ合唱団"
 
 
@@ -1503,12 +1546,12 @@ def cr_pyramid(t, ctx):
         if row / 4 > k:
             break
         for i in range(n):
-            out.append((W / 2 + (i - (n - 1) / 2) * 200, 1700 - row * 190, 0, "angry" if row == 0 else "smug", 190, 0))
+            out.append((W / 2 + (i - (n - 1) / 2) * 135, SG - row * 112, 0, "angry" if row == 0 else "smug", 120, 0))
     return out, "組体操"
 
 
 def cr_march(t, ctx):
-    return [((t * 400 + i * 230) % (W + 400) - 200, 1650 - abs(math.sin(t * 8 + i)) * 30, 0, "smug", 170, 0) for i in range(7)], "行進"
+    return [((t * 400 + i * 230) % (W + 400) - 200, SG - abs(math.sin(t * 8 + i)) * 30, 0, "smug", 170, 0) for i in range(7)], "行進"
 
 
 def cr_wave(t, ctx):
@@ -1516,44 +1559,45 @@ def cr_wave(t, ctx):
     for row in range(3):
         for i in range(6):
             up = max(0, math.sin(t * 5 - i * 0.8)) * 120
-            out.append((110 + i * 175, 1000 + row * 300 - up, 0, "happy" if up > 40 else "smug", 140, 0))
+            up *= 0.6
+            out.append((110 + i * 175, 1420 + row * 120 - up, 0, "happy" if up > 25 else "smug", 110, 0))
     return out, "ウェーブ"
 
 
 def cr_linedance(t, ctx):
-    return [(140 + i * 200, 1650 - abs(math.sin(t * 6)) * 120, math.sin(t * 6) * 20, "happy", 170, 0) for i in range(5)], "ラインダンス"
+    return [(140 + i * 200, SG - abs(math.sin(t * 6)) * 110, math.sin(t * 6) * 20, "happy", 170, 0) for i in range(5)], "ラインダンス"
 
 
 def cr_domino(t, ctx):
     out = []
     for i in range(9):
         fall = min(90, max(0, (t * 4 - i * 0.35) * 90))
-        out.append((90 + i * 115, 1650, -fall, "deadpan" if fall > 0 else "smug", 140, 0))
+        out.append((90 + i * 115, SG, -fall, "deadpan" if fall > 0 else "smug", 140, 0))
     return out, "ドミノ倒し"
 
 
 def cr_train(t, ctx):
-    return [(W + 200 - (t * 500) % (W + 1600) + i * 170, 1600 + math.sin(t * 10 + i) * 10, 0, "happy", 150, 0) for i in range(8)], "電車ごっこ"
+    return [(W + 200 - (t * 500) % (W + 1600) + i * 170, SG - 20 + math.sin(t * 10 + i) * 10, 0, "happy", 150, 0) for i in range(8)], "電車ごっこ"
 
 
 def cr_circle(t, ctx):
     out = []
     for i in range(8):
         a = t * 1.5 + i * math.pi / 4
-        out.append((W / 2 + math.cos(a) * 340, 1200 + math.sin(a) * 160, 0, "happy", 150, 0))
+        out.append((W / 2 + math.cos(a) * 340, 1530 + math.sin(a) * 110, 0, "happy", 120, 0))
     return out, "かごめかごめ"
 
 
 def cr_tug(t, ctx):
     shift = math.sin(t * 3) * 80
-    out = [(120 + i * 110 + shift, 1650, 15, "angry", 140, 0) for i in range(4)]
-    out += [(W - 120 - i * 110 + shift, 1650, -15, "angry", 140, 0) for i in range(4)]
+    out = [(120 + i * 110 + shift, SG, 15, "angry", 140, 0) for i in range(4)]
+    out += [(W - 120 - i * 110 + shift, SG, -15, "angry", 140, 0) for i in range(4)]
     return out, "綱引き"
 
 
 def cr_stack(t, ctx):
-    k = int(min(12, t * 5))
-    return [(W / 2 + math.sin(t * 3 + i) * (i * 4), 1700 - i * 105, math.sin(t * 3 + i) * i * 0.8, "smug", 150, 0) for i in range(k)], "積み上げ"
+    k = int(min(6, 1 + t * 2.5))
+    return [(W / 2 + math.sin(t * 3 + i) * (i * 5), SG - i * 72, math.sin(t * 3 + i) * i * 1.2, "smug", 100, 0) for i in range(k)], "積み上げ"
 
 
 CROWDS = [("c_choir", "合唱団", cr_choir), ("c_pyramid", "組体操", cr_pyramid), ("c_march", "行進", cr_march),
@@ -1577,18 +1621,23 @@ def make_crowd(name, jp, fn):
             d = ImageDraw.Draw(frame)
             items, word = fn(tl, ctx)
             if name == "c_train":
-                d.line([0, 1600 - 60, W, 1600 - 60], fill=RED, width=8)
+                d.line([0, SG - 80, W, SG - 80], fill=RED, width=8)
             if name == "c_tug":
-                d.line([0, 1600, W, 1600], fill=BROWN, width=12)
+                d.line([0, SG - 50, W, SG - 50], fill=BROWN, width=12)
             for (x, y, rot, mode, s, mouth) in items:
                 sp = char(ctx, ctx["t"] + x * 0.01, mode, int(s), mouth=mouth, shadow=False)
                 if rot:
                     sp = sp.rotate(rot, resample=Image.BILINEAR)
                 place(frame, sp, x, y, s)
-            paste_c(frame, stamp(word, 100, COCOA, WHITE, angle=-5), W / 2, 330)
+            paste_c(frame, stamp(word, 84, COCOA, WHITE, angle=-5, max_w=640), W / 2 - 60, 1245)
             return frame
     return Crowd()
 
 
 for spec in CROWDS:
     reg(spec[0], "countdown", spec[1], make_crowd(*spec))
+
+
+for _n in list(NAMES):
+    if not _n.startswith("s_"):
+        GAGS[_n].render = staged(GAGS[_n].render, GAGS[_n].slot)
