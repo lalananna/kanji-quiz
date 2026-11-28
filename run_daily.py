@@ -1,22 +1,28 @@
-"""毎日の自動処理。
-  python3 run_daily.py render          その日の本数分の動画を作る（docs/videos/<id>.mp4）
+"""毎日の自動処理（複数シリーズ対応）。
+  python3 run_daily.py render          その日の分の動画を全シリーズぶん作る（docs/videos/<id>.mp4）
   python3 run_daily.py post <id>       Buffer に予約投稿（YouTube / Instagram / TikTok）
   python3 run_daily.py done <id>       投稿済みとして記録
-設定（GitHub の Secrets / Variables）:
-  BUFFER_API_KEY  … Buffer の API キー（必須）
-  config.json     … 公開時刻のリスト 例 {"post_times": ["12:00", "19:00"]}（日本時間。数＝1日の本数）
-  POST_MODE       … "scheduled"（予約）/ "draft"（下書き。自分で承認して公開）
+設定:
+  config.json     … シリーズごとの問題ファイル・公開時刻（日本時間）・タイトル・ハッシュタグ
+                    公開時刻の数＝そのシリーズの1日の本数
+  BUFFER_API_KEY  … Buffer の API キー（GitHub の Secrets）
+  POST_MODE       … "scheduled"（予約）/ "draft"（下書き）
   PAGES_URL       … GitHub Pages の URL（ワークフローが自動で渡す）
 """
-import datetime as dt, json, os, sys, urllib.request
+import datetime as dt, json, os, sys, time, urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-BANK = os.path.join(ROOT, "quizzes.json")
 POSTED = os.path.join(ROOT, "posted.json")
 CONFIG = os.path.join(ROOT, "config.json")
 PENDING = os.path.join(ROOT, "pending.json")   # その回に作った動画（コミットしない）
 JST = dt.timezone(dt.timedelta(hours=9))
-HASHTAGS = "#漢字クイズ #難読漢字 #雑学 #漢字 #クイズ"
+
+DEFAULT_SERIES = [{
+    "name": "漢字クイズ", "bank": "quizzes.json", "post_times": ["19:00"],
+    "title": "【漢字クイズ】{title}、全部読める？",
+    "hashtags": "#漢字クイズ #難読漢字 #雑学 #漢字 #クイズ",
+    "caption": "答えは動画の中で！何問わかったかコメントで教えてね。",
+}]
 
 
 def load(path, default):
@@ -26,21 +32,18 @@ def load(path, default):
         return default
 
 
-def post_times():
-    """config.json の post_times（例 ["12:00", "19:00"]）。1日の本数＝時刻の数"""
-    t = load(CONFIG, {}).get("post_times")
-    if not t:
-        t = [os.environ.get("POST_TIME") or "19:00"]
-    return sorted(t)
+def series_list():
+    cfg = load(CONFIG, {})
+    if "series" in cfg:
+        return cfg["series"]
+    s = [dict(DEFAULT_SERIES[0])]
+    if cfg.get("post_times"):          # 旧形式 {"post_times": [...]} にも対応
+        s[0]["post_times"] = cfg["post_times"]
+    return s
 
 
-def next_quizzes(n):
-    done = set(load(POSTED, []))
-    return [qz for qz in load(BANK, []) if qz["id"] not in done][:n]
-
-
-def get_quiz(qid):
-    return next(q for q in load(BANK, []) if q["id"] == qid)
+def bank(s):
+    return load(os.path.join(ROOT, s["bank"]), [])
 
 
 def output(key, val):
@@ -50,26 +53,55 @@ def output(key, val):
             f.write(f"{key}={val}\n")
 
 
+def slots(times, n):
+    """今から30分以降で、指定時刻に当たる枠を早い順に n 個"""
+    now = dt.datetime.now(JST)
+    cands = []
+    for day in range(3):
+        for hm in times:
+            hh, mm = map(int, hm.split(":"))
+            t = (now + dt.timedelta(days=day)).replace(hour=hh, minute=mm, second=0, microsecond=0)
+            if t >= now + dt.timedelta(minutes=30):
+                cands.append(t)
+    return sorted(cands)[:n]
+
+
 # ---------- 動画作成 ----------
 def render():
-    qs = next_quizzes(len(post_times()))
-    if not qs:
-        print("::error::問題ストックがなくなりました。quizzes.json に問題を追加してください。")
-        sys.exit(1)
     import make_video, subprocess
-    os.makedirs(os.path.join(ROOT, "docs", "videos"), exist_ok=True)
-    for qz in qs:
-        out = os.path.join(ROOT, "docs", "videos", f"{qz['id']}.mp4")
-        make_video.encode(make_video.build(qz), out)
-        subprocess.run(["git", "add", out], cwd=ROOT)
-        print(f"動画 {qz['id']}（{qz['title']}）を作成")
-    json.dump([q["id"] for q in qs], open(PENDING, "w"))
-    remaining = len(load(BANK, [])) - len(load(POSTED, [])) - len(qs)
-    output("id", qs[0]["id"])
-    output("remaining", remaining)
-    days = remaining // max(1, len(post_times()))
-    if days <= 3:
-        print(f"::warning::問題ストックが残り {remaining} 本（約{days}日分）です。そろそろ追加してください。")
+    posted = load(POSTED, [])
+    done = set(posted)
+    vdir = os.path.join(ROOT, "docs", "videos")
+    os.makedirs(vdir, exist_ok=True)
+    # 公開済みの古い動画は置き場から消す（容量対策。直近8本は残す）
+    for qid in posted[:-8]:
+        old = os.path.join(vdir, f"{qid}.mp4")
+        if os.path.exists(old):
+            subprocess.run(["git", "rm", "-q", old], cwd=ROOT)
+            print(f"古い動画 {qid} を置き場から削除")
+    pending = []
+    for si, s in enumerate(series_list()):
+        times = sorted(s["post_times"])
+        stock = [q for q in bank(s) if q["id"] not in done]
+        qs = stock[:len(times)]
+        if not qs:
+            print(f"::warning::「{s['name']}」の問題ストックがなくなりました。{s['bank']} に追加してください。")
+            continue
+        for qz, when in zip(qs, slots(times, len(qs))):
+            out = os.path.join(ROOT, "docs", "videos", f"{qz['id']}.mp4")
+            make_video.encode(make_video.build(qz), out)
+            subprocess.run(["git", "add", out], cwd=ROOT)
+            pending.append({"id": qz["id"], "series": si, "due": when.isoformat()})
+            print(f"動画 {qz['id']}（{s['name']}：{qz['title']}）→ {when:%m/%d %H:%M} 公開予定")
+        left = len(stock) - len(qs)
+        days = left // len(times)
+        if days <= 3:
+            print(f"::warning::「{s['name']}」の問題ストックが残り {left} 本（約{days}日分）です。そろそろ追加してください。")
+    if not pending:
+        print("::error::どのシリーズにも問題が残っていません。")
+        sys.exit(1)
+    json.dump(pending, open(PENDING, "w"), ensure_ascii=False)
+    output("id", pending[0]["id"])
 
 
 # ---------- Buffer ----------
@@ -87,25 +119,11 @@ def gql(query, variables=None):
     return res["data"]
 
 
-def slots(n):
-    """今から30分以降で、設定時刻に当たる枠を早い順に n 個"""
-    now = dt.datetime.now(JST)
-    cands = []
-    for day in range(3):
-        for hm in post_times():
-            hh, mm = map(int, hm.split(":"))
-            t = (now + dt.timedelta(days=day)).replace(hour=hh, minute=mm, second=0, microsecond=0)
-            if t >= now + dt.timedelta(minutes=30):
-                cands.append(t)
-    return sorted(cands)[:n]
-
-
 def utc(t):
     return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
 def wait_url(url):
-    import time
     for _ in range(40):
         try:
             urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30)
@@ -125,7 +143,11 @@ mutation Create($input: CreatePostInput!) {
 
 
 def post(first_id):
-    ids = load(PENDING, None) or [first_id]
+    series = series_list()
+    pending = load(PENDING, None)
+    if not pending:   # 念のため：記録がなければ1本だけ
+        pending = [{"id": first_id, "series": 0,
+                    "due": slots(series[0]["post_times"], 1)[0].isoformat()}]
     draft = os.environ.get("POST_MODE", "scheduled") == "draft"
 
     orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
@@ -140,12 +162,14 @@ def post(first_id):
         sys.exit(1)
 
     ok = 0
-    for qid, when in zip(ids, slots(len(ids))):
-        qz = get_quiz(qid)
-        video_url = f"{os.environ['PAGES_URL'].rstrip('/')}/videos/{qid}.mp4"
+    for p in pending:
+        s = series[p["series"]]
+        qz = next(q for q in bank(s) if q["id"] == p["id"])
+        when = dt.datetime.fromisoformat(p["due"])
+        video_url = f"{os.environ['PAGES_URL'].rstrip('/')}/videos/{p['id']}.mp4"
         wait_url(video_url)
-        title = f"【漢字クイズ】{qz['title']}、全部読める？"
-        text = f"{title}\n答えは動画の中で！何問わかったかコメントで教えてね。\n\n{HASHTAGS}"
+        title = s["title"].format(title=qz["title"])
+        text = f"{title}\n{s.get('caption', '')}\n\n{s.get('hashtags', '')}".strip()
         for c in targets:
             inp = {
                 "channelId": c["id"],
@@ -167,19 +191,20 @@ def post(first_id):
                 r = gql(CREATE, {"input": inp})["createPost"]
                 if "post" in r:
                     ok += 1
-                    print(f"OK  {qid} {c['service']} ({c['name']}) → {when:%m/%d %H:%M} 公開予定"
+                    print(f"OK  {p['id']} {c['service']} ({c['name']}) → {when:%m/%d %H:%M} 公開予定"
                           + ("（下書き）" if draft else ""))
                 else:
-                    print(f"::warning::{qid} {c['service']} への登録に失敗: {r.get('message')}")
+                    print(f"::warning::{p['id']} {c['service']} への登録に失敗: {r.get('message')}")
             except Exception as e:
-                print(f"::warning::{qid} {c['service']} への登録に失敗: {e}")
+                print(f"::warning::{p['id']} {c['service']} への登録に失敗: {e}")
     if ok == 0:
         sys.exit(1)
 
 
 def done(first_id):
     posted = load(POSTED, [])
-    for qid in load(PENDING, None) or [first_id]:
+    ids = [p["id"] for p in load(PENDING, None) or []] or [first_id]
+    for qid in ids:
         if qid not in posted:
             posted.append(qid)
     json.dump(posted, open(POSTED, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

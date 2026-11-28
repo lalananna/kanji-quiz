@@ -64,12 +64,12 @@ def wrap(d, text, f, maxw):
     if cur: lines.append(cur)
     return lines
 
-def base(label=None, progress=None):
+def base(label=None, header="漢字クイズ", band=INK):
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
     # 上部の帯
-    d.rectangle([0, 0, W, 220], fill=INK)
-    centered(d, 62, "漢字クイズ", font(SANS, 84), BG)
+    d.rectangle([0, 0, W, 220], fill=band)
+    centered(d, 62, header, font(SANS, 84), BG)
     if label:
         f = font(SANS_B, 46)
         tw = d.textlength(label, font=f)
@@ -139,9 +139,124 @@ def scene_outro(q):
         y += 100
     return im
 
+
+# ================= 雑学クイズ（3択） =================
+ZBAND = (20, 74, 92)
+LETTERS = ["A", "B", "C"]
+LETTERS_VOICE = ["エー", "ビー", "シー"]
+MUTED = (236, 229, 216)
+
+def zbase(label=None):
+    return base(label, header="雑学クイズ", band=ZBAND)
+
+def fit(d, text, path, size, maxw, step=4):
+    f = font(path, size)
+    while d.textlength(text, font=f) > maxw and size > 20:
+        size -= step; f = font(path, size)
+    return f
+
+def draw_question(d, text, top, size=62, line=86):
+    f = font(SANS, size)
+    lines = wrap(d, text, f, W - 260)
+    h = 60 + line * len(lines)
+    d.rounded_rectangle([90, top, W - 90, top + h], 44, fill=CARD)
+    for i, ln in enumerate(lines):
+        centered(d, top + 26 + line * i, ln, f, INK)
+    return top + h
+
+def draw_choices(d, qq, top, reveal=False, row=108, gap=22):
+    for i, c in enumerate(qq["choices"]):
+        y = top + i * (row + gap)
+        correct = reveal and i == qq["answer"]
+        faded = reveal and not correct
+        fill = ACCENT if correct else (MUTED if faded else CARD)
+        tcol = (255, 255, 255) if correct else (SUB if faded else INK)
+        d.rounded_rectangle([90, y, W - 90, y + row], 54, fill=fill,
+                            outline=None if (correct or faded) else (222, 210, 190), width=4)
+        cx, cy, r = 160, y + row // 2, 36
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255) if correct else (ZBAND if not faded else (200, 192, 180)))
+        fl = font(SANS, 44)
+        bb = d.textbbox((0, 0), LETTERS[i], font=fl)
+        d.text((cx - (bb[0] + bb[2]) / 2, cy - (bb[1] + bb[3]) / 2), LETTERS[i], font=fl,
+               fill=ACCENT if correct else (255, 255, 255))
+        fc = fit(d, c, SANS_B, 50, W - 90 - 230)
+        bb = d.textbbox((0, 0), c, font=fc)
+        d.text((220, cy - (bb[1] + bb[3]) / 2), c, font=fc, fill=tcol)
+    return top + 3 * row + 2 * gap
+
+def scene_z_intro(q):
+    im, d = zbase()
+    centered(d, 500, "知ってたら", font(SANS, 110), INK)
+    centered(d, 650, "話のネタに！", font(SANS, 150), ACCENT)
+    f = fit(d, q["title"], SANS_B, 72, W - 160)
+    centered(d, 930, q["title"], f, INK)
+    centered(d, 1040, f"3択クイズ 全{len(q['questions'])}問", font(SANS_B, 64), INK)
+    return im
+
+def scene_z_ask(qq, n, total, count=None):
+    im, d = zbase(f"第{n}問 / {total}")
+    y = draw_question(d, qq["q"], 410)
+    y = draw_choices(d, qq, y + 50)
+    if count is not None:
+        cx, cy, r = W // 2, y + 140, 95
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=ACCENT)
+        f = font(SANS, 130)
+        bb = d.textbbox((0, 0), str(count), font=f)
+        d.text((cx - (bb[0] + bb[2]) / 2, cy - (bb[1] + bb[3]) / 2), str(count), font=f, fill=(255, 255, 255))
+    else:
+        centered(d, y + 70, "A・B・C、どれ？", font(SANS_B, 56), INK)
+    return im
+
+def scene_z_answer(qq, n, total):
+    im, d = zbase(f"第{n}問 / {total}")
+    y = draw_question(d, qq["q"], 400, size=48, line=66)
+    y = draw_choices(d, qq, y + 36, reveal=True, row=96, gap=18)
+    ft = font(SANS_B, 42)
+    lines = wrap(d, qq["explain"], ft, W - 260)
+    top = y + 40
+    d.rounded_rectangle([90, top, W - 90, top + 84 + 60 * len(lines)], 36, fill=CARD, outline=ZBAND, width=5)
+    d.text((130, top + 22), "話のネタ", font=font(SANS, 38), fill=ZBAND)
+    for i, ln in enumerate(lines):
+        d.text((130, top + 74 + 60 * i), ln, font=ft, fill=INK)
+    return im
+
+def scene_z_outro(q):
+    im, d = zbase()
+    centered(d, 520, "何問わかった？", font(SANS, 120), INK)
+    centered(d, 710, "コメントで教えてね", font(SANS_B, 72), ACCENT)
+    y = 900
+    for i, qq in enumerate(q["questions"], 1):
+        centered(d, y, f"第{i}問の答え：{LETTERS[qq['answer']]}", font(SANS_B, 60), INK)
+        y += 95
+    return im
+
+def build_z(q):
+    scenes = []
+    total = len(q["questions"])
+    v = tts(q.get("intro_voice", f"知ってたら話のネタになる、雑学クイズ。{q['title']}、{total}問です。"))
+    scenes.append((scene_z_intro(q), len(v) / SR + 0.5, v))
+    for i, qq in enumerate(q["questions"], 1):
+        cv = qq.get("choices_voice", qq["choices"])
+        parts = [tts(f"第{i}問。{qq.get('q_voice', qq['q'])}")]
+        for L, c in zip(LETTERS_VOICE, cv):
+            parts += [np.zeros(int(SR * 0.15), np.float32), tts(f"{L}、{c}。")]
+        v = np.concatenate(parts)
+        scenes.append((scene_z_ask(qq, i, total), len(v) / SR + 0.3, v))
+        for c in (3, 2, 1):
+            scenes.append((scene_z_ask(qq, i, total, c), 1.0, tone([660], 0.15)))
+        a = qq["answer"]
+        v = np.concatenate([chime(), tts(f"正解は、{LETTERS_VOICE[a]}、{cv[a]}！"),
+                            np.zeros(int(SR * 0.25), np.float32), tts(qq.get("explain_voice", qq["explain"]))])
+        scenes.append((scene_z_answer(qq, i, total), len(v) / SR + 0.6, v))
+    v = tts(q.get("outro_voice", "何問わかったか、コメントで教えてね。フォローすると、毎日話のネタが届きます。"))
+    scenes.append((scene_z_outro(q), len(v) / SR + 1.0, v))
+    return scenes
+
 # ---------- 組み立て ----------
 def build(q):
     """(画像, 秒数, 音声) のリストを返す"""
+    if q.get("type") == "zatsugaku":
+        return build_z(q)
     scenes = []
     total = len(q["questions"])
     v = tts(q.get("intro_voice", f"この漢字、読めますか？ {q['title']}、{total}問です。"))
