@@ -434,12 +434,17 @@ import gags as G
 
 
 def _load_body():
-    """ムキムキ用の写真ボディ（assets/body.png と assets/body.json があれば使う）"""
-    pj, pi = os.path.join(ROOT, "assets", "body.json"), os.path.join(ROOT, "assets", "body.png")
-    if os.path.exists(pj) and os.path.exists(pi):
-        meta = json.load(open(pj, encoding="utf-8"))
-        return {"img": Image.open(pi).convert("RGBA"), "head": meta["head"], "head_w": meta["head_w"]}
-    return None
+    """ムキムキ用の写真ボディ（tools/unlock_assets.py で assets/bodies/ に用意される）"""
+    d = os.path.join(ROOT, "assets", "bodies")
+    pj = os.path.join(d, "bodies.json")
+    if not os.path.exists(pj):
+        return None
+    meta = json.load(open(pj, encoding="utf-8"))
+    out = []
+    for name in sorted(meta):
+        out.append({"img": Image.open(os.path.join(d, name + ".png")).convert("RGBA"),
+                    "head": meta[name]["head"], "head_w": meta[name]["head_w"], "name": name})
+    return out or None
 
 
 def build(q):
@@ -576,7 +581,7 @@ def encode(scenes, out):
                           "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_tmp],
                          stdin=subprocess.PIPE)
     ctx = dict(size=CHAR_SIZE, ground=CHAR_GROUND, cx=CHAR_X, qfont=qfont, serif=SERIF,
-               rng=random.Random(7), body=_load_body())
+               rng=random.Random(7), bodies=_load_body())
     t_global = 0.0
     for s, a in zip(scenes, audio_all):
         n = max(1, round(s["dur"] * FPS))

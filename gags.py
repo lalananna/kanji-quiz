@@ -306,8 +306,9 @@ class Muscle:
         cheer = rng.choice(["ふんっ！", "ぬぅんっ！", "はぁっ！"])
         a = mix((0, info["tts"](f"正解は、{info['ans_say']}。", "normal")))
         b = mix((0, sfx_flex()), (0.2, info["tts"](cheer, "shout")), (1.2, sfx_flex()), (1.9, sfx_flex()))
-        return np.concatenate([a, np.zeros(int(SR * 0.1), np.float32), b]), dict(start_flex=len(a) / SR + 0.1,
-                                                                                 word=rng.choice(["ムキッ！", "バルクッ！", "キレてる！"]))
+        return np.concatenate([a, np.zeros(int(SR * 0.1), np.float32), b]), dict(
+            start_flex=len(a) / SR + 0.1, pose=rng.randrange(1000),
+            word=rng.choice(["ムキッ！", "バルクッ！", "キレてる！", "仕上がってる！", "肩メロン！", "冷蔵庫か！"]))
 
     def render(self, frame, tl, p, ctx):
         if tl < p["start_flex"]:
@@ -315,9 +316,9 @@ class Muscle:
             place(frame, sp, ctx["cx"], ctx["ground"], ctx["size"])
             return frame
         tm = tl - p["start_flex"]
-        body = ctx.get("body")
-        if body is not None:
-            frame = _photo_muscle(frame, tm, ctx, body)
+        bodies = ctx.get("bodies")
+        if bodies:
+            frame = _photo_muscle(frame, tm, ctx, bodies[p["pose"] % len(bodies)])
         else:
             mu = puyomi.muscle(tm, 270, qfont=ctx["qfont"])
             frame.paste(mu, (int(W / 2 - mu.width / 2), int(1800 - mu.height)), mu)
@@ -328,24 +329,31 @@ class Muscle:
 
 
 def _photo_muscle(frame, tm, ctx, body):
-    """写真のボディ（背景を切り抜いたもの）＋ぷよみの顔"""
+    """写真のボディ（背景を切り抜き、元の頭は消したもの）＋ぷよみの顔。地面からせり上がる"""
     rise = ease_out(tm / 0.45)
-    bw = 1050
     b = body["img"]
-    scale = bw / b.width
-    key = ("body", bw)
+    target_h = 1500
+    scale = min(target_h / b.height, (W * 1.15) / b.width)
+    key = ("body", body["name"], round(scale, 3))
     if key not in _C:
-        _C[key] = b.resize((bw, int(b.height * scale)), Image.LANCZOS)
+        _C[key] = b.resize((int(b.width * scale), int(b.height * scale)), Image.LANCZOS)
     bi = _C[key]
-    top = int(H - (H - 300) * rise)
-    flex = 1 + 0.015 * math.sin(max(0, tm - 0.45) * 12)
-    bi2 = bi.resize((int(bi.width * flex), int(bi.height * flex))) if flex != 1 else bi
+    flex = 1 + 0.018 * math.sin(max(0, tm - 0.45) * 13)   # ピクピク
+    bi2 = bi.resize((int(bi.width * flex), int(bi.height * flex))) if abs(flex - 1) > 0.002 else bi
+    final_top = H - bi2.height - 20 + int(bi2.height * 0.12)
+    top = int(H + (final_top - H) * rise)
     x = int(W / 2 - bi2.width / 2)
+    # キラキラ後光
+    d = ImageDraw.Draw(frame)
+    if tm > 0.4:
+        for k in range(14):
+            a = k * math.pi / 7 + tm * 0.8
+            d.polygon([(W / 2, top + 300), (W / 2 + math.cos(a) * 1600, top + 300 + math.sin(a) * 1600),
+                       (W / 2 + math.cos(a + 0.12) * 1600, top + 300 + math.sin(a + 0.12) * 1600)], fill=(255, 236, 160))
     frame.paste(bi2, (x, top), bi2)
-    # 顔の位置（写真の頭の中心）にぷよみ
     hx = x + body["head"][0] * scale * flex
     hy = top + body["head"][1] * scale * flex
-    hs = int(body["head_w"] * scale * 1.6)
+    hs = int(body["head_w"] * scale * 1.9)
     head = puyomi.draw(ctx["t"], "smug", 0, hs, qfont=ctx["qfont"], shadow=False)
     frame.paste(head, (int(hx - head.width / 2), int(hy - head.height * 0.62)), head)
     return frame

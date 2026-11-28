@@ -37,6 +37,11 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
           pip install -q -r requirements.txt
+      - name: ムキムキ用の写真をひらく
+        env:
+          BODY_KEY: ${{ secrets.BODY_KEY }}
+        run: python3 tools/unlock_assets.py
+
       - name: 声のエンジンの起動を待つ
         run: for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && exit 0; sleep 5; done; exit 1
       - name: ぷよみ版の動画を作る
