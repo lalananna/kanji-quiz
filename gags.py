@@ -782,8 +782,8 @@ SLOTS = {s: [n for n, g in GAGS.items() if g.slot == s] for s in ("reveal", "cou
 
 
 def plan(quiz_id, n_questions):
-    """どの問題でどのギャグを出すか。
-    3つのグループから1つずつ、通し番号で順番に回すので、同じギャグはしばらく出ない。"""
+    """どの問題でどのギャグを出すか（1本に2つ、2問目と3問目）。
+    グループごとに通し番号で順番に回すので、同じギャグはしばらく出ない。"""
     num = int("".join(ch for ch in quiz_id if ch.isdigit()) or 0)
     offset = 0 if quiz_id[0].isdigit() else 3      # 漢字と雑学でずらす
     rng = random.Random(quiz_id)
@@ -797,6 +797,8 @@ def plan(quiz_id, n_questions):
         names = SLOTS[slot][:]
         random.Random(f"order-{slot}").shuffle(names)
         picks.append(names[(num + offset + k) % len(names)])
-    where = list(range(n_questions))
-    rng.shuffle(where)
-    return {where[i]: g for i, g in enumerate(picks[:n_questions])}, rng
+    # 1本にギャグは2つ。3つのグループのうち1つを順番に休ませて、2問目と3問目に入れる
+    picks.pop((num + offset) % 3)
+    rng.shuffle(picks)
+    where = [i for i in (1, 2) if i < n_questions]
+    return {w: g for w, g in zip(where, picks)}, rng
