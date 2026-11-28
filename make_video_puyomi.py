@@ -531,7 +531,13 @@ GAG_NAMES = {"gekiga": "劇画", "muscle": "ムキムキ", "explosion": "爆発�
              "rocket": "打ち上げ", "chipmunk": "早送りボイス", "slowmo": "スローモーション", "party": "大はしゃぎ",
              "zoom": "超高速", "clones": "分裂", "giant": "巨大化", "melt": "とける", "stretch": "のびる",
              "tornado": "竜巻", "shout": "急にキレる", "upside": "さかさま", "housou": "放送事故",
-             "retro": "8ビット", "deadpan": "真顔", "lights": "停電"}
+             "retro": "8ビット", "deadpan": "真顔", "lights": "停電",
+             "sushi": "回転ぷよみ", "newspaper": "号外", "space": "宇宙", "sunglasses": "サングラス", "buzzer": "早押し",
+             "fakeout": "フェイント", "calligraphy": "書道", "weather": "天気予報", "grill": "七輪で焼かれる", "crown": "王冠",
+             "star": "星になる", "banana": "バナナでツルッ", "fishing": "釣られる", "warp": "ワープ", "kaleido": "万華鏡",
+             "balloon": "風船", "disco": "ディスコ", "rain": "ぷよみの雨", "mochitsuki": "餅つき", "snowman": "雪だるま",
+             "catears": "猫耳", "tarai": "金だらい", "glitch": "バグる", "squash": "ペチャンコ", "wanted": "指名手配",
+             "manga": "マンガ", "zoomout": "宇宙から見ると", "kinako": "きなこ", "doubletake": "二度見", "eye": "ドアップの目"}
 
 
 def build_reel(qz, qk):
@@ -540,7 +546,9 @@ def build_reel(qz, qk):
     zq = qz["questions"][0]
     cv = zq.get("choices_voice", zq["choices"])
     info = dict(ans_say=f"{['エー', 'ビー', 'シー'][zq['answer']]}、{cv[zq['answer']]}", ans_show=["A", "B", "C"][zq["answer"]], tts=tts)
-    for n, (name, g) in enumerate(G.GAGS.items(), 1):
+    only = os.environ.get("REEL_ONLY", "")
+    items = [(k, v) for k, v in G.GAGS.items() if not only or (only == "new" and v.__class__.__module__ == "gags2")]
+    for n, (name, g) in enumerate(items, 21 if only == "new" else 1):
         ga, gp = g.audio(info, random.Random(name))
         label = f"ギャグ{n}：{GAG_NAMES.get(name, name)}"
         if g.slot == "countdown":

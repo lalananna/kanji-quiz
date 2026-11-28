@@ -778,11 +778,15 @@ class Lights:
         return dark
 
 
+import gags2  # noqa: E402  追加の30種類
+
 SLOTS = {s: [n for n, g in GAGS.items() if g.slot == s] for s in ("reveal", "countdown", "after")}
 
 
 def _cycle(c):
     """c 周目のギャグの並び（周ごとにシャッフル。前の周の終わりと続けて同じにならないように）"""
+    if ("cycle", c) in _C:
+        return _C[("cycle", c)]
     names = sorted(GAGS)
     order = names[:]
     random.Random(f"cycle-{c}").shuffle(order)
@@ -790,6 +794,7 @@ def _cycle(c):
         prev = _cycle(c - 1)[-8:]
         head = [g for g in order if g not in prev]
         order = head + [g for g in order if g in prev]
+    _C[("cycle", c)] = order
     return order
 
 
