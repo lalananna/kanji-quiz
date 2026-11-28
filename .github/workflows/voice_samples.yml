@@ -7,6 +7,9 @@ on:
         description: "読み上げる文"
         default: "ぷよみだよ！きょうの雑学クイズ、いっしょに考えよう。正解は、ビー！すごいね、天才かも！"
 
+permissions:
+  contents: write
+
 jobs:
   samples:
     runs-on: ubuntu-latest
@@ -25,7 +28,15 @@ jobs:
         env:
           TEXT: ${{ inputs.text }}
         run: python3 tools/voice_samples.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: voice-samples
-          path: voice_samples/
+      - name: 聞きやすい mp3 にして samples ブランチに保存
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p /tmp/out
+          for f in voice_samples/*.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 128k "/tmp/out/$(basename "${f%.wav}").mp3"; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan samples
+          git rm -rfq .
+          mkdir -p voice && cp /tmp/out/*.mp3 voice/
+          git add voice && git commit -qm "声のサンプル"
+          git push -f origin samples
