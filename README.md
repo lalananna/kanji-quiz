@@ -66,9 +66,9 @@
 | 全部止める | GitHub の Actions →「毎日の漢字クイズ投稿」→ 右上「…」→ Disable workflow |
 | 公開時刻を変える | Variables の `POST_TIME` を変える |
 | 作った動画を手元に保存 | Actions の実行結果ページ下の「Artifacts」からダウンロード |
-| 問題を追加 | `quizzes.json` に追記（Claude に「10本追加して」と頼めば作ります） |
+| 問題を追加 | **不要**。毎週日曜の深夜に Claude が自動で補充します（手順は `REFILL.md`） |
 
-問題ストックが残り3本以下になると、Actions の画面に警告が出ます。
+残りが少なくなると Actions の画面に警告が出ますが、毎週の自動補充で常に2〜3週間分を保つようになっています。
 
 ## ファイルの説明
 
@@ -76,7 +76,10 @@
 - `posted.json` … 投稿済みの記録（自動更新）
 - `make_video.py` … 動画を作るプログラム
 - `run_daily.py` … 毎日の処理（作成・予約・記録）
-- `check_quizzes.py` … 問題の読みを辞書で自動チェック
+- `zatsugaku.json` … 雑学クイズの問題ストック
+- `config.json` … シリーズごとの公開時刻・タイトル・ハッシュタグ
+- `tools/validate.py` … 問題のチェック（重複・形式・読み・はみ出し）
+- `REFILL.md` … 毎週の自動補充の手順
 - `docs/videos/` … 作った動画の置き場（GitHub Pages で公開）
 
 ## 注意
