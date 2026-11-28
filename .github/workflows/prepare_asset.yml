@@ -1,0 +1,51 @@
+name: 素材を用意する（写真の取得と切り抜き）
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "写真のURL"
+        required: true
+      name:
+        description: "保存する名前"
+        default: "body"
+
+permissions:
+  contents: write
+
+jobs:
+  asset:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 写真を取得して背景を切り抜く
+        env:
+          URL: ${{ inputs.url }}
+          NAME: ${{ inputs.name }}
+        run: |
+          pip install -q "rembg[cpu]" pillow
+          mkdir -p /tmp/out
+          curl -sfL -o "/tmp/out/${NAME}_original.jpg" "$URL"
+          python3 -c "
+          import os
+          from rembg import remove, new_session
+          from PIL import Image
+          n = os.environ['NAME']
+          im = Image.open(f'/tmp/out/{n}_original.jpg').convert('RGB')
+          out = remove(im, session=new_session('u2net_human_seg'))
+          out.save(f'/tmp/out/{n}_cutout.png')
+          print(im.size)
+          "
+      - name: samples ブランチに保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan samples
+          git rm -rfq .
+          mkdir -p asset && cp /tmp/out/* asset/
+          git add asset && git commit -qm "素材"
+          git push -f origin samples
