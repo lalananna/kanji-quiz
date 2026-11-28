@@ -95,7 +95,7 @@ jobs:
         if: ${{ (inputs.mode || vars.POST_MODE || 'scheduled') == 'scheduled' && inputs.mode != 'render_only' }}
         run: |
           python3 run_daily.py done ${{ steps.render.outputs.id }}
-          git add posted.json
+          git add posted.json postlog.json
           git commit -m "動画 ${{ steps.render.outputs.id }} を投稿済みに"
           git pull --rebase -q && git push
 

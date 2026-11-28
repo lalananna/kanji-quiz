@@ -1,0 +1,28 @@
+name: 成績を集める
+
+on:
+  schedule:
+    - cron: "7 0 * * *"   # 毎日 9:07（日本時間）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buffer から再生数などを取得
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 run_daily.py stats
+      - name: 保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "成績を更新"
+          git pull --rebase -q && git push

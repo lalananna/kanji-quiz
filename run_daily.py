@@ -2,6 +2,7 @@
   python3 run_daily.py render          その日の分の動画を全シリーズぶん作る（docs/videos/<id>.mp4）
   python3 run_daily.py post <id>       Buffer に予約投稿（YouTube / Instagram / TikTok）
   python3 run_daily.py done <id>       投稿済みとして記録
+  python3 run_daily.py stats           投稿の成績（再生数など）を Buffer から集めて stats.json に保存
 設定:
   config.json     … シリーズごとの問題ファイル・公開時刻（日本時間）・タイトル・ハッシュタグ
                     公開時刻の数＝そのシリーズの1日の本数
@@ -15,6 +16,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 POSTED = os.path.join(ROOT, "posted.json")
 CONFIG = os.path.join(ROOT, "config.json")
 PENDING = os.path.join(ROOT, "pending.json")   # その回に作った動画（コミットしない）
+POSTLOG = os.path.join(ROOT, "postlog.json")   # Buffer の投稿ID ↔ 動画・タイトル・ギャグの対応
+STATS = os.path.join(ROOT, "stats.json")       # 投稿ごとの再生数など（毎日更新）
 JST = dt.timezone(dt.timedelta(hours=9))
 
 DEFAULT_SERIES = [{
@@ -179,6 +182,7 @@ def post(first_id):
         sys.exit(1)
 
     ok = 0
+    log = load(POSTLOG, [])
     for p in pending:
         s = series[p["series"]]
         qz = next(q for q in bank(s) if q["id"] == p["id"])
@@ -211,14 +215,76 @@ def post(first_id):
                 r = gql(CREATE, {"input": inp})["createPost"]
                 if "post" in r:
                     ok += 1
+                    log.append({"post_id": r["post"]["id"], "id": p["id"], "series": s["name"], "service": c["service"],
+                                "due": p["due"], "title": title, "gags": gags_of(p["id"]),
+                                "title_template": s["title"], "video_style": load(CONFIG, {}).get("video_style", "classic")})
                     print(f"OK  {p['id']} {c['service']} ({c['name']}) → {when:%m/%d %H:%M} 公開予定"
                           + ("（下書き）" if draft else ""))
                 else:
                     print(f"::warning::{p['id']} {c['service']} への登録に失敗: {r.get('message')}")
             except Exception as e:
                 print(f"::warning::{p['id']} {c['service']} への登録に失敗: {e}")
+    if not draft:
+        json.dump(log, open(POSTLOG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if ok == 0:
         sys.exit(1)
+
+
+def gags_of(qid):
+    try:
+        import gags
+        n = 3
+        return list(gags.plan(qid, n)[0].values())
+    except Exception:
+        return []
+
+
+POSTS = """query P($org: OrganizationId!, $ch: [ChannelId!], $after: String) {
+  posts(first: 50, after: $after, input: {organizationId: $org, filter: {status: [sent], channelIds: $ch}}) {
+    edges { node { id text dueAt sentAt channelId channelService metrics { type name value unit } metricsUpdatedAt } }
+    pageInfo { endCursor hasNextPage }
+  }
+}"""
+
+
+def stats():
+    """送信済みの投稿の成績を集める。Claude の毎週の改善はこれを見て行う。"""
+    log = {x["post_id"]: x for x in load(POSTLOG, [])}
+    orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
+    out, chans = [], []
+    for o in orgs:
+        chs = gql("""query Ch($org: OrganizationId!) {
+            channels(input: {organizationId: $org}) { id name service } }""", {"org": o["id"]})["channels"]
+        chs = [c for c in chs if c["service"] in ("youtube", "instagram", "tiktok")]
+        chans += chs
+        if not chs:
+            continue
+        after = None
+        for _ in range(20):
+            try:
+                d = gql(POSTS, {"org": o["id"], "ch": [c["id"] for c in chs], "after": after})["posts"]
+            except RuntimeError as e:   # sentAt / channelService が無い場合の予備
+                if "sentAt" not in str(e) and "channelService" not in str(e):
+                    raise
+                d = gql(POSTS.replace(" sentAt", "").replace(" channelService", ""),
+                        {"org": o["id"], "ch": [c["id"] for c in chs], "after": after})["posts"]
+            for e in d["edges"]:
+                n = e["node"]
+                svc = n.get("channelService") or next((c["service"] for c in chs if c["id"] == n["channelId"]), "")
+                m = {(x.get("type") or x.get("name")): x.get("value") for x in (n.get("metrics") or [])}
+                row = {"post_id": n["id"], "service": svc, "due": n.get("dueAt"), "sent": n.get("sentAt"),
+                       "metrics": m, "metrics_at": n.get("metricsUpdatedAt"),
+                       "title": (n.get("text") or "").split("\n")[0]}
+                row.update({k: v for k, v in log.get(n["id"], {}).items() if k not in row or k in ("title",)})
+                out.append(row)
+            if not d["pageInfo"]["hasNextPage"]:
+                break
+            after = d["pageInfo"]["endCursor"]
+    out.sort(key=lambda r: r.get("due") or "")
+    res = {"updated": dt.datetime.now(JST).isoformat(timespec="minutes"),
+           "channels": [{"name": c["name"], "service": c["service"]} for c in chans], "posts": out}
+    json.dump(res, open(STATS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(out)} 件の投稿の成績を保存しました")
 
 
 def done(first_id):
@@ -238,3 +304,5 @@ if __name__ == "__main__":
         post(sys.argv[2])
     elif cmd == "done":
         done(sys.argv[2])
+    elif cmd == "stats":
+        stats()
