@@ -131,8 +131,8 @@ def sfx_flex():
     return (sweep + np.roll(ding, int(SR * 0.18))).astype(np.float32)
 
 
-def mix(*parts_at):
-    """mix((開始秒, 音), ...) で重ねる"""
+def _old_mix(*parts_at):
+    """（旧）"""
     end = max(int(st * SR) + len(a) for st, a in parts_at)
     out = np.zeros(end, np.float32)
     for st, a in parts_at:
@@ -430,29 +430,22 @@ def scene(im, seq_or_audio, modes=None, pad=0.4, dur=None, fx=None):
     return {"bg": im, "dur": d, "audio": audio, "modes": modes or [(0, "talk")], "fx": fx or []}
 
 
-def plan_gags(q):
-    """クイズごとに、どの問題でどのギャグを出すかをランダムに決める（同じクイズなら毎回同じ）"""
-    rng = random.Random(q["id"])
-    total = len(q["questions"])
-    force = os.environ.get("FORCE_GAGS", "")   # 例 "z001:gekiga,zoom,shout;001:muscle,zoom,shout"
-    for item in force.split(";"):
-        if item.startswith(q["id"] + ":"):
-            return {i: g for i, g in enumerate(item.split(":", 1)[1].split(",")) if g}, rng
-    gags = GAGS[:]
-    rng.shuffle(gags)
-    k = min(total, rng.choice([2, 3, 3]))
-    where = rng.sample(range(total), k)
-    return {w: g for w, g in zip(where, gags)}, rng
+import gags as G
 
 
-def zoom_offsets(rng):
-    return rng.uniform(0, 2), rng.uniform(0, 2)
+def _load_body():
+    """ムキムキ用の写真ボディ（assets/body.png と assets/body.json があれば使う）"""
+    pj, pi = os.path.join(ROOT, "assets", "body.json"), os.path.join(ROOT, "assets", "body.png")
+    if os.path.exists(pj) and os.path.exists(pi):
+        meta = json.load(open(pj, encoding="utf-8"))
+        return {"img": Image.open(pi).convert("RGBA"), "head": meta["head"], "head_w": meta["head_w"]}
+    return None
 
 
 def build(q):
     total = len(q["questions"])
     is_z = q.get("type") == "zatsugaku"
-    plan, rng = plan_gags(q)
+    plan, rng = G.plan(q["id"], total)
     S = []
     if is_z:
         S.append(scene(with_bubble(z_intro(q), f"ぷよみだよ。「{q['title']}」{total}問いくよ〜！"),
@@ -462,7 +455,9 @@ def build(q):
                        tts(f"ぷよみだよ。きょうの漢字クイズは、{q['title']}。{total}問、読めるかな。")))
 
     for i, qq in enumerate(q["questions"], 1):
-        gag = plan.get(i - 1)
+        gname = plan.get(i - 1)
+        g = G.GAGS.get(gname) if gname else None
+        grng = random.Random(f"{q['id']}-{i}")
         # ---- 問題 ----
         if is_z:
             cv = qq.get("choices_voice", qq["choices"])
@@ -471,46 +466,46 @@ def build(q):
                 parts += [silence(0.12), tts(f"{L}、{c}。")]
             ask_bg = z_ask(qq, i, total)
             S.append(scene(with_bubble(ask_bg, "A・B・C、どれだと思う？"), np.concatenate(parts)))
-            ans_word = ["エー", "ビー", "シー"][qq["answer"]]
-            ans_say = f"{ans_word}、{cv[qq['answer']]}"
-            ans_show = ["A", "B", "C"][qq["answer"]]
+            info = dict(ans_say=f"{['エー', 'ビー', 'シー'][qq['answer']]}、{cv[qq['answer']]}",
+                        ans_show=["A", "B", "C"][qq["answer"]], tts=tts)
             explain, explain_voice = qq["explain"], qq.get("explain_voice", qq["explain"])
             ans_bg = z_answer(qq, i, total)
         else:
             ask_bg = k_ask(qq, i, total)
             S.append(scene(with_bubble(ask_bg, f"ヒントは「{qq['hint']}」だよ。"),
                            tts(f"第{i}問。この漢字、なんて読むかな。ヒントは、{qq['hint']}。")))
-            ans_say = ans_show = qq["answer"]
+            info = dict(ans_say=qq["answer"], ans_show=qq["answer"], tts=tts)
             explain, explain_voice = qq["trivia"], qq.get("trivia_voice", qq["trivia"])
             ans_bg = k_answer(qq, i, total)
 
-        # ---- カウントダウン（ギャグ：高速ではね回る）----
-        for k, c in enumerate((3, 2, 1)):
-            if gag == "zoom":
-                boings = mix(*[(x, sfx_boing()) for x in (0.0, 0.33, 0.66)])
-                S.append(scene(with_bubble(ask_bg, big=str(c)), mix((0, tone([660], 0.15)), (0, boings)),
-                               [(0, "happy")], dur=1.0, fx=[dict(kind="zoom", start=0, end=1.0, offset=k)]))
-            else:
+        # ---- カウントダウン ----
+        if g and g.slot == "countdown":
+            ga, gp = g.audio(info, grng)
+            ga = np.pad(ga, (0, max(0, 3 * SR - len(ga))))[:3 * SR]
+            for k, c in enumerate((3, 2, 1)):
+                seg = ga[k * SR:(k + 1) * SR]
+                S.append(scene(with_bubble(ask_bg, big=str(c)), mix((0, seg), (0, tone([660], 0.15))), [(0, "happy")], dur=1.0,
+                               fx=[dict(kind=gname, start=0, end=1.0, offset=k, p=gp)]))
+        else:
+            for c in (3, 2, 1):
                 S.append(scene(with_bubble(ask_bg, big=str(c)), tone([660], 0.15), [(0, "think")], dur=1.0))
 
-        # ---- 正解 ----
+        # ---- 正解・解説 ----
         seq = Seq()
-        if gag == "gekiga":
-            seq.add(mix((0, sfx_don()), (0.2, sfx_rumble(2.0)), (0.5, tts(f"……正解は。{ans_say}、だ。", "whisper"))),
-                    mode="talk", fx="gekiga", text=f"正解は「{ans_show}」")
-            seq.add(chime(), mode="happy")
+        if g and g.slot == "reveal":
+            ga, gp = g.audio(info, grng)
+            seq.add(ga, mode="happy", fx=gname, p=gp)
+            seq.add(chime() * 0.6, mode="happy")
         else:
             seq.add(chime(), mode="happy")
-            seq.add(tts(f"正解は、{ans_say}。", rng.choice(["normal", "normal", "whisper"])), mode="happy")
-        if gag == "muscle":
-            seq.add(mix((0, sfx_flex()), (0.25, tts("ふんっ！", "shout")), (1.3, sfx_flex())), mode="happy", fx="muscle")
-            seq.add(silence(0.4))
+            seq.add(tts(f"正解は、{info['ans_say']}。", grng.choice(["normal", "normal", "whisper"])), mode="happy")
         seq.add(silence(0.25), mode="talk")
         seq.add(tts(explain_voice, "calm"), mode="talk")
-        if gag == "shout":
-            line = rng.choice(SHOUTS)
-            seq.add(silence(0.2))
-            seq.add(mix((0, tts(line, "shout")), (0, sfx_don() * 0.5)), mode="angry", fx="shout", text=line)
+        if g and g.slot == "after":
+            ga, gp = g.audio(info, grng)
+            seq.add(silence(0.25), mode="talk")
+            seq.add(ga, mode="talk", fx=gname, p=gp)
+            seq.add(silence(0.3), mode="happy")
         S.append(scene(with_bubble(ans_bg, explain), seq, pad=0.6))
 
     out_bg = z_outro(q) if is_z else k_outro(q)
@@ -523,61 +518,40 @@ def build(q):
     return S
 
 
-# ---------------- ギャグの見た目 ----------------
-_CACHE = {}
+def mix(*parts_at):
+    return G.mix(*parts_at)
 
 
-def speed_lines():
-    if "speed" not in _CACHE:
-        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        d = ImageDraw.Draw(im)
-        rng = random.Random(5)
-        cx, cy = W / 2, 820
-        for _ in range(160):
-            a = rng.uniform(0, 2 * math.pi)
-            r0 = rng.uniform(430, 560)
-            w = rng.uniform(0.004, 0.016)
-            pts = [(cx + math.cos(a - w) * 2000, cy + math.sin(a - w) * 2000),
-                   (cx + math.cos(a) * r0, cy + math.sin(a) * r0),
-                   (cx + math.cos(a + w) * 2000, cy + math.sin(a + w) * 2000)]
-            d.polygon(pts, fill=(0, 0, 0, 255))
-        _CACHE["speed"] = im
-    return _CACHE["speed"]
+GAG_NAMES = {"gekiga": "劇画", "muscle": "ムキムキ", "explosion": "爆発アフロ", "xray": "落雷レントゲン",
+             "rocket": "打ち上げ", "chipmunk": "早送りボイス", "slowmo": "スローモーション", "party": "大はしゃぎ",
+             "zoom": "超高速", "clones": "分裂", "giant": "巨大化", "melt": "とける", "stretch": "のびる",
+             "tornado": "竜巻", "shout": "急にキレる", "upside": "さかさま", "housou": "放送事故",
+             "retro": "8ビット", "deadpan": "真顔", "lights": "停電"}
 
 
-def stamp_text(text, size, fill, stroke, angle=0, path=None):
-    key = ("stamp", text, size, fill, angle)
-    if key not in _CACHE:
-        f = F(path or MARU_K, size)
-        tmp = Image.new("RGBA", (10, 10))
-        bb = ImageDraw.Draw(tmp).textbbox((0, 0), text, font=f, stroke_width=size // 9)
-        im = Image.new("RGBA", (bb[2] - bb[0] + 40, bb[3] - bb[1] + 40), (0, 0, 0, 0))
-        ImageDraw.Draw(im).text((20 - bb[0], 20 - bb[1]), text, font=f, fill=fill, stroke_width=size // 9, stroke_fill=stroke)
-        _CACHE[key] = im.rotate(angle, expand=True, resample=Image.BICUBIC)
-    return _CACHE[key]
-
-
-def fit_stamp(text, max_w, size, fill, stroke, angle=0, path=None):
-    while True:
-        im = stamp_text(text, size, fill, stroke, angle, path)
-        if im.width <= max_w or size <= 40:
-            return im
-        size -= 8
-
-
-def _tri(x, lo, hi):
-    """lo〜hi を往復する三角波"""
-    span = hi - lo
-    m = x % (2 * span)
-    return lo + (m if m < span else 2 * span - m)
-
-
-def zoom_pos(tz):
-    return _tri(250 + 1700 * tz, 160, 920), _tri(1500 + 2300 * tz, 420, 1660)
-
-
-def place(frame, sprite, cx, ground):
-    frame.paste(sprite, (int(cx - sprite.width / 2), int(ground - sprite.height + CHAR_SIZE * 0.25)), sprite)
+def build_reel(qz, qk):
+    """確認用：20種類のギャグを順番に見せる動画"""
+    S = []
+    zq = qz["questions"][0]
+    cv = zq.get("choices_voice", zq["choices"])
+    info = dict(ans_say=f"{['エー', 'ビー', 'シー'][zq['answer']]}、{cv[zq['answer']]}", ans_show=["A", "B", "C"][zq["answer"]], tts=tts)
+    for n, (name, g) in enumerate(G.GAGS.items(), 1):
+        ga, gp = g.audio(info, random.Random(name))
+        label = f"ギャグ{n}：{GAG_NAMES.get(name, name)}"
+        if g.slot == "countdown":
+            ga = np.pad(ga, (0, max(0, 3 * SR - len(ga))))[:3 * SR]
+            bg = with_bubble(z_ask(zq, 1, 3), big="2")
+            dur = 3.0
+        else:
+            bg = with_bubble(z_answer(zq, 1, 3), zq["explain"])
+            dur = len(ga) / SR + 0.3
+        d = ImageDraw.Draw(bg)
+        f = F(MARU_K, 52)
+        d.rounded_rectangle([60, 1700, 60 + d.textlength(label, font=f) + 60, 1790], 45, fill=COCOA)
+        d.text((90, 1712), label, font=f, fill=WHITE)
+        S.append(scene(bg, mix((0, silence(0.1)), (0.1, ga)), [(0, "happy")], dur=dur + 0.1,
+                       fx=[dict(kind=name, start=0.1, end=dur + 0.1, offset=0, p=gp)]))
+    return S
 
 
 def encode(scenes, out):
@@ -601,7 +575,8 @@ def encode(scenes, out):
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
                           "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_tmp],
                          stdin=subprocess.PIPE)
-    rng = np.random.default_rng(7)
+    ctx = dict(size=CHAR_SIZE, ground=CHAR_GROUND, cx=CHAR_X, qfont=qfont, serif=SERIF,
+               rng=random.Random(7), body=_load_body())
     t_global = 0.0
     for s, a in zip(scenes, audio_all):
         n = max(1, round(s["dur"] * FPS))
@@ -611,66 +586,25 @@ def encode(scenes, out):
             ts = f / FPS
             mode = [m for st, m in s["modes"] if ts >= st][-1]
             fx = next((x for x in s["fx"] if x["start"] <= ts < x["end"]), None)
-            kind = fx["kind"] if fx else None
-            mouth = float(env[f]) if mode in ("talk",) else 0.0
             frame = bg.copy()
-
-            if kind == "zoom":
-                tz = fx.get("offset", 0) + ts - fx["start"]
-                for lag, alpha in ((0.09, 70), (0.045, 130), (0, 255)):
-                    x, y = zoom_pos(max(0, tz - lag))
-                    sp = puyomi.draw(t_global, "happy", 0, CHAR_SIZE, qfont=qfont, shadow=False)
-                    sp = sp.rotate((tz - lag) * 720 % 360, resample=Image.BICUBIC)
-                    if alpha < 255:
-                        sp.putalpha(sp.split()[3].point(lambda v, a=alpha: v * a // 255))
-                    place(frame, sp, x, y)
-
-            elif kind == "gekiga":
-                tg = ts - fx["start"]
-                big = 470 + int(60 * min(1, tg / 0.25))
-                sp = puyomi.draw(t_global, "gekiga", 0, big, shadow=False)
-                frame = Image.new("RGB", (W, H), (255, 255, 255))
-                frame.paste(speed_lines(), (0, 0), speed_lines())
-                frame.paste(sp, (int(W / 2 - sp.width / 2), int(1080 - sp.height * 0.75)), sp)
-                gogo = stamp_text("ゴゴゴゴ…", 120, (0, 0, 0), (255, 255, 255), angle=8, path=SERIF)
-                frame.paste(gogo, (40 + int(math.sin(tg * 40) * 6), 300), gogo)
-                if tg > 0.6:
-                    ans = fit_stamp(fx.get("text", ""), W - 80, 150, (0, 0, 0), (255, 255, 255), angle=-4, path=SERIF) if fx.get("text") else None
-                    if ans:
-                        frame.paste(ans, (int(W / 2 - ans.width / 2), 1380), ans)
-
-            elif kind == "muscle":
-                tm = ts - fx["start"]
-                mu = puyomi.muscle(tm, 250, qfont=qfont)
-                frame.paste(mu, (int(W / 2 - mu.width / 2), int(1780 - mu.height)), mu)
-                if tm > 0.45:
-                    pop = min(1.0, (tm - 0.45) / 0.15)
-                    st = stamp_text("ムキッ！", 150, PINK, WHITE, angle=10)
-                    st2 = st.resize((max(1, int(st.width * pop)), max(1, int(st.height * pop))))
-                    frame.paste(st2, (int(760 - st2.width / 2), int(380 - st2.height / 2)), st2)
-
-            elif kind == "shout":
-                tsh = ts - fx["start"]
-                amp = 26 * max(0.3, 1 - tsh / (fx["end"] - fx["start"]))
-                dx, dy = rng.integers(-1, 2) * amp, rng.integers(-1, 2) * amp
-                shaken = Image.new("RGB", (W, H), (255, 60, 80))
-                shaken.paste(frame, (int(dx), int(dy)))
-                frame = Image.blend(shaken, Image.new("RGB", (W, H), (255, 40, 60)), 0.18 + 0.1 * math.sin(tsh * 30))
-                sp = puyomi.draw(t_global, "angry", 0, int(CHAR_SIZE * 1.25), qfont=qfont)
-                place(frame, sp, CHAR_X + 20, CHAR_GROUND)
-                banner = fit_stamp(fx.get("text", ""), W - 60, 130, (230, 30, 50), WHITE, angle=-6)
-                frame.paste(banner, (int(W / 2 - banner.width / 2 + dx), int(1100 + dy)), banner)
-
-            if kind not in ("zoom", "gekiga", "muscle", "shout"):
+            ctx["t"] = t_global
+            if fx and fx["kind"] in G.GAGS:
+                tl = fx.get("offset", 0) + ts - fx["start"]
+                frame = G.GAGS[fx["kind"]].render(frame, tl, fx.get("p", {}), ctx).convert("RGB")
+            else:
+                mouth = float(env[f]) if mode == "talk" else 0.0
                 sp = puyomi.draw(t_global, mode, mouth, CHAR_SIZE, qfont=qfont)
                 place(frame, sp, CHAR_X, CHAR_GROUND)
-
             p.stdin.write(frame.tobytes())
             t_global += 1 / FPS
     p.stdin.close()
     if p.wait() != 0:
         raise RuntimeError("ffmpeg failed")
     os.rename(out_tmp, out)
+
+
+def place(frame, sprite, cx, ground):
+    frame.paste(sprite, (int(cx - sprite.width / 2), int(ground - sprite.height + CHAR_SIZE * 0.25)), sprite)
 
 
 def _envelope(audio, frames):

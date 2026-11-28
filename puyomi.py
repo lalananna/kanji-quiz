@@ -100,8 +100,10 @@ def draw(t, mode="talk", mouth=0.0, size=300, qfont=None, shadow=True):
         squash = 1 + 0.05 * math.sin(t * 40)
         sway = math.sin(t * 57) * s * 0.03
         tilt = math.sin(t * 31) * 0.05
-    elif mode == "gekiga":
+    elif mode in ("gekiga", "deadpan"):
         jump, squash, sway, tilt = 0, 1.0, 0, 0
+    elif mode == "burnt":
+        jump, squash, sway, tilt = 0, 1.0 + 0.03 * math.sin(t * 3), 0, 0.04
     else:  # idle / smug
         b = abs(math.sin(t * 3.2))
         jump = b * s * 0.03
@@ -124,7 +126,7 @@ def draw(t, mode="talk", mouth=0.0, size=300, qfont=None, shadow=True):
     # 体（少し傾ける）
     body = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     bd = ImageDraw.Draw(body)
-    body_fill = (255, 228, 228) if mode == "angry" else WHITE
+    body_fill = {"angry": (255, 228, 228), "burnt": (70, 62, 66)}.get(mode, WHITE)
     ow = int((18 if mode == "gekiga" else 7) * SS * size / 300)
     bd.ellipse([cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2], fill=body_fill,
                outline=(0, 0, 0) if mode == "gekiga" else COCOA, width=ow)
@@ -139,8 +141,15 @@ def draw(t, mode="talk", mouth=0.0, size=300, qfont=None, shadow=True):
             body = body.rotate(math.degrees(tilt), center=(cx, bottom), resample=Image.BICUBIC)
         im.alpha_composite(body)
         return im.resize((size * 2, size * 2), Image.LANCZOS)
+    if mode == "burnt":   # アフロ
+        for i in range(26):
+            a = math.pi * (0.05 + 0.9 * (i % 13) / 12)
+            rr = bw * (0.42 + 0.12 * (i // 13))
+            ax, ay = cx - math.cos(a) * rr, cy - bh * 0.25 - math.sin(a) * rr * 0.8
+            r0 = bw * 0.14
+            bd.ellipse([ax - r0, ay - r0, ax + r0, ay + r0], fill=(25, 20, 22))
     # ほっぺ
-    for sx in (-1, 1):
+    for sx in (-1, 1) if mode not in ("deadpan", "burnt") else ():
         chx, chy = cx + sx * bw * 0.28, cy + bh * 0.12
         bd.ellipse([chx - bw * 0.095, chy - bh * 0.065, chx + bw * 0.095, chy + bh * 0.065], fill=CHEEK)
     # 目
@@ -156,6 +165,13 @@ def draw(t, mode="talk", mouth=0.0, size=300, qfont=None, shadow=True):
             # 吊り上がった眉と、つり目
             bd.line([ex + sx * er * 1.7, eye_y - er * 2.7, ex - sx * er * 1.5, eye_y - er * 1.1], fill=COCOA, width=lw + 5)
             bd.polygon([(ex + sx * er * 1.4, eye_y - er * 1.0), (ex - sx * er * 1.3, eye_y - er * 0.1), (ex, eye_y + er * 1.1)], fill=COCOA)
+        elif mode == "deadpan":
+            bd.ellipse([ex - er * 0.45, eye_y - er * 0.45, ex + er * 0.45, eye_y + er * 0.45], fill=COCOA)
+        elif mode == "burnt":
+            if _blink(t * 1.7):
+                bd.line([ex - er, eye_y, ex + er, eye_y], fill=WHITE, width=lw)
+            else:
+                bd.ellipse([ex - er * 0.8, eye_y - er * 0.8, ex + er * 0.8, eye_y + er * 0.8], fill=WHITE)
         elif mode == "smug":
             bd.line([ex - er * 1.3, eye_y, ex + er * 1.3, eye_y], fill=COCOA, width=lw + 2)
             bd.arc([ex - er * 1.3, eye_y - er * 1.6, ex + er * 1.3, eye_y + er * 0.2], 20, 160, fill=COCOA, width=lw)
@@ -172,6 +188,8 @@ def draw(t, mode="talk", mouth=0.0, size=300, qfont=None, shadow=True):
         h = bh * (0.22 + 0.06 * math.sin(t * 50))
         bd.polygon([(mx - mw * 3, my - h * 0.1), (mx + mw * 3, my - h * 0.1), (mx + mw * 2, my + h), (mx - mw * 2, my + h)], fill=COCOA)
         bd.rectangle([mx - mw * 2.6, my - h * 0.1, mx + mw * 2.6, my + h * 0.08], fill=WHITE)
+    elif mode in ("deadpan", "burnt"):
+        bd.line([mx - mw * 1.3, my + bh * 0.02, mx + mw * 1.3, my + bh * 0.02], fill=WHITE if mode == "burnt" else COCOA, width=lw)
     elif mode == "smug":
         bd.arc([mx - mw * 2.2, my - mw * 1.5, mx + mw * 2.2, my + mw * 1.2], 20, 120, fill=COCOA, width=lw + 1)
     elif mode == "happy" or mouth > 0.08:

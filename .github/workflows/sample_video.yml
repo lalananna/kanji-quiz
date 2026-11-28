@@ -9,6 +9,9 @@ on:
       gags:
         description: "ギャグの指定（例 z001:gekiga,zoom,shout;001:muscle,zoom,shout）空ならランダム"
         default: ""
+      reel:
+        description: "ギャグ全種の確認動画も作る（yes/no）"
+        default: "no"
 
 permissions:
   contents: write
@@ -41,11 +44,15 @@ jobs:
           VOICEVOX_URL: http://127.0.0.1:50021
           FORCE_GAGS: ${{ inputs.gags }}
           IDS: ${{ inputs.ids }}
+          REEL: ${{ inputs.reel }}
         run: |
           mkdir -p /tmp/out
           python3 - <<'PY'
           import json, os, make_video_puyomi as m
           banks = {q["id"]: q for f in ("quizzes.json", "zatsugaku.json") for q in json.load(open(f, encoding="utf-8"))}
+          if os.environ.get("REEL") == "yes":
+              m.encode(m.build_reel(banks["z001"], banks["001"]), "/tmp/out/gag_reel.mp4")
+              print("作成: gag_reel")
           for qid in os.environ["IDS"].split():
               m.encode(m.build(banks[qid]), f"/tmp/out/sample_{qid}.mp4")
               print("作成:", qid)
