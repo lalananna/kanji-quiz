@@ -781,24 +781,33 @@ class Lights:
 SLOTS = {s: [n for n, g in GAGS.items() if g.slot == s] for s in ("reveal", "countdown", "after")}
 
 
+def _cycle(c):
+    """c 周目のギャグの並び（周ごとにシャッフル。前の周の終わりと続けて同じにならないように）"""
+    names = sorted(GAGS)
+    order = names[:]
+    random.Random(f"cycle-{c}").shuffle(order)
+    if c > 0:
+        prev = _cycle(c - 1)[-8:]
+        head = [g for g in order if g not in prev]
+        order = head + [g for g in order if g in prev]
+    return order
+
+
 def plan(quiz_id, n_questions):
     """どの問題でどのギャグを出すか（1本に2つ、2問目と3問目）。
-    グループごとに通し番号で順番に回すので、同じギャグはしばらく出ない。"""
-    num = int("".join(ch for ch in quiz_id if ch.isdigit()) or 0)
-    offset = 0 if quiz_id[0].isdigit() else 3      # 漢字と雑学でずらす
+    20種類を1列に並べて、毎日の4本（漢字2本・雑学2本）に順番に2つずつ配るので、
+    同じ日に同じギャグは出ない。20種類を配り終えたら並びを入れ替えて次の周へ。"""
     rng = random.Random(quiz_id)
     force = os.environ.get("FORCE_GAGS", "")
     for item in force.split(";"):
         if item.startswith(quiz_id + ":"):
             names = [g for g in item.split(":", 1)[1].split(",") if g]
             return {i: g for i, g in enumerate(names)}, rng
+    n = int("".join(ch for ch in quiz_id if ch.isdigit()) or 1)
+    is_z = not quiz_id[0].isdigit()
+    v = 4 * ((n - 1) // 2) + (n - 1) % 2 + (2 if is_z else 0)   # 通しの動画番号（1日4本）
     picks = []
-    for k, slot in enumerate(("reveal", "countdown", "after")):
-        names = SLOTS[slot][:]
-        random.Random(f"order-{slot}").shuffle(names)
-        picks.append(names[(num + offset + k) % len(names)])
-    # 1本にギャグは2つ。3つのグループのうち1つを順番に休ませて、2問目と3問目に入れる
-    picks.pop((num + offset) % 3)
-    rng.shuffle(picks)
+    for pos in (2 * v, 2 * v + 1):
+        picks.append(_cycle(pos // len(GAGS))[pos % len(GAGS)])
     where = [i for i in (1, 2) if i < n_questions]
     return {w: g for w, g in zip(where, picks)}, rng
