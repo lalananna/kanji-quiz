@@ -324,7 +324,7 @@ class Muscle:
             frame.paste(mu, (int(W / 2 - mu.width / 2), int(1800 - mu.height)), mu)
         if tm > 0.45:
             pop = ease_out((tm - 0.45) / 0.15)
-            paste_c(frame, stamp(p["word"], 160, PINK, WHITE, angle=10), 760, 420, max(0.05, pop))
+            paste_c(frame, stamp(p["word"], 150, PINK, WHITE, angle=10, max_w=W - 120), W / 2, 420, max(0.05, pop))
         return shake(frame, 10 if tm < 0.5 else 3, ctx["rng"])
 
 
