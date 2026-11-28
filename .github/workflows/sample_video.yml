@@ -1,0 +1,61 @@
+name: サンプル動画を作る
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "作る問題のID（スペース区切り）"
+        default: "z001 001"
+      gags:
+        description: "ギャグの指定（例 z001:gekiga,zoom,shout;001:muscle,zoom,shout）空ならランダム"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports:
+          - 50021:50021
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: ツールの準備
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
+          pip install -q -r requirements.txt
+      - name: 声のエンジンの起動を待つ
+        run: for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && exit 0; sleep 5; done; exit 1
+      - name: ぷよみ版の動画を作る
+        env:
+          VOICEVOX_URL: http://127.0.0.1:50021
+          FORCE_GAGS: ${{ inputs.gags }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          mkdir -p /tmp/out
+          python3 - <<'PY'
+          import json, os, make_video_puyomi as m
+          banks = {q["id"]: q for f in ("quizzes.json", "zatsugaku.json") for q in json.load(open(f, encoding="utf-8"))}
+          for qid in os.environ["IDS"].split():
+              m.encode(m.build(banks[qid]), f"/tmp/out/sample_{qid}.mp4")
+              print("作成:", qid)
+          PY
+      - name: samples ブランチに保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan samples
+          git rm -rfq .
+          mkdir -p video && cp /tmp/out/*.mp4 video/
+          git add video && git commit -qm "サンプル動画"
+          git push -f origin samples

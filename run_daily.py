@@ -32,6 +32,22 @@ def load(path, default):
         return default
 
 
+def video_module():
+    """config.json の video_style が "puyomi" なら、ぷよみが動く動画"""
+    if load(CONFIG, {}).get("video_style") == "puyomi":
+        import make_video_puyomi as m
+    else:
+        import make_video as m
+    return m
+
+
+def voice_credit():
+    v = load(CONFIG, {}).get("voice") or {}
+    if load(CONFIG, {}).get("video_style") == "puyomi" and v.get("name"):
+        return f"音声：VOICEVOX:{v['name']}"
+    return "音声：Open JTalk"
+
+
 def series_list():
     cfg = load(CONFIG, {})
     if "series" in cfg:
@@ -68,7 +84,8 @@ def slots(times, n):
 
 # ---------- 動画作成 ----------
 def render():
-    import make_video, subprocess
+    import subprocess
+    make_video = video_module()
     posted = load(POSTED, [])
     done = set(posted)
     vdir = os.path.join(ROOT, "docs", "videos")
@@ -169,7 +186,7 @@ def post(first_id):
         video_url = f"{os.environ['PAGES_URL'].rstrip('/')}/videos/{p['id']}.mp4"
         wait_url(video_url)
         title = s["title"].format(title=qz["title"])
-        text = f"{title}\n{s.get('caption', '')}\n\n{s.get('hashtags', '')}".strip()
+        text = f"{title}\n{s.get('caption', '')}\n\n{s.get('hashtags', '')}\n\n{voice_credit()}".strip()
         for c in targets:
             inp = {
                 "channelId": c["id"],
