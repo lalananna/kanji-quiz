@@ -6,6 +6,18 @@ on:
       text:
         description: "読み上げる文"
         default: "ぷよみだよ！きょうの雑学クイズ、いっしょに考えよう。正解は、ビー！すごいね、天才かも！"
+      names:
+        description: "声の名前（カンマ区切り。空ならかわいい系）"
+        default: ""
+      styles:
+        description: "スタイル（カンマ区切り。* なら全部）"
+        default: ""
+      pitches:
+        description: "声の高さ（カンマ区切り。0=そのまま、-0.1=低く）"
+        default: "0"
+      speed:
+        description: "話す速さ"
+        default: "1.1"
 
 permissions:
   contents: write
@@ -27,6 +39,10 @@ jobs:
       - name: かわいい声の候補で読み上げ
         env:
           TEXT: ${{ inputs.text }}
+          NAMES: ${{ inputs.names }}
+          STYLES: ${{ inputs.styles }}
+          PITCHES: ${{ inputs.pitches }}
+          SPEED: ${{ inputs.speed }}
         run: python3 tools/voice_samples.py
       - name: 聞きやすい mp3 にして samples ブランチに保存
         run: |
