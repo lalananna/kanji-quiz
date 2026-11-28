@@ -114,8 +114,11 @@ def scene_answer(qq, n, total):
     im, d = base(f"第{n}問 / {total}")
     kanji_block(d, qq["kanji"], 430, 200)
     centered(d, 770, "正解は…", font(SANS_B, 60), SUB)
-    f = font(SANS, 160)
-    centered(d, 850, qq["answer"], f, ACCENT)
+    size = 160
+    f = font(SANS, size)
+    while d.textlength(qq["answer"], font=f) > W - 200:
+        size -= 10; f = font(SANS, size)
+    centered(d, 850 + (160 - size) // 2, qq["answer"], f, ACCENT)
     # 豆知識
     ft = font(SANS_B, 46)
     lines = wrap(d, qq["trivia"], ft, W - 260)
