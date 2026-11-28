@@ -10,7 +10,7 @@ on:
         description: "ギャグの指定（例 z001:gekiga,zoom,shout;001:muscle,zoom,shout）空ならランダム"
         default: ""
       reel:
-        description: "ギャグの確認動画も作る（yes=全部 / new=追加分だけ / no）"
+        description: "ギャグの確認動画も作る（yes=全部 / new=追加分だけ / 51-100 のような番号範囲 / no）"
         default: "no"
 
 permissions:
@@ -19,7 +19,7 @@ permissions:
 jobs:
   sample:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     services:
       voicevox:
         image: voicevox/voicevox_engine:cpu-latest
@@ -55,8 +55,8 @@ jobs:
           python3 - <<'PY'
           import json, os, make_video_puyomi as m
           banks = {q["id"]: q for f in ("quizzes.json", "zatsugaku.json") for q in json.load(open(f, encoding="utf-8"))}
-          if os.environ.get("REEL") in ("yes", "new"):
-              os.environ["REEL_ONLY"] = "new" if os.environ["REEL"] == "new" else ""
+          if os.environ.get("REEL", "no") != "no":
+              os.environ["REEL_ONLY"] = "" if os.environ["REEL"] == "yes" else os.environ["REEL"]
               m.encode(m.build_reel(banks["z001"], banks["001"]), "/tmp/out/gag_reel.mp4")
               print("作成: gag_reel")
           for qid in os.environ["IDS"].split():
