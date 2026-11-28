@@ -540,6 +540,10 @@ GAG_NAMES = {"gekiga": "劇画", "muscle": "ムキムキ", "explosion": "爆発�
              "manga": "マンガ", "zoomout": "宇宙から見ると", "kinako": "きなこ", "doubletake": "二度見", "eye": "ドアップの目"}
 
 
+import gags3 as G3
+GAG_NAMES.update(G3.NAMES)
+
+
 def build_reel(qz, qk):
     """確認用：20種類のギャグを順番に見せる動画"""
     S = []
@@ -547,8 +551,16 @@ def build_reel(qz, qk):
     cv = zq.get("choices_voice", zq["choices"])
     info = dict(ans_say=f"{['エー', 'ビー', 'シー'][zq['answer']]}、{cv[zq['answer']]}", ans_show=["A", "B", "C"][zq["answer"]], tts=tts)
     only = os.environ.get("REEL_ONLY", "")
-    items = [(k, v) for k, v in G.GAGS.items() if not only or (only == "new" and v.__class__.__module__ == "gags2")]
-    for n, (name, g) in enumerate(items, 21 if only == "new" else 1):
+    allg = list(G.GAGS.items())
+    if only == "new":
+        items = [(k, v) for k, v in allg if k in G3.NAMES]
+        start = 51
+    elif only:
+        a, b = map(int, only.split("-"))
+        items, start = allg[a - 1:b], a
+    else:
+        items, start = allg, 1
+    for n, (name, g) in enumerate(items, start):
         ga, gp = g.audio(info, random.Random(name))
         label = f"ギャグ{n}：{GAG_NAMES.get(name, name)}"
         if g.slot == "countdown":

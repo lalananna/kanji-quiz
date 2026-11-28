@@ -779,6 +779,7 @@ class Lights:
 
 
 import gags2  # noqa: E402  追加の30種類
+import gags3  # noqa: E402  追加の150種類
 
 SLOTS = {s: [n for n, g in GAGS.items() if g.slot == s] for s in ("reveal", "countdown", "after")}
 
