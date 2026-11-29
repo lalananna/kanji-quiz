@@ -192,6 +192,11 @@ def post(first_id):
         title = s["title"].format(title=qz["title"])
         text = f"{title}\n{s.get('caption', '')}\n\n{s.get('hashtags', '')}\n\n{voice_credit()}".strip()
         for c in targets:
+            # YouTube は Buffer 経由だと1日2本まで。各シリーズの youtube_times の回だけ YouTube にも出す
+            yt_times = [t.lstrip("0") for t in s.get("youtube_times", s["post_times"])]
+            if c["service"] == "youtube" and f"{when.hour}:{when.minute:02d}" not in yt_times:
+                print(f"--  {p['id']} youtube は出さない回（YouTube は1日2本まで）")
+                continue
             inp = {
                 "channelId": c["id"],
                 "text": text,
@@ -220,6 +225,8 @@ def post(first_id):
                                 "title_template": s["title"], "video_style": load(CONFIG, {}).get("video_style", "classic")})
                     print(f"OK  {p['id']} {c['service']} ({c['name']}) → {when:%m/%d %H:%M} 公開予定"
                           + ("（下書き）" if draft else ""))
+                elif "maximum number of posts YouTube allows" in (r.get("message") or ""):
+                    print(f"--  {p['id']} youtube はこの日の上限（2本）に達したので出さない")
                 else:
                     print(f"::warning::{p['id']} {c['service']} への登録に失敗: {r.get('message')}")
             except Exception as e:

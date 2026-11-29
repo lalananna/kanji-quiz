@@ -36,6 +36,7 @@ pip install --break-system-packages -q pyopenjtalk numpy pillow
 1. **テーマの選び方**：伸びたテーマに近いテーマを `REFILL.md` の「優先テーマ」に足す（補充タスクがそれを使う）。伸びないテーマは「避けるテーマ」に入れる。
 2. **タイトルの型**（`config.json` の `title`）：問いかけ型 /「9割が読めない」型（ウソにならない範囲で）/ 数字型 など。誇張・ウソの数字は使わない。
 3. **投稿時刻**（`post_times`）：伸びない時刻を、伸びた時刻の近くへずらす。1日の本数は増やさない（各シリーズ2本まで）。
+   - **YouTube は Buffer 経由だと1日2本まで**（3本目は「maximum number of posts YouTube allows in a day (2)」で断られる）。どの回を YouTube にも出すかは各シリーズの `youtube_times` で決める（全シリーズ合計で1日2回まで）。Instagram は全部の回に出る。伸びたシリーズ・時刻に YouTube の枠を回す。
 4. **最初の2秒**：第1問の見せ方、イントロの長さ・セリフ（`make_video_puyomi.py` の `z_intro` / `k_intro` と `build`）。冒頭で離脱されないよう短く強くする。
 5. **テンポ**：読み上げ速度（`config.json` の `voice.speed`）、カウントダウンの長さ、動画全体の長さ（短いほど最後まで見られやすい）。
 6. **キャプション・ハッシュタグ**（`caption` / `hashtags`）。
