@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:04+09:00",
+ "updated": "2026-11-30T10:12+09:00",
  "channels": [
   {
    "name": "lalan.anna2匹目",
@@ -10,5 +10,128 @@
    "service": "instagram"
   }
  ],
- "posts": []
+ "posts": [
+  {
+   "post_id": "6b0b8f6e64285fb337576a42",
+   "service": "youtube",
+   "due": "2026-11-29T03:00:00.000Z",
+   "sent": "2026-11-29T03:00:06.691Z",
+   "metrics": {
+    "reactions": 7,
+    "comments": 0,
+    "engagementRate": 1.56,
+    "views": 449
+   },
+   "metrics_at": "2026-11-29T06:43:07.941Z",
+   "title": "【漢字クイズ】生き物の難読漢字、全部読める？",
+   "id": "001",
+   "series": "漢字クイズ",
+   "gags": [
+    "sunglasses",
+    "m_tsukimi"
+   ],
+   "title_template": "【漢字クイズ】{title}、全部読める？",
+   "video_style": "puyomi"
+  },
+  {
+   "post_id": "6b0b8f6e1a50ad405088bf7f",
+   "service": "instagram",
+   "due": "2026-11-29T03:00:00.000Z",
+   "sent": "2026-11-29T03:01:02.686Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.93,
+    "views": 118,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 16.36,
+    "averageTimeWatched": 9.09,
+    "reach": 107
+   },
+   "metrics_at": "2026-11-29T04:31:30.773Z",
+   "title": "【漢字クイズ】生き物の難読漢字、全部読める？",
+   "id": "001",
+   "series": "漢字クイズ",
+   "gags": [
+    "sunglasses",
+    "m_tsukimi"
+   ],
+   "title_template": "【漢字クイズ】{title}、全部読める？",
+   "video_style": "puyomi"
+  },
+  {
+   "post_id": "6b0b8f9d5d4376bde3f92264",
+   "service": "instagram",
+   "due": "2026-11-29T10:00:00.000Z",
+   "sent": "2026-11-29T10:01:17.384Z",
+   "metrics": {},
+   "metrics_at": "2026-11-29T02:36:13.158Z",
+   "title": "【漢字クイズ】魚の難読漢字、全部読める？",
+   "id": "002",
+   "series": "漢字クイズ",
+   "gags": [
+    "e_hiccup",
+    "weather"
+   ],
+   "title_template": "【漢字クイズ】{title}、全部読める？",
+   "video_style": "puyomi"
+  },
+  {
+   "post_id": "6b0b8f9c64285fb33757789c",
+   "service": "youtube",
+   "due": "2026-11-29T10:00:00.000Z",
+   "sent": "2026-11-29T10:00:27.084Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_at": "2026-11-29T10:01:57.871Z",
+   "title": "【漢字クイズ】魚の難読漢字、全部読める？",
+   "id": "002",
+   "series": "漢字クイズ",
+   "gags": [
+    "e_hiccup",
+    "weather"
+   ],
+   "title_template": "【漢字クイズ】{title}、全部読める？",
+   "video_style": "puyomi"
+  },
+  {
+   "post_id": "6b0b8f9ec2c05b6cf4bf8c6a",
+   "service": "instagram",
+   "due": "2026-11-29T12:00:00.000Z",
+   "sent": "2026-11-29T12:01:52.563Z",
+   "metrics": {},
+   "metrics_at": "2026-11-29T02:36:14.255Z",
+   "title": "【雑学クイズ】動物の意外な雑学、全問わかる？",
+   "id": "z001",
+   "series": "雑学クイズ",
+   "gags": [
+    "e_blush",
+    "ninja"
+   ],
+   "title_template": "【雑学クイズ】{title}、全問わかる？",
+   "video_style": "puyomi"
+  },
+  {
+   "post_id": "6b0b8f9f5e276ead9ff2961b",
+   "service": "instagram",
+   "due": "2026-11-29T22:30:00.000Z",
+   "sent": "2026-11-29T22:31:23.070Z",
+   "metrics": {},
+   "metrics_at": "2026-11-29T02:36:15.313Z",
+   "title": "【雑学クイズ】日本の「へぇ〜」な雑学、全問わかる？",
+   "id": "z002",
+   "series": "雑学クイズ",
+   "gags": [
+    "m_zouni",
+    "d_piano"
+   ],
+   "title_template": "【雑学クイズ】{title}、全問わかる？",
+   "video_style": "puyomi"
+  }
+ ]
 }
