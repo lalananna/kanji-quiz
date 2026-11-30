@@ -96,5 +96,89 @@
   ],
   "title_template": "【雑学クイズ】{title}、全問わかる？",
   "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0ce2f3f861a56d874ca4d6",
+  "id": "003",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-11-30T12:00:00+09:00",
+  "title": "【漢字クイズ】野菜の難読漢字、全部読める？",
+  "gags": [
+   "glitch",
+   "nightcap"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0ce2f4f861a56d874ca528",
+  "id": "004",
+  "series": "漢字クイズ",
+  "service": "youtube",
+  "due": "2026-11-30T19:00:00+09:00",
+  "title": "【漢字クイズ】鳥の難読漢字、全部読める？",
+  "gags": [
+   "d_harisen",
+   "d_dict"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0ce2f4ccd886702852abe2",
+  "id": "004",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-11-30T19:00:00+09:00",
+  "title": "【漢字クイズ】鳥の難読漢字、全部読める？",
+  "gags": [
+   "d_harisen",
+   "d_dict"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0ce2f43e3c7401220cf0de",
+  "id": "z003",
+  "series": "雑学クイズ",
+  "service": "youtube",
+  "due": "2026-11-30T21:00:00+09:00",
+  "title": "【雑学クイズ】食べ物の意外な正体、全問わかる？",
+  "gags": [
+   "straw",
+   "snowman"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0ce2f5ccd886702852ac55",
+  "id": "z003",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-11-30T21:00:00+09:00",
+  "title": "【雑学クイズ】食べ物の意外な正体、全問わかる？",
+  "gags": [
+   "straw",
+   "snowman"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0ce2f5f861a56d874ca584",
+  "id": "z004",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-01T07:30:00+09:00",
+  "title": "【雑学クイズ】宇宙のスケールがすごい雑学、全問わかる？",
+  "gags": [
+   "mv_cartwheel",
+   "mochitsuki"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
  }
 ]
