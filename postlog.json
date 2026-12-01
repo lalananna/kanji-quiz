@@ -180,5 +180,89 @@
   ],
   "title_template": "【雑学クイズ】{title}、全問わかる？",
   "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0e404c48bc0a8b6ed786a3",
+  "id": "005",
+  "series": "漢字クイズ",
+  "service": "youtube",
+  "due": "2026-12-01T19:00:00+09:00",
+  "title": "【漢字クイズ】虫の難読漢字、全部読める？",
+  "gags": [
+   "wanted",
+   "doubletake"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0e404c48bc0a8b6ed786f9",
+  "id": "005",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-01T19:00:00+09:00",
+  "title": "【漢字クイズ】虫の難読漢字、全部読める？",
+  "gags": [
+   "wanted",
+   "doubletake"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0e404d10c83b182a8966db",
+  "id": "006",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-02T12:00:00+09:00",
+  "title": "【漢字クイズ】花の難読漢字、全部読める？",
+  "gags": [
+   "mv_shadowbox",
+   "m_warabi"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0e404ed9c179bf354c7a4f",
+  "id": "z005",
+  "series": "雑学クイズ",
+  "service": "youtube",
+  "due": "2026-12-01T21:00:00+09:00",
+  "title": "【雑学クイズ】言葉の語源クイズ、全問わかる？",
+  "gags": [
+   "giant",
+   "prince"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0e404eea667602cb82ca23",
+  "id": "z005",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-01T21:00:00+09:00",
+  "title": "【雑学クイズ】言葉の語源クイズ、全問わかる？",
+  "gags": [
+   "giant",
+   "prince"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0e404fd9c179bf354c7ab3",
+  "id": "z006",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-02T07:30:00+09:00",
+  "title": "【雑学クイズ】世界の国の雑学、全問わかる？",
+  "gags": [
+   "glasses",
+   "chonmage"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
  }
 ]
