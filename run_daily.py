@@ -72,15 +72,16 @@ def output(key, val):
             f.write(f"{key}={val}\n")
 
 
-def slots(times, n):
-    """今から30分以降で、指定時刻に当たる枠を早い順に n 個"""
+def slots(times, n, taken=()):
+    """今から30分以降で、指定時刻に当たる枠を早い順に n 個（すでに予約済みの枠はとばす）"""
     now = dt.datetime.now(JST)
+    taken = {dt.datetime.fromisoformat(x).astimezone(JST).replace(second=0, microsecond=0) for x in taken}
     cands = []
     for day in range(3):
         for hm in times:
             hh, mm = map(int, hm.split(":"))
             t = (now + dt.timedelta(days=day)).replace(hour=hh, minute=mm, second=0, microsecond=0)
-            if t >= now + dt.timedelta(minutes=30):
+            if t >= now + dt.timedelta(minutes=30) and t not in taken:
                 cands.append(t)
     return sorted(cands)[:n]
 
@@ -107,7 +108,8 @@ def render():
         if not qs:
             print(f"::warning::「{s['name']}」の問題ストックがなくなりました。{s['bank']} に追加してください。")
             continue
-        for qz, when in zip(qs, slots(times, len(qs))):
+        taken = [x["due"] for x in load(POSTLOG, []) if x.get("series") == s["name"]]
+        for qz, when in zip(qs, slots(times, len(qs), taken)):
             out = os.path.join(ROOT, "docs", "videos", f"{qz['id']}.mp4")
             make_video.encode(make_video.build(qz), out)
             subprocess.run(["git", "add", out], cwd=ROOT)

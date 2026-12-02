@@ -8,7 +8,7 @@ pip install --break-system-packages -q pyopenjtalk numpy pillow
 git pull --rebase
 python3 tools/validate.py --stock
 ```
-- 日本時間 10:00〜10:45 は毎日の動画作成（GitHub Actions）が動くので、その時間帯なら終わるまで待ってから push する。
+- 日本時間 2:45〜6:00 ごろは毎日の動画作成（GitHub Actions）が動くので、その時間帯なら終わるまで待ってから push する。
 
 ## 1. 補充が必要か判断
 - シリーズごとに「残り日数」を見る（`config.json` の各シリーズ。1日の本数＝`post_times` の数）。

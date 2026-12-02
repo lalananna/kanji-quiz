@@ -8,7 +8,7 @@
 git pull --rebase
 pip install --break-system-packages -q pyopenjtalk numpy pillow
 ```
-- 日本時間 10:00〜10:45 は毎日の動画作成が動くので、その時間なら終わるまで待ってから push する。
+- 日本時間 2:45〜6:00 ごろは毎日の動画作成が動くので、その時間なら終わるまで待ってから push する。
 - 成績は `stats.json`（毎朝 9:07 に GitHub Actions が Buffer から取得）。古ければ `stats.yml` を手動実行して待つ。
 - `postlog.json` に、投稿ID・動画ID・シリーズ・タイトル・ギャグの対応がある（stats.json にも合わせて入る）。
 - 過去の改善の記録は `IMPROVE_LOG.md`。
