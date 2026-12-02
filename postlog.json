@@ -264,5 +264,89 @@
   ],
   "title_template": "【雑学クイズ】{title}、全問わかる？",
   "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0f958d667b9591ec097a37",
+  "id": "007",
+  "series": "漢字クイズ",
+  "service": "youtube",
+  "due": "2026-12-02T19:00:00+09:00",
+  "title": "【漢字クイズ】「海」がつく動物の漢字、全部読める？",
+  "gags": [
+   "mv_seiza",
+   "eyepatch"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0f958ea547c92df83b3193",
+  "id": "007",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-02T19:00:00+09:00",
+  "title": "【漢字クイズ】「海」がつく動物の漢字、全部読める？",
+  "gags": [
+   "mv_seiza",
+   "eyepatch"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0f958ef77e1a4f4aaa5f95",
+  "id": "008",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-03T12:00:00+09:00",
+  "title": "【漢字クイズ】食べ物の難読漢字、全部読める？",
+  "gags": [
+   "angel",
+   "e_shy"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0f958fc64318af52659958",
+  "id": "z007",
+  "series": "雑学クイズ",
+  "service": "youtube",
+  "due": "2026-12-02T21:00:00+09:00",
+  "title": "【雑学クイズ】歴史の意外な雑学、全問わかる？",
+  "gags": [
+   "s_auction",
+   "fishing"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0f958f4d8d8b8a735ecfd3",
+  "id": "z007",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-02T21:00:00+09:00",
+  "title": "【雑学クイズ】歴史の意外な雑学、全問わかる？",
+  "gags": [
+   "s_auction",
+   "fishing"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b0f9590a547c92df83b3213",
+  "id": "z008",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-03T07:30:00+09:00",
+  "title": "【雑学クイズ】身近なものの意外な由来、全問わかる？",
+  "gags": [
+   "m_kagami",
+   "e_scared"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
  }
 ]
