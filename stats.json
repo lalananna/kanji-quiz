@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:38+09:00",
+ "updated": "2026-12-02T10:59+09:00",
  "channels": [
   {
    "name": "lalan.anna2匹目",
@@ -17,12 +17,12 @@
    "due": "2026-11-29T03:00:00.000Z",
    "sent": "2026-11-29T03:00:06.691Z",
    "metrics": {
-    "reactions": 10,
+    "reactions": 9,
     "comments": 0,
-    "engagementRate": 1.06,
-    "views": 945
+    "engagementRate": 0.8,
+    "views": 1122
    },
-   "metrics_at": "2026-11-30T07:36:12.021Z",
+   "metrics_at": "2026-12-01T08:39:34.451Z",
    "title": "【漢字クイズ】生き物の難読漢字、全部読める？",
    "id": "001",
    "series": "漢字クイズ",
@@ -39,17 +39,17 @@
    "due": "2026-11-29T03:00:00.000Z",
    "sent": "2026-11-29T03:01:02.686Z",
    "metrics": {
-    "reactions": 1,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 0.91,
-    "views": 122,
+    "engagementRate": 1.8,
+    "views": 123,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 18.81,
-    "averageTimeWatched": 9.99,
-    "reach": 110
+    "totalTimeWatched": 18.97,
+    "averageTimeWatched": 9.81,
+    "reach": 111
    },
-   "metrics_at": "2026-11-30T04:31:41.101Z",
+   "metrics_at": "2026-12-02T01:31:51.215Z",
    "title": "【漢字クイズ】生き物の難読漢字、全部読める？",
    "id": "001",
    "series": "漢字クイズ",
@@ -66,17 +66,17 @@
    "due": "2026-11-29T10:00:00.000Z",
    "sent": "2026-11-29T10:01:17.384Z",
    "metrics": {
-    "reactions": 1,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 0.98,
-    "views": 108,
+    "engagementRate": 1.94,
+    "views": 109,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 8.88,
-    "averageTimeWatched": 5.12,
-    "reach": 102
+    "totalTimeWatched": 8.91,
+    "averageTimeWatched": 5,
+    "reach": 103
    },
-   "metrics_at": "2026-11-30T04:31:41.098Z",
+   "metrics_at": "2026-12-02T01:31:51.215Z",
    "title": "【漢字クイズ】魚の難読漢字、全部読める？",
    "id": "002",
    "series": "漢字クイズ",
@@ -93,12 +93,12 @@
    "due": "2026-11-29T10:00:00.000Z",
    "sent": "2026-11-29T10:00:27.084Z",
    "metrics": {
-    "reactions": 1,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 0.12,
-    "views": 866
+    "engagementRate": 0.2,
+    "views": 983
    },
-   "metrics_at": "2026-11-30T07:36:12.021Z",
+   "metrics_at": "2026-12-01T08:39:34.451Z",
    "title": "【漢字クイズ】魚の難読漢字、全部読める？",
    "id": "002",
    "series": "漢字クイズ",
@@ -115,17 +115,17 @@
    "due": "2026-11-29T12:00:00.000Z",
    "sent": "2026-11-29T12:01:52.563Z",
    "metrics": {
-    "reactions": 1,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 1.05,
-    "views": 101,
+    "engagementRate": 1.98,
+    "views": 110,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 8.63,
-    "averageTimeWatched": 5.28,
-    "reach": 95
+    "totalTimeWatched": 8.83,
+    "averageTimeWatched": 4.95,
+    "reach": 101
    },
-   "metrics_at": "2026-11-30T04:31:41.094Z",
+   "metrics_at": "2026-12-02T01:31:51.215Z",
    "title": "【雑学クイズ】動物の意外な雑学、全問わかる？",
    "id": "z001",
    "series": "雑学クイズ",
@@ -142,17 +142,17 @@
    "due": "2026-11-29T22:30:00.000Z",
    "sent": "2026-11-29T22:31:23.070Z",
    "metrics": {
-    "reactions": 1,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 3.23,
-    "views": 37,
+    "engagementRate": 2.63,
+    "views": 84,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 2.63,
-    "averageTimeWatched": 4.93,
-    "reach": 31
+    "totalTimeWatched": 11.42,
+    "averageTimeWatched": 8.46,
+    "reach": 76
    },
-   "metrics_at": "2026-11-30T04:31:41.092Z",
+   "metrics_at": "2026-12-02T01:31:51.215Z",
    "title": "【雑学クイズ】日本の「へぇ〜」な雑学、全問わかる？",
    "id": "z002",
    "series": "雑学クイズ",
@@ -169,17 +169,17 @@
    "due": "2026-11-30T03:00:00.000Z",
    "sent": "2026-11-30T03:00:55.300Z",
    "metrics": {
-    "reactions": 1,
+    "reactions": 3,
     "comments": 0,
-    "engagementRate": 3.85,
-    "views": 41,
+    "engagementRate": 2.7,
+    "views": 119,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 2.56,
-    "averageTimeWatched": 6.99,
-    "reach": 26
+    "totalTimeWatched": 23.55,
+    "averageTimeWatched": 12.51,
+    "reach": 111
    },
-   "metrics_at": "2026-11-30T04:31:41.089Z",
+   "metrics_at": "2026-12-02T01:31:51.215Z",
    "title": "【漢字クイズ】野菜の難読漢字、全部読める？",
    "id": "003",
    "series": "漢字クイズ",
@@ -199,9 +199,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "views": 316
    },
-   "metrics_at": "2026-11-30T10:02:22.257Z",
+   "metrics_at": "2026-12-01T08:39:34.451Z",
    "title": "【漢字クイズ】鳥の難読漢字、全部読める？",
    "id": "004",
    "series": "漢字クイズ",
@@ -217,8 +217,18 @@
    "service": "instagram",
    "due": "2026-11-30T10:00:00.000Z",
    "sent": "2026-11-30T10:02:35.161Z",
-   "metrics": {},
-   "metrics_at": "2026-11-30T02:44:04.427Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.89,
+    "views": 123,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 17.16,
+    "averageTimeWatched": 8.87,
+    "reach": 112
+   },
+   "metrics_at": "2026-12-02T01:31:51.215Z",
    "title": "【漢字クイズ】鳥の難読漢字、全部読める？",
    "id": "004",
    "series": "漢字クイズ",
@@ -234,8 +244,18 @@
    "service": "instagram",
    "due": "2026-11-30T12:00:00.000Z",
    "sent": "2026-11-30T12:03:13.408Z",
-   "metrics": {},
-   "metrics_at": "2026-11-30T02:44:05.309Z",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 1.59,
+    "views": 130,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 18.09,
+    "averageTimeWatched": 8.48,
+    "reach": 126
+   },
+   "metrics_at": "2026-12-02T01:31:51.215Z",
    "title": "【雑学クイズ】食べ物の意外な正体、全問わかる？",
    "id": "z003",
    "series": "雑学クイズ",
@@ -252,12 +272,12 @@
    "due": "2026-11-30T12:00:00.000Z",
    "sent": "2026-11-30T12:01:10.919Z",
    "metrics": {
-    "reactions": 0,
+    "reactions": 3,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 0
+    "engagementRate": 0.63,
+    "views": 474
    },
-   "metrics_at": "2026-11-30T12:03:53.429Z",
+   "metrics_at": "2026-12-01T08:39:34.451Z",
    "title": "【雑学クイズ】食べ物の意外な正体、全問わかる？",
    "id": "z003",
    "series": "雑学クイズ",
@@ -273,14 +293,127 @@
    "service": "instagram",
    "due": "2026-11-30T22:30:00.000Z",
    "sent": "2026-11-30T22:31:53.471Z",
-   "metrics": {},
-   "metrics_at": "2026-11-30T02:44:05.836Z",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.96,
+    "views": 113,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 16.33,
+    "averageTimeWatched": 9.51,
+    "reach": 104
+   },
+   "metrics_at": "2026-12-02T01:31:51.215Z",
    "title": "【雑学クイズ】宇宙のスケールがすごい雑学、全問わかる？",
    "id": "z004",
    "series": "雑学クイズ",
    "gags": [
     "mv_cartwheel",
     "mochitsuki"
+   ],
+   "title_template": "【雑学クイズ】{title}、全問わかる？",
+   "video_style": "puyomi"
+  },
+  {
+   "post_id": "6b0e404c48bc0a8b6ed786f9",
+   "service": "instagram",
+   "due": "2026-12-01T10:00:00.000Z",
+   "sent": "2026-12-01T10:02:47.399Z",
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 3.81,
+    "views": 120,
+    "shares": 1,
+    "saves": 0,
+    "totalTimeWatched": 12.93,
+    "averageTimeWatched": 7.32,
+    "reach": 105
+   },
+   "metrics_at": "2026-12-02T01:31:51.215Z",
+   "title": "【漢字クイズ】虫の難読漢字、全部読める？",
+   "id": "005",
+   "series": "漢字クイズ",
+   "gags": [
+    "wanted",
+    "doubletake"
+   ],
+   "title_template": "【漢字クイズ】{title}、全部読める？",
+   "video_style": "puyomi"
+  },
+  {
+   "post_id": "6b0e404eea667602cb82ca23",
+   "service": "instagram",
+   "due": "2026-12-01T12:00:00.000Z",
+   "sent": "2026-12-01T12:02:52.460Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0.98,
+    "views": 108,
+    "shares": 0,
+    "saves": 1,
+    "totalTimeWatched": 18.29,
+    "averageTimeWatched": 10.65,
+    "reach": 102
+   },
+   "metrics_at": "2026-12-02T01:31:51.214Z",
+   "title": "【雑学クイズ】言葉の語源クイズ、全問わかる？",
+   "id": "z005",
+   "series": "雑学クイズ",
+   "gags": [
+    "giant",
+    "prince"
+   ],
+   "title_template": "【雑学クイズ】{title}、全問わかる？",
+   "video_style": "puyomi"
+  },
+  {
+   "post_id": "6b0e404ed9c179bf354c7a4f",
+   "service": "youtube",
+   "due": "2026-12-01T12:00:00.000Z",
+   "sent": "2026-12-01T12:01:52.979Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_at": "2026-12-01T12:03:19.685Z",
+   "title": "【雑学クイズ】言葉の語源クイズ、全問わかる？",
+   "id": "z005",
+   "series": "雑学クイズ",
+   "gags": [
+    "giant",
+    "prince"
+   ],
+   "title_template": "【雑学クイズ】{title}、全問わかる？",
+   "video_style": "puyomi"
+  },
+  {
+   "post_id": "6b0e404fd9c179bf354c7ab3",
+   "service": "instagram",
+   "due": "2026-12-01T22:30:00.000Z",
+   "sent": "2026-12-01T22:31:29.153Z",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 104,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 12.84,
+    "averageTimeWatched": 7.94,
+    "reach": 97
+   },
+   "metrics_at": "2026-12-02T01:31:51.214Z",
+   "title": "【雑学クイズ】世界の国の雑学、全問わかる？",
+   "id": "z006",
+   "series": "雑学クイズ",
+   "gags": [
+    "glasses",
+    "chonmage"
    ],
    "title_template": "【雑学クイズ】{title}、全問わかる？",
    "video_style": "puyomi"
