@@ -432,5 +432,89 @@
   ],
   "title_template": "【雑学クイズ】{title}、全問わかる？",
   "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b11c809bc1152233c7a155d",
+  "id": "011",
+  "series": "漢字クイズ",
+  "service": "youtube",
+  "due": "2026-12-04T19:00:00+09:00",
+  "title": "【漢字クイズ】野菜と果物の難読漢字、全部読める？",
+  "gags": [
+   "d_maneki",
+   "s_kamishibai"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b11c80aa00cc1d0fe0ed5cd",
+  "id": "011",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-04T19:00:00+09:00",
+  "title": "【漢字クイズ】野菜と果物の難読漢字、全部読める？",
+  "gags": [
+   "d_maneki",
+   "s_kamishibai"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b11c80bbc1152233c7a1607",
+  "id": "012",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-05T12:00:00+09:00",
+  "title": "【漢字クイズ】海の人気者の難読漢字、全部読める？",
+  "gags": [
+   "m_snowball",
+   "mv_skate"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b11c80cbc5763a07c91bf7a",
+  "id": "z011",
+  "series": "雑学クイズ",
+  "service": "youtube",
+  "due": "2026-12-04T21:00:00+09:00",
+  "title": "【雑学クイズ】日本の地理クイズ、全問わかる？",
+  "gags": [
+   "m_bowling",
+   "e_bliss"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b11c80cbc1152233c7a16c0",
+  "id": "z011",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-04T21:00:00+09:00",
+  "title": "【雑学クイズ】日本の地理クイズ、全問わかる？",
+  "gags": [
+   "m_bowling",
+   "e_bliss"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b11c80d0f6dbd3205af3e8d",
+  "id": "z012",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-05T07:30:00+09:00",
+  "title": "【雑学クイズ】外国語が語源の日本語、全問わかる？",
+  "gags": [
+   "e_sleep",
+   "mv_moonwalk"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
  }
 ]
