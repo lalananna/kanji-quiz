@@ -1,0 +1,46 @@
+name: 混ぜた声のサンプル
+
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "読み上げる文"
+        default: "おはよう。……ねえ、きょうの空、ちょっとだけ冬のにおいがするね。よし、がんばろっか！"
+      plan:
+        description: "候補（JSON）"
+        default: "[]"
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports:
+          - 50021:50021
+    steps:
+      - uses: actions/checkout@v4
+      - name: エンジンの起動を待つ
+        run: |
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && exit 0; sleep 5; done; exit 1
+      - name: 混ぜた声の候補を作る
+        env:
+          TEXT: ${{ inputs.text }}
+          PLAN: ${{ inputs.plan }}
+        run: python3 tools/voice_morph.py
+      - name: 聞きやすい mp3 にして samples ブランチに保存
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p /tmp/out
+          for f in voice_samples/*.wav; do ffmpeg -loglevel error -y -i "$f" -b:a 128k "/tmp/out/$(basename "${f%.wav}").mp3"; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan samples
+          git rm -rfq .
+          mkdir -p voice && cp /tmp/out/*.mp3 voice/
+          git add voice && git commit -qm "混ぜた声のサンプル"
+          git push -f origin samples
