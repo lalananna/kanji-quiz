@@ -172,12 +172,12 @@ head_top_z = max((ob.matrix_world @ Vector(v.co)).z for ob in bpy.data.objects i
 print("head top", head_top_z)
 curve = bpy.data.curves.new("ahoge", "CURVE")
 curve.dimensions = "3D"
-curve.bevel_depth = 0.0045
+curve.bevel_depth = 0.0038
 curve.bevel_resolution = 2
 sp = curve.splines.new("BEZIER")
-sp.bezier_points.add(2)
-L = float(S.get("ahoge_len", 0.13))
-pts = [(0, 0.0, -0.012), (0.0, -0.012, L * 0.55), (0.0, -0.05, L)]   # 上に立って、先が少し前へ
+sp.bezier_points.add(3)
+L = float(S.get("ahoge_len", 0.085))
+pts = [(0, 0.0, -0.012), (0.0, 0.004, L * 0.42), (0.0, -0.012, L * 0.8), (0.0, -0.04, L)]   # 細く立って、先がくるっと前へ
 for bp_, co in zip(sp.bezier_points, pts):
     bp_.co = co
     bp_.handle_left_type = bp_.handle_right_type = "AUTO"
@@ -245,7 +245,7 @@ bpy.ops.mesh.primitive_cube_add(size=1, location=(0, -0.42, TABLE_Z - 0.03))
 bpy.context.object.scale = (0.9, 0.42, 0.03)
 bpy.context.object.data.materials.append(mat("table", (0.72, 0.52, 0.36, 1)))
 if S.get("onigiri", True):
-    bpy.ops.mesh.primitive_cylinder_add(vertices=3, radius=0.05, depth=0.03, location=(0.0, -0.33, TABLE_Z + 0.045),
+    bpy.ops.mesh.primitive_cylinder_add(vertices=3, radius=0.075, depth=0.04, location=(0.0, -0.33, TABLE_Z + 0.065),
                                         rotation=(math.radians(90), 0, math.radians(0)))
     oni = bpy.context.object
     oni.rotation_euler = (math.radians(90), math.radians(30), 0)
@@ -253,9 +253,9 @@ if S.get("onigiri", True):
     oni.modifiers["Bevel"].width = 0.012
     oni.modifiers["Bevel"].segments = 3
     oni.data.materials.append(mat("rice", (0.98, 0.98, 0.96, 1)))
-    bpy.ops.mesh.primitive_cube_add(size=1, location=(0.0, -0.344, TABLE_Z + 0.026))
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(0.0, -0.352, TABLE_Z + 0.04))
     nori = bpy.context.object
-    nori.scale = (0.03, 0.004, 0.028)
+    nori.scale = (0.045, 0.004, 0.04)
     nori.data.materials.append(mat("nori", (0.08, 0.12, 0.08, 1)))
     NORI = nori
 else:
@@ -383,7 +383,7 @@ for f in range(1, N + 1):
     ax = math.sin(t * 3.1) * 4 + (abs(math.sin(st * 9)) * 10 if m == "bounce" else 0)
     ay = 0
     if ah == "droop":
-        ax += 100 * min(1, st / 0.5)
+        ay += 115 * min(1, st / 0.5)
     elif ah == "boing":
         ax += math.sin(st * 22) * 25 * max(0, 1 - st * 1.5)
     elif ah == "question":

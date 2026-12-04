@@ -99,7 +99,7 @@ def voice(ep_path, work):
     blinks = [round(x, 2) for x in np.arange(1.3, len(full) / SR, 3.1)]
     nori_line = ep.get("nori_line")
     script = {"fps": fps, "shots": shots, "mouth": mouth, "blinks": blinks, "samples": ep.get("samples", 4),
-              "nori_off_at": shots[nori_line]["ts"] + 0.1 if nori_line is not None else None, "ahoge_len": 0.14}
+              "nori_off_at": shots[nori_line]["ts"] + 0.1 if nori_line is not None else None, "ahoge_len": 0.085}
     json.dump(script, open(os.path.join(work, "script.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(subs, open(os.path.join(work, "subs.json"), "w", encoding="utf-8"), ensure_ascii=False)
     pcm = (np.clip(full, -1, 1) * 32767).astype(np.int16)
