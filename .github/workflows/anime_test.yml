@@ -1,0 +1,45 @@
+name: アニメ描画テスト
+
+on:
+  workflow_dispatch:
+    inputs:
+      vrm_url:
+        description: "テストに使う VRM の URL"
+        default: "https://github.com/vrm-c/UniVRM/raw/master/Tests/Models/Alicia_vrm-0.51/AliciaSolid_vrm-0.51.vrm"
+      engine:
+        description: "BLENDER_EEVEE_NEXT / CYCLES / BLENDER_WORKBENCH"
+        default: "BLENDER_EEVEE_NEXT"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Blender と VRM アドオンを用意
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 mesa-utils libgl1-mesa-dri ffmpeg >/dev/null
+          curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz | tar xJ
+          mv blender-4.2.5-linux-x64 blender
+          curl -sL -o vrm.zip "$(curl -s https://api.github.com/repos/saturday06/VRM-Addon-for-Blender/releases/latest | python3 -c "import json,sys; a=[x['browser_download_url'] for x in json.load(sys.stdin)['assets'] if x['name'].endswith('.zip')]; print([u for u in a if 'extension' in u.lower()][0] if any('extension' in u.lower() for u in a) else a[0])")"
+          ls -la vrm.zip
+          ./blender/blender -b --factory-startup --command extension install-file -r user_default -e vrm.zip || ./blender/blender -b --python-expr "import bpy; bpy.ops.preferences.addon_install(filepath='$PWD/vrm.zip'); bpy.ops.preferences.addon_enable(module='io_scene_vrm'); bpy.ops.wm.save_userpref()"
+          curl -sL -o test.vrm "${{ inputs.vrm_url }}"; ls -la test.vrm
+      - name: 1枚描画
+        env:
+          ENGINE: ${{ inputs.engine }}
+        run: |
+          xvfb-run -a -s "-screen 0 1920x1080x24" ./blender/blender -b --python anime/test_render.py -- test.vrm /tmp/out/test.png 2>&1 | tail -40
+          ls -la /tmp/out
+      - name: samples ブランチに保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan samples
+          git rm -rfq .
+          mkdir -p anime && cp /tmp/out/* anime/
+          git add anime && git commit -qm "アニメ描画テスト"
+          git push -f origin samples
