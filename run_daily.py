@@ -249,8 +249,8 @@ def gags_of(qid):
 
 
 POSTS = """query P($org: OrganizationId!, $ch: [ChannelId!], $after: String) {
-  posts(first: 50, after: $after, input: {organizationId: $org, filter: {status: [sent], channelIds: $ch}}) {
-    edges { node { id text dueAt sentAt channelId channelService metrics { type name value unit } metricsUpdatedAt } }
+  posts(first: 50, after: $after, input: {organizationId: $org, filter: {status: [sent, error], channelIds: $ch}}) {
+    edges { node { id text dueAt sentAt status error { message } channelId channelService metrics { type name value unit } metricsUpdatedAt } }
     pageInfo { endCursor hasNextPage }
   }
 }"""
@@ -282,6 +282,7 @@ def stats():
                 svc = n.get("channelService") or next((c["service"] for c in chs if c["id"] == n["channelId"]), "")
                 m = {(x.get("type") or x.get("name")): x.get("value") for x in (n.get("metrics") or [])}
                 row = {"post_id": n["id"], "service": svc, "due": n.get("dueAt"), "sent": n.get("sentAt"),
+                       "status": n.get("status"), "error": (n.get("error") or {}).get("message"),
                        "metrics": m, "metrics_at": n.get("metricsUpdatedAt"),
                        "title": (n.get("text") or "").split("\n")[0]}
                 row.update({k: v for k, v in log.get(n["id"], {}).items() if k not in row or k in ("title",)})
@@ -294,6 +295,9 @@ def stats():
            "channels": [{"name": c["name"], "service": c["service"]} for c in chans], "posts": out}
     json.dump(res, open(STATS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{len(out)} 件の投稿の成績を保存しました")
+    for r in out:
+        if r.get("status") == "error":
+            print(f"::warning::投稿に失敗：{r.get('id') or ''} {r['service']} {r.get('due')} … {r.get('error')}")
 
 
 def done(first_id):
