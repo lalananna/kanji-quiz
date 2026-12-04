@@ -158,8 +158,8 @@ for ob in [o for o in bpy.data.objects if o.type == "MESH" and "hair" in o.name.
     for comp in parts:
         ws = [mw @ v.co for v in comp]
         zs = [w.z for w in ws]
-        if len(comp) < 600 and min(zs) > head_w.z and max(zs) >= zmax - 0.07 and (max(zs) - min(zs)) < 0.2 \
-                and abs(sum(w.x for w in ws) / len(ws) - head_w.x) < 0.1:
+        if len(comp) < 600 and min(zs) > zmax - 0.09 and (max(zs) - min(zs)) < 0.09 \
+                and abs(sum(w.x for w in ws) / len(ws) - head_w.x) < 0.08:
             kill += comp
     if kill:
         bmesh.ops.delete(bm, geom=kill, context="VERTS")
