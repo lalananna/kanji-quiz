@@ -28,20 +28,23 @@ try:
     models = res.get("aivm_models", res if isinstance(res, list) else [])
     print("AivisHub 人気モデル:")
     for m in models:
-        lic = m.get("license_type") or m.get("license")
+        lic = {k: v for k, v in m.items() if "licen" in k.lower()}
         print(" ", m.get("name"), "|", lic, "|", m.get("aivm_model_uuid"), "| DL", m.get("total_download_count"))
+    if models:
+        print("項目:", sorted(models[0].keys()))
+        print("例:", json.dumps({k: v for k, v in models[0].items() if "licen" in k.lower() or "commercial" in k.lower()}, ensure_ascii=False))
+    WANT = [w for w in os.environ.get("WANT", "").split(",") if w]
     for m in models:
-        lic = str(m.get("license_type") or m.get("license") or "")
-        if "ACML" not in lic and "CC0" not in lic:
+        if WANT and m.get("name") not in WANT:
             continue
-        if len(installed) >= 7:
+        if len(installed) >= 8:
             break
         uuid = m["aivm_model_uuid"]
         try:
             req(f"/aivm_models/install?url={urllib.parse.quote(f'https://api.aivis-project.com/v1/aivm-models/{uuid}/download?model_type=AIVMX')}",
                 data=b"", method="POST", timeout=900)
             installed.append(m.get("name"))
-            print("入れた:", m.get("name"), lic)
+            print("入れた:", m.get("name"), json.dumps({k: v for k, v in m.items() if "licen" in k.lower()}, ensure_ascii=False))
         except Exception as e:
             print("入れられない:", m.get("name"), e)
 except Exception as e:
@@ -51,7 +54,9 @@ speakers = req("/speakers")
 os.makedirs("voice_samples", exist_ok=True)
 n = 0
 for sp in speakers:
-    for st in sp["styles"][:3]:
+    if os.environ.get("ONLY_NEW") and sp["name"] in ("まお", "コハク"):
+        continue
+    for st in sp["styles"][:2]:
         n += 1
         parts = []
         for line in LINES:

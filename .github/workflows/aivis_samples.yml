@@ -2,6 +2,10 @@ name: 自然な声のサンプル（AivisSpeech）
 
 on:
   workflow_dispatch:
+    inputs:
+      want:
+        description: "入れるモデル名（カンマ区切り）"
+        default: ""
 
 permissions:
   contents: write
@@ -18,6 +22,9 @@ jobs:
           for i in $(seq 1 120); do curl -sf http://127.0.0.1:10101/version && exit 0; sleep 5; done
           docker logs aivis | tail -50; exit 1
       - name: 声のサンプルを作る
+        env:
+          WANT: ${{ inputs.want }}
+          ONLY_NEW: "1"
         run: python3 tools/aivis_samples.py
       - name: つないで mp3 にして samples ブランチに保存
         run: |
