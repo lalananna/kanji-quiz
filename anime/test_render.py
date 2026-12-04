@@ -2,15 +2,17 @@
 import bpy, sys, os, math
 argv = sys.argv[sys.argv.index("--") + 1:]
 vrm, out = argv[0], argv[1]
-bpy.ops.wm.read_factory_settings(use_empty=True)
 import addon_utils
-for mod in ("io_scene_vrm", "bl_ext.user_default.vrm", "bl_ext.blender_org.vrm"):
+for o in list(bpy.data.objects):
+    bpy.data.objects.remove(o)
+for mod in ("bl_ext.user_default.vrm",):
     try:
         addon_utils.enable(mod, default_set=True)
     except Exception as e:
         print("enable fail", mod, e)
 print("ops:", [o for o in dir(bpy.ops.import_scene) if "vrm" in o.lower()])
-bpy.ops.import_scene.vrm(filepath=vrm)
+print("import:", bpy.ops.import_scene.vrm(filepath=os.path.abspath(vrm)))
+print("objects:", [(o.name, o.type) for o in bpy.data.objects])
 arm = next(o for o in bpy.data.objects if o.type == "ARMATURE")
 print("armature", arm.name, "bones", len(arm.data.bones))
 # カメラ
