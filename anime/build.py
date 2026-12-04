@@ -137,7 +137,7 @@ def compose(ep_path, work, frames, out):
             tw = d.textlength(s["text"], font=f2)
             d.rounded_rectangle([W / 2 - tw / 2 - 40, H - 420, W / 2 + tw / 2 + 40, H - 300], 50, fill=(255, 255, 255, 235))
             d.text((W / 2, H - 360), s["text"], font=f2, fill=col, anchor="mm")
-        d.text((W - 30, H - 40), "音声：AivisSpeech", font=ImageFont.truetype(font.path, 26), fill=(150, 150, 160), anchor="rm")
+        d.text((W - 30, H - 40), "音声：AivisSpeech: コハク・まお", font=ImageFont.truetype(font.path, 26), fill=(150, 150, 160), anchor="rm")
         im.save(os.path.join(tmp, f"c_{i:05d}.png"))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(fps), "-i", os.path.join(tmp, "c_%05d.png"),
                     "-i", os.path.join(work, "audio.wav"), "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast",
