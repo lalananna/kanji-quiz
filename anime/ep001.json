@@ -1,0 +1,16 @@
+{
+  "title": "おにぎりの開け方",
+  "fps": 15,
+  "nori_line": 5,
+  "lines": [
+    {"who": "pola", "text": "……ねえ、これ何？", "voice": "……ねえ、これなに？", "expr": "blank", "motion": "tilt", "cam": "mid", "ahoge": "question", "look": [0, 0.5], "pre": 0.6},
+    {"who": "roomie", "text": "おにぎり。1、2、3の順にあけるんだよ", "voice": "おにぎり。いち、に、さんの順にあけるんだよ。", "expr": "normal", "motion": "idle", "cam": "table", "look": [0, 0.5]},
+    {"who": "pola", "text": "いち、に……", "voice": "いち、に……", "expr": "normal", "motion": "nod", "cam": "close", "look": [0, 0.6]},
+    {"who": "pola", "text": "さんっ！", "voice": "さんっ！", "expr": "happy", "motion": "bounce", "cam": "close", "ahoge": "boing", "look": [0, 0.6]},
+    {"who": "sfx", "text": "", "sfx": "rip", "dur": 0.6, "cam": "table", "expr": "surprise"},
+    {"who": "pola", "text": "……のりが、ついてこなかった", "voice": "……のりが、ついてこなかった。", "expr": "surprise", "motion": "idle", "cam": "close", "look": [0, 0.6], "pre": 0.4},
+    {"who": "roomie", "text": "あー、それよくあるやつ", "voice": "あー、それよくあるやつ。", "expr": "sad", "motion": "idle", "cam": "mid", "look": [0, 0.3]},
+    {"who": "pola", "text": "地球のごはん、むずかしい……", "voice": "ちきゅうのごはん、むずかしい……", "expr": "sad", "motion": "droop", "cam": "mid", "ahoge": "droop", "look": [0, 0.4], "post": 0.8},
+    {"who": "pola", "text": "……でも、おいしい", "voice": "……でも、おいしい。", "expr": "smile", "motion": "idle", "cam": "close", "ahoge": "boing", "look": [0, 0], "pre": 0.5, "post": 1.4}
+  ]
+}

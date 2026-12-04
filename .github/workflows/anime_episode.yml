@@ -1,0 +1,58 @@
+name: ショートアニメを作る
+
+on:
+  workflow_dispatch:
+    inputs:
+      ep:
+        description: "台本ファイル（anime/ の中）"
+        default: "ep001.json"
+      vrm:
+        description: "キャラの VRM（assets/ の中。無ければテスト用キャラ）"
+        default: "pola.vrm"
+      frames:
+        description: "確認用に描くフレーム番号（カンマ区切り。空なら全部）"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: 道具を用意（Blender・VRM アドオン・AivisSpeech）
+        run: |
+          docker run -d --name aivis -p 10101:10101 ghcr.io/aivis-project/aivisspeech-engine:cpu-latest
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1-mesa-dri ffmpeg >/dev/null
+          pip install -q numpy pillow
+          F=$(curl -s https://download.blender.org/release/Blender4.2/ | grep -o 'blender-4\.2\.[0-9]*-linux-x64\.tar\.xz' | sort -t. -k3 -n | uniq | tail -1)
+          curl -sL "https://download.blender.org/release/Blender4.2/$F" | tar xJ && mv "${F%.tar.xz}" blender
+          curl -sL -o vrm.zip "$(curl -s https://api.github.com/repos/saturday06/VRM-Addon-for-Blender/releases/latest | python3 -c "import json,sys; a=[x['browser_download_url'] for x in json.load(sys.stdin)['assets'] if x['name'].endswith('.zip')]; print([u for u in a if 'extension' in u.lower()][0] if any('extension' in u.lower() for u in a) else a[0])")"
+          ./blender/blender -b --factory-startup --command extension install-file -r user_default -e vrm.zip
+          if [ -f "assets/${{ inputs.vrm }}" ]; then cp "assets/${{ inputs.vrm }}" char.vrm; else curl -sL -o char.vrm https://github.com/vrm-c/vrm-specification/raw/master/samples/Seed-san/vrm/Seed-san.vrm; fi
+          for i in $(seq 1 120); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
+      - name: 声と台本を作る
+        run: python3 anime/build.py voice anime/${{ inputs.ep }} work
+      - name: 絵を描く（Blender）
+        env:
+          ONLY_FRAMES: ${{ inputs.frames }}
+        run: |
+          time xvfb-run -a -s "-screen 0 1920x1080x24" ./blender/blender -b --python anime/episode.py -- char.vrm work/script.json work/frames 2>&1 | grep -v "^Fra:" | tail -60
+          ls work/frames | head; ls work/frames | wc -l
+      - name: 字幕と音をつけて動画にする
+        if: ${{ inputs.frames == '' }}
+        run: python3 anime/build.py compose anime/${{ inputs.ep }} work work/frames work/episode.mp4
+      - name: samples ブランチに保存
+        run: |
+          mkdir -p /tmp/keep && cp work/frames/*.png /tmp/keep/ 2>/dev/null || true
+          [ -f work/episode.mp4 ] && cp work/episode.mp4 /tmp/keep/ && rm -f /tmp/keep/f_*.png
+          cp work/audio.wav /tmp/keep/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan samples
+          git rm -rfq .
+          mkdir -p anime && cp /tmp/keep/* anime/
+          git add anime && git commit -qm "ショートアニメ"
+          git push -f origin samples
