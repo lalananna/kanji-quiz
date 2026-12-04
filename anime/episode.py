@@ -135,26 +135,36 @@ head_b = pb("head")
 bpy.ops.object.mode_set(mode="OBJECT")
 bpy.context.view_layer.update()
 head_w = arm.matrix_world @ head_b.head
-# VRoid のアホ毛（髪メッシュの中で一番高い所にある小さな塊）を消す
+# VRoid のアホ毛（髪メッシュのてっぺんにある小さな塊）をすべて消す
 import bmesh
 for ob in [o for o in bpy.data.objects if o.type == "MESH" and "hair" in o.name.lower()]:
     bm = bmesh.new(); bm.from_mesh(ob.data); bm.verts.ensure_lookup_table()
     mw = ob.matrix_world
-    top = max(bm.verts, key=lambda v: (mw @ v.co).z)
-    # 一番高い頂点からつながっている塊を集める
-    seen, stack = {top.index}, [top]
-    while stack:
-        v = stack.pop()
-        for e in v.link_edges:
-            o2 = e.other_vert(v)
-            if o2.index not in seen:
-                seen.add(o2.index); stack.append(o2)
-    part = [bm.verts[i] for i in seen]
-    zs = [(mw @ v.co).z for v in part]
-    if len(part) < len(bm.verts) * 0.2 and (max(zs) - min(zs)) < 0.25:
-        bmesh.ops.delete(bm, geom=part, context="VERTS")
+    zmax = max((mw @ v.co).z for v in bm.verts)
+    seen, parts = set(), []
+    for v0 in bm.verts:
+        if v0.index in seen:
+            continue
+        comp, stack = [], [v0]
+        seen.add(v0.index)
+        while stack:
+            v = stack.pop(); comp.append(v)
+            for e in v.link_edges:
+                o2 = e.other_vert(v)
+                if o2.index not in seen:
+                    seen.add(o2.index); stack.append(o2)
+        parts.append(comp)
+    kill = []
+    for comp in parts:
+        ws = [mw @ v.co for v in comp]
+        zs = [w.z for w in ws]
+        if len(comp) < 600 and min(zs) > head_w.z and max(zs) >= zmax - 0.07 and (max(zs) - min(zs)) < 0.2 \
+                and abs(sum(w.x for w in ws) / len(ws) - head_w.x) < 0.1:
+            kill += comp
+    if kill:
+        bmesh.ops.delete(bm, geom=kill, context="VERTS")
         bm.to_mesh(ob.data)
-        print("removed vroid ahoge verts", len(part))
+    print("removed vroid ahoge verts", len(kill), "parts", len(parts))
     bm.free()
 bpy.context.view_layer.update()
 head_top_z = max((ob.matrix_world @ Vector(v.co)).z for ob in bpy.data.objects if ob.type == "MESH" for v in ob.data.vertices
@@ -270,7 +280,7 @@ CAMS = {  # (位置, 注視点, 焦点距離) 頭の高さ基準
     "wide": ((0.0, -2.5, hz - 0.25), (0, 0, hz - 0.45), 35),
     "mid": ((0.0, -1.45, hz - 0.08), (0, 0, hz - 0.22), 45),
     "close": ((0.0, -0.85, hz + 0.02), (0, 0, hz - 0.04), 50),
-    "table": ((0.12, -1.3, (hz + TABLE_Z) / 2 + 0.05), (0, -0.15, (hz + TABLE_Z) / 2), 40),
+    "table": ((0.1, -1.75, (hz + TABLE_Z) / 2 + 0.08), (0, -0.1, (hz + TABLE_Z) / 2 + 0.02), 40),
 }
 
 
