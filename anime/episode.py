@@ -177,7 +177,7 @@ curve.bevel_resolution = 2
 sp = curve.splines.new("BEZIER")
 sp.bezier_points.add(2)
 L = float(S.get("ahoge_len", 0.13))
-pts = [(0, 0.0, -0.01), (0.0, -0.01, L * 0.55), (0.0, -0.045, L)]
+pts = [(0, 0.0, -0.012), (0.0, -0.012, L * 0.55), (0.0, -0.05, L)]   # 上に立って、先が少し前へ
 for bp_, co in zip(sp.bezier_points, pts):
     bp_.co = co
     bp_.handle_left_type = bp_.handle_right_type = "AUTO"
@@ -207,14 +207,14 @@ else:
     m = bpy.data.materials.new("ahoge")
     m.diffuse_color = (0.85, 0.86, 0.9, 1)
     ahoge.data.materials.append(m)
-# 頭のボーンに付ける
-ahoge.parent = arm
-ahoge.parent_type = "BONE"
-ahoge.parent_bone = head_b.name
-bpy.context.view_layer.update()
-ahoge.matrix_world.translation = Vector((head_w.x, head_w.y - 0.005, head_top_z - 0.004))
+# 頭のボーンについていく（Child Of）
 ahoge.rotation_mode = "XYZ"
-AHOGE_BASE = ahoge.rotation_euler.copy()
+con = ahoge.constraints.new("CHILD_OF")
+con.target = arm
+con.subtarget = head_b.name
+bpy.context.view_layer.update()
+con.inverse_matrix = (arm.matrix_world @ head_b.matrix).inverted()
+AHOGE_BASE = Euler((0, 0, 0))
 
 # ---- 背景（やわらかい部屋）
 sc = bpy.context.scene
@@ -381,13 +381,14 @@ for f in range(1, N + 1):
     # アホ毛
     ah = s.get("ahoge", "normal")
     ax = math.sin(t * 3.1) * 4 + (abs(math.sin(st * 9)) * 10 if m == "bounce" else 0)
+    ay = 0
     if ah == "droop":
-        ax += -95 * min(1, st / 0.5)
+        ax += 100 * min(1, st / 0.5)
     elif ah == "boing":
         ax += math.sin(st * 22) * 25 * max(0, 1 - st * 1.5)
     elif ah == "question":
-        ax += 30 * min(1, st / 0.3)
-    ahoge.rotation_euler = Euler((AHOGE_BASE.x + math.radians(ax), AHOGE_BASE.y, AHOGE_BASE.z))
+        ay += 35 * min(1, st / 0.3)
+    ahoge.rotation_euler = Euler((math.radians(ax), math.radians(ay), 0))
     ahoge.keyframe_insert("rotation_euler", frame=f)
     # のり（はがれる演出）
     if NORI and S.get("nori_off_at") is not None:
