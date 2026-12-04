@@ -22,8 +22,10 @@ jobs:
       - name: Blender と VRM アドオンを用意
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 mesa-utils libgl1-mesa-dri ffmpeg >/dev/null
-          curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz | tar xJ
-          mv blender-4.2.5-linux-x64 blender
+          F=$(curl -s https://download.blender.org/release/Blender4.2/ | grep -o 'blender-4\.2\.[0-9]*-linux-x64\.tar\.xz' | sort -t. -k3 -n | uniq | tail -1)
+          echo "Blender: $F"
+          curl -sL "https://download.blender.org/release/Blender4.2/$F" | tar xJ
+          mv "${F%.tar.xz}" blender
           curl -sL -o vrm.zip "$(curl -s https://api.github.com/repos/saturday06/VRM-Addon-for-Blender/releases/latest | python3 -c "import json,sys; a=[x['browser_download_url'] for x in json.load(sys.stdin)['assets'] if x['name'].endswith('.zip')]; print([u for u in a if 'extension' in u.lower()][0] if any('extension' in u.lower() for u in a) else a[0])")"
           ls -la vrm.zip
           ./blender/blender -b --factory-startup --command extension install-file -r user_default -e vrm.zip || ./blender/blender -b --python-expr "import bpy; bpy.ops.preferences.addon_install(filepath='$PWD/vrm.zip'); bpy.ops.preferences.addon_enable(module='io_scene_vrm'); bpy.ops.wm.save_userpref()"
