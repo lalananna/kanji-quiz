@@ -114,8 +114,10 @@ def compose(ep_path, work, frames, out):
     fps = ep.get("fps", 15)
     subs = json.load(open(os.path.join(work, "subs.json"), encoding="utf-8"))
     fdir = os.path.join(os.path.dirname(__file__), "..", "fonts")
-    font = ImageFont.truetype(os.path.join(fdir, sorted(os.listdir(fdir))[0]), 58)
-    small = ImageFont.truetype(os.path.join(fdir, sorted(os.listdir(fdir))[0]), 40)
+    ttf = sorted(f for f in os.listdir(fdir) if f.lower().endswith((".ttf", ".otf")))
+    bold = [f for f in ttf if "Bold" in f] or ttf
+    font = ImageFont.truetype(os.path.join(fdir, bold[0]), 58)
+    small = ImageFont.truetype(os.path.join(fdir, bold[0]), 40)
     files = sorted(f for f in os.listdir(frames) if f.endswith(".png"))
     tmp = os.path.join(work, "comp")
     os.makedirs(tmp, exist_ok=True)

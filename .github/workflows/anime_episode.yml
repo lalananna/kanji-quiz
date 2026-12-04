@@ -49,9 +49,10 @@ jobs:
         if: ${{ inputs.frames == '' }}
         run: python3 anime/build.py compose anime/${{ inputs.ep }} work work/frames work/episode.mp4
       - name: samples ブランチに保存
+        if: ${{ always() }}
         run: |
-          mkdir -p /tmp/keep && cp work/frames/*.png /tmp/keep/ 2>/dev/null || true
-          [ -f work/episode.mp4 ] && cp work/episode.mp4 /tmp/keep/ && rm -f /tmp/keep/f_*.png
+          mkdir -p /tmp/keep
+          if [ -f work/episode.mp4 ]; then cp work/episode.mp4 /tmp/keep/; else cp work/frames/*.png /tmp/keep/ 2>/dev/null || true; fi
           cp work/audio.wav /tmp/keep/ 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
