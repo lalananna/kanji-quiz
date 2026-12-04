@@ -47,6 +47,17 @@ try:
         GROUPS[key] = [(b.mesh.mesh_object_name, b.index, b.weight) for b in g.binds]
 except Exception as e:
     print("blendshape map fail", e)
+if not any(GROUPS.values()):   # VRM 1.0 の場合
+    try:
+        ex = ext.vrm1.expressions
+        for nm in ("happy", "angry", "sad", "relaxed", "surprised", "aa", "ih", "ou", "ee", "oh", "blink"):
+            e_ = getattr(ex.preset, nm, None)
+            if e_ is None:
+                continue
+            key = {"happy": "joy", "sad": "sorrow", "relaxed": "fun", "aa": "a", "ih": "i", "ou": "u", "ee": "e", "oh": "o"}.get(nm, nm)
+            GROUPS[key] = [(b.node.mesh_object_name, b.index, b.weight) for b in e_.morph_target_binds]
+    except Exception as e:
+        print("vrm1 expressions fail", e)
 print("expressions:", list(GROUPS))
 ALL_KEYS = set()
 for v in GROUPS.values():
@@ -197,9 +208,9 @@ bpy.ops.mesh.primitive_plane_add(size=1, location=(0.75, 1.58, 1.75), rotation=(
 bpy.context.object.scale = (0.9, 1.1, 1)
 bpy.context.object.data.materials.append(mat("window", (0.7, 0.85, 1.0, 1), emit=1.2))
 # テーブルとおにぎり
-TABLE_Z = 0.74
+TABLE_Z = round(head_w.z * 0.53, 3)
 bpy.ops.mesh.primitive_cube_add(size=1, location=(0, -0.42, TABLE_Z - 0.03))
-bpy.context.object.scale = (1.2, 0.5, 0.03)
+bpy.context.object.scale = (0.9, 0.42, 0.03)
 bpy.context.object.data.materials.append(mat("table", (0.72, 0.52, 0.36, 1)))
 if S.get("onigiri", True):
     bpy.ops.mesh.primitive_cylinder_add(vertices=3, radius=0.05, depth=0.03, location=(0.0, -0.33, TABLE_Z + 0.045),
@@ -232,11 +243,12 @@ sun.rotation_euler = (math.radians(50), math.radians(10), math.radians(25))
 bpy.ops.object.camera_add()
 cam = bpy.context.object
 sc.camera = cam
-CAMS = {  # (位置, 注視点, 焦点距離)
-    "wide": ((0.0, -2.6, 1.25), (0, 0, 1.05), 40),
-    "mid": ((0.0, -1.65, 1.38), (0, 0, 1.28), 45),
-    "close": ((0.0, -1.0, 1.42), (0, 0, head_w.z - 0.02), 50),
-    "table": ((0.25, -1.2, 1.25), (0, -0.3, 0.95), 40),
+hz = head_w.z + 0.08
+CAMS = {  # (位置, 注視点, 焦点距離) 頭の高さ基準
+    "wide": ((0.0, -2.5, hz - 0.25), (0, 0, hz - 0.45), 35),
+    "mid": ((0.0, -1.45, hz - 0.08), (0, 0, hz - 0.22), 45),
+    "close": ((0.0, -0.85, hz + 0.02), (0, 0, hz - 0.04), 50),
+    "table": ((0.38, -1.15, hz - 0.12), (0, -0.15, hz - 0.33), 40),
 }
 
 
