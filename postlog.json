@@ -516,5 +516,89 @@
   ],
   "title_template": "【雑学クイズ】{title}、全問わかる？",
   "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b130f4cd295acd3382f724d",
+  "id": "013",
+  "series": "漢字クイズ",
+  "service": "youtube",
+  "due": "2026-12-05T19:00:00+09:00",
+  "title": "【漢字クイズ】動物の難読漢字、全部読める？",
+  "gags": [
+   "headphones",
+   "d_suika"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b130f4c1925655da3b71d8c",
+  "id": "013",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-05T19:00:00+09:00",
+  "title": "【漢字クイズ】動物の難読漢字、全部読める？",
+  "gags": [
+   "headphones",
+   "d_suika"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b130f4dd295acd3382f72d5",
+  "id": "014",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-06T12:00:00+09:00",
+  "title": "【漢字クイズ】鳥の難読漢字 その2、全部読める？",
+  "gags": [
+   "mv_skip",
+   "n_sunset"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b130f4d1925655da3b71e1c",
+  "id": "z013",
+  "series": "雑学クイズ",
+  "service": "youtube",
+  "due": "2026-12-05T21:00:00+09:00",
+  "title": "【雑学クイズ】宇宙のふしぎ、全問わかる？",
+  "gags": [
+   "buzzer",
+   "d_kettle"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b130f4e6a4ff8487fa9374e",
+  "id": "z013",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-05T21:00:00+09:00",
+  "title": "【雑学クイズ】宇宙のふしぎ、全問わかる？",
+  "gags": [
+   "buzzer",
+   "d_kettle"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b130f4eeeb274c85cfd771b",
+  "id": "z014",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-06T07:30:00+09:00",
+  "title": "【雑学クイズ】世界の雑学、全問わかる？",
+  "gags": [
+   "lights",
+   "gakusei"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
  }
 ]
