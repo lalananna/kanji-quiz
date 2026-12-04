@@ -135,6 +135,28 @@ head_b = pb("head")
 bpy.ops.object.mode_set(mode="OBJECT")
 bpy.context.view_layer.update()
 head_w = arm.matrix_world @ head_b.head
+# VRoid のアホ毛（髪メッシュの中で一番高い所にある小さな塊）を消す
+import bmesh
+for ob in [o for o in bpy.data.objects if o.type == "MESH" and "hair" in o.name.lower()]:
+    bm = bmesh.new(); bm.from_mesh(ob.data); bm.verts.ensure_lookup_table()
+    mw = ob.matrix_world
+    top = max(bm.verts, key=lambda v: (mw @ v.co).z)
+    # 一番高い頂点からつながっている塊を集める
+    seen, stack = {top.index}, [top]
+    while stack:
+        v = stack.pop()
+        for e in v.link_edges:
+            o2 = e.other_vert(v)
+            if o2.index not in seen:
+                seen.add(o2.index); stack.append(o2)
+    part = [bm.verts[i] for i in seen]
+    zs = [(mw @ v.co).z for v in part]
+    if len(part) < len(bm.verts) * 0.2 and (max(zs) - min(zs)) < 0.25:
+        bmesh.ops.delete(bm, geom=part, context="VERTS")
+        bm.to_mesh(ob.data)
+        print("removed vroid ahoge verts", len(part))
+    bm.free()
+bpy.context.view_layer.update()
 head_top_z = max((ob.matrix_world @ Vector(v.co)).z for ob in bpy.data.objects if ob.type == "MESH" for v in ob.data.vertices
                  if abs((ob.matrix_world @ Vector(v.co)).x - head_w.x) < 0.05 and abs((ob.matrix_world @ Vector(v.co)).y - head_w.y) < 0.12)
 print("head top", head_top_z)
@@ -248,7 +270,7 @@ CAMS = {  # (位置, 注視点, 焦点距離) 頭の高さ基準
     "wide": ((0.0, -2.5, hz - 0.25), (0, 0, hz - 0.45), 35),
     "mid": ((0.0, -1.45, hz - 0.08), (0, 0, hz - 0.22), 45),
     "close": ((0.0, -0.85, hz + 0.02), (0, 0, hz - 0.04), 50),
-    "table": ((0.38, -1.15, hz - 0.12), (0, -0.15, hz - 0.33), 40),
+    "table": ((0.12, -1.3, (hz + TABLE_Z) / 2 + 0.05), (0, -0.15, (hz + TABLE_Z) / 2), 40),
 }
 
 
@@ -344,7 +366,7 @@ for f in range(1, N + 1):
         w["blink"] = 1.0
     mo = mouth[f - 1] if f - 1 < len(mouth) else 0
     if mo > 0.08:
-        w[VOWELS[(f // 2) % 5] if mo > 0.35 else "u"] = min(1.0, 0.35 + mo)
+        w[VOWELS[(f // 2) % 5] if mo > 0.35 else "u"] = min(0.75, 0.25 + mo * 0.6)
     set_expr(w, f)
     # アホ毛
     ah = s.get("ahoge", "normal")
