@@ -1,0 +1,37 @@
+name: 自然な声のサンプル（AivisSpeech）
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: AivisSpeech Engine を起動
+        run: |
+          docker run -d --name aivis -p 10101:10101 ghcr.io/aivis-project/aivisspeech-engine:cpu-latest
+          for i in $(seq 1 120); do curl -sf http://127.0.0.1:10101/version && exit 0; sleep 5; done
+          docker logs aivis | tail -50; exit 1
+      - name: 声のサンプルを作る
+        run: python3 tools/aivis_samples.py
+      - name: つないで mp3 にして samples ブランチに保存
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p /tmp/out
+          for f in voice_samples/*.name; do
+            n=$(basename "$f" .name); name=$(cat "$f")
+            ls voice_samples/${n}_*.wav | sed "s/^/file '/; s/$/'/" | sed "s#file '#file '$PWD/#" > /tmp/list.txt
+            ffmpeg -loglevel error -y -f concat -safe 0 -i /tmp/list.txt -af "apad=pad_dur=0.3" -b:a 128k "/tmp/out/${name}.mp3"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan samples
+          git rm -rfq .
+          mkdir -p voice && cp /tmp/out/*.mp3 voice/
+          git add voice && git commit -qm "自然な声のサンプル"
+          git push -f origin samples
