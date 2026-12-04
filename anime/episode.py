@@ -177,7 +177,7 @@ curve.bevel_resolution = 2
 sp = curve.splines.new("BEZIER")
 sp.bezier_points.add(3)
 L = float(S.get("ahoge_len", 0.085))
-pts = [(0, 0.0, -0.012), (0.0, 0.004, L * 0.42), (0.0, -0.012, L * 0.8), (0.0, -0.04, L)]   # 細く立って、先がくるっと前へ
+pts = [(0, 0.0, -0.012), (0.007, 0.002, L * 0.4), (0.004, -0.012, L * 0.82), (-0.02, -0.032, L)]   # 細く立って、先がくるっと曲がる
 for bp_, co in zip(sp.bezier_points, pts):
     bp_.co = co
     bp_.handle_left_type = bp_.handle_right_type = "AUTO"
