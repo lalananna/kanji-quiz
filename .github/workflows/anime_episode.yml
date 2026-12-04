@@ -23,6 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: 道具を用意（Blender・VRM アドオン・AivisSpeech）
+        env:
+          ANIME_KEY: ${{ secrets.ANIME_KEY }}
         run: |
           docker run -d --name aivis -p 10101:10101 ghcr.io/aivis-project/aivisspeech-engine:cpu-latest
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1-mesa-dri ffmpeg >/dev/null
@@ -31,6 +33,8 @@ jobs:
           curl -sL "https://download.blender.org/release/Blender4.2/$F" | tar xJ && mv "${F%.tar.xz}" blender
           curl -sL -o vrm.zip "$(curl -s https://api.github.com/repos/saturday06/VRM-Addon-for-Blender/releases/latest | python3 -c "import json,sys; a=[x['browser_download_url'] for x in json.load(sys.stdin)['assets'] if x['name'].endswith('.zip')]; print([u for u in a if 'extension' in u.lower()][0] if any('extension' in u.lower() for u in a) else a[0])")"
           ./blender/blender -b --factory-startup --command extension install-file -r user_default -e vrm.zip
+          pip install -q cryptography
+          if [ -n "$ANIME_KEY" ] && [ -f "assets/${{ inputs.vrm }}.enc" ]; then python3 -c "import os;from cryptography.fernet import Fernet;open('assets/${{ inputs.vrm }}','wb').write(Fernet(os.environ['ANIME_KEY'].encode()).decrypt(open('assets/${{ inputs.vrm }}.enc','rb').read()))"; echo "キャラを用意しました"; fi
           if [ -f "assets/${{ inputs.vrm }}" ]; then cp "assets/${{ inputs.vrm }}" char.vrm; else curl -sL -o char.vrm https://github.com/vrm-c/vrm-specification/raw/master/samples/Seed-san/vrm/Seed-san.vrm; fi
           for i in $(seq 1 120); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
       - name: 声と台本を作る

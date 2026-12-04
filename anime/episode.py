@@ -43,7 +43,7 @@ def pb(name):
 GROUPS = {}
 try:
     for g in ext.vrm0.blend_shape_master.blend_shape_groups:
-        key = (g.preset_name or g.name).lower()
+        key = (g.preset_name if g.preset_name not in ("", "unknown") else g.name).lower()
         GROUPS[key] = [(b.mesh.mesh_object_name, b.index, b.weight) for b in g.binds]
 except Exception as e:
     print("blendshape map fail", e)

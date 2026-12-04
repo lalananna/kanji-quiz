@@ -1,3 +1,5 @@
 __pycache__/
 pending.json
 assets/bodies/
+
+assets/*.vrm
