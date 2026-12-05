@@ -286,7 +286,7 @@ def make_phone(name, c, H, low=True):
     parts.append(box(name + "_scr", (cx, cy - 0.031 * H, cz), (0.44 * H, 0.005 * H, 0.9 * H), (0.1, 0.12, 0.2, 1), emit=0.6))
     parts.append(box(name + "_bat", (cx, cy - 0.036 * H, cz + 0.05 * H), (0.26 * H, 0.004 * H, 0.13 * H), (1, 1, 1, 1), emit=2.0))
     parts.append(box(name + "_batin", (cx, cy - 0.04 * H, cz + 0.05 * H), (0.22 * H, 0.004 * H, 0.09 * H), (0.1, 0.12, 0.2, 1), emit=0.6))
-    parts.append(box(name + "_low", (cx - 0.08 * H, cy - 0.044 * H, cz + 0.05 * H), (0.05 * H, 0.004 * H, 0.09 * H), (1, 0.2, 0.2, 1), emit=4.0))
+    parts.append(box(name + "_low", (cx - 0.075 * H, cy - 0.06 * H, cz + 0.05 * H), (0.06 * H, 0.01 * H, 0.09 * H), (1, 0.15, 0.15, 1), emit=6.0))
     parts.append(box(name + "_tip", (cx + 0.145 * H, cy - 0.036 * H, cz + 0.05 * H), (0.03 * H, 0.004 * H, 0.06 * H), (1, 1, 1, 1), emit=2.0))
     return parts
 
@@ -294,7 +294,7 @@ def make_phone(name, c, H, low=True):
 def make_charger(name, c, R):
     """充電器（ACアダプタ型）。プラグの刃が下向き、ケーブルが上へ"""
     cx, cy, cz = c
-    parts = [box(name + "_body", c, (1.3 * R, 1.0 * R, 1.2 * R), (0.97, 0.97, 0.98, 1))]
+    parts = [box(name + "_body", c, (1.3 * R, 1.0 * R, 1.2 * R), (0.97, 0.97, 0.98, 1), emit=0.5)]
     for sx in (-1, 1):
         parts.append(box(f"{name}_pin{sx}", (cx + sx * 0.25 * R, cy, cz - 0.85 * R), (0.1 * R, 0.25 * R, 0.5 * R), (0.85, 0.75, 0.4, 1), emit=0.6))
     parts.append(box(name + "_led", (cx + 0.4 * R, cy - 0.51 * R, cz + 0.35 * R), (0.12 * R, 0.02 * R, 0.12 * R), (0.3, 1, 0.5, 1), emit=6))
