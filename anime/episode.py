@@ -668,6 +668,7 @@ POS0 = Vector(arm.location)
 ROT0 = arm.rotation_euler.z
 prev_pos = [0, 0, 0]
 cur_shot = None
+prev_sky = "day"
 EXPR.update({"laugh": {"joy": 1.0, "a": 0.6}, "jito": {"blink": 0.55}, "serious": {"angry": 0.3}})
 for f in range(1, N + 1):
     t = (f - 1) / FPS
@@ -676,6 +677,7 @@ for f in range(1, N + 1):
     if s is not cur_shot:
         if cur_shot is not None:
             prev_pos = cur_shot.get("pos", prev_pos)
+            prev_sky = cur_shot.get("sky", "day")
         cur_shot = s
     # 立ち位置・向き（カットの最初の 0.5 秒で移動）
     tgt = s.get("pos", prev_pos)
@@ -694,7 +696,7 @@ for f in range(1, N + 1):
         MW_EMIT.keyframe_insert("default_value", frame=f)
     if SKY_EMIT is not None:
         space = s.get("sky") == "space"
-        kk = min(1, st / 0.8) if space else 0
+        kk = (1 if prev_sky == "space" else min(1, st / 0.8)) if space else 0
         day, night = (0.55, 0.80, 1.0, 1), (0.12, 0.05, 0.3, 1)
         col = tuple(day[i] + (night[i] - day[i]) * kk for i in range(4))
         SKY_EMIT.default_value = col
