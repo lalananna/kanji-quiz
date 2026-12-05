@@ -1,0 +1,14 @@
+name: Buffer の予約を取り消す
+on:
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: "取り消す投稿の ID"
+jobs:
+  del:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 tools/buffer_delete.py ${{ inputs.post_id }}
