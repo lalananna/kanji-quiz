@@ -1,0 +1,39 @@
+name: アニメを投稿する
+
+on:
+  workflow_dispatch:
+    inputs:
+      eps:
+        description: "投稿する話（例 1-10）"
+        default: "1-10"
+      start:
+        description: "最初の公開まで何分後か"
+        default: "10"
+      gap:
+        description: "1話ごとの間隔（分）"
+        default: "3"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buffer に登録
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PAGES_URL: https://lalananna.github.io/kanji-quiz
+        run: python3 tools/anime_post.py ${{ inputs.eps }} ${{ inputs.start }} ${{ inputs.gap }}
+      - name: 記録
+        if: ${{ always() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add postlog.json && git commit -qm "アニメ投稿を記録" || true
+          git pull --rebase -q && git push
