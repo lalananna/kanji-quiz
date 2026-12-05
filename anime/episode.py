@@ -201,12 +201,15 @@ for ob in bpy.data.objects:
     if ob.type == "MESH" and "hair" in ob.name.lower() and ob.data.materials:
         hair_mat = ob.data.materials[0]
         break
-if hair_mat:
-    ahoge.data.materials.append(hair_mat)
-else:
-    m = bpy.data.materials.new("ahoge")
-    m.diffuse_color = (0.85, 0.86, 0.9, 1)
-    ahoge.data.materials.append(m)
+AHOGE_MAT = bpy.data.materials.new("ahoge")
+AHOGE_MAT.use_nodes = True
+_b = AHOGE_MAT.node_tree.nodes["Principled BSDF"]
+_b.inputs["Base Color"].default_value = (0.86, 0.87, 0.92, 1)
+_b.inputs["Roughness"].default_value = 0.5
+_b.inputs["Emission Color"].default_value = (1.0, 0.85, 0.35, 1)
+_b.inputs["Emission Strength"].default_value = 0.0
+AHOGE_EMIT = _b.inputs["Emission Strength"]
+ahoge.data.materials.append(AHOGE_MAT)
 # 頭のボーンについていく（Child Of）
 ahoge.rotation_mode = "XYZ"
 con = ahoge.constraints.new("CHILD_OF")
@@ -232,19 +235,117 @@ def mat(name, col, emit=0.0):
     return m
 
 
-bpy.ops.mesh.primitive_plane_add(size=12, location=(0, 0, 0))
-bpy.context.object.data.materials.append(mat("floor", (0.86, 0.78, 0.7, 1)))
-bpy.ops.mesh.primitive_plane_add(size=12, location=(0, 1.6, 3), rotation=(math.radians(90), 0, 0))
-bpy.context.object.data.materials.append(mat("wall", (0.97, 0.93, 0.9, 1)))
-bpy.ops.mesh.primitive_plane_add(size=1, location=(0.75, 1.58, 1.75), rotation=(math.radians(90), 0, 0))
-bpy.context.object.scale = (0.9, 1.1, 1)
-bpy.context.object.data.materials.append(mat("window", (0.7, 0.85, 1.0, 1), emit=1.2))
-# テーブルとおにぎり
+def box(name, loc, dims, col, emit=0.0, rot=(0, 0, 0)):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=loc, rotation=rot)
+    o = bpy.context.object
+    o.name = name
+    o.scale = dims
+    o.data.materials.append(mat(name, col, emit))
+    return o
+
+
 TABLE_Z = round(head_w.z * 0.53, 3)
-bpy.ops.mesh.primitive_cube_add(size=1, location=(0, -0.42, TABLE_Z - 0.03))
-bpy.context.object.scale = (0.9, 0.42, 0.03)
-bpy.context.object.data.materials.append(mat("table", (0.72, 0.52, 0.36, 1)))
-if S.get("onigiri", True):
+SCENE = S.get("scene", "room")
+SKY_EMIT = None
+UFO = None
+MW_EMIT = None
+STARS = []
+MW = (0.66, -0.02, TABLE_Z)   # 電子レンジの位置（台の上）
+if SCENE == "room2":
+    # 床・ラグ
+    box("floor", (0, 0, -0.01), (14, 14, 0.02), (0.80, 0.62, 0.46, 1))
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.9, depth=0.01, location=(-0.1, -0.2, 0.006))
+    bpy.context.object.data.materials.append(mat("rug", (0.98, 0.72, 0.78, 1)))
+    # 窓のある壁（窓の穴の外に空と宇宙船）
+    WC = (0.98, 0.92, 0.80, 1)
+    wy = 1.6
+    x0, x1, z0, z1 = -0.15, 1.55, 0.95, 2.35
+    box("wall_l", ((x0 - 7) / 2, wy, 3), (7 + x0, 0.06, 6), WC)
+    box("wall_r", ((x1 + 7) / 2, wy, 3), (7 - x1, 0.06, 6), WC)
+    box("wall_b", ((x0 + x1) / 2, wy, z0 / 2), (x1 - x0, 0.06, z0), WC)
+    box("wall_t", ((x0 + x1) / 2, wy, (z1 + 6) / 2), (x1 - x0, 0.06, 6 - z1), WC)
+    FR = (1, 1, 1, 1)
+    for nm, loc, dims in (("fr_l", (x0, wy - 0.04, (z0 + z1) / 2), (0.06, 0.08, z1 - z0 + 0.06)),
+                          ("fr_r", (x1, wy - 0.04, (z0 + z1) / 2), (0.06, 0.08, z1 - z0 + 0.06)),
+                          ("fr_b", ((x0 + x1) / 2, wy - 0.04, z0), (x1 - x0 + 0.06, 0.1, 0.06)),
+                          ("fr_t", ((x0 + x1) / 2, wy - 0.04, z1), (x1 - x0 + 0.06, 0.08, 0.06)),
+                          ("fr_m", ((x0 + x1) / 2, wy - 0.04, (z0 + z1) / 2), (0.035, 0.06, z1 - z0))):
+        box(nm, loc, dims, FR)
+    # カーテン（ひだ付き）
+    for side, cx in ((-1, x0 - 0.28), (1, x1 + 0.28)):
+        for k in range(5):
+            box(f"curtain{side}{k}", (cx + (k - 2) * 0.09, wy - 0.12 - (k % 2) * 0.04, 1.55), (0.09, 0.04, 2.0), (0.55, 0.72, 0.95, 1))
+    # 空（あとで宇宙の色に変わる）
+    bpy.ops.mesh.primitive_plane_add(size=40, location=(0.7, 9, 3), rotation=(math.radians(90), 0, 0))
+    sky_m = mat("sky", (0.55, 0.80, 1.0, 1), emit=1.0)
+    bpy.context.object.data.materials.append(sky_m)
+    SKY_EMIT = sky_m.node_tree.nodes["Principled BSDF"].inputs["Emission Color"]
+    SKY_BASE = sky_m.node_tree.nodes["Principled BSDF"].inputs["Base Color"]
+    for k in range(6):   # 雲
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=0.5 + (k % 3) * 0.2, location=(-1.5 + k * 0.8, 8.5, 1.6 + (k % 2) * 1.2))
+        c = bpy.context.object
+        c.scale = (1.6, 0.3, 0.6)
+        c.data.materials.append(mat("cloud", (1, 1, 1, 1), emit=1.2))
+        STARS.append((c, False))
+    rs = random.Random(5)
+    for k in range(60):  # 星（宇宙のときだけ）
+        bpy.ops.mesh.primitive_ico_sphere_add(radius=rs.uniform(0.02, 0.05), location=(rs.uniform(-3, 4.5), 8.8, rs.uniform(0.4, 5)))
+        st_ = bpy.context.object
+        st_.data.materials.append(mat("star", (1, 1, 0.85, 1), emit=6))
+        STARS.append((st_, True))
+    # 巨大なレンジ型の宇宙船
+    UFO_PARTS = []
+    UFO_POS = (0.75, 4.2, 1.7)
+    UFO_PARTS.append(box("ufo", UFO_POS, (2.6, 1.6, 1.5), (0.95, 0.95, 0.93, 1)))
+    UFO_PARTS.append(box("ufo_win", (UFO_POS[0] - 0.3, UFO_POS[1] - 0.81, UFO_POS[2]), (1.6, 0.02, 1.0), (1.0, 0.65, 0.25, 1), emit=4))
+    UFO_PARTS.append(box("ufo_panel", (UFO_POS[0] + 0.95, UFO_POS[1] - 0.81, UFO_POS[2]), (0.45, 0.02, 1.2), (0.25, 0.27, 0.3, 1)))
+    for k in range(3):
+        UFO_PARTS.append(box(f"ufo_btn{k}", (UFO_POS[0] + 0.95, UFO_POS[1] - 0.83, UFO_POS[2] + 0.35 - k * 0.3), (0.2, 0.02, 0.12), (0.4, 1.0, 0.6, 1), emit=3))
+    bpy.ops.mesh.primitive_torus_add(major_radius=1.2, minor_radius=0.08, location=(UFO_POS[0], UFO_POS[1], UFO_POS[2] - 0.85))
+    ring = bpy.context.object
+    ring.data.materials.append(mat("ufo_ring", (0.5, 0.9, 1.0, 1), emit=5))
+    UFO_PARTS.append(ring)
+    bpy.ops.object.empty_add(location=UFO_POS)
+    UFO = bpy.context.object
+    for o in UFO_PARTS:
+        o.parent = UFO
+        o.matrix_parent_inverse = UFO.matrix_world.inverted()
+    UFO_Z0 = UFO_POS[2]
+    # 棚・本・植物・ポスター
+    box("shelf", (-1.05, 1.35, 0.55), (0.7, 0.3, 1.1), (0.72, 0.52, 0.38, 1))
+    for k, col in enumerate(((0.9, 0.35, 0.4, 1), (0.35, 0.55, 0.9, 1), (0.98, 0.8, 0.3, 1), (0.45, 0.75, 0.5, 1), (0.7, 0.5, 0.85, 1))):
+        box(f"book{k}", (-1.3 + k * 0.11, 1.32, 1.22), (0.08, 0.22, 0.24 - (k % 2) * 0.04), col)
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.13, depth=0.28, location=(-0.55, 1.3, 0.14))
+    bpy.context.object.data.materials.append(mat("pot", (0.85, 0.5, 0.35, 1)))
+    for k in range(4):
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=0.16, location=(-0.55 + (k - 1.5) * 0.08, 1.3, 0.42 + (k % 2) * 0.12))
+        bpy.context.object.data.materials.append(mat("leaf", (0.35, 0.7, 0.4, 1)))
+    box("poster", (-1.0, wy - 0.04, 1.85), (0.5, 0.01, 0.65), (0.25, 0.22, 0.45, 1))
+    bpy.ops.mesh.primitive_ico_sphere_add(radius=0.12, location=(-1.0, wy - 0.06, 1.9))
+    bpy.context.object.data.materials.append(mat("poster_planet", (1.0, 0.75, 0.3, 1), emit=0.5))
+    # 電子レンジと台
+    box("cab", (MW[0], MW[1], TABLE_Z / 2), (0.55, 0.42, TABLE_Z), (0.96, 0.96, 0.98, 1))
+    mz = TABLE_Z + 0.15
+    box("mw", (MW[0], MW[1], mz), (0.48, 0.36, 0.29), (0.97, 0.95, 0.9, 1))
+    mw_win = box("mw_win", (MW[0] - 0.06, MW[1] - 0.181, mz), (0.3, 0.005, 0.2), (1.0, 0.6, 0.25, 1), emit=0.0)
+    MW_EMIT = mw_win.data.materials[0].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
+    box("mw_panel", (MW[0] + 0.17, MW[1] - 0.181, mz), (0.1, 0.005, 0.24), (0.3, 0.3, 0.32, 1))
+    for k in range(3):
+        box(f"mw_btn{k}", (MW[0] + 0.17, MW[1] - 0.186, mz + 0.07 - k * 0.06), (0.06, 0.005, 0.03), (0.4, 1.0, 0.6, 1), emit=2)
+    MW_TOP = mz + 0.145
+else:
+    bpy.ops.mesh.primitive_plane_add(size=12, location=(0, 0, 0))
+    bpy.context.object.data.materials.append(mat("floor", (0.86, 0.78, 0.7, 1)))
+    bpy.ops.mesh.primitive_plane_add(size=12, location=(0, 1.6, 3), rotation=(math.radians(90), 0, 0))
+    bpy.context.object.data.materials.append(mat("wall", (0.97, 0.93, 0.9, 1)))
+    bpy.ops.mesh.primitive_plane_add(size=1, location=(0.75, 1.58, 1.75), rotation=(math.radians(90), 0, 0))
+    bpy.context.object.scale = (0.9, 1.1, 1)
+    bpy.context.object.data.materials.append(mat("window", (0.7, 0.85, 1.0, 1), emit=1.2))
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, -0.42, TABLE_Z - 0.03))
+    bpy.context.object.scale = (0.9, 0.42, 0.03)
+    bpy.context.object.data.materials.append(mat("table", (0.72, 0.52, 0.36, 1)))
+    MW_TOP = TABLE_Z
+if SCENE != "room2" and S.get("onigiri", True):
     bpy.ops.mesh.primitive_cylinder_add(vertices=3, radius=0.075, depth=0.04, location=(0.0, -0.33, TABLE_Z + 0.065),
                                         rotation=(math.radians(90), 0, math.radians(0)))
     oni = bpy.context.object
@@ -281,7 +382,11 @@ CAMS = {  # (位置, 注視点, 焦点距離) 頭の高さ基準
     "mid": ((0.0, -1.45, hz - 0.08), (0, 0, hz - 0.22), 45),
     "close": ((0.0, -0.85, hz + 0.02), (0, 0, hz - 0.04), 50),
     "table": ((0.1, -1.75, (hz + TABLE_Z) / 2 + 0.08), (0, -0.1, (hz + TABLE_Z) / 2 + 0.02), 40),
+    "obj": ((MW[0] - 0.12, MW[1] - 0.8, MW_TOP + 0.12), (MW[0], MW[1], MW_TOP - 0.13), 40),
+    "low": ((0.05, -1.05, 0.72), (0.25, 0.6, hz + 0.05), 26),
 }
+if SCENE == "room2":
+    CAMS["wide"] = ((-0.35, -2.7, hz - 0.3), (0.3, 0.6, hz - 0.35), 30)
 
 
 def aim(loc, tgt, lens, frame):
@@ -326,10 +431,55 @@ def shot_at(t):
 
 rng = random.Random(1)
 prev_cam = None
+arm.rotation_mode = "XYZ"
+POS0 = Vector(arm.location)
+ROT0 = arm.rotation_euler.z
+prev_pos = [0, 0, 0]
+cur_shot = None
+EXPR.update({"laugh": {"joy": 1.0, "a": 0.6}, "jito": {"blink": 0.55}, "serious": {"angry": 0.3}})
 for f in range(1, N + 1):
     t = (f - 1) / FPS
     s = shot_at(t)
     st = t - s["t0"]
+    if s is not cur_shot:
+        if cur_shot is not None:
+            prev_pos = cur_shot.get("pos", prev_pos)
+        cur_shot = s
+    # 立ち位置・向き（カットの最初の 0.5 秒で移動）
+    tgt = s.get("pos", prev_pos)
+    k = min(1, st / 0.5) if "pos" in s else 1
+    k = k * k * (3 - 2 * k)
+    px = prev_pos[0] + (tgt[0] - prev_pos[0]) * k
+    py = prev_pos[1] + (tgt[1] - prev_pos[1]) * k
+    pr = prev_pos[2] + (tgt[2] - prev_pos[2]) * k
+    arm.location = POS0 + Vector((px, py, 0))
+    arm.rotation_euler.z = ROT0 + math.radians(pr)
+    arm.keyframe_insert("location", frame=f)
+    arm.keyframe_insert("rotation_euler", frame=f)
+    # 小道具・空・宇宙船
+    if MW_EMIT is not None:
+        MW_EMIT.default_value = (4.0 + 2 * math.sin(st * 20)) if s.get("mw") == "glow" else 0.25
+        MW_EMIT.keyframe_insert("default_value", frame=f)
+    if SKY_EMIT is not None:
+        space = s.get("sky") == "space"
+        kk = min(1, st / 0.8) if space else 0
+        day, night = (0.55, 0.80, 1.0, 1), (0.12, 0.05, 0.3, 1)
+        col = tuple(day[i] + (night[i] - day[i]) * kk for i in range(4))
+        SKY_EMIT.default_value = col
+        SKY_EMIT.keyframe_insert("default_value", frame=f)
+        SKY_BASE.default_value = col
+        SKY_BASE.keyframe_insert("default_value", frame=f)
+        for ob_, is_star in STARS:
+            ob_.hide_render = (not space) if is_star else (space and kk > 0.5)
+            ob_.keyframe_insert("hide_render", frame=f)
+    if UFO is not None:
+        u0, u1 = s.get("ufo", [0, 0])
+        prog = u0 + (u1 - u0) * min(1, st / max(0.1, (s["t1"] - s["t0"]) * 0.75))
+        prog = 1 - (1 - prog) ** 3
+        UFO.location.z = UFO_Z0 + (1 - prog) * 7.0 + (math.sin(t * 2.5) * 0.05 if prog > 0 else 0)
+        UFO.keyframe_insert("location", frame=f)
+    AHOGE_EMIT.default_value = (5.0 + 3 * math.sin(t * 12)) if s.get("glow") else 0.0
+    AHOGE_EMIT.keyframe_insert("default_value", frame=f)
     # カメラ（カットが変わった時だけ）
     if s.get("cam") != prev_cam or s.get("cam_move"):
         loc, tgt, lens = CAMS.get(s.get("cam", "mid"))
@@ -388,7 +538,13 @@ for f in range(1, N + 1):
         ax += math.sin(st * 22) * 25 * max(0, 1 - st * 1.5)
     elif ah == "question":
         ay += 35 * min(1, st / 0.3)
-    ahoge.rotation_euler = Euler((math.radians(ax), math.radians(ay), 0))
+    az = 0
+    if ah == "pin":
+        ax = 0
+    elif ah == "spin":
+        az = st * 900
+        ax = 12
+    ahoge.rotation_euler = Euler((math.radians(ax), math.radians(ay), math.radians(az)))
     ahoge.keyframe_insert("rotation_euler", frame=f)
     # のり（はがれる演出）
     if NORI and S.get("nori_off_at") is not None:

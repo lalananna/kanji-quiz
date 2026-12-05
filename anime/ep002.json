@@ -1,0 +1,18 @@
+{
+  "title": "「チン」はあいさつ",
+  "no": 2,
+  "fps": 15,
+  "scene": "room2",
+  "shots": [
+    {"dur": 1.5, "cam": "obj", "mw": "glow", "sfx": [["chin", 0.6]]},
+    {"dur": 2.5, "cam": "close", "expr": "surprise", "ahoge": "pin", "say": {"who": "pola", "text": "……今の、あいさつ？", "voice": "……いまの、あいさつ？", "at": 0.5}, "fx": ["lines"], "ahoge2": "question", "look": [0.3, 0]},
+    {"dur": 2.5, "cam": "mid", "expr": "blank", "ahoge": "question", "say": {"who": "roomie", "text": "レンジだよ。チンって鳴るの", "voice": "レンジだよ。チンって鳴るの。", "at": 0.2}, "look": [0.4, 0]},
+    {"dur": 2.5, "cam": "wide", "expr": "normal", "motion": "nod", "ahoge": "pin", "pos": [0.22, -0.05, 28], "say": {"who": "pola", "text": "お返事しなきゃ", "voice": "おへんじ、しなきゃ。", "at": 0.6}, "look": [0.2, 0.2]},
+    {"dur": 2.5, "cam": "low", "expr": "serious", "ahoge": "spin", "glow": 1, "pos": [0.22, -0.05, 28], "sfx": [["beep", 0.2]], "fx": ["lines"]},
+    {"dur": 2.0, "cam": "obj", "mw": "glow", "sfx": [["chin", 0.5]], "pos": [0.22, -0.05, 28]},
+    {"dur": 2.0, "cam": "close", "expr": "smile", "motion": "bounce", "ahoge": "boing", "glow": 1, "pos": [0.22, -0.05, 28], "sfx": [["sparkle", 0.1]], "look": [0.2, 0]},
+    {"dur": 4.0, "cam": "wide", "expr": "laugh", "ahoge": "pin", "glow": 1, "pos": [0, 0, 0], "sky": "space", "ufo": [0, 1], "sfx": [["rumble", 0.0]], "fx": ["shake"], "say": {"who": "roomie", "text": "……でっか", "voice": "……でっか。", "at": 2.6}},
+    {"dur": 2.5, "cam": "low", "expr": "jito", "ahoge": "pin", "pos": [0, 0, 0], "sky": "space", "ufo": [1, 1], "sfx": [["bigchin", 0.3]], "fx": ["flash", "shake"]},
+    {"dur": 2.0, "cam": "obj", "mw": "glow", "sfx": [["chin", 0.6]], "sky": "day", "ufo": [0, 0]}
+  ]
+}
