@@ -530,7 +530,7 @@ if SCENE == "room2":
         bpy.context.view_layer.update()
         cn.inverse_matrix = (arm.matrix_world @ head_b.matrix).inverted()
         REMOTE_SWAP.append((rem_cab, rem_head))
-        PROP_CAM["remote_on_ahoge"] = ((HC[0] + 0.1, HC[1] - 0.62, HC[2] - 0.03), (HC[0], HC[1], HC[2] - 0.06), 45)
+        PROP_CAM["remote_on_ahoge"] = ((HC[0] + 0.05, HC[1] - 0.75, HC[2] - 0.02), (HC[0], HC[1], HC[2] - 0.05), 40)
         PROP_CAM["remote"] = ((RC[0] + 0.1, RC[1] - 0.42, RC[2] + 0.08), (RC[0], RC[1], RC[2]), 50)
     FL = (0.4, -0.32)   # 床に置く小物の位置（ポラの右前）
 
@@ -668,7 +668,7 @@ POS0 = Vector(arm.location)
 ROT0 = arm.rotation_euler.z
 prev_pos = [0, 0, 0]
 cur_shot = None
-prev_sky = "day"
+prev_sky = S["shots"][0].get("sky", "day")   # 1カット目が宇宙なら最初から宇宙
 EXPR.update({"laugh": {"joy": 1.0, "a": 0.6}, "jito": {"blink": 0.55}, "serious": {"angry": 0.3}})
 for f in range(1, N + 1):
     t = (f - 1) / FPS
