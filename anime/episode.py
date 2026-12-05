@@ -251,7 +251,8 @@ UFO = None
 MW_EMIT = None
 STARS = []
 MW = (0.66, -0.02, TABLE_Z)   # 電子レンジの位置（台の上）
-UFO_SHAPE = next((x["ufo_shape"] for x in S["shots"] if x.get("ufo_shape") in ("alarm", "charger")), "microwave")
+UFO_SHAPE = next((x["ufo_shape"] for x in S["shots"] if x.get("ufo_shape") in ("alarm", "charger", "remote")), "microwave")
+REMOTE_SWAP = []   # (台の上のリモコン, アホ毛の上のリモコン)
 PROP_CAM = {}   # 小物名 → obj カメラ
 PROPS = {x.get("prop") for x in S["shots"]}
 CLOCK = None
@@ -301,6 +302,19 @@ def make_charger(name, c, R):
     parts.append(box(name + "_bolt", (cx, cy - 0.51 * R, cz), (0.12 * R, 0.02 * R, 0.55 * R), (1, 0.85, 0.2, 1), emit=3, rot=(0, math.radians(20), 0)))
     bpy.ops.mesh.primitive_cylinder_add(radius=0.12 * R, depth=3.0 * R, location=(cx, cy, cz + 2.1 * R))
     o = bpy.context.object; o.data.materials.append(mat(name + "_cable", (0.95, 0.95, 0.96, 1))); parts.append(o)
+    return parts
+
+
+def make_remote(name, c, H):
+    """エアコンのリモコン（ボタン面が -y 向き、縦長）"""
+    cx, cy, cz = c
+    parts = [box(name + "_body", c, (0.32 * H, 0.1 * H, H), (0.93, 0.93, 0.95, 1), emit=0.15)]
+    parts.append(box(name + "_lcd", (cx, cy - 0.052 * H, cz + 0.3 * H), (0.24 * H, 0.01 * H, 0.16 * H), (0.5, 0.75, 0.9, 1), emit=1.5))
+    parts.append(box(name + "_pwr", (cx, cy - 0.055 * H, cz + 0.1 * H), (0.12 * H, 0.02 * H, 0.07 * H), (1, 0.3, 0.3, 1), emit=1.5))
+    for k, col in enumerate(((1, 0.55, 0.3, 1), (0.35, 0.6, 1, 1))):
+        parts.append(box(f"{name}_ud{k}", (cx, cy - 0.055 * H, cz - 0.08 * H - k * 0.12 * H), (0.16 * H, 0.02 * H, 0.08 * H), col, emit=1.0))
+    for k in range(3):
+        parts.append(box(f"{name}_b{k}", (cx + (k - 1) * 0.09 * H, cy - 0.055 * H, cz - 0.38 * H), (0.06 * H, 0.02 * H, 0.05 * H), (0.6, 0.6, 0.65, 1)))
     return parts
 
 
@@ -360,6 +374,8 @@ if SCENE == "room2":
     UFO_POS = (2.0, 4.6, 2.05)
     if UFO_SHAPE == "alarm":
         UFO_PARTS += make_clock("ufoclock", UFO_POS, 1.0)
+    if UFO_SHAPE == "remote":
+        UFO_PARTS += make_remote("uforem", UFO_POS, 2.4)
     if UFO_SHAPE == "charger":
         UFO_PARTS += make_charger("ufochg", UFO_POS, 1.0)
     UFO_PARTS.append(box("ufo", UFO_POS, (2.4, 1.5, 1.4), (0.92, 0.35, 0.38, 1)))
@@ -421,6 +437,23 @@ if SCENE == "room2":
         CC = (MW[0] - 0.1, MW[1] - 0.03, MW_TOP + 0.085)
         CLOCK = group("clock", make_clock("clock", CC, 0.06), CC)
         PROP_CAM["alarm"] = ((CC[0] + 0.13, CC[1] - 0.5, CC[2] + 0.07), (CC[0] + 0.02, CC[1], CC[2] - 0.01), 45)
+    if any(p and p.startswith("remote") for p in PROPS):
+        RC = (MW[0] - 0.12, MW[1] - 0.06, MW_TOP + 0.045)
+        rem_cab = group("remote_cab", make_remote("remcab", RC, 0.09), RC)
+        rem_cab.rotation_euler.x = math.radians(-15)
+        top = head_top_z + L + 0.012
+        HC = (head_w.x, head_w.y - 0.005, top)
+        rem_head = group("remote_head", make_remote("remhead", HC, 0.09), HC)
+        rem_head.rotation_euler = (math.radians(90), 0, math.radians(20))
+        bpy.context.view_layer.update()
+        cn = rem_head.constraints.new("CHILD_OF")
+        cn.target = arm
+        cn.subtarget = head_b.name
+        bpy.context.view_layer.update()
+        cn.inverse_matrix = (arm.matrix_world @ head_b.matrix).inverted()
+        REMOTE_SWAP.append((rem_cab, rem_head))
+        PROP_CAM["remote_on_ahoge"] = ((HC[0] + 0.12, HC[1] - 0.6, HC[2] - 0.02), (HC[0], HC[1], HC[2] - 0.08), 45)
+        PROP_CAM["remote"] = ((RC[0] + 0.1, RC[1] - 0.42, RC[2] + 0.08), (RC[0], RC[1], RC[2]), 50)
     if any(p and p.startswith("phone") for p in PROPS):
         PC = (MW[0] - 0.1, MW[1] - 0.04, MW_TOP + 0.07)
         group("phone", make_phone("phone", PC, 0.13), PC).rotation_euler.x = math.radians(-12)
@@ -576,6 +609,12 @@ for f in range(1, N + 1):
         ringing = any(k_ == "bigring" and 0 <= st - o_ < 2.6 for k_, o_ in s.get("sfx", []))
         UFO.rotation_euler.y = 0.07 * math.sin(t * 45) if ringing else 0.0
         UFO.keyframe_insert("rotation_euler", frame=f)
+    for rc_, rh_ in REMOTE_SWAP:
+        on_head = s.get("prop") == "remote_on_ahoge"
+        for grp_, hide_ in ((rc_, on_head), (rh_, not on_head)):
+            for o_ in [grp_] + list(grp_.children):
+                o_.hide_render = hide_
+                o_.keyframe_insert("hide_render", frame=f)
     if CLOCK is not None:
         ringing = any(k_ == "ring" and 0 <= st - o_ < 1.6 for k_, o_ in s.get("sfx", []))
         CLOCK.rotation_euler.y = 0.12 * math.sin(t * 70) if ringing else 0.0

@@ -65,7 +65,8 @@
     "text": "……そうじゃない",
     "voice": "……そうじゃない。",
     "at": 0.5
-   }
+   },
+   "prop": "remote_on_ahoge"
   },
   {
    "dur": 2.5,
@@ -81,7 +82,8 @@
     "text": "もっと上げる",
     "voice": "もっと、あげる。",
     "at": 0.3
-   }
+   },
+   "prop": "remote_on_ahoge"
   },
   {
    "dur": 3.5,
@@ -104,7 +106,8 @@
    "fx": [
     "shake"
    ],
-   "note": "部屋ごと宇宙まで持ち上げられる"
+   "note": "部屋ごと宇宙まで持ち上げられる",
+   "prop": "remote_on_ahoge"
   },
   {
    "dur": 2.5,
@@ -125,7 +128,8 @@
      "bigchin",
      0.3
     ]
-   ]
+   ],
+   "prop": "remote_on_ahoge"
   },
   {
    "dur": 2.5,
@@ -142,7 +146,8 @@
     "text": "…寒くなった",
     "voice": "……さむく、なった。",
     "at": 0.6
-   }
+   },
+   "prop": "remote_on_ahoge"
   },
   {
    "dur": 1.5,
