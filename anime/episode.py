@@ -441,10 +441,9 @@ if SCENE == "room2":
         RC = (MW[0] - 0.12, MW[1] - 0.06, MW_TOP + 0.045)
         rem_cab = group("remote_cab", make_remote("remcab", RC, 0.09), RC)
         rem_cab.rotation_euler.x = math.radians(-15)
-        top = head_top_z + L + 0.012
-        HC = (head_w.x, head_w.y - 0.005, top)
+        HC = (head_w.x - 0.02, head_w.y - 0.037, head_top_z - 0.004 + L + 0.043)
         rem_head = group("remote_head", make_remote("remhead", HC, 0.09), HC)
-        rem_head.rotation_euler = (math.radians(90), 0, math.radians(20))
+        rem_head.rotation_euler = (0, math.radians(8), 0)
         bpy.context.view_layer.update()
         cn = rem_head.constraints.new("CHILD_OF")
         cn.target = arm
@@ -452,7 +451,7 @@ if SCENE == "room2":
         bpy.context.view_layer.update()
         cn.inverse_matrix = (arm.matrix_world @ head_b.matrix).inverted()
         REMOTE_SWAP.append((rem_cab, rem_head))
-        PROP_CAM["remote_on_ahoge"] = ((HC[0] + 0.12, HC[1] - 0.6, HC[2] - 0.02), (HC[0], HC[1], HC[2] - 0.08), 45)
+        PROP_CAM["remote_on_ahoge"] = ((HC[0] + 0.1, HC[1] - 0.62, HC[2] - 0.03), (HC[0], HC[1], HC[2] - 0.06), 45)
         PROP_CAM["remote"] = ((RC[0] + 0.1, RC[1] - 0.42, RC[2] + 0.08), (RC[0], RC[1], RC[2]), 50)
     if any(p and p.startswith("phone") for p in PROPS):
         PC = (MW[0] - 0.1, MW[1] - 0.04, MW_TOP + 0.07)
