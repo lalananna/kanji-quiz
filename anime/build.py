@@ -57,6 +57,20 @@ def sfx(kind):
         f = 900 + 500 * np.sign(np.sin(2 * np.pi * 7 * t)) + 200 * np.sin(2 * np.pi * 0.5 * t)
         ph = 2 * np.pi * np.cumsum(f) / SR
         return (0.18 * np.sign(np.sin(ph)) * np.minimum(1, (2.0 - t) * 3)).astype(np.float32)
+    if kind == "ring":       # 目覚ましのジリリリ
+        t = _t(1.6)
+        gate = (np.sin(2 * np.pi * 28 * t) > 0).astype(float)
+        tone = np.sin(2 * np.pi * 2350 * t) + 0.6 * np.sin(2 * np.pi * 3520 * t) + 0.3 * np.sin(2 * np.pi * 4700 * t)
+        return (0.22 * tone * (0.35 + 0.65 * gate) * np.minimum(1, (1.6 - t) * 6)).astype(np.float32)
+    if kind == "bigring":    # 巨大目覚ましのジリリリ（低く・響く）
+        t = _t(2.6)
+        gate = (np.sin(2 * np.pi * 14 * t) > 0).astype(float)
+        tone = np.sin(2 * np.pi * 620 * t) + 0.7 * np.sin(2 * np.pi * 930 * t) + 0.4 * np.sin(2 * np.pi * 1240 * t)
+        a = tone * (0.3 + 0.7 * gate) * np.minimum(1, (2.6 - t) * 2)
+        echo = np.zeros_like(a)
+        for k, g in ((int(SR * 0.18), 0.35), (int(SR * 0.36), 0.18)):
+            echo[k:] += a[:-k] * g
+        return (0.3 * (a + echo)).astype(np.float32)
     if kind == "sparkle":
         out = np.zeros(int(SR * 1.0), np.float32)
         for i, f in enumerate((1568, 2093, 2637, 3136)):

@@ -251,6 +251,42 @@ UFO = None
 MW_EMIT = None
 STARS = []
 MW = (0.66, -0.02, TABLE_Z)   # 電子レンジの位置（台の上）
+UFO_SHAPE = next((x["ufo_shape"] for x in S["shots"] if x.get("ufo_shape") in ("alarm",)), "microwave")
+PROPS = {x.get("prop") for x in S["shots"]}
+CLOCK = None
+
+
+def make_clock(name, c, R):
+    """目覚まし時計（文字盤が手前 -y を向く）。部品のリストを返す。"""
+    cx, cy, cz = c
+    parts = []
+    bpy.ops.mesh.primitive_cylinder_add(radius=R, depth=0.45 * R, location=(cx, cy, cz), rotation=(math.radians(90), 0, 0))
+    o = bpy.context.object; o.data.materials.append(mat(name + "_body", (0.95, 0.3, 0.32, 1))); parts.append(o)
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.84 * R, depth=0.02 * R, location=(cx, cy - 0.235 * R, cz), rotation=(math.radians(90), 0, 0))
+    o = bpy.context.object; o.data.materials.append(mat(name + "_face", (1, 0.99, 0.94, 1), emit=0.4)); parts.append(o)
+    for k in range(12):
+        a = k * math.pi / 6
+        parts.append(box(f"{name}_tick{k}", (cx + 0.7 * R * math.sin(a), cy - 0.25 * R, cz + 0.7 * R * math.cos(a)), (0.05 * R, 0.01 * R, 0.1 * R), (0.2, 0.2, 0.25, 1), rot=(0, a, 0)))
+    parts.append(box(name + "_hh", (cx + 0.12 * R, cy - 0.26 * R, cz + 0.12 * R), (0.07 * R, 0.01 * R, 0.4 * R), (0.15, 0.15, 0.2, 1), rot=(0, math.radians(45), 0)))
+    parts.append(box(name + "_mh", (cx - 0.05 * R, cy - 0.27 * R, cz + 0.28 * R), (0.05 * R, 0.01 * R, 0.6 * R), (0.15, 0.15, 0.2, 1), rot=(0, math.radians(-10), 0)))
+    for sx in (-1, 1):
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=0.36 * R, location=(cx + sx * 0.55 * R, cy, cz + 0.92 * R))
+        o = bpy.context.object; o.scale = (1, 1, 0.8); o.data.materials.append(mat(name + "_bell", (1.0, 0.8, 0.3, 1), emit=0.2)); parts.append(o)
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.09 * R, depth=0.3 * R, location=(cx + sx * 0.55 * R, cy, cz - 1.0 * R))
+        o = bpy.context.object; o.data.materials.append(mat(name + "_leg", (0.3, 0.3, 0.35, 1))); parts.append(o)
+    parts.append(box(name + "_hammer", (cx, cy, cz + 1.12 * R), (0.08 * R, 0.08 * R, 0.25 * R), (0.3, 0.3, 0.35, 1)))
+    return parts
+
+
+def group(name, parts, loc):
+    bpy.ops.object.empty_add(location=loc)
+    e = bpy.context.object
+    e.name = name
+    for o in parts:
+        o.parent = e
+        o.matrix_parent_inverse = e.matrix_world.inverted()
+    e.rotation_mode = "XYZ"
+    return e
 if SCENE == "room2":
     # 床・ラグ
     box("floor", (0, 0, -0.01), (14, 14, 0.02), (0.62, 0.42, 0.28, 1))
@@ -296,6 +332,8 @@ if SCENE == "room2":
     # 巨大なレンジ型の宇宙船
     UFO_PARTS = []
     UFO_POS = (2.0, 4.6, 2.05)
+    if UFO_SHAPE == "alarm":
+        UFO_PARTS += make_clock("ufoclock", UFO_POS, 1.0)
     UFO_PARTS.append(box("ufo", UFO_POS, (2.4, 1.5, 1.4), (0.92, 0.35, 0.38, 1)))
     UFO_PARTS.append(box("ufo_handle", (UFO_POS[0] + 0.52, UFO_POS[1] - 0.8, UFO_POS[2]), (0.06, 0.08, 0.9), (0.9, 0.9, 0.92, 1)))
     UFO_PARTS.append(box("ufo_win", (UFO_POS[0] - 0.3, UFO_POS[1] - 0.76, UFO_POS[2]), (1.4, 0.02, 0.95), (1.0, 0.7, 0.3, 1), emit=5))
@@ -311,8 +349,17 @@ if SCENE == "room2":
     ring = bpy.context.object
     ring.data.materials.append(mat("ufo_ring", (0.5, 0.9, 1.0, 1), emit=5))
     UFO_PARTS.append(ring)
+    if UFO_SHAPE != "microwave":
+        keep = []
+        for o in UFO_PARTS:
+            if o.name.startswith(("ufo_handle", "ufo_win", "ufo_panel", "ufo_btn")) or o.name == "ufo":
+                bpy.data.objects.remove(o, do_unlink=True)
+            else:
+                keep.append(o)
+        UFO_PARTS = keep
     bpy.ops.object.empty_add(location=UFO_POS)
     UFO = bpy.context.object
+    UFO.rotation_mode = "XYZ"
     for o in UFO_PARTS:
         o.parent = UFO
         o.matrix_parent_inverse = UFO.matrix_world.inverted()
@@ -342,6 +389,9 @@ if SCENE == "room2":
     for k in range(3):
         box(f"mw_btn{k}", (MW[0] + 0.17, MW[1] - 0.186, mz + 0.07 - k * 0.06), (0.06, 0.005, 0.03), (0.4, 1.0, 0.6, 1), emit=2)
     MW_TOP = mz + 0.145
+    if any(p and p.startswith("alarm") for p in PROPS):
+        CC = (MW[0] - 0.1, MW[1] - 0.03, MW_TOP + 0.085)
+        CLOCK = group("clock", make_clock("clock", CC, 0.06), CC)
 else:
     bpy.ops.mesh.primitive_plane_add(size=12, location=(0, 0, 0))
     bpy.context.object.data.materials.append(mat("floor", (0.86, 0.78, 0.7, 1)))
@@ -395,6 +445,9 @@ CAMS = {  # (位置, 注視点, 焦点距離) 頭の高さ基準
     "low": ((0.15, -0.95, 0.75), (0.2, 0.3, hz + 0.02), 26),
     "lowufo": ((-0.9, -1.2, 0.72), (0.9, 1.6, 1.8), 24),
 }
+if CLOCK is not None:
+    _c = CLOCK.location
+    CAMS["obj_alarm"] = ((_c.x + 0.13, _c.y - 0.5, _c.z + 0.07), (_c.x + 0.02, _c.y, _c.z - 0.01), 45)
 if SCENE == "room2":
     CAMS["wide"] = ((-0.55, -2.7, hz - 0.3), (0.35, 0.6, hz - 0.3), 30)
 
@@ -488,11 +541,21 @@ for f in range(1, N + 1):
         prog = 1 - (1 - prog) ** 3
         UFO.location.z = UFO_Z0 + (1 - prog) * 7.0 + (math.sin(t * 2.5) * 0.05 if prog > 0 else 0)
         UFO.keyframe_insert("location", frame=f)
+        ringing = any(k_ == "bigring" and 0 <= st - o_ < 2.6 for k_, o_ in s.get("sfx", []))
+        UFO.rotation_euler.y = 0.07 * math.sin(t * 45) if ringing else 0.0
+        UFO.keyframe_insert("rotation_euler", frame=f)
+    if CLOCK is not None:
+        ringing = any(k_ == "ring" and 0 <= st - o_ < 1.6 for k_, o_ in s.get("sfx", []))
+        CLOCK.rotation_euler.y = 0.12 * math.sin(t * 70) if ringing else 0.0
+        CLOCK.keyframe_insert("rotation_euler", frame=f)
     AHOGE_EMIT.default_value = (5.0 + 3 * math.sin(t * 12)) if s.get("glow") else 0.0
     AHOGE_EMIT.keyframe_insert("default_value", frame=f)
     # カメラ（カットが変わった時だけ）
     if True:
-        loc, tgt, lens = CAMS.get(s.get("cam", "mid"))
+        cname = s.get("cam", "mid")
+        if cname == "obj" and str(s.get("prop", "")).startswith("alarm") and "obj_alarm" in CAMS:
+            cname = "obj_alarm"
+        loc, tgt, lens = CAMS.get(cname)
         if s.get("cam", "mid") in ("close", "mid", "low"):
             loc = (loc[0] + px, loc[1] + py, loc[2])
             tgt = (tgt[0] + px, tgt[1] + py, tgt[2])

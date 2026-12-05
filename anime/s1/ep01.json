@@ -9,7 +9,7 @@
    "cam": "obj",
    "sfx": [
     [
-     "beep",
+     "ring",
      0.1
     ]
    ],
@@ -74,7 +74,7 @@
    "ufo_shape": "alarm",
    "sfx": [
     [
-     "bigchin",
+     "bigring",
      0.3
     ]
    ],
@@ -140,7 +140,7 @@
    "expr": "smile",
    "ahoge": "boing",
    "glow": 1,
-   "sky": "day",
+   "sky": "space",
    "ufo": [
     1,
     0
@@ -157,7 +157,7 @@
    "cam": "obj",
    "sfx": [
     [
-     "beep",
+     "ring",
      0.1
     ]
    ],
