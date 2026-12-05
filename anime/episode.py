@@ -251,7 +251,8 @@ UFO = None
 MW_EMIT = None
 STARS = []
 MW = (0.66, -0.02, TABLE_Z)   # 電子レンジの位置（台の上）
-UFO_SHAPE = next((x["ufo_shape"] for x in S["shots"] if x.get("ufo_shape") in ("alarm",)), "microwave")
+UFO_SHAPE = next((x["ufo_shape"] for x in S["shots"] if x.get("ufo_shape") in ("alarm", "charger")), "microwave")
+PROP_CAM = {}   # 小物名 → obj カメラ
 PROPS = {x.get("prop") for x in S["shots"]}
 CLOCK = None
 
@@ -275,6 +276,31 @@ def make_clock(name, c, R):
         bpy.ops.mesh.primitive_cylinder_add(radius=0.09 * R, depth=0.3 * R, location=(cx + sx * 0.55 * R, cy, cz - 1.0 * R))
         o = bpy.context.object; o.data.materials.append(mat(name + "_leg", (0.3, 0.3, 0.35, 1))); parts.append(o)
     parts.append(box(name + "_hammer", (cx, cy, cz + 1.12 * R), (0.08 * R, 0.08 * R, 0.25 * R), (0.3, 0.3, 0.35, 1)))
+    return parts
+
+
+def make_phone(name, c, H, low=True):
+    """スマホ（画面が -y 向き、電池マーク付き）"""
+    cx, cy, cz = c
+    parts = [box(name + "_body", c, (0.5 * H, 0.06 * H, H), (0.2, 0.22, 0.3, 1))]
+    parts.append(box(name + "_scr", (cx, cy - 0.031 * H, cz), (0.44 * H, 0.005 * H, 0.9 * H), (0.1, 0.12, 0.2, 1), emit=0.6))
+    parts.append(box(name + "_bat", (cx, cy - 0.036 * H, cz + 0.05 * H), (0.26 * H, 0.004 * H, 0.13 * H), (1, 1, 1, 1), emit=2.0))
+    parts.append(box(name + "_batin", (cx, cy - 0.04 * H, cz + 0.05 * H), (0.22 * H, 0.004 * H, 0.09 * H), (0.1, 0.12, 0.2, 1), emit=0.6))
+    parts.append(box(name + "_low", (cx - 0.08 * H, cy - 0.044 * H, cz + 0.05 * H), (0.05 * H, 0.004 * H, 0.09 * H), (1, 0.2, 0.2, 1), emit=4.0))
+    parts.append(box(name + "_tip", (cx + 0.145 * H, cy - 0.036 * H, cz + 0.05 * H), (0.03 * H, 0.004 * H, 0.06 * H), (1, 1, 1, 1), emit=2.0))
+    return parts
+
+
+def make_charger(name, c, R):
+    """充電器（ACアダプタ型）。プラグの刃が下向き、ケーブルが上へ"""
+    cx, cy, cz = c
+    parts = [box(name + "_body", c, (1.3 * R, 1.0 * R, 1.2 * R), (0.97, 0.97, 0.98, 1))]
+    for sx in (-1, 1):
+        parts.append(box(f"{name}_pin{sx}", (cx + sx * 0.25 * R, cy, cz - 0.85 * R), (0.1 * R, 0.25 * R, 0.5 * R), (0.85, 0.75, 0.4, 1), emit=0.6))
+    parts.append(box(name + "_led", (cx + 0.4 * R, cy - 0.51 * R, cz + 0.35 * R), (0.12 * R, 0.02 * R, 0.12 * R), (0.3, 1, 0.5, 1), emit=6))
+    parts.append(box(name + "_bolt", (cx, cy - 0.51 * R, cz), (0.12 * R, 0.02 * R, 0.55 * R), (1, 0.85, 0.2, 1), emit=3, rot=(0, math.radians(20), 0)))
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.12 * R, depth=3.0 * R, location=(cx, cy, cz + 2.1 * R))
+    o = bpy.context.object; o.data.materials.append(mat(name + "_cable", (0.95, 0.95, 0.96, 1))); parts.append(o)
     return parts
 
 
@@ -334,6 +360,8 @@ if SCENE == "room2":
     UFO_POS = (2.0, 4.6, 2.05)
     if UFO_SHAPE == "alarm":
         UFO_PARTS += make_clock("ufoclock", UFO_POS, 1.0)
+    if UFO_SHAPE == "charger":
+        UFO_PARTS += make_charger("ufochg", UFO_POS, 1.0)
     UFO_PARTS.append(box("ufo", UFO_POS, (2.4, 1.5, 1.4), (0.92, 0.35, 0.38, 1)))
     UFO_PARTS.append(box("ufo_handle", (UFO_POS[0] + 0.52, UFO_POS[1] - 0.8, UFO_POS[2]), (0.06, 0.08, 0.9), (0.9, 0.9, 0.92, 1)))
     UFO_PARTS.append(box("ufo_win", (UFO_POS[0] - 0.3, UFO_POS[1] - 0.76, UFO_POS[2]), (1.4, 0.02, 0.95), (1.0, 0.7, 0.3, 1), emit=5))
@@ -392,6 +420,11 @@ if SCENE == "room2":
     if any(p and p.startswith("alarm") for p in PROPS):
         CC = (MW[0] - 0.1, MW[1] - 0.03, MW_TOP + 0.085)
         CLOCK = group("clock", make_clock("clock", CC, 0.06), CC)
+        PROP_CAM["alarm"] = ((CC[0] + 0.13, CC[1] - 0.5, CC[2] + 0.07), (CC[0] + 0.02, CC[1], CC[2] - 0.01), 45)
+    if any(p and p.startswith("phone") for p in PROPS):
+        PC = (MW[0] - 0.1, MW[1] - 0.04, MW_TOP + 0.07)
+        group("phone", make_phone("phone", PC, 0.13), PC).rotation_euler.x = math.radians(-12)
+        PROP_CAM["phone"] = ((PC[0] + 0.08, PC[1] - 0.42, PC[2] + 0.05), (PC[0], PC[1], PC[2]), 50)
 else:
     bpy.ops.mesh.primitive_plane_add(size=12, location=(0, 0, 0))
     bpy.context.object.data.materials.append(mat("floor", (0.86, 0.78, 0.7, 1)))
@@ -445,9 +478,8 @@ CAMS = {  # (位置, 注視点, 焦点距離) 頭の高さ基準
     "low": ((0.15, -0.95, 0.75), (0.2, 0.3, hz + 0.02), 26),
     "lowufo": ((-0.9, -1.2, 0.72), (0.9, 1.6, 1.8), 24),
 }
-if CLOCK is not None:
-    _c = CLOCK.location
-    CAMS["obj_alarm"] = ((_c.x + 0.13, _c.y - 0.5, _c.z + 0.07), (_c.x + 0.02, _c.y, _c.z - 0.01), 45)
+for _k, _v in PROP_CAM.items():
+    CAMS["obj_" + _k] = _v
 if SCENE == "room2":
     CAMS["wide"] = ((-0.55, -2.7, hz - 0.3), (0.35, 0.6, hz - 0.3), 30)
 
@@ -553,8 +585,10 @@ for f in range(1, N + 1):
     # カメラ（カットが変わった時だけ）
     if True:
         cname = s.get("cam", "mid")
-        if cname == "obj" and str(s.get("prop", "")).startswith("alarm") and "obj_alarm" in CAMS:
-            cname = "obj_alarm"
+        if cname == "obj" and s.get("prop"):
+            pk = next((k_ for k_ in PROP_CAM if str(s["prop"]).startswith(k_)), None)
+            if pk:
+                cname = "obj_" + pk
         loc, tgt, lens = CAMS.get(cname)
         if s.get("cam", "mid") in ("close", "mid", "low"):
             loc = (loc[0] + px, loc[1] + py, loc[2])
