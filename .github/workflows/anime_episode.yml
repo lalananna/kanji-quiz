@@ -12,6 +12,9 @@ on:
       frames:
         description: "確認用に描くフレーム番号（カンマ区切り。空なら全部）"
         default: ""
+      branch:
+        description: "結果を保存するブランチ"
+        default: "samples"
 
 permissions:
   contents: write
@@ -65,8 +68,8 @@ jobs:
           cp work/audio.wav work/script.json /tmp/keep/ 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan samples
+          git checkout --orphan "${{ inputs.branch }}"
           git rm -rfq .
           mkdir -p anime && cp /tmp/keep/* anime/
           git add anime && git commit -qm "ショートアニメ"
-          git push -f origin samples
+          git push -f origin "${{ inputs.branch }}"
