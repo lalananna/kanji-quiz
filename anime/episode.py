@@ -490,8 +490,11 @@ for f in range(1, N + 1):
     AHOGE_EMIT.default_value = (5.0 + 3 * math.sin(t * 12)) if s.get("glow") else 0.0
     AHOGE_EMIT.keyframe_insert("default_value", frame=f)
     # カメラ（カットが変わった時だけ）
-    if s.get("cam") != prev_cam or s.get("cam_move"):
+    if True:
         loc, tgt, lens = CAMS.get(s.get("cam", "mid"))
+        if s.get("cam", "mid") in ("close", "mid", "low"):
+            loc = (loc[0] + px, loc[1] + py, loc[2])
+            tgt = (tgt[0] + px, tgt[1] + py, tgt[2])
         if s.get("cam_move") == "push":
             k = min(1, st / max(0.1, s["t1"] - s["t0"]))
             loc = (loc[0], loc[1] + 0.25 * k, loc[2])
@@ -564,7 +567,13 @@ bpy.ops.object.mode_set(mode="OBJECT")
 sc.render.filepath = os.path.join(OUT, "f_")
 only = os.environ.get("ONLY_FRAMES")
 if only:
-    for fr in [int(x) for x in only.split(",")]:
+    def tok(x):   # "s8.9" = 8番目のカットの90%の位置
+        if x.startswith("s"):
+            i, fr_ = x[1:].split(".")
+            sh = S["shots"][int(i) - 1]
+            return int((sh["t0"] + (sh["t1"] - sh["t0"]) * float("0." + fr_)) * FPS) + 1
+        return int(x)
+    for fr in [tok(x) for x in only.split(",")]:
         sc.frame_set(fr)
         sc.render.filepath = os.path.join(OUT, f"f_{fr:04d}.png")
         bpy.ops.render.render(write_still=True)

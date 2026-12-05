@@ -62,7 +62,7 @@ jobs:
         run: |
           mkdir -p /tmp/keep
           if [ -f work/episode.mp4 ]; then cp work/episode.mp4 /tmp/keep/; else cp work/frames/*.png /tmp/keep/ 2>/dev/null || true; fi
-          cp work/audio.wav /tmp/keep/ 2>/dev/null || true
+          cp work/audio.wav work/script.json /tmp/keep/ 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan samples
