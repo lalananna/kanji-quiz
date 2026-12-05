@@ -699,5 +699,89 @@
   "due": "2026-12-05T19:20:00+09:00",
   "title": "宇宙人ポラ #10「ただいま」",
   "gags": []
+ },
+ {
+  "post_id": "6b145c781c202fc1dc12c635",
+  "id": "015",
+  "series": "漢字クイズ",
+  "service": "youtube",
+  "due": "2026-12-06T19:00:00+09:00",
+  "title": "【漢字クイズ】虫へんの難読漢字、全部読める？",
+  "gags": [
+   "mv_levitate",
+   "m_daifuku"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b145c79917a597feb4a0504",
+  "id": "015",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-06T19:00:00+09:00",
+  "title": "【漢字クイズ】虫へんの難読漢字、全部読める？",
+  "gags": [
+   "mv_levitate",
+   "m_daifuku"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b145c791c202fc1dc12c66d",
+  "id": "016",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-07T12:00:00+09:00",
+  "title": "【漢字クイズ】海の幸の難読漢字、全部読める？",
+  "gags": [
+   "c_choir",
+   "stretch"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b145c7a1835e1e9e9d68c10",
+  "id": "z015",
+  "series": "雑学クイズ",
+  "service": "youtube",
+  "due": "2026-12-06T21:00:00+09:00",
+  "title": "【雑学クイズ】身近なものの「なんで？」、全問わかる？",
+  "gags": [
+   "s_idphoto",
+   "mv_spinjump"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b145c7a1835e1e9e9d68c40",
+  "id": "z015",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-06T21:00:00+09:00",
+  "title": "【雑学クイズ】身近なものの「なんで？」、全問わかる？",
+  "gags": [
+   "s_idphoto",
+   "mv_spinjump"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b145c7b8f3fff7d727aabab",
+  "id": "z016",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-07T07:30:00+09:00",
+  "title": "【雑学クイズ】動物の体の雑学、全問わかる？",
+  "gags": [
+   "c_stack",
+   "tornado"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
  }
 ]
