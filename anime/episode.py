@@ -251,7 +251,10 @@ UFO = None
 MW_EMIT = None
 STARS = []
 MW = (0.66, -0.02, TABLE_Z)   # 電子レンジの位置（台の上）
-UFO_SHAPE = next((x["ufo_shape"] for x in S["shots"] if x.get("ufo_shape") in ("alarm", "charger", "remote")), "microwave")
+UFO_SHAPE = next((x["ufo_shape"] for x in S["shots"] if x.get("ufo_shape") in ("alarm", "charger", "remote", "trash_can", "gift_box", "big")), "microwave")
+UFO_GLOW = []
+BAG = None
+BOX = None
 REMOTE_SWAP = []   # (台の上のリモコン, アホ毛の上のリモコン)
 PROP_CAM = {}   # 小物名 → obj カメラ
 PROPS = {x.get("prop") for x in S["shots"]}
@@ -318,6 +321,71 @@ def make_remote(name, c, H):
     return parts
 
 
+def make_trash_can(name, c, R):
+    cx, cy, cz = c
+    parts = []
+    bpy.ops.mesh.primitive_cylinder_add(radius=R, depth=1.6 * R, location=c)
+    o = bpy.context.object; o.data.materials.append(mat(name + "_body", (0.45, 0.68, 0.55, 1), emit=0.3)); parts.append(o)
+    bpy.ops.mesh.primitive_cylinder_add(radius=1.08 * R, depth=0.18 * R, location=(cx, cy, cz + 0.88 * R))
+    o = bpy.context.object; o.data.materials.append(mat(name + "_lid", (0.35, 0.55, 0.45, 1), emit=0.3)); parts.append(o)
+    parts.append(box(name + "_handle", (cx, cy, cz + 1.05 * R), (0.5 * R, 0.12 * R, 0.12 * R), (0.3, 0.45, 0.38, 1)))
+    for k in range(3):
+        parts.append(box(f"{name}_rib{k}", (cx + (k - 1) * 0.4 * R, cy - 0.98 * R, cz), (0.08 * R, 0.04 * R, 1.3 * R), (0.38, 0.6, 0.48, 1)))
+    return parts
+
+
+def make_bag(name, c, R):
+    cx, cy, cz = c
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=R, location=c)
+    o = bpy.context.object; o.scale = (1.0, 0.9, 1.05)
+    o.data.materials.append(mat(name + "_bag", (0.92, 0.93, 0.97, 1), emit=0.1))
+    parts = [o]
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.22 * R, location=(cx, cy, cz + 1.0 * R))
+    o = bpy.context.object; o.data.materials.append(mat(name + "_knot", (0.92, 0.93, 0.97, 1))); parts.append(o)
+    for sx in (-1, 1):
+        parts.append(box(f"{name}_ear{sx}", (cx + sx * 0.22 * R, cy, cz + 1.22 * R), (0.25 * R, 0.08 * R, 0.35 * R), (0.92, 0.93, 0.97, 1), rot=(0, sx * 0.5, 0)))
+    return parts
+
+
+def make_gift(name, c, R, lid=True):
+    cx, cy, cz = c
+    parts = [box(name + "_box", c, (2 * R, 2 * R, 2 * R), (0.98, 0.55, 0.7, 1), emit=0.1)]
+    if lid:
+        parts.append(box(name + "_lid", (cx, cy, cz + 1.02 * R), (2.1 * R, 2.1 * R, 0.3 * R), (0.98, 0.6, 0.75, 1)))
+        parts.append(box(name + "_rv", (cx, cy, cz + 0.05 * R), (0.35 * R, 2.12 * R, 2.2 * R), (1.0, 0.85, 0.3, 1), emit=0.3))
+        parts.append(box(name + "_rh", (cx, cy, cz + 0.05 * R), (2.12 * R, 0.35 * R, 2.2 * R), (1.0, 0.85, 0.3, 1), emit=0.3))
+        for sx in (-1, 1):
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=0.4 * R, location=(cx + sx * 0.35 * R, cy, cz + 1.35 * R))
+            o = bpy.context.object; o.scale = (1, 0.5, 0.7); o.data.materials.append(mat(name + "_bow", (1.0, 0.85, 0.3, 1), emit=0.3)); parts.append(o)
+    return parts
+
+
+def make_key(name, c, R):
+    cx, cy, cz = c
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.35 * R, minor_radius=0.1 * R, location=(cx - 0.6 * R, cy, cz), rotation=(math.radians(90), 0, 0))
+    o = bpy.context.object; o.data.materials.append(mat(name + "_gold", (1.0, 0.8, 0.3, 1), emit=1.0))
+    parts = [o]
+    parts.append(box(name + "_shaft", (cx + 0.15 * R, cy, cz), (1.1 * R, 0.1 * R, 0.14 * R), (1.0, 0.8, 0.3, 1), emit=1.0))
+    for k in range(2):
+        parts.append(box(f"{name}_t{k}", (cx + (0.45 + k * 0.22) * R, cy, cz - 0.15 * R), (0.1 * R, 0.1 * R, 0.18 * R), (1.0, 0.8, 0.3, 1), emit=1.0))
+    parts.append(box(name + "_tag", (cx - 0.6 * R, cy - 0.01 * R, cz - 0.6 * R), (0.5 * R, 0.04 * R, 0.4 * R), (0.55, 0.8, 1.0, 1), emit=0.8))
+    return parts
+
+
+def make_saucer(name, c, R):
+    cx, cy, cz = c
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=R, location=c)
+    o = bpy.context.object; o.scale = (1, 1, 0.28); o.data.materials.append(mat(name + "_hull", (0.78, 0.8, 0.88, 1), emit=0.3))
+    parts = [o]
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.45 * R, location=(cx, cy, cz + 0.18 * R))
+    o = bpy.context.object; o.data.materials.append(mat(name + "_dome", (0.55, 0.95, 1.0, 1), emit=2.0)); parts.append(o)
+    for k in range(10):
+        a = k * math.pi / 5
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=0.07 * R, location=(cx + 0.85 * R * math.cos(a), cy + 0.85 * R * math.sin(a), cz))
+        o = bpy.context.object; o.data.materials.append(mat(name + "_lamp", (1.0, 0.85, 0.4, 1), emit=6)); parts.append(o)
+    return parts
+
+
 def group(name, parts, loc):
     bpy.ops.object.empty_add(location=loc)
     e = bpy.context.object
@@ -376,6 +444,12 @@ if SCENE == "room2":
         UFO_PARTS += make_clock("ufoclock", UFO_POS, 1.0)
     if UFO_SHAPE == "remote":
         UFO_PARTS += make_remote("uforem", UFO_POS, 2.4)
+    if UFO_SHAPE == "trash_can":
+        UFO_PARTS += make_trash_can("ufotc", UFO_POS, 0.9)
+    if UFO_SHAPE == "gift_box":
+        UFO_PARTS += make_gift("ufogift", UFO_POS, 0.75)
+    if UFO_SHAPE == "big":
+        UFO_PARTS += make_saucer("ufosc", UFO_POS, 1.6)
     if UFO_SHAPE == "charger":
         UFO_PARTS += make_charger("ufochg", UFO_POS, 1.0)
     UFO_PARTS.append(box("ufo", UFO_POS, (2.4, 1.5, 1.4), (0.92, 0.35, 0.38, 1)))
@@ -389,10 +463,12 @@ if SCENE == "room2":
     bm_ = mat("ufo_beam", (0.6, 1.0, 0.9, 1), emit=2.5)
     beam.data.materials.append(bm_)
     UFO_PARTS.append(beam)
+    UFO_GLOW.append(beam)
     bpy.ops.mesh.primitive_torus_add(major_radius=1.1, minor_radius=0.07, location=(UFO_POS[0], UFO_POS[1], UFO_POS[2] - 0.75))
     ring = bpy.context.object
     ring.data.materials.append(mat("ufo_ring", (0.5, 0.9, 1.0, 1), emit=5))
     UFO_PARTS.append(ring)
+    UFO_GLOW.append(ring)
     if UFO_SHAPE != "microwave":
         keep = []
         for o in UFO_PARTS:
@@ -404,10 +480,13 @@ if SCENE == "room2":
     bpy.ops.object.empty_add(location=UFO_POS)
     UFO = bpy.context.object
     UFO.rotation_mode = "XYZ"
+    if UFO_SHAPE == "big":
+        UFO.scale = (1.0, 1.0, 1.0)
     for o in UFO_PARTS:
         o.parent = UFO
         o.matrix_parent_inverse = UFO.matrix_world.inverted()
-    UFO.scale = (0.8, 0.8, 0.8)
+    if UFO_SHAPE != "big":
+        UFO.scale = (0.8, 0.8, 0.8)
     UFO_Z0 = UFO_POS[2]
     # 棚・本・植物・ポスター
     box("shelf", (-1.05, 1.35, 0.55), (0.7, 0.3, 1.1), (0.72, 0.52, 0.38, 1))
@@ -453,6 +532,32 @@ if SCENE == "room2":
         REMOTE_SWAP.append((rem_cab, rem_head))
         PROP_CAM["remote_on_ahoge"] = ((HC[0] + 0.1, HC[1] - 0.62, HC[2] - 0.03), (HC[0], HC[1], HC[2] - 0.06), 45)
         PROP_CAM["remote"] = ((RC[0] + 0.1, RC[1] - 0.42, RC[2] + 0.08), (RC[0], RC[1], RC[2]), 50)
+    FL = (0.4, -0.32)   # 床に置く小物の位置（ポラの右前）
+
+    def floor_cam(x, y, z):
+        return ((x + 0.15, y - 0.62, z + 0.28), (x, y, z), 40)
+    if "trash_bag" in PROPS:
+        BAG_Z = 0.15
+        BAG = group("bag", make_bag("bag", (FL[0], FL[1], BAG_Z), 0.13), (FL[0], FL[1], BAG_Z))
+        PROP_CAM["trash_bag"] = floor_cam(FL[0], FL[1], 0.16)
+    if any(p and p.startswith("gift_box") for p in PROPS) or S.get("box_on_shelf"):
+        BOX_FLOOR = (FL[0], FL[1], 0.1)
+        BOX_SHELF = (-0.77, 1.3, 1.17)
+        BOX = group("gift", make_gift("gift", BOX_FLOOR, 0.1), BOX_FLOOR)
+        PROP_CAM["gift_box_on_shelf"] = ((-0.6, 0.62, 1.4), BOX_SHELF, 40)
+        PROP_CAM["gift_box"] = floor_cam(FL[0], FL[1], 0.12)
+    if "key_in_box" in PROPS:
+        KB = (FL[0], FL[1], 0.1)
+        group("openbox", make_gift("openbox", KB, 0.1, lid=False), KB)
+        kg = group("key", make_key("key", (KB[0], KB[1] - 0.02, 0.24), 0.07), (KB[0], KB[1] - 0.02, 0.24))
+        kg.rotation_euler.y = math.radians(-20)
+        PROP_CAM["key_in_box"] = ((KB[0] + 0.1, KB[1] - 0.5, 0.42), (KB[0], KB[1], 0.2), 40)
+    if "souvenirs" in PROPS:
+        sx0 = FL[0] - 0.12
+        cl = group("sv_clock", make_clock("svclock", (sx0, FL[1], 0.075), 0.05), (sx0, FL[1], 0.075))
+        group("sv_remote", make_remote("svrem", (sx0 + 0.13, FL[1], 0.045), 0.09), (sx0 + 0.13, FL[1], 0.045))
+        group("sv_phone", make_phone("svph", (sx0 + 0.24, FL[1], 0.065), 0.13), (sx0 + 0.24, FL[1], 0.065))
+        PROP_CAM["souvenirs"] = ((sx0 + 0.15, FL[1] - 0.6, 0.3), (sx0 + 0.12, FL[1], 0.07), 40)
     if any(p and p.startswith("phone") for p in PROPS):
         PC = (MW[0] - 0.1, MW[1] - 0.04, MW_TOP + 0.07)
         group("phone", make_phone("phone", PC, 0.13), PC).rotation_euler.x = math.radians(-12)
@@ -608,6 +713,32 @@ for f in range(1, N + 1):
         ringing = any(k_ == "bigring" and 0 <= st - o_ < 2.6 for k_, o_ in s.get("sfx", []))
         UFO.rotation_euler.y = 0.07 * math.sin(t * 45) if ringing else 0.0
         UFO.keyframe_insert("rotation_euler", frame=f)
+    if UFO_GLOW:
+        off = s.get("ufo_light") == "off"
+        for o_ in UFO_GLOW:
+            o_.hide_render = off
+            o_.keyframe_insert("hide_render", frame=f)
+    if BAG is not None:
+        bm = s.get("bag")
+        dur_ = max(0.1, s["t1"] - s["t0"])
+        z = 0.15
+        if bm == "up":
+            z += 3.2 * min(1, max(0, (st - 0.6) / (dur_ * 0.7))) ** 2
+        elif bm == "drop":
+            z += 2.0 * max(0, 1 - st / 0.45) ** 2
+        BAG.location.z = z
+        BAG.keyframe_insert("location", frame=f)
+        for o_ in [BAG] + list(BAG.children):
+            o_.hide_render = bm == "gone"
+            o_.keyframe_insert("hide_render", frame=f)
+    if BOX is not None:
+        if s.get("prop") == "gift_box_on_shelf" or s.get("box") == "shelf":
+            BOX_STATE = "shelf"
+        elif s.get("prop") == "gift_box" and globals().get("BOX_STATE") != "shelf":
+            BOX_STATE = "floor"
+        BOX_STATE = globals().get("BOX_STATE", "shelf" if S.get("box_on_shelf") else "floor")
+        BOX.location = BOX_SHELF if BOX_STATE == "shelf" else BOX_FLOOR
+        BOX.keyframe_insert("location", frame=f)
     for rc_, rh_ in REMOTE_SWAP:
         on_head = s.get("prop") == "remote_on_ahoge"
         for grp_, hide_ in ((rc_, on_head), (rh_, not on_head)):

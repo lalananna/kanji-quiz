@@ -44,10 +44,14 @@
   },
   {
    "dur": 2.0,
-   "cam": "obj",
+   "cam": "mid",
    "ahoge": "question",
-   "prop": "gift_box",
-   "note": "アホ毛だけが箱の方へ曲がってのぞいている"
+   "note": "アホ毛だけが箱の方へ曲がってのぞいている",
+   "expr": "jito",
+   "look": [
+    -0.4,
+    0
+   ]
   },
   {
    "dur": 2.8,
@@ -127,7 +131,7 @@
      0.1
     ]
    ],
-   "prop": "gift_box",
+   "prop": "gift_box_on_shelf",
    "note": "同居人が箱を棚の上に隠す（10話の伏線）"
   }
  ]
