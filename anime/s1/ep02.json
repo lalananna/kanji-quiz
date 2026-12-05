@@ -1,0 +1,162 @@
+{
+ "title": "じゅうでん",
+ "no": 2,
+ "fps": 15,
+ "scene": "room2",
+ "shots": [
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "sfx": [
+    [
+     "beep",
+     0.2
+    ]
+   ],
+   "prop": "phone_low"
+  },
+  {
+   "dur": 2.5,
+   "cam": "mid",
+   "expr": "sad",
+   "motion": "droop",
+   "ahoge": "droop",
+   "say": {
+    "who": "pola",
+    "text": "ポラ、電池ない…",
+    "voice": "ぽら、でんち、ない……",
+    "at": 0.4
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "think",
+   "ahoge": "question",
+   "say": {
+    "who": "roomie",
+    "text": "充電してきな",
+    "voice": "じゅうでん、してきな。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.0,
+   "cam": "close",
+   "expr": "serious",
+   "ahoge": "pin",
+   "say": {
+    "who": "pola",
+    "text": "じゅうでん、する",
+    "voice": "じゅうでん、する。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "low",
+   "expr": "serious",
+   "ahoge": "spin",
+   "glow": 1,
+   "sfx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "fx": [
+    "lines"
+   ]
+  },
+  {
+   "dur": 3.5,
+   "cam": "wide",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    0,
+    1
+   ],
+   "ufo_shape": "charger",
+   "sfx": [
+    [
+     "rumble",
+     0.0
+    ]
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "dur": 2.5,
+   "cam": "lowufo",
+   "expr": "happy",
+   "motion": "bounce",
+   "ahoge": "boing",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "dur": 2.0,
+   "cam": "mid",
+   "expr": "laugh",
+   "motion": "bounce",
+   "ahoge": "boing",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "pola",
+    "text": "まんたん！",
+    "voice": "まんたん！",
+    "at": 0.2
+   }
+  },
+  {
+   "dur": 3.0,
+   "cam": "wide",
+   "expr": "blank",
+   "ahoge": "question",
+   "sky": "day",
+   "ufo": [
+    1,
+    0
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "…寝ろって意味",
+    "voice": "……ねろって、いみ。",
+    "at": 0.8
+   }
+  },
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "sfx": [
+    [
+     "beep",
+     0.2
+    ]
+   ],
+   "prop": "phone_low"
+  }
+ ]
+}

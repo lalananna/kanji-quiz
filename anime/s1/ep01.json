@@ -1,0 +1,167 @@
+{
+ "title": "目覚まし",
+ "no": 1,
+ "fps": 15,
+ "scene": "room2",
+ "shots": [
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "sfx": [
+    [
+     "beep",
+     0.1
+    ]
+   ],
+   "fx": [
+    "lines"
+   ],
+   "prop": "alarm"
+  },
+  {
+   "dur": 2.0,
+   "cam": "close",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "fx": [
+    "lines"
+   ],
+   "say": {
+    "who": "pola",
+    "text": "きけん！",
+    "voice": "きけん！",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 3.5,
+   "cam": "wide",
+   "expr": "serious",
+   "ahoge": "spin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "rumble",
+     0.0
+    ]
+   ],
+   "fx": [
+    "shake"
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "また光ってる…",
+    "voice": "また、ひかってる……",
+    "at": 1.0
+   }
+  },
+  {
+   "dur": 3.0,
+   "cam": "lowufo",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "ufo_shape": "alarm",
+   "sfx": [
+    [
+     "bigchin",
+     0.3
+    ]
+   ],
+   "fx": [
+    "flash",
+    "shake"
+   ]
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "serious",
+   "ahoge": "pin",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "pola",
+    "text": "母星もきけんだって",
+    "voice": "ぼせいも、きけんだって。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "mid",
+   "expr": "blank",
+   "ahoge": "question",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "止めればいいの",
+    "voice": "とめれば、いいの。",
+    "at": 0.4
+   }
+  },
+  {
+   "dur": 2.0,
+   "cam": "close",
+   "expr": "think",
+   "ahoge": "question",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "pola",
+    "text": "とめる…？",
+    "voice": "とめる……？",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 3.0,
+   "cam": "wide",
+   "expr": "smile",
+   "ahoge": "boing",
+   "glow": 1,
+   "sky": "day",
+   "ufo": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  },
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "sfx": [
+    [
+     "beep",
+     0.1
+    ]
+   ],
+   "prop": "alarm"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "title": "見ちゃだめ",
+ "no": 5,
+ "fps": 15,
+ "scene": "room2",
+ "shots": [
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "sfx": [
+    [
+     "sparkle",
+     0.1
+    ]
+   ],
+   "prop": "gift_box"
+  },
+  {
+   "dur": 3.2,
+   "cam": "wide",
+   "expr": "normal",
+   "look": [
+    0.3,
+    0
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "これ、見ちゃだめ",
+    "voice": "これ、みちゃだめ。",
+    "at": 0.4
+   }
+  },
+  {
+   "dur": 1.8,
+   "cam": "close",
+   "expr": "jito",
+   "ahoge": "pin",
+   "say": {
+    "who": "pola",
+    "text": "見ない",
+    "voice": "みない。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.0,
+   "cam": "obj",
+   "ahoge": "question",
+   "prop": "gift_box",
+   "note": "アホ毛だけが箱の方へ曲がってのぞいている"
+  },
+  {
+   "dur": 2.8,
+   "cam": "mid",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "say": {
+    "who": "roomie",
+    "text": "アホ毛で見ないで",
+    "voice": "あほげで、みないで。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.0,
+   "cam": "close",
+   "expr": "sad",
+   "ahoge": "droop",
+   "glow": 1,
+   "say": {
+    "who": "pola",
+    "text": "見てない…",
+    "voice": "みてない……",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 3.0,
+   "cam": "lowufo",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "sky": "space",
+   "ufo": [
+    0,
+    1
+   ],
+   "ufo_shape": "gift_box",
+   "sfx": [
+    [
+     "rumble",
+     0.0
+    ]
+   ],
+   "fx": [
+    "shake"
+   ],
+   "note": "箱型の宇宙船も窓からのぞきに来る"
+  },
+  {
+   "dur": 3.0,
+   "cam": "wide",
+   "expr": "laugh",
+   "ahoge": "boing",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "…母星もだめ",
+    "voice": "……ぼせいも、だめ。",
+    "at": 0.6
+   }
+  },
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "sky": "day",
+   "ufo": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.1
+    ]
+   ],
+   "prop": "gift_box",
+   "note": "同居人が箱を棚の上に隠す（10話の伏線）"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "title": "ただいま",
+ "no": 10,
+ "fps": 15,
+ "scene": "room2",
+ "shots": [
+  {
+   "dur": 2.5,
+   "cam": "lowufo",
+   "expr": "serious",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "ufo_shape": "big",
+   "sfx": [
+    [
+     "rumble",
+     0.0
+    ]
+   ]
+  },
+  {
+   "dur": 2.5,
+   "cam": "mid",
+   "expr": "normal",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "…ポラ、これ",
+    "voice": "……ぽら、これ。",
+    "at": 0.5
+   }
+  },
+  {
+   "dur": 2.2,
+   "cam": "obj",
+   "prop": "key_in_box",
+   "sfx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "note": "5話の箱の中に「ポラ」の名札つきの合鍵"
+  },
+  {
+   "dur": 2.2,
+   "cam": "close",
+   "expr": "surprise",
+   "ahoge": "question",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "pola",
+    "text": "かぎ…？",
+    "voice": "かぎ……？",
+    "at": 0.4
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "mid",
+   "expr": "blank",
+   "ahoge": "pin",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "帰ってくる用",
+    "voice": "かえってくる、よう。",
+    "at": 0.4
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "smile",
+   "ahoge": "boing",
+   "glow": 1,
+   "pos": [
+    0,
+    0,
+    30
+   ],
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "note": "窓の宇宙船に向かって（6話の回収）",
+   "say": {
+    "who": "pola",
+    "text": "おやすみ、母星",
+    "voice": "おやすみ、ぼせい。",
+    "at": 0.5
+   }
+  },
+  {
+   "dur": 3.5,
+   "cam": "wide",
+   "expr": "smile",
+   "ahoge": "normal",
+   "pos": [
+    0,
+    0,
+    30
+   ],
+   "sky": "space",
+   "ufo": [
+    1,
+    0
+   ],
+   "ufo_light": "off",
+   "sfx": [
+    [
+     "sparkle",
+     0.5
+    ]
+   ],
+   "note": "宇宙船が明かりを消して静かに帰っていく"
+  },
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "prop": "remote",
+   "sfx": [
+    [
+     "beep",
+     0.3
+    ]
+   ],
+   "sky": "day",
+   "note": "リモコンで温度を正しく上げる（3話の回収）"
+  },
+  {
+   "dur": 2.2,
+   "cam": "close",
+   "expr": "smile",
+   "ahoge": "pin",
+   "sky": "day",
+   "say": {
+    "who": "pola",
+    "text": "ただいま",
+    "voice": "ただいま。",
+    "at": 0.5
+   }
+  },
+  {
+   "dur": 2.8,
+   "cam": "wide",
+   "expr": "happy",
+   "ahoge": "boing",
+   "sky": "day",
+   "say": {
+    "who": "roomie",
+    "text": "おかえり",
+    "voice": "おかえり。",
+    "at": 0.9
+   }
+  },
+  {
+   "dur": 1.5,
+   "cam": "close",
+   "expr": "smile",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "day",
+   "sfx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "title": "とまらない",
+ "no": 7,
+ "fps": 15,
+ "scene": "room2",
+ "shots": [
+  {
+   "dur": 1.5,
+   "cam": "close",
+   "expr": "blank",
+   "ahoge": "pin",
+   "glow": 1,
+   "sfx": [
+    [
+     "beep",
+     0.1
+    ]
+   ]
+  },
+  {
+   "dur": 2.5,
+   "cam": "mid",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "glow": 1,
+   "sfx": [
+    [
+     "beep",
+     0.2
+    ],
+    [
+     "beep",
+     1.4
+    ]
+   ],
+   "say": {
+    "who": "pola",
+    "text": "勝手に光る…",
+    "voice": "かってに、ひかる……",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "think",
+   "motion": "shake",
+   "ahoge": "spin",
+   "glow": 1,
+   "fx": [
+    "lines"
+   ],
+   "note": "頭をふって止めようとする"
+  },
+  {
+   "dur": 3.5,
+   "cam": "wide",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    0,
+    1
+   ],
+   "ufo_shape": "big",
+   "sfx": [
+    [
+     "rumble",
+     0.0
+    ]
+   ],
+   "fx": [
+    "shake"
+   ],
+   "note": "いつもより大きい宇宙船",
+   "say": {
+    "who": "roomie",
+    "text": "…いつもより大きい",
+    "voice": "……いつもより、おおきい。",
+    "at": 2.0
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "lowufo",
+   "expr": "serious",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "bigchin",
+     0.3
+    ]
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "sad",
+   "ahoge": "droop",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "pola",
+    "text": "お迎え…",
+    "voice": "おむかえ……",
+    "at": 0.5
+   }
+  },
+  {
+   "dur": 2.8,
+   "cam": "mid",
+   "expr": "blank",
+   "ahoge": "droop",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "…帰るの？",
+    "voice": "……かえるの？",
+    "at": 0.6
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "sad",
+   "ahoge": "droop",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "note": "答えない（間）"
+  },
+  {
+   "dur": 2.0,
+   "cam": "wide",
+   "expr": "sad",
+   "ahoge": "droop",
+   "glow": 1,
+   "sky": "day",
+   "ufo": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "beep",
+     0.8
+    ]
+   ]
+  }
+ ]
+}

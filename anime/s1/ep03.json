@@ -1,0 +1,160 @@
+{
+ "title": "温度上げて",
+ "no": 3,
+ "fps": 15,
+ "scene": "room2",
+ "shots": [
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "sfx": [
+    [
+     "beep",
+     0.1
+    ]
+   ],
+   "prop": "remote"
+  },
+  {
+   "dur": 3.0,
+   "cam": "wide",
+   "expr": "normal",
+   "look": [
+    0.3,
+    0
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "さむい。温度上げて",
+    "voice": "さむい。おんど、あげて。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 1.8,
+   "cam": "close",
+   "expr": "serious",
+   "ahoge": "pin",
+   "say": {
+    "who": "pola",
+    "text": "まかせて",
+    "voice": "まかせて。",
+    "at": 0.2
+   }
+  },
+  {
+   "dur": 2.0,
+   "cam": "obj",
+   "ahoge": "pin",
+   "prop": "remote_on_ahoge",
+   "sfx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ],
+   "note": "リモコンをアホ毛のてっぺんに乗せて高く上げている"
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "blank",
+   "ahoge": "question",
+   "say": {
+    "who": "roomie",
+    "text": "……そうじゃない",
+    "voice": "……そうじゃない。",
+    "at": 0.5
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "low",
+   "expr": "serious",
+   "ahoge": "spin",
+   "glow": 1,
+   "fx": [
+    "lines"
+   ],
+   "say": {
+    "who": "pola",
+    "text": "もっと上げる",
+    "voice": "もっと、あげる。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 3.5,
+   "cam": "wide",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    0,
+    1
+   ],
+   "ufo_shape": "remote",
+   "sfx": [
+    [
+     "rumble",
+     0.0
+    ]
+   ],
+   "fx": [
+    "shake"
+   ],
+   "note": "部屋ごと宇宙まで持ち上げられる"
+  },
+  {
+   "dur": 2.5,
+   "cam": "lowufo",
+   "expr": "laugh",
+   "ahoge": "boing",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    [
+     "bigchin",
+     0.3
+    ]
+   ]
+  },
+  {
+   "dur": 2.5,
+   "cam": "mid",
+   "expr": "blank",
+   "ahoge": "droop",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "…寒くなった",
+    "voice": "……さむく、なった。",
+    "at": 0.6
+   }
+  },
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "sfx": [
+    [
+     "beep",
+     0.1
+    ]
+   ],
+   "sky": "day",
+   "prop": "remote"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "title": "おやすみ",
+ "no": 6,
+ "fps": 15,
+ "scene": "room2",
+ "shots": [
+  {
+   "dur": 2.0,
+   "cam": "wide",
+   "expr": "normal",
+   "sky": "space",
+   "note": "夜（窓の外は星空）"
+  },
+  {
+   "dur": 2.8,
+   "cam": "mid",
+   "expr": "normal",
+   "sky": "space",
+   "say": {
+    "who": "roomie",
+    "text": "おやすみ、ポラ",
+    "voice": "おやすみ、ぽら。",
+    "at": 0.4
+   }
+  },
+  {
+   "dur": 2.0,
+   "cam": "close",
+   "expr": "think",
+   "ahoge": "question",
+   "sky": "space",
+   "say": {
+    "who": "pola",
+    "text": "おやすみ…？",
+    "voice": "おやすみ……？",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "blank",
+   "motion": "droop",
+   "ahoge": "droop",
+   "glow": 1,
+   "sky": "space",
+   "sfx": [
+    [
+     "beep",
+     0.3
+    ]
+   ],
+   "note": "電源オフのように固まる"
+  },
+  {
+   "dur": 3.0,
+   "cam": "wide",
+   "expr": "blank",
+   "ahoge": "droop",
+   "sky": "space",
+   "ufo": [
+    0,
+    1
+   ],
+   "ufo_light": "off",
+   "sfx": [
+    [
+     "rumble",
+     0.0
+    ]
+   ],
+   "note": "窓の外の宇宙船も明かりを消して止まる"
+  },
+  {
+   "dur": 2.5,
+   "cam": "lowufo",
+   "expr": "blank",
+   "ahoge": "droop",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "ufo_light": "off"
+  },
+  {
+   "dur": 2.8,
+   "cam": "mid",
+   "expr": "blank",
+   "ahoge": "droop",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "roomie",
+    "text": "…寝るだけだよ",
+    "voice": "……ねるだけ、だよ。",
+    "at": 0.5
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "smile",
+   "ahoge": "boing",
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "say": {
+    "who": "pola",
+    "text": "おやすみ",
+    "voice": "おやすみ。",
+    "at": 0.8
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "wide",
+   "expr": "smile",
+   "ahoge": "normal",
+   "sky": "space",
+   "ufo": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ]
+  }
+ ]
+}

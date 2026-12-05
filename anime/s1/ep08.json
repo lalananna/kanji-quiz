@@ -1,0 +1,115 @@
+{
+ "title": "おみやげ",
+ "no": 8,
+ "fps": 15,
+ "scene": "room2",
+ "shots": [
+  {
+   "dur": 2.0,
+   "cam": "obj",
+   "sfx": [
+    [
+     "sparkle",
+     0.2
+    ]
+   ],
+   "prop": "souvenirs",
+   "note": "リモコン・目覚まし・充電器がラグに並んでいる"
+  },
+  {
+   "dur": 2.5,
+   "cam": "wide",
+   "expr": "happy",
+   "motion": "bounce",
+   "ahoge": "boing",
+   "say": {
+    "who": "pola",
+    "text": "おみやげ、全部",
+    "voice": "おみやげ、ぜんぶ。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.8,
+   "cam": "mid",
+   "expr": "smile",
+   "ahoge": "boing",
+   "say": {
+    "who": "roomie",
+    "text": "それ、うちのリモコン",
+    "voice": "それ、うちの、りもこん。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.2,
+   "cam": "close",
+   "expr": "smile",
+   "ahoge": "pin",
+   "say": {
+    "who": "pola",
+    "text": "あったかくなるやつ",
+    "voice": "あったかく、なるやつ。",
+    "at": 0.2
+   }
+  },
+  {
+   "dur": 1.8,
+   "cam": "obj",
+   "prop": "gift_box_on_shelf",
+   "note": "棚の上の、5話で隠した箱"
+  },
+  {
+   "dur": 2.5,
+   "cam": "mid",
+   "expr": "blank",
+   "ahoge": "question",
+   "say": {
+    "who": "roomie",
+    "text": "…いつ帰るの",
+    "voice": "……いつ、かえるの。",
+    "at": 0.5
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "sad",
+   "ahoge": "droop",
+   "say": {
+    "who": "pola",
+    "text": "あした",
+    "voice": "あした。",
+    "at": 0.9
+   }
+  },
+  {
+   "dur": 3.0,
+   "cam": "wide",
+   "expr": "sad",
+   "ahoge": "droop",
+   "sky": "space",
+   "ufo": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "rumble",
+     0.0
+    ]
+   ],
+   "note": "遠くに宇宙船。二人とも黙っている"
+  },
+  {
+   "dur": 1.5,
+   "cam": "obj",
+   "sky": "day",
+   "ufo": [
+    1,
+    0
+   ],
+   "prop": "souvenirs"
+  }
+ ]
+}

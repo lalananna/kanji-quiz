@@ -1,0 +1,151 @@
+{
+ "title": "いってきます",
+ "no": 9,
+ "fps": 15,
+ "scene": "room2",
+ "shots": [
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "think",
+   "ahoge": "question",
+   "note": "別れのあいさつを練習している",
+   "say": {
+    "who": "pola",
+    "text": "さようなら",
+    "voice": "さようなら。",
+    "at": 0.5
+   }
+  },
+  {
+   "dur": 1.8,
+   "cam": "close",
+   "expr": "jito",
+   "motion": "shake",
+   "ahoge": "question",
+   "say": {
+    "who": "pola",
+    "text": "…ちがう",
+    "voice": "……ちがう。",
+    "at": 0.2
+   }
+  },
+  {
+   "dur": 2.0,
+   "cam": "mid",
+   "expr": "serious",
+   "ahoge": "pin",
+   "fx": [
+    "lines"
+   ],
+   "say": {
+    "who": "pola",
+    "text": "さらばだ",
+    "voice": "さらばだ。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 3.0,
+   "cam": "wide",
+   "expr": "normal",
+   "say": {
+    "who": "roomie",
+    "text": "いってきます、でいいじゃん",
+    "voice": "いってきます、で、いいじゃん。",
+    "at": 0.5
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "say": {
+    "who": "pola",
+    "text": "それ、帰ってくるやつ",
+    "voice": "それ、かえってくるやつ。",
+    "at": 0.3
+   }
+  },
+  {
+   "dur": 2.0,
+   "cam": "mid",
+   "expr": "blank",
+   "ahoge": "pin",
+   "say": {
+    "who": "roomie",
+    "text": "…うん",
+    "voice": "……うん。",
+    "at": 0.8
+   }
+  },
+  {
+   "dur": 2.5,
+   "cam": "close",
+   "expr": "smile",
+   "ahoge": "boing",
+   "glow": 1,
+   "sfx": [
+    [
+     "sparkle",
+     0.3
+    ]
+   ]
+  },
+  {
+   "dur": 3.5,
+   "cam": "wide",
+   "expr": "surprise",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    0,
+    1
+   ],
+   "ufo_shape": "big",
+   "sfx": [
+    [
+     "rumble",
+     0.0
+    ]
+   ],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "dur": 2.5,
+   "cam": "lowufo",
+   "expr": "serious",
+   "ahoge": "pin",
+   "glow": 1,
+   "sky": "space",
+   "ufo": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "bigchin",
+     0.3
+    ]
+   ],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "dur": 1.5,
+   "cam": "close",
+   "expr": "think",
+   "ahoge": "question",
+   "sky": "day",
+   "ufo": [
+    1,
+    0
+   ]
+  }
+ ]
+}
