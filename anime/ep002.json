@@ -12,7 +12,7 @@
     {"dur": 2.0, "cam": "obj", "mw": "glow", "sfx": [["chin", 0.5]], "pos": [0.22, -0.05, 28]},
     {"dur": 2.0, "cam": "close", "expr": "smile", "motion": "bounce", "ahoge": "boing", "glow": 1, "pos": [0.22, -0.05, 28], "sfx": [["sparkle", 0.1]], "look": [0.2, 0]},
     {"dur": 4.0, "cam": "wide", "expr": "laugh", "ahoge": "pin", "glow": 1, "pos": [0, 0, 0], "sky": "space", "ufo": [0, 1], "sfx": [["rumble", 0.0]], "fx": ["shake"], "say": {"who": "roomie", "text": "……でっか", "voice": "……でっか。", "at": 2.6}},
-    {"dur": 2.5, "cam": "low", "expr": "jito", "ahoge": "pin", "pos": [0, 0, 0], "sky": "space", "ufo": [1, 1], "sfx": [["bigchin", 0.3]], "fx": ["flash", "shake"]},
+    {"dur": 2.5, "cam": "lowufo", "expr": "jito", "ahoge": "pin", "pos": [0, 0, 0], "sky": "space", "ufo": [1, 1], "sfx": [["bigchin", 0.3]], "fx": ["flash", "shake"]},
     {"dur": 2.0, "cam": "obj", "mw": "glow", "sfx": [["chin", 0.6]], "sky": "day", "ufo": [0, 0]}
   ]
 }

@@ -253,11 +253,11 @@ STARS = []
 MW = (0.66, -0.02, TABLE_Z)   # 電子レンジの位置（台の上）
 if SCENE == "room2":
     # 床・ラグ
-    box("floor", (0, 0, -0.01), (14, 14, 0.02), (0.80, 0.62, 0.46, 1))
+    box("floor", (0, 0, -0.01), (14, 14, 0.02), (0.62, 0.42, 0.28, 1))
     bpy.ops.mesh.primitive_cylinder_add(radius=0.9, depth=0.01, location=(-0.1, -0.2, 0.006))
     bpy.context.object.data.materials.append(mat("rug", (0.98, 0.72, 0.78, 1)))
     # 窓のある壁（窓の穴の外に空と宇宙船）
-    WC = (0.98, 0.92, 0.80, 1)
+    WC = (0.62, 0.82, 0.78, 1)
     wy = 1.6
     x0, x1, z0, z1 = -0.15, 1.55, 0.95, 2.35
     box("wall_l", ((x0 - 7) / 2, wy, 3), (7 + x0, 0.06, 6), WC)
@@ -295,13 +295,19 @@ if SCENE == "room2":
         STARS.append((st_, True))
     # 巨大なレンジ型の宇宙船
     UFO_PARTS = []
-    UFO_POS = (0.75, 4.2, 1.7)
-    UFO_PARTS.append(box("ufo", UFO_POS, (2.6, 1.6, 1.5), (0.95, 0.95, 0.93, 1)))
-    UFO_PARTS.append(box("ufo_win", (UFO_POS[0] - 0.3, UFO_POS[1] - 0.81, UFO_POS[2]), (1.6, 0.02, 1.0), (1.0, 0.65, 0.25, 1), emit=4))
-    UFO_PARTS.append(box("ufo_panel", (UFO_POS[0] + 0.95, UFO_POS[1] - 0.81, UFO_POS[2]), (0.45, 0.02, 1.2), (0.25, 0.27, 0.3, 1)))
+    UFO_POS = (0.72, 7.0, 2.05)
+    UFO_PARTS.append(box("ufo", UFO_POS, (2.4, 1.5, 1.4), (0.92, 0.35, 0.38, 1)))
+    UFO_PARTS.append(box("ufo_handle", (UFO_POS[0] + 0.52, UFO_POS[1] - 0.8, UFO_POS[2]), (0.06, 0.08, 0.9), (0.9, 0.9, 0.92, 1)))
+    UFO_PARTS.append(box("ufo_win", (UFO_POS[0] - 0.3, UFO_POS[1] - 0.76, UFO_POS[2]), (1.4, 0.02, 0.95), (1.0, 0.7, 0.3, 1), emit=5))
+    UFO_PARTS.append(box("ufo_panel", (UFO_POS[0] + 0.95, UFO_POS[1] - 0.76, UFO_POS[2]), (0.45, 0.02, 1.1), (0.25, 0.27, 0.3, 1)))
     for k in range(3):
-        UFO_PARTS.append(box(f"ufo_btn{k}", (UFO_POS[0] + 0.95, UFO_POS[1] - 0.83, UFO_POS[2] + 0.35 - k * 0.3), (0.2, 0.02, 0.12), (0.4, 1.0, 0.6, 1), emit=3))
-    bpy.ops.mesh.primitive_torus_add(major_radius=1.2, minor_radius=0.08, location=(UFO_POS[0], UFO_POS[1], UFO_POS[2] - 0.85))
+        UFO_PARTS.append(box(f"ufo_btn{k}", (UFO_POS[0] + 0.95, UFO_POS[1] - 0.78, UFO_POS[2] + 0.35 - k * 0.3), (0.2, 0.02, 0.12), (0.4, 1.0, 0.6, 1), emit=3))
+    bpy.ops.mesh.primitive_cone_add(radius1=1.3, radius2=0.5, depth=2.0, location=(UFO_POS[0], UFO_POS[1], UFO_POS[2] - 1.7))
+    beam = bpy.context.object
+    bm_ = mat("ufo_beam", (0.6, 1.0, 0.9, 1), emit=2.5)
+    beam.data.materials.append(bm_)
+    UFO_PARTS.append(beam)
+    bpy.ops.mesh.primitive_torus_add(major_radius=1.1, minor_radius=0.07, location=(UFO_POS[0], UFO_POS[1], UFO_POS[2] - 0.75))
     ring = bpy.context.object
     ring.data.materials.append(mat("ufo_ring", (0.5, 0.9, 1.0, 1), emit=5))
     UFO_PARTS.append(ring)
@@ -324,10 +330,12 @@ if SCENE == "room2":
     bpy.ops.mesh.primitive_ico_sphere_add(radius=0.12, location=(-1.0, wy - 0.06, 1.9))
     bpy.context.object.data.materials.append(mat("poster_planet", (1.0, 0.75, 0.3, 1), emit=0.5))
     # 電子レンジと台
-    box("cab", (MW[0], MW[1], TABLE_Z / 2), (0.55, 0.42, TABLE_Z), (0.96, 0.96, 0.98, 1))
+    box("cab", (MW[0], MW[1], TABLE_Z / 2), (0.55, 0.42, TABLE_Z), (0.78, 0.6, 0.44, 1))
     mz = TABLE_Z + 0.15
-    box("mw", (MW[0], MW[1], mz), (0.48, 0.36, 0.29), (0.97, 0.95, 0.9, 1))
-    mw_win = box("mw_win", (MW[0] - 0.06, MW[1] - 0.181, mz), (0.3, 0.005, 0.2), (1.0, 0.6, 0.25, 1), emit=0.0)
+    box("mw", (MW[0], MW[1], mz), (0.48, 0.36, 0.29), (0.92, 0.35, 0.38, 1))
+    box("mw_handle", (MW[0] + 0.1, MW[1] - 0.19, mz), (0.015, 0.02, 0.18), (0.9, 0.9, 0.92, 1))
+    mw_win = box("mw_win", (MW[0] - 0.06, MW[1] - 0.181, mz), (0.28, 0.005, 0.19), (0.2, 0.15, 0.12, 1), emit=0.0)
+    mw_win.data.materials[0].node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value = (1.0, 0.65, 0.25, 1)
     MW_EMIT = mw_win.data.materials[0].node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
     box("mw_panel", (MW[0] + 0.17, MW[1] - 0.181, mz), (0.1, 0.005, 0.24), (0.3, 0.3, 0.32, 1))
     for k in range(3):
@@ -366,10 +374,10 @@ else:
 sc.world = bpy.data.worlds.new("w")
 sc.world.use_nodes = True
 sc.world.node_tree.nodes["Background"].inputs[0].default_value = (0.95, 0.92, 0.95, 1)
-sc.world.node_tree.nodes["Background"].inputs[1].default_value = 0.8
+sc.world.node_tree.nodes["Background"].inputs[1].default_value = 0.45
 bpy.ops.object.light_add(type="SUN", location=(2, -3, 4))
 sun = bpy.context.object
-sun.data.energy = 2.2
+sun.data.energy = 1.7
 sun.rotation_euler = (math.radians(50), math.radians(10), math.radians(25))
 
 # ---- カメラ
@@ -382,8 +390,9 @@ CAMS = {  # (位置, 注視点, 焦点距離) 頭の高さ基準
     "mid": ((0.0, -1.45, hz - 0.08), (0, 0, hz - 0.22), 45),
     "close": ((0.0, -0.85, hz + 0.02), (0, 0, hz - 0.04), 50),
     "table": ((0.1, -1.75, (hz + TABLE_Z) / 2 + 0.08), (0, -0.1, (hz + TABLE_Z) / 2 + 0.02), 40),
-    "obj": ((MW[0] - 0.12, MW[1] - 0.8, MW_TOP + 0.12), (MW[0], MW[1], MW_TOP - 0.13), 40),
-    "low": ((0.05, -1.05, 0.72), (0.25, 0.6, hz + 0.05), 26),
+    "obj": ((MW[0] + 0.32, MW[1] - 0.72, MW_TOP + 0.08), (MW[0], MW[1], MW_TOP - 0.14), 40),
+    "low": ((0.15, -0.95, 0.75), (0.2, 0.3, hz + 0.02), 26),
+    "lowufo": ((-0.25, -1.3, 0.7), (0.55, 1.6, 2.0), 24),
 }
 if SCENE == "room2":
     CAMS["wide"] = ((-0.35, -2.7, hz - 0.3), (0.3, 0.6, hz - 0.35), 30)
