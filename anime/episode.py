@@ -295,7 +295,7 @@ if SCENE == "room2":
         STARS.append((st_, True))
     # 巨大なレンジ型の宇宙船
     UFO_PARTS = []
-    UFO_POS = (0.72, 7.0, 2.05)
+    UFO_POS = (1.25, 7.0, 2.0)
     UFO_PARTS.append(box("ufo", UFO_POS, (2.4, 1.5, 1.4), (0.92, 0.35, 0.38, 1)))
     UFO_PARTS.append(box("ufo_handle", (UFO_POS[0] + 0.52, UFO_POS[1] - 0.8, UFO_POS[2]), (0.06, 0.08, 0.9), (0.9, 0.9, 0.92, 1)))
     UFO_PARTS.append(box("ufo_win", (UFO_POS[0] - 0.3, UFO_POS[1] - 0.76, UFO_POS[2]), (1.4, 0.02, 0.95), (1.0, 0.7, 0.3, 1), emit=5))
@@ -392,10 +392,10 @@ CAMS = {  # (位置, 注視点, 焦点距離) 頭の高さ基準
     "table": ((0.1, -1.75, (hz + TABLE_Z) / 2 + 0.08), (0, -0.1, (hz + TABLE_Z) / 2 + 0.02), 40),
     "obj": ((MW[0] + 0.32, MW[1] - 0.72, MW_TOP + 0.08), (MW[0], MW[1], MW_TOP - 0.14), 40),
     "low": ((0.15, -0.95, 0.75), (0.2, 0.3, hz + 0.02), 26),
-    "lowufo": ((-0.25, -1.3, 0.7), (0.55, 1.6, 2.0), 24),
+    "lowufo": ((-0.55, -1.35, 0.72), (0.75, 1.6, 1.95), 24),
 }
 if SCENE == "room2":
-    CAMS["wide"] = ((-0.35, -2.7, hz - 0.3), (0.3, 0.6, hz - 0.35), 30)
+    CAMS["wide"] = ((-0.55, -2.7, hz - 0.3), (0.35, 0.6, hz - 0.3), 30)
 
 
 def aim(loc, tgt, lens, frame):
