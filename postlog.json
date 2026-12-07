@@ -867,5 +867,89 @@
   ],
   "title_template": "【雑学クイズ】{title}、全問わかる？",
   "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b1701361802dc2c710a1116",
+  "id": "019",
+  "series": "漢字クイズ",
+  "service": "youtube",
+  "due": "2026-12-08T19:00:00+09:00",
+  "title": "【漢字クイズ】薬味の難読漢字、全部読める？",
+  "gags": [
+   "shout",
+   "sushi"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b1701361802dc2c710a115a",
+  "id": "019",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-08T19:00:00+09:00",
+  "title": "【漢字クイズ】薬味の難読漢字、全部読める？",
+  "gags": [
+   "shout",
+   "sushi"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b17013735962ff45d4e11f6",
+  "id": "020",
+  "series": "漢字クイズ",
+  "service": "instagram",
+  "due": "2026-12-09T12:00:00+09:00",
+  "title": "【漢字クイズ】雨と風の難読漢字、全部読める？",
+  "gags": [
+   "m_isobe",
+   "s_call"
+  ],
+  "title_template": "【漢字クイズ】{title}、全部読める？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b17013835962ff45d4e1271",
+  "id": "z019",
+  "series": "雑学クイズ",
+  "service": "youtube",
+  "due": "2026-12-08T21:00:00+09:00",
+  "title": "【雑学クイズ】ポルトガル語から来た言葉、全問わかる？",
+  "gags": [
+   "balloon",
+   "party"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b1701389c330c6ae018752e",
+  "id": "z019",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-08T21:00:00+09:00",
+  "title": "【雑学クイズ】ポルトガル語から来た言葉、全問わかる？",
+  "gags": [
+   "balloon",
+   "party"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b170139f6edd711334ebf6f",
+  "id": "z020",
+  "series": "雑学クイズ",
+  "service": "instagram",
+  "due": "2026-12-09T07:30:00+09:00",
+  "title": "【雑学クイズ】自然と天気の雑学、全問わかる？",
+  "gags": [
+   "n_aurora",
+   "m_medamayaki"
+  ],
+  "title_template": "【雑学クイズ】{title}、全問わかる？",
+  "video_style": "puyomi"
  }
 ]
