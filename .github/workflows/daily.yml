@@ -91,6 +91,14 @@ jobs:
           POST_MODE: ${{ inputs.mode || vars.POST_MODE || 'scheduled' }}
         run: python3 run_daily.py post ${{ steps.render.outputs.id }}
 
+      - name: アニメ「宇宙人ポラ」の次の話を YouTube に（1日1本・20:00）
+        if: ${{ (inputs.mode || vars.POST_MODE || 'scheduled') == 'scheduled' && inputs.mode != 'render_only' }}
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PAGES_URL: ${{ steps.pages.outputs.url }}
+        run: python3 tools/anime_post.py yt-next
+
       - name: 投稿済みとして記録
         if: ${{ (inputs.mode || vars.POST_MODE || 'scheduled') == 'scheduled' && inputs.mode != 'render_only' }}
         run: |

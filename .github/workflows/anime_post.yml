@@ -12,6 +12,9 @@ on:
       gap:
         description: "1話ごとの間隔（分）"
         default: "3"
+      only:
+        description: "all / youtube / instagram"
+        default: "all"
 
 permissions:
   contents: write
@@ -29,7 +32,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           PAGES_URL: https://lalananna.github.io/kanji-quiz
-        run: python3 tools/anime_post.py ${{ inputs.eps }} ${{ inputs.start }} ${{ inputs.gap }}
+        run: python3 tools/anime_post.py ${{ inputs.eps }} ${{ inputs.start }} ${{ inputs.gap }} ${{ inputs.only }}
       - name: 記録
         if: ${{ always() }}
         run: |
