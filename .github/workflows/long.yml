@@ -11,6 +11,9 @@ on:
       at:
         description: "公開時刻（日本時間・今日）"
         default: "18:00"
+      file:
+        description: "作成済みの動画（docs/videos/long_xxx.mp4）を予約だけする場合に指定"
+        default: ""
 
 permissions:
   contents: write
@@ -41,8 +44,10 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
           pip install -q -r requirements.txt
       - name: 声のエンジンの起動を待つ
+        if: ${{ !inputs.file }}
         run: for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && exit 0; sleep 5; done; exit 1
       - name: 動画を作る
+        if: ${{ !inputs.file }}
         id: make
         env:
           VOICEVOX_URL: http://127.0.0.1:50021
@@ -57,6 +62,7 @@ jobs:
           ls -la "$out"
           echo "out=$out" >> "$GITHUB_OUTPUT"
       - name: 公開置き場に保存（古い総集編は消す）
+        if: ${{ !inputs.file }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -68,10 +74,12 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           PAGES_URL: https://lalananna.github.io/kanji-quiz
-        run: python3 tools/long_post.py "${{ steps.make.outputs.out }}" "${{ inputs.at || '18:00' }}"
+        run: python3 tools/long_post.py "${{ inputs.file || steps.make.outputs.out }}" "${{ inputs.at || '18:00' }}"
       - name: 記録
         if: ${{ always() }}
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add longlog.json postlog.json 2>/dev/null || true
           git commit -qm "総集編の投稿を記録" || true
           git pull --rebase -q && git push

@@ -29,12 +29,20 @@ def main():
         chans += R.gql("""query Ch($org: OrganizationId!) {
             channels(input: {organizationId: $org}) { id name service } }""", {"org": o["id"]})["channels"]
     yt = [c for c in chans if c["service"] == "youtube"]
+    try:   # YouTube の投稿の種類（short 以外＝通常の動画）を Buffer に問い合わせる
+        ev = R.gql('query { __type(name: "PostType") { enumValues { name } } }')["__type"]["enumValues"]
+        names = [e["name"] for e in ev]
+    except Exception as e:
+        print(f"::warning::PostType を取得できず: {e}")
+        names = []
+    print("PostType:", names)
+    types = [n for n in names if "video" in n.lower() and "short" not in n.lower()] + [None]
     ok = False
     for c in yt:
         base = {"channelId": c["id"], "text": meta["description"], "schedulingType": "automatic",
                 "mode": "customScheduled", "dueAt": R.utc(when), "assets": [{"video": {"url": url}}]}
         r = None
-        for typ in ("video", None):
+        for typ in types:
             inp = dict(base)
             y = {"title": meta["title"][:100], "categoryId": "27", "privacy": "public", "madeForKids": False}
             if typ:
