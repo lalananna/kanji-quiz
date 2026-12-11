@@ -1,0 +1,77 @@
+name: 総集編（横長の長い動画）
+
+on:
+  schedule:
+    - cron: "17 18 * * 2,5"   # 日本時間 水・土 3:17 に作成 → 同じ日の 18:00 に公開（水=漢字、土=雑学）
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "kanji / zatsugaku（空なら曜日で決める）"
+        default: ""
+      at:
+        description: "公開時刻（日本時間・今日）"
+        default: "18:00"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-post
+  cancel-in-progress: false
+
+jobs:
+  long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports:
+          - 50021:50021
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: ツールの準備
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
+          pip install -q -r requirements.txt
+      - name: 声のエンジンの起動を待つ
+        run: for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && exit 0; sleep 5; done; exit 1
+      - name: 動画を作る
+        id: make
+        env:
+          VOICEVOX_URL: http://127.0.0.1:50021
+        run: |
+          kind="${{ inputs.kind }}"
+          if [ -z "$kind" ]; then
+            dow=$(TZ=Asia/Tokyo date +%u)   # 3=水 6=土
+            if [ "$dow" = "6" ]; then kind=zatsugaku; else kind=kanji; fi
+          fi
+          out="docs/videos/long_${kind}_$(TZ=Asia/Tokyo date +%Y%m%d).mp4"
+          python3 make_long.py "$kind" "$out"
+          ls -la "$out"
+          echo "out=$out" >> "$GITHUB_OUTPUT"
+      - name: 公開置き場に保存（古い総集編は消す）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ls -t docs/videos/long_*.mp4 | tail -n +5 | while read f; do git rm -q "$f" "${f%.mp4}.json" || true; done
+          git add docs/videos/long_*
+          git commit -qm "総集編を追加"
+          git pull --rebase -q && git push
+      - name: YouTube に予約
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PAGES_URL: https://lalananna.github.io/kanji-quiz
+        run: python3 tools/long_post.py "${{ steps.make.outputs.out }}" "${{ inputs.at || '18:00' }}"
+      - name: 記録
+        if: ${{ always() }}
+        run: |
+          git add longlog.json postlog.json 2>/dev/null || true
+          git commit -qm "総集編の投稿を記録" || true
+          git pull --rebase -q && git push
