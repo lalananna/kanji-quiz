@@ -28,16 +28,18 @@ def main():
         r = get({"action": "query", "generator": "search", "gsrsearch": q, "gsrnamespace": 6, "gsrlimit": 8,
                  "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600})
         pages = sorted((r.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+        print(f"[{q}] {len(pages)} 件", "" if pages else json.dumps(r)[:300])
         for p in pages:
             if p["title"] in seen or not p.get("imageinfo"):
                 continue
             ii = p["imageinfo"][0]
             md = ii.get("extmetadata", {})
             lic = (md.get("LicenseShortName", {}).get("value") or "")
-            if "public domain" not in lic.lower() and lic.upper() not in ("PD", "CC0") and not lic.lower().startswith("pd"):
-                continue
-            if not ii.get("thumburl", "").lower().endswith((".jpg", ".jpeg", ".png")):
-                continue
+            ll = lic.lower()
+            if not ("public domain" in ll or ll.startswith("pd") or "cc0" in ll):
+                print("  ライセンス対象外:", lic, p["title"][:60]); continue
+            if not ii.get("thumburl"):
+                print("  縮小画像なし:", p["title"][:60]); continue
             seen.add(p["title"])
             n += 1
             fn = f"{n:03d}.jpg"
