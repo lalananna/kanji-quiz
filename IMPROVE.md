@@ -113,3 +113,7 @@ pip install --break-system-packages -q pyopenjtalk numpy pillow
 - 使うのは投稿済みのクイズ10本（30問）。使ったものは longlog.json に記録し、二度は使わない。
 - 見る数字：総集編の再生数と、YouTube Studio の総再生時間（収益化の 8,000 時間の進み具合）。ショートとは別に比べる。
 - 改善の候補：最初の10秒で離れる人が多ければオープニングを短く。問題数（30→20/50）と考える時間（5秒）を試す。
+
+- 2026-12-12 追記：電話番号確認のあとも、Buffer が YouTube に受け付けるのは1日2本（「maximum number of posts YouTube allows in a day (2)」）。run_daily.py の yt_allowed が、日ごとに「2本 − 予約済み − アニメ枠（残りがあれば1）− 総集編枠（水・土）」をクイズに回す（残す順 19:00 → 21:00 → 12:00 → 7:30）。
+  - 12/11 は YouTube 側の上限でクイズ025とアニメ3話が失敗。アニメは失敗した話から出し直す（anime_post.py yt-next が stats.json のエラーを見る）。
+  - 12/13 の雑学 z028（7:30）の YouTube 予約は、アニメ3話の枠のために取り消した（Instagram はそのまま）。

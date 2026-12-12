@@ -1302,20 +1302,6 @@
   "video_style": "puyomi"
  },
  {
-  "post_id": "6b1c4b1af0acc85baddb6fef",
-  "id": "z028",
-  "series": "雑学クイズ",
-  "service": "youtube",
-  "due": "2026-12-13T07:30:00+09:00",
-  "title": "【雑学クイズ】文房具の雑学、全問わかる？",
-  "gags": [
-   "squash",
-   "m_mitarashi"
-  ],
-  "title_template": "【雑学クイズ】{title}、全問わかる？",
-  "video_style": "puyomi"
- },
- {
   "post_id": "6b1c4b1b2db604a50899827f",
   "id": "z028",
   "series": "雑学クイズ",
