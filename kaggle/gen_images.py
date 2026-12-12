@@ -22,4 +22,16 @@ for it in JOB["items"]:
         im.save(f"/kaggle/working/out/{fn}", quality=92)
         log.append({"file": fn, "id": it["id"], "seed": seed, "prompt": it["prompt"]})
         print(fn, round(time.time() - t0), "s", flush=True)
+if JOB.get("depth", True):
+    # 奥行き（立体的に動かすため）。Depth Anything V2 Small（Apache-2.0）
+    del pipe
+    torch.cuda.empty_cache()
+    from transformers import pipeline as hfpipe
+    from PIL import Image
+    dp = hfpipe("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device=0)
+    for e in log:
+        im = Image.open(f"/kaggle/working/out/{e['file']}")
+        d = dp(im)["depth"].resize(im.size)
+        d.save(f"/kaggle/working/out/{e['file'][:-4]}_depth.png")
+        print("depth", e["file"], flush=True)
 json.dump({"model": model, "items": log, "sec": time.time() - t0}, open("/kaggle/working/out/log.json", "w"), ensure_ascii=False, indent=1)
