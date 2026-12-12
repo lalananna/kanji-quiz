@@ -25,6 +25,7 @@ def k(*a, check=True):
     return r
 
 
+k("quota", check=False)   # 今週の GPU の残り時間（順番待ちが続くときの確認用）
 # 順番待ちのまま止まった自分の古いカーネルを消してから送る（job の "delete_before": ["slug", ...]）
 for old in JOBD.get("delete_before", []):
     k("kernels", "delete", f"{user}/{old}", "-y", check=False)
