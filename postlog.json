@@ -1260,34 +1260,6 @@
   "video_style": "puyomi"
  },
  {
-  "post_id": "6b1c4b19b64bd9c0f1e03266",
-  "id": "028",
-  "series": "漢字クイズ",
-  "service": "youtube",
-  "due": "2026-12-13T12:00:00+09:00",
-  "title": "【漢字クイズ】いもと野菜の難読漢字、全部読める？",
-  "gags": [
-   "s_map",
-   "s_ko"
-  ],
-  "title_template": "【漢字クイズ】{title}、全部読める？",
-  "video_style": "puyomi"
- },
- {
-  "post_id": "6b1c4b19b64bd9c0f1e03268",
-  "id": "028",
-  "series": "漢字クイズ",
-  "service": "instagram",
-  "due": "2026-12-13T12:00:00+09:00",
-  "title": "【漢字クイズ】いもと野菜の難読漢字、全部読める？",
-  "gags": [
-   "s_map",
-   "s_ko"
-  ],
-  "title_template": "【漢字クイズ】{title}、全部読める？",
-  "video_style": "puyomi"
- },
- {
   "post_id": "6b1c4b1a8f298016c65a1444",
   "id": "z027",
   "series": "雑学クイズ",
@@ -1297,20 +1269,6 @@
   "gags": [
    "cowboy",
    "m_ohagi"
-  ],
-  "title_template": "【雑学クイズ】{title}、全問わかる？",
-  "video_style": "puyomi"
- },
- {
-  "post_id": "6b1c4b1b2db604a50899827f",
-  "id": "z028",
-  "series": "雑学クイズ",
-  "service": "instagram",
-  "due": "2026-12-13T07:30:00+09:00",
-  "title": "【雑学クイズ】文房具の雑学、全問わかる？",
-  "gags": [
-   "squash",
-   "m_mitarashi"
   ],
   "title_template": "【雑学クイズ】{title}、全問わかる？",
   "video_style": "puyomi"
