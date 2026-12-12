@@ -1272,5 +1272,23 @@
   ],
   "title_template": "【雑学クイズ】{title}、全問わかる？",
   "video_style": "puyomi"
+ },
+ {
+  "post_id": "6b1d4c5ae4127730e16323a4",
+  "id": "edo_ep001",
+  "series": "江戸の常識",
+  "service": "youtube",
+  "due": "2026-12-13T07:30:00+09:00",
+  "title": "大トロ、江戸ではゴミだった【江戸の常識 #1】",
+  "gags": []
+ },
+ {
+  "post_id": "6b1d4c5ceb81417f370f28a6",
+  "id": "edo_ep001",
+  "series": "江戸の常識",
+  "service": "instagram",
+  "due": "2026-12-13T07:30:00+09:00",
+  "title": "大トロ、江戸ではゴミだった【江戸の常識 #1】",
+  "gags": []
  }
 ]
