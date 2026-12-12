@@ -24,7 +24,10 @@ def k(*a, check=True):
     return r
 
 
-k("kernels", "push", "-p", d)
+r = k("kernels", "push", "-p", d)
+if "error" in (r.stdout + r.stderr).lower():
+    print("::error::Kaggle に送れませんでした：" + (r.stdout + r.stderr).strip()[-300:])
+    sys.exit(1)
 time.sleep(60)
 t0 = time.time()
 while time.time() - t0 < 5400:
