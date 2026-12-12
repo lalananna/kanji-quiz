@@ -1,0 +1,40 @@
+{
+ "slug": "edo-ep002-c",
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "steps": 30,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "salmon, orange fish, avocado, california roll, maki roll, nori, pink floral kimono, tongue, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres",
+ "items": [
+  {
+   "id": "grab_nigiri",
+   "n": 2,
+   "seed": 700,
+   "prompt": "photorealistic close-up photo, Edo period Japan 1830s, a townsman's rough hand in a plain indigo cotton kimono sleeve picking up one large old-style Edo nigiri sushi topped with deep red lean tuna akami or silvery vinegared gizzard shad kohada or boiled shrimp, no salmon from a wooden tray at a street stall counter, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "standing_eat",
+   "n": 2,
+   "seed": 710,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful carpenter with chonmage topknot in a plain indigo cotton work coat standing at a wooden street stall, holding a large old-style Edo nigiri sushi topped with deep red lean tuna akami or silvery vinegared gizzard shad kohada or boiled shrimp, no salmon in his fingers about to eat it, smiling, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "nigiri_in_hand",
+   "n": 2,
+   "seed": 720,
+   "prompt": "photorealistic close-up photo, an extra large old-style Edo nigiri sushi topped with deep red lean tuna akami or silvery vinegared gizzard shad kohada or boiled shrimp, no salmon, as big as a rice ball, resting in a man's open palm, plain indigo cotton sleeve, outdoor street, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "hurry_eat",
+   "n": 2,
+   "seed": 730,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a busy young townsman with chonmage topknot in a short indigo cotton happi coat, walking quickly along a sunny street while eating a large old-style Edo nigiri sushi topped with deep red lean tuna akami or silvery vinegared gizzard shad kohada or boiled shrimp, no salmon from his hand, mouth closed, cheerful, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "sushi_hands",
+   "n": 2,
+   "seed": 740,
+   "prompt": "photorealistic close-up photo, Edo period Japan 1830s, the hands of a sushi maker in a plain indigo cotton kimono pressing rice into a large old-style Edo nigiri sushi topped with deep red lean tuna akami or silvery vinegared gizzard shad kohada or boiled shrimp, no salmon at a wooden street stall counter, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ]
+}
