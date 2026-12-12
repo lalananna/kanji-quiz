@@ -72,6 +72,52 @@ def output(key, val):
             f.write(f"{key}={val}\n")
 
 
+YT_PER_DAY = 2                                   # Buffer が YouTube に受け付ける1日の本数
+YT_PRIORITY = ["19:00", "21:00", "12:00", "7:30"]  # 枠が足りないときに残す順
+
+
+def failed_post_ids():
+    return {p.get("post_id") or p.get("id") for p in load(STATS, {}).get("posts", []) if p.get("status") == "error"}
+
+
+def anime_left(log=None):
+    """YouTube にまだ出していない（予約もしていない／失敗した）アニメの話があるか"""
+    log = log if log is not None else load(POSTLOG, [])
+    bad = failed_post_ids()
+    done = {e["id"] for e in log if e.get("series") == "宇宙人ポラ" and e["service"] == "youtube"
+            and e["post_id"] not in bad}
+    return any(f"anime_s1_ep{n:02d}" not in done for n in range(1, 11))
+
+
+def yt_allowed(pending, series, log):
+    """YouTube に出すクイズの id。日ごとに「2本 − 予約済み − アニメ枠 − 総集編枠」まで、YT_PRIORITY の順に選ぶ"""
+    bad = failed_post_ids()
+    by_day = {}
+    for p in pending:
+        by_day.setdefault(p["due"][:10], []).append(p)
+    ok = set()
+    for day, ps in by_day.items():
+        booked = sum(1 for e in log if e["service"] == "youtube" and e["due"][:10] == day and e["post_id"] not in bad)
+        d = dt.date.fromisoformat(day)
+        long_day = d.weekday() in (2, 5) and not any(
+            e.get("series") == "総集編" and e["due"][:10] == day for e in log)
+        budget = YT_PER_DAY - booked - (1 if anime_left(log) else 0) - (1 if long_day else 0)
+
+        def rank(p):
+            w = dt.datetime.fromisoformat(p["due"])
+            k = f"{w.hour}:{w.minute:02d}"
+            yt_times = [t.lstrip("0") for t in series[p["series"]].get("youtube_times", series[p["series"]]["post_times"])]
+            if k not in yt_times:
+                return 99
+            return YT_PRIORITY.index(k) if k in YT_PRIORITY else 50
+        for p in sorted(ps, key=rank):
+            if budget <= 0 or rank(p) == 99:
+                break
+            ok.add(p["id"])
+            budget -= 1
+    return ok
+
+
 def slots(times, n, taken=()):
     """今から30分以降で、指定時刻に当たる枠を早い順に n 個（すでに予約済みの枠はとばす）"""
     now = dt.datetime.now(JST)
@@ -185,6 +231,7 @@ def post(first_id):
 
     ok = 0
     log = load(POSTLOG, [])
+    yt_ok = yt_allowed(pending, series, log)
     for p in pending:
         s = series[p["series"]]
         qz = next(q for q in bank(s) if q["id"] == p["id"])
@@ -195,9 +242,8 @@ def post(first_id):
         text = f"{title}\n{s.get('caption', '')}\n\n{s.get('hashtags', '')}\n\n{voice_credit()}".strip()
         for c in targets:
             # YouTube は Buffer 経由だと1日2本まで。各シリーズの youtube_times の回だけ YouTube にも出す
-            yt_times = [t.lstrip("0") for t in s.get("youtube_times", s["post_times"])]
-            if c["service"] == "youtube" and f"{when.hour}:{when.minute:02d}" not in yt_times:
-                print(f"--  {p['id']} youtube は出さない回（YouTube は1日2本まで）")
+            if c["service"] == "youtube" and p["id"] not in yt_ok:
+                print(f"--  {p['id']} youtube は出さない回（YouTube は Buffer 経由で1日2本まで。アニメ・総集編の枠を優先）")
                 continue
             inp = {
                 "channelId": c["id"],

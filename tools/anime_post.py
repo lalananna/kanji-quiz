@@ -23,7 +23,9 @@ def main():
     only = sys.argv[4] if len(sys.argv) > 4 else "all"
     fixed = None
     if sys.argv[1] == "yt-next":
-        done = {e["id"] for e in log0 if e.get("series") == "宇宙人ポラ" and e["service"] == "youtube"}
+        bad = R.failed_post_ids()   # 予約したが YouTube 側で失敗した話は、もう一度出す
+        done = {e["id"] for e in log0 if e.get("series") == "宇宙人ポラ" and e["service"] == "youtube"
+                and e["post_id"] not in bad}
         nxt = [n for n in range(1, 11) if f"anime_s1_ep{n:02d}" not in done]
         if not nxt:
             print("YouTube には全話登録済み")
