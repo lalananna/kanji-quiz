@@ -1,0 +1,28 @@
+{
+ "slug": "edo-ep003-b",
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "steps": 30,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "nude, naked, nsfw, topless, bare chest, cleavage, bare skin, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres",
+ "items": [
+  {
+   "id": "board_partition",
+   "n": 2,
+   "seed": 900,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, interior of a wooden public bathhouse, one long rectangular wooden bathtub full of steaming water, a single tall plain wooden plank wall standing upright in the middle of the bathtub splitting it into a left half and a right half, wooden walls, sunlight through a window, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "zakuroguchi",
+   "n": 2,
+   "seed": 910,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, inside a public bathhouse, a wooden wall with a very low wide opening at the bottom, only waist high, above it an ornate carved and colorfully painted wooden gable like a small shrine roof, steam drifting out of the low opening, wooden washing floor with small wooden buckets in front, warm light, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "couple_walk_in",
+   "n": 2,
+   "seed": 920,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling middle-aged townsman with chonmage topknot in a plain brown cotton kimono and his wife with a simple bun hairstyle in a plain striped cotton kimono, both fully dressed, each holding a small wooden bucket and a cotton tenugui towel, walking together toward a bathhouse entrance with an indigo noren curtain, sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ]
+}
