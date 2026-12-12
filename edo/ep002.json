@@ -57,7 +57,7 @@
    "caption": "寿司＝立ち食い!?",
    "shots": [
     "sushi_yatai_crowd",
-    "grab_nigiri"
+    "yatai_vendor"
    ],
    "sources": [
     "s_waraku_sushi",
@@ -115,25 +115,14 @@
    ]
   },
   {
-   "say": "でも1貫の大きさは、今の2〜3倍！",
-   "voice": "でも、いっかんの大きさは、今の、にさんばい！",
+   "say": "でも1貫は今の2〜3倍、おにぎりサイズ！",
+   "voice": "でも、いっかんは、今の、にさんばい。おにぎりサイズ！",
    "caption": "大きさ2〜3倍!",
    "shots": [
     "big_nigiri"
    ],
    "sources": [
     "s_kobe",
-    "s_serai_kuruma"
-   ]
-  },
-  {
-   "say": "まるで、おにぎりのようなサイズです。",
-   "voice": "まるで、おにぎりのような、サイズです。",
-   "caption": "おにぎりサイズ",
-   "shots": [
-    "nigiri_in_hand"
-   ],
-   "sources": [
     "s_serai_kuruma",
     "s_gendai"
    ]
@@ -180,7 +169,7 @@
    "voice": "せっかちな江戸っ子に、ぴったりだったと、いわれます。",
    "caption": "せっかちにぴったり",
    "shots": [
-    "hurry_eat"
+    "hurry_street"
    ],
    "sources": [
     "s_tsunagu",
@@ -192,7 +181,7 @@
    "voice": "にぎりずしが生まれたのも、江戸の後期です。",
    "caption": "握りは江戸生まれ",
    "shots": [
-    "sushi_hands"
+    "yatai_row"
    ],
    "sources": [
     "s_nippon_sushi",
@@ -209,5 +198,21 @@
    "fact": false,
    "end": true
   }
- ]
+ ],
+ "pick": {
+  "sushi_yatai_crowd": "sushi_yatai_crowd_1",
+  "yatai_vendor": "sushi_yatai_crowd_0",
+  "modern_sushi_counter": "modern_sushi_counter_1",
+  "three_yatai": "three_yatai_0",
+  "standing_eat": "carpenters_lunch_1",
+  "coins_counter": "coins_counter_1",
+  "soba_bowl": "soba_bowl_0",
+  "big_nigiri": "big_nigiri_0",
+  "kohada_vinegar": "kohada_vinegar_0",
+  "men_street": "men_street_0",
+  "carpenters_lunch": "carpenters_lunch_0",
+  "hurry_street": "men_street_1",
+  "yatai_row": "three_yatai_1",
+  "sento_street_day": "sento_street_day_0"
+ }
 }
