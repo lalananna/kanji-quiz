@@ -25,6 +25,9 @@ def k(*a, check=True):
     return r
 
 
+# 順番待ちのまま止まった自分の古いカーネルを消してから送る（job の "delete_before": ["slug", ...]）
+for old in JOBD.get("delete_before", []):
+    k("kernels", "delete", f"{user}/{old}", "-y", check=False)
 FETCH = os.environ.get("KAGGLE_FETCH_ONLY") == "1"   # 送らずに、前に送ったものの結果だけを待って受け取る
 r = k("kernels", "status", f"{user}/{slug}", check=False) if FETCH else k("kernels", "push", "-p", d)
 if not FETCH and "error" in (r.stdout + r.stderr).lower():

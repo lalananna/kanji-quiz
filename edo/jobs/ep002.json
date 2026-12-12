@@ -1,5 +1,5 @@
 {
- "slug": "edo-gen",
+ "slug": "edo-ep002-b",
  "model": "RunDiffusion/Juggernaut-XL-v9",
  "steps": 30,
  "cfg": 5.0,
@@ -96,5 +96,8 @@
    "seed": 440,
    "prompt": "photorealistic photo, Edo period Japan 1830s, exterior of a traditional wooden public bathhouse sento with a big blue noren curtain at the entrance, townspeople in cotton kimono carrying small towels walking in, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
   }
+ ],
+ "delete_before": [
+  "edo-ep002"
  ]
 }
