@@ -1,5 +1,5 @@
 {
- "slug": "edo-ep002",
+ "slug": "edo-ep002-b",
  "model": "RunDiffusion/Juggernaut-XL-v9",
  "steps": 30,
  "cfg": 5.0,
