@@ -1,0 +1,53 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "s2_uogashi_tuna_1.jpg",
+   "id": "s2_uogashi_tuna",
+   "seed": 22,
+   "prompt": "photorealistic cinematic photo, Edo period Japan 1830s, Nihonbashi riverside fish market at dawn, a whole giant bluefin tuna lying on wooden planks, fishmongers with chonmage topknot hairstyles wearing short indigo cotton happi coats and white headbands, wooden stalls with straw roofs, bamboo baskets of fish, morning mist, 35mm film, highly detailed"
+  },
+  {
+   "file": "s3_open_sea_2.jpg",
+   "id": "s3_open_sea",
+   "seed": 33,
+   "prompt": "photorealistic cinematic photo, Edo period Japan, small wooden fishing boats with square sails rowing on rough dark blue open ocean waves far from shore, fishermen in loincloths and headbands pulling nets, overcast sky, spray, 35mm film, highly detailed"
+  },
+  {
+   "file": "s4_zuke_1.jpg",
+   "id": "s4_zuke",
+   "seed": 42,
+   "prompt": "photorealistic close-up food photo, deep red lean tuna akami slices soaking in dark soy sauce inside a small wooden tub, traditional Japanese earthen kitchen doma, wooden ladle, warm window light, film grain, highly detailed"
+  },
+  {
+   "file": "s5_toro_soy_1.jpg",
+   "id": "s5_toro_soy",
+   "seed": 52,
+   "prompt": "photorealistic macro food photo, a thick slice of fatty tuna toro with heavy white fat marbling, dark soy sauce beading up and sliding off its oily surface, rustic wooden board, dark background, film grain, highly detailed"
+  },
+  {
+   "file": "s5_toro_soy_2.jpg",
+   "id": "s5_toro_soy",
+   "seed": 53,
+   "prompt": "photorealistic macro food photo, a thick slice of fatty tuna toro with heavy white fat marbling, dark soy sauce beading up and sliding off its oily surface, rustic wooden board, dark background, film grain, highly detailed"
+  },
+  {
+   "file": "s6_negima_nabe_1.jpg",
+   "id": "s6_negima_nabe",
+   "seed": 62,
+   "prompt": "photorealistic cinematic photo, Edo period Japan, inside a poor wooden row house nagaya at night, two common townsmen with chonmage topknots in plain faded brown cotton kimono sitting on tatami, eating from an iron hot pot of tuna chunks and long green onions simmering in soy broth over a small charcoal brazier, steam, warm firelight, 35mm film, highly detailed"
+  },
+  {
+   "file": "s7_yakitori_0.jpg",
+   "id": "s7_yakitori",
+   "seed": 71,
+   "prompt": "photorealistic close-up food photo, negima yakitori skewers of grilled chicken and long green onion on bamboo skewers over glowing binchotan charcoal, smoke, glossy tare sauce, dark background, film grain, highly detailed"
+  },
+  {
+   "file": "s8_edo_street_0.jpg",
+   "id": "s8_edo_street",
+   "seed": 81,
+   "prompt": "photorealistic cinematic photo, Edo period Japan, narrow merchant street at dusk with wooden two-story shops, noren curtains, paper lanterns glowing, townspeople in plain kimono walking, wet ground reflecting lantern light, 35mm film, highly detailed"
+  }
+ ]
+}

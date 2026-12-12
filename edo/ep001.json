@@ -61,7 +61,8 @@
     "s_serai_negima",
     "s_macaroni",
     "s_pres_kuruma"
-   ]
+   ],
+   "ai": "edo/ai/ep001/s5_toro_soy_1.jpg"
   },
   {
    "img": "uogashi",
@@ -79,7 +80,8 @@
     "s_pres_kuruma",
     "s_serai_maguro",
     "s_pres_nagasaki"
-   ]
+   ],
+   "ai": "edo/ai/ep001/s2_uogashi_tuna_1.jpg"
   },
   {
    "img": "tosa_katsuo",
@@ -96,7 +98,8 @@
    "sources": [
     "s_serai_maguro",
     "s_nazology"
-   ]
+   ],
+   "ai": "edo/ai/ep001/s3_open_sea_2.jpg"
   },
   {
    "img": "sushi_bowl",
@@ -113,12 +116,13 @@
    "sources": [
     "s_serai_maguro",
     "s_sowa"
-   ]
+   ],
+   "ai": "edo/ai/ep001/s4_zuke_1.jpg"
   },
   {
    "img": "sushi_plate",
    "caption": "トロは醤油がしみない",
-   "move": "out",
+   "move": "in",
    "say": [
     "でも脂の多いトロは、醤油がしみ込まず傷みやすい。",
     "昭和の初めまでタダ同然でした。"
@@ -131,7 +135,8 @@
     "s_serai_maguro",
     "s_pres_kuruma",
     "s_serai_meibutsu"
-   ]
+   ],
+   "ai": "edo/ai/ep001/s5_toro_soy_2.jpg"
   },
   {
    "img": "nihonbashi_yuki",
@@ -148,7 +153,8 @@
    "sources": [
     "s_serai_negima",
     "s_serai_meibutsu"
-   ]
+   ],
+   "ai": "edo/ai/ep001/s6_negima_nabe_1.jpg"
   },
   {
    "img": "nihonbashi_dori",
@@ -165,7 +171,8 @@
    "sources": [
     "s_nippon",
     "s_ddnavi"
-   ]
+   ],
+   "ai": "edo/ai/ep001/s7_yakitori_0.jpg"
   },
   {
    "img": "nihonbashi_asa",
@@ -180,7 +187,8 @@
     "江戸の常識は、今の、ひじょうしき。",
     "次回は、江戸のファストフード、屋台の話です。"
    ],
-   "sources": []
+   "sources": [],
+   "ai": "edo/ai/ep001/s8_edo_street_0.jpg"
   }
  ]
 }

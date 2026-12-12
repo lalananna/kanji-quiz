@@ -24,8 +24,16 @@ for i, sc in enumerate(ep["scenes"], 1):
         for s in srcs:
             if s not in ep["sources"]:
                 errs.append(f"場面{i}: 出典 {s} が sources にない")
-    c = cred.get(sc["img"])
-    if not c:
+    if sc.get("ai"):
+        for f in (sc["ai"], sc["ai"][:-4] + "_depth.png"):
+            if not os.path.exists(os.path.join(ROOT, f)):
+                errs.append(f"場面{i}: AI画像 {f} がない")
+        c = None
+    else:
+        c = cred.get(sc["img"])
+    if sc.get("ai"):
+        pass
+    elif not c:
         errs.append(f"場面{i}: 絵 {sc['img']} の出典がない")
     else:
         lic = c["license"].lower()

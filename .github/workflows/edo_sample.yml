@@ -26,7 +26,7 @@ jobs:
       - run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
-          pip install -q -r requirements.txt
+          pip install -q -r requirements.txt opencv-python-headless
       - name: 台本チェック
         run: python3 tools/edo_check.py "${{ inputs.ep }}"
       - run: for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && exit 0; sleep 5; done; exit 1
@@ -35,7 +35,7 @@ jobs:
           VOICEVOX_URL: http://127.0.0.1:50021
         run: |
           mkdir -p out
-          python3 make_edo.py "${{ inputs.ep }}" out/edo.mp4
+          if grep -q '"ai"' "${{ inputs.ep }}"; then python3 make_edo2.py "${{ inputs.ep }}" out/edo.mp4; else python3 make_edo.py "${{ inputs.ep }}" out/edo.mp4; fi
           python3 tools/edo_check.py "${{ inputs.ep }}" out/edo.json
       - name: 保存
         if: ${{ always() }}
