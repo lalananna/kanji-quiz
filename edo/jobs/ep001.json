@@ -1,4 +1,4 @@
-{"slug": "edo-gen", "model": "RunDiffusion/Juggernaut-XL-v9", "steps": 32, "cfg": 5.0, "wait": 3600,
+{"slug": "edo-ep001", "model": "RunDiffusion/Juggernaut-XL-v9", "steps": 32, "cfg": 5.0, "wait": 3600,
  "negative": "lemon, broccoli, tomato, potato, chili, parsley, wasabi tube, plastic, glass bottle, metal pot with handle, modern kitchen, modern clothing, modern building, car, electric wire, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, cartoon, anime, illustration, painting, lowres, oversaturated",
  "items": [
   {"id": "s1_toro_bucket", "n": 3, "seed": 11, "prompt": "photorealistic close-up photo, Edo period Japan 1830s fish market, a large slab of fatty tuna belly otoro, pale pink with thick white fat marbling, tossed into a worn wooden bucket of fish scraps on the ground, straw mat, dim morning light, film grain, shallow depth of field, highly detailed"},
