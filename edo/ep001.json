@@ -1,0 +1,186 @@
+{
+ "no": 1,
+ "title": "江戸っ子、大トロを捨てていた",
+ "hook": [
+  "江戸っ子、",
+  "大トロを捨てていた"
+ ],
+ "next": "江戸のファストフード「屋台」",
+ "sources": {
+  "s_serai_maguro": {
+   "name": "サライ.jp「日本人はいつからまぐろを食べていたのか」（東京海洋大学 河野博教授）",
+   "url": "https://serai.jp/?p=113355"
+  },
+  "s_pres_kuruma": {
+   "name": "プレジデントオンライン（車浮代『江戸っ子の食養生』より）",
+   "url": "https://president.jp/articles/-/58427"
+  },
+  "s_pres_nagasaki": {
+   "name": "プレジデントオンライン（ながさき一生『最強の寿司ビジネス』より）",
+   "url": "https://president.jp/articles/-/113831"
+  },
+  "s_nazology": {
+   "name": "ナゾロジー「冷蔵庫もない江戸時代に刺し身はどうやって食べられていたのか？」",
+   "url": "https://nazology.kusuguru.co.jp/archives/133036/3"
+  },
+  "s_sowa": {
+   "name": "「不眠不休の鮪」（sowa-kai）",
+   "url": "https://www.sowa-kai.jp/wp/wp-content/uploads/2024/03/20150508-144131-7500.pdf"
+  },
+  "s_serai_negima": {
+   "name": "サライ.jp「ねぎま鍋」",
+   "url": "https://serai.jp/gourmet/351881"
+  },
+  "s_serai_meibutsu": {
+   "name": "サライ.jp「名物まぐろ料理」",
+   "url": "https://serai.jp/gourmet/114848"
+  },
+  "s_macaroni": {
+   "name": "macaroni「ねぎまなべ」",
+   "url": "https://macaro-ni.jp/66662"
+  },
+  "s_nippon": {
+   "name": "nippon.com「にっぽん食べ物図鑑」",
+   "url": "https://www.nippon.com/ja/japan-topics/c153360/"
+  },
+  "s_ddnavi": {
+   "name": "ダ・ヴィンチWeb「ねぎまの『ま』は『間』じゃない!?」",
+   "url": "https://ddnavi.com/article/d679049/a/"
+  }
+ },
+ "scenes": [
+  {
+   "img": "nihonbashi_asa",
+   "caption": "大トロ＝ゴミ扱い",
+   "move": "in",
+   "say": [
+    "今や高級寿司の代名詞、大トロ。",
+    "江戸の人は、これを捨てていました。"
+   ],
+   "sources": [
+    "s_serai_negima",
+    "s_macaroni",
+    "s_pres_kuruma"
+   ]
+  },
+  {
+   "img": "uogashi",
+   "caption": "マグロ＝格下の魚",
+   "move": "pan",
+   "say": [
+    "そもそも江戸で、マグロは格下の魚。",
+    "人気はタイやカツオでした。"
+   ],
+   "voice": [
+    "そもそも江戸で、マグロは、かくしたの魚。",
+    "人気は、タイや、カツオでした。"
+   ],
+   "sources": [
+    "s_pres_kuruma",
+    "s_serai_maguro",
+    "s_pres_nagasaki"
+   ]
+  },
+  {
+   "img": "tosa_katsuo",
+   "caption": "魚河岸まで数日",
+   "move": "up",
+   "say": [
+    "マグロが獲れるのは、沖の外海。",
+    "魚河岸まで早船でも数日。冷蔵庫もなく、すぐ傷みました。"
+   ],
+   "voice": [
+    "マグロがとれるのは、沖の、そとうみ。",
+    "うおがしまで、はやぶねでも数日。冷蔵庫もなく、すぐ、いたみました。"
+   ],
+   "sources": [
+    "s_serai_maguro",
+    "s_nazology"
+   ]
+  },
+  {
+   "img": "sushi_bowl",
+   "caption": "醤油に漬ける＝ヅケ",
+   "move": "in",
+   "say": [
+    "そこで江戸の後半、醤油に漬けて傷みにくくする「ヅケ」が広まり、",
+    "赤身は人気者に。"
+   ],
+   "voice": [
+    "そこで江戸の後半、しょうゆに漬けて、いたみにくくする、ヅケが広まり、",
+    "あかみは、人気者に。"
+   ],
+   "sources": [
+    "s_serai_maguro",
+    "s_sowa"
+   ]
+  },
+  {
+   "img": "sushi_plate",
+   "caption": "トロは醤油がしみない",
+   "move": "out",
+   "say": [
+    "でも脂の多いトロは、醤油がしみ込まず傷みやすい。",
+    "昭和の初めまでタダ同然でした。"
+   ],
+   "voice": [
+    "でも、あぶらの多いトロは、しょうゆが、しみこまず、いたみやすい。",
+    "昭和のはじめまで、タダ同然でした。"
+   ],
+   "sources": [
+    "s_serai_maguro",
+    "s_pres_kuruma",
+    "s_serai_meibutsu"
+   ]
+  },
+  {
+   "img": "nihonbashi_yuki",
+   "caption": "ねぎま鍋",
+   "move": "down",
+   "say": [
+    "そこで庶民は、トロをネギと醤油で煮て食べた。",
+    "これが「ねぎま鍋」。"
+   ],
+   "voice": [
+    "そこで、しょみんは、トロを、ネギと、しょうゆで煮て食べた。",
+    "これが、ねぎまなべ。"
+   ],
+   "sources": [
+    "s_serai_negima",
+    "s_serai_meibutsu"
+   ]
+  },
+  {
+   "img": "nihonbashi_dori",
+   "caption": "ねぎまの「ま」はマグロ",
+   "move": "in",
+   "say": [
+    "焼き鳥の「ねぎま」。",
+    "あの「ま」は、もともとマグロの「ま」だといわれています。"
+   ],
+   "voice": [
+    "焼き鳥の、ねぎま。",
+    "あの、まは、もともと、マグロの、まだと、いわれています。"
+   ],
+   "sources": [
+    "s_nippon",
+    "s_ddnavi"
+   ]
+  },
+  {
+   "img": "nihonbashi_asa",
+   "caption": "江戸の常識は、今の非常識",
+   "move": "out",
+   "end": true,
+   "say": [
+    "江戸の常識は、今の非常識。",
+    "次回は、江戸のファストフード「屋台」の話です。"
+   ],
+   "voice": [
+    "江戸の常識は、今の、ひじょうしき。",
+    "次回は、江戸のファストフード、屋台の話です。"
+   ],
+   "sources": []
+  }
+ ]
+}
