@@ -25,11 +25,12 @@ def k(*a, check=True):
     return r
 
 
-r = k("kernels", "push", "-p", d)
-if "error" in (r.stdout + r.stderr).lower():
+FETCH = os.environ.get("KAGGLE_FETCH_ONLY") == "1"   # 送らずに、前に送ったものの結果だけを待って受け取る
+r = k("kernels", "status", f"{user}/{slug}", check=False) if FETCH else k("kernels", "push", "-p", d)
+if not FETCH and "error" in (r.stdout + r.stderr).lower():
     print("::error::Kaggle に送れませんでした：" + (r.stdout + r.stderr).strip()[-300:])
     sys.exit(1)
-time.sleep(60)
+time.sleep(5 if FETCH else 60)
 t0 = time.time()
 while time.time() - t0 < JOBD.get("wait", 5400):
     r = k("kernels", "status", f"{user}/{slug}", check=False)

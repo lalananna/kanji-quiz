@@ -11,6 +11,9 @@ on:
       branch:
         description: "結果を保存するブランチ"
         default: "kaggle-out"
+      fetch_only:
+        description: "1 なら送らずに、前回の結果を待って受け取るだけ"
+        default: "0"
 permissions:
   contents: write
 jobs:
@@ -24,6 +27,7 @@ jobs:
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_FETCH_ONLY: ${{ inputs.fetch_only }}
         run: python3 tools/kaggle_run.py "${{ inputs.script }}" "${{ inputs.job }}" out
       - name: 保存
         if: ${{ always() }}
