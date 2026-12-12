@@ -1,0 +1,42 @@
+{
+ "no": 3,
+ "title": "江戸の銭湯、男女いっしょだった",
+ "punch": ["銭湯は", "男女混浴!?"],
+ "topline": "江戸の銭湯、男湯女湯なし",
+ "next": "江戸の時刻",
+ "sources": {
+  "s_imidas": {"name": "imidas 時代劇用語指南「銭湯」（山本博文）", "url": "https://imidas.jp/jidaigeki/detail/L-57-088-08-04-G252.html"},
+  "s_nippon_sento": {"name": "nippon.com「寛政の改革で混浴禁止に？お江戸銭湯よもやま話：『守貞漫稿』(その10)」", "url": "https://www.nippon.com/ja/japan-topics/g01098/"},
+  "s_daily": {"name": "デイリースポーツ「『男女混浴問題』昔は当たり前だった？江戸時代の銭湯事情」", "url": "https://www.daily.co.jp/society/life/2019/06/22/0012451647.shtml"},
+  "s_ddnavi": {"name": "ダ・ヴィンチWeb「挨拶してから入るのが江戸の銭湯マナー」（児玉雨子）", "url": "https://ddnavi.com/serial/1201647/a/"},
+  "s_waraku_sento": {"name": "和樂web「どんだけ混浴したいのよ！ペリーもドン引き」", "url": "https://intojapanwaraku.com/travel/85026/"}
+ },
+ "lines": [
+  {"say": "江戸の銭湯、男女いっしょでした。", "voice": "江戸の、せんとう、男女いっしょでした。", "style": "shout", "caption": "男女いっしょ!?",
+   "shots": ["sento_entrance", "couple_walk_in"], "sources": ["s_imidas", "s_waraku_sento", "s_daily", "s_ddnavi"]},
+  {"say": "今なら大問題。なぜそんなことに？", "voice": "今なら、大問題。なぜ、そんなことに？", "caption": "なぜ？",
+   "shots": ["modern_sento"], "fact": false},
+  {"say": "江戸で最初の銭湯は1591年といわれます。", "voice": "江戸で最初のせんとうは、せんごひゃくきゅうじゅういちねんと、いわれます。", "caption": "最初は1591年",
+   "shots": ["early_bathhouse"], "sources": ["s_imidas", "s_nippon_sento", "s_daily"]},
+  {"say": "湯船は1つ。男も女も同じ湯に入る。", "voice": "ゆぶねは、ひとつ。男も女も、同じ湯に入る。", "caption": "湯船は1つ",
+   "shots": ["empty_tub"], "sources": ["s_imidas", "s_waraku_sento", "s_nippon_sento"]},
+  {"say": "これを「入込湯」と呼びました。", "voice": "これを、いりこみゆと、呼びました。", "caption": "入込湯（いりこみゆ）",
+   "shots": ["wooden_buckets"], "sources": ["s_imidas", "s_waraku_sento"]},
+  {"say": "1791年、老中・松平定信が混浴を禁止！", "voice": "せんななひゃくきゅうじゅういちねん、ろうじゅう、まつだいらさだのぶが、こんよくを禁止！", "caption": "1791年 混浴禁止",
+   "shots": ["edict_board"], "sources": ["s_imidas", "s_ddnavi", "s_waraku_sento"]},
+  {"say": "ところが、混浴はなくならなかった。", "voice": "ところが、こんよくは、なくならなかった。", "caption": "でも、なくならない",
+   "shots": ["townsfolk_laugh"], "sources": ["s_imidas", "s_waraku_sento", "s_ddnavi"]},
+  {"say": "湯船を板で仕切っただけの銭湯も。", "voice": "ゆぶねを、板で、しきっただけの、せんとうも。", "caption": "板1枚で仕切る",
+   "shots": ["board_partition"], "sources": ["s_waraku_sento", "s_imidas"]},
+  {"say": "湯船の入口は、かがんでくぐる「ざくろ口」。", "voice": "ゆぶねの入口は、かがんでくぐる、ざくろぐち。", "caption": "くぐる「ざくろ口」",
+   "shots": ["zakuroguchi"], "sources": ["s_nippon_sento", "s_ddnavi"]},
+  {"say": "入るときは「冷え物でござい」とあいさつ。", "voice": "入るときは、ひえものでござい、と、あいさつ。", "caption": "「冷え物でござい」",
+   "shots": ["bow_greeting"], "sources": ["s_ddnavi", "s_daily"]},
+  {"say": "湯銭は大人8文ほどでした。", "voice": "ゆせんは、大人、はちもんほどでした。", "caption": "湯銭は8文ほど",
+   "shots": ["pay_coins"], "sources": ["s_nippon_sento", "s_daily"]},
+  {"say": "湯上がりは碁や将棋。銭湯は社交場でした。", "voice": "ゆあがりは、ごや、しょうぎ。せんとうは、社交場でした。", "caption": "銭湯＝社交場",
+   "shots": ["shogi_room"], "sources": ["s_imidas", "s_daily"]},
+  {"say": "次回は、江戸の時刻。フォローして待っててね！", "voice": "次回は、江戸の、じこく。フォローして、待っててね！", "caption": "次回：江戸の時刻",
+   "shots": ["temple_bell_day"], "fact": false, "end": true}
+ ]
+}

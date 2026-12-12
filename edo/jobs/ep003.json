@@ -1,0 +1,94 @@
+{
+ "slug": "edo-ep003",
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "steps": 30,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "nude, naked, nsfw, topless, bare chest, cleavage, bare skin, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres",
+ "items": [
+  {
+   "id": "sento_entrance",
+   "n": 2,
+   "seed": 500,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, exterior of a traditional wooden public bathhouse sento with a large indigo noren curtain at the entrance, townsmen and townswomen in plain cotton kimono carrying small towels walking in together, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "couple_walk_in",
+   "n": 2,
+   "seed": 510,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with chonmage topknot and a townswoman with a simple bun hairstyle, both fully dressed in plain cotton kimono, holding small wooden buckets and towels, walking side by side through a bathhouse noren curtain, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "modern_sento",
+   "n": 2,
+   "seed": 520,
+   "prompt": "photorealistic photo, interior of a clean modern Japanese public bath sento with a large mural of Mount Fuji on the tiled wall, empty bright bathtub with clear water, bright daylight, high-key, clean and sharp, highly detailed, professional photography, no people"
+  },
+  {
+   "id": "early_bathhouse",
+   "n": 2,
+   "seed": 530,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a simple old wooden bathhouse building by a river with steam rising from its roof, wooden bridge, townspeople in cotton kimono passing by, sunny morning, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "empty_tub",
+   "n": 2,
+   "seed": 540,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, interior of a bathhouse, one large square wooden bathtub full of steaming hot water, wooden walls, light coming through a high window, bright, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "wooden_buckets",
+   "n": 2,
+   "seed": 550,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, stacked small wooden bath buckets and folded cotton towels on a wet wooden washing floor of a public bathhouse, warm sunlight, steam, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "edict_board",
+   "n": 2,
+   "seed": 560,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a wooden public notice board kosatsu standing at a street corner, a samurai official in formal kamishimo pointing at it, curious townspeople in cotton kimono gathered around reading, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "townsfolk_laugh",
+   "n": 2,
+   "seed": 570,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, cheerful townspeople, men and women fully dressed in plain cotton kimono, chatting and laughing in front of a wooden bathhouse entrance, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "board_partition",
+   "n": 2,
+   "seed": 580,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, interior of a wooden bathhouse, a large steaming wooden bathtub divided in the middle by a single plain wooden board partition, wooden walls, light through a window, bright, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "zakuroguchi",
+   "n": 2,
+   "seed": 590,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, inside a bathhouse, a low decorated wooden entrance gate zakuroguchi with a carved and painted gable leading to the bathtub area, steam drifting out, wooden washing floor, bright warm light, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "bow_greeting",
+   "n": 2,
+   "seed": 600,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a polite man with chonmage topknot wearing a cotton yukata, bowing his head and smiling at a low wooden doorway inside a bathhouse, steam, bright warm light, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "pay_coins",
+   "n": 2,
+   "seed": 610,
+   "prompt": "photorealistic close-up photo, Edo period Japan 1830s, a hand placing a few round copper mon coins with square holes onto a raised wooden counter of a bathhouse reception, small towels nearby, warm light, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "shogi_room",
+   "n": 2,
+   "seed": 620,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a bright tatami room upstairs in a bathhouse, relaxed townsmen with chonmage topknots fully dressed in cotton yukata playing shogi and go, drinking tea, laughing, open shoji with sunlight, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "temple_bell_day",
+   "n": 2,
+   "seed": 630,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a large bronze temple bell hanging in a wooden bell tower at a Buddhist temple, a monk swinging the wooden log to ring it, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ]
+}
