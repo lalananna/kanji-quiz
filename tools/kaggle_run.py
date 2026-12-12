@@ -6,12 +6,13 @@ import json, os, subprocess, sys, tempfile, time
 
 script, job, out = sys.argv[1], sys.argv[2], sys.argv[3]
 user = os.environ["KAGGLE_USERNAME"]
-slug = "edo-gen"
+JOBD = json.load(open(job, encoding="utf-8"))
+slug = JOBD.get("slug", "edo-gen")
 d = tempfile.mkdtemp()
 code = open(script, encoding="utf-8").read().replace("__JOB__", open(job, encoding="utf-8").read())
 open(os.path.join(d, "run.py"), "w", encoding="utf-8").write(code)
 json.dump({"id": f"{user}/{slug}", "title": slug, "code_file": "run.py", "language": "python",
-           "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
+           "kernel_type": "script", "is_private": True, "enable_gpu": JOBD.get("gpu", True), "enable_internet": True,
            "dataset_sources": [], "competition_sources": [], "kernel_sources": []},
           open(os.path.join(d, "kernel-metadata.json"), "w"))
 
@@ -30,7 +31,7 @@ if "error" in (r.stdout + r.stderr).lower():
     sys.exit(1)
 time.sleep(60)
 t0 = time.time()
-while time.time() - t0 < 5400:
+while time.time() - t0 < JOBD.get("wait", 5400):
     r = k("kernels", "status", f"{user}/{slug}", check=False)
     s = (r.stdout + r.stderr).lower()
     if "complete" in s or "error" in s or "cancel" in s:
