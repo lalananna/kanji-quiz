@@ -1,0 +1,35 @@
+name: Kaggle の GPU で生成
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Kaggle で動かすスクリプト"
+        default: "kaggle/gen_images.py"
+      job:
+        description: "ジョブ（json）"
+        default: "edo/jobs/test.json"
+      branch:
+        description: "結果を保存するブランチ"
+        default: "kaggle-out"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q "kaggle>=1.8"
+      - name: Kaggle で実行
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+        run: python3 tools/kaggle_run.py "${{ inputs.script }}" "${{ inputs.job }}" out
+      - name: 保存
+        if: ${{ always() }}
+        run: |
+          mkdir -p out && cd out
+          git init -q && git checkout -q -b "${{ inputs.branch }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A . && git commit -qm "生成結果" --allow-empty && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "${{ inputs.branch }}"

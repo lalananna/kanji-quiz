@@ -1,0 +1,8 @@
+{"model": "RunDiffusion/Juggernaut-XL-v9", "steps": 30, "cfg": 5.0,
+ "negative": "modern clothing, modern building, car, electric wire, text, watermark, logo, blurry, deformed hands, extra fingers, cartoon, anime, lowres",
+ "items": [
+  {"id": "uogashi", "n": 2, "prompt": "photorealistic cinematic photo, Edo period Japan 1830s, Nihonbashi fish market at dawn, fishermen in indigo happi coats and headbands carrying a huge bluefin tuna on a pole, wooden stalls, bamboo baskets, morning mist, warm lantern light, 35mm film, shallow depth of field, highly detailed"},
+  {"id": "toro", "n": 2, "prompt": "photorealistic close-up food photo, Edo period Japan, a slab of fatty tuna toro discarded in a wooden bucket next to red lean tuna, rustic wooden cutting board, old iron knife, dim natural light, film grain, highly detailed"},
+  {"id": "zuke", "n": 2, "prompt": "photorealistic close-up food photo, Edo period Japan, slices of red tuna marinating in dark soy sauce in a ceramic bowl, wooden kitchen, steam, warm light, 35mm film, highly detailed"},
+  {"id": "negima", "n": 2, "prompt": "photorealistic cinematic photo, Edo period Japanese tenement nagaya at night, common people in kimono eating negima nabe hot pot of tuna and long green onion in soy broth over a charcoal brazier, steam, warm firelight, 35mm film, highly detailed"}
+ ]}
