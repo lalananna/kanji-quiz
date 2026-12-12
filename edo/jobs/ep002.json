@@ -1,0 +1,100 @@
+{
+ "slug": "edo-ep002",
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "steps": 30,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres",
+ "items": [
+  {
+   "id": "sushi_yatai_crowd",
+   "n": 2,
+   "seed": 300,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a small wooden street sushi stall yatai with a short noren curtain, cheerful townsmen with chonmage topknots in plain cotton kimono standing and eating nigiri sushi at the counter, busy street, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "grab_nigiri",
+   "n": 2,
+   "seed": 310,
+   "prompt": "photorealistic close-up photo, Edo period Japan 1830s, a townsman's hand with a cotton kimono sleeve grabbing a large nigiri sushi from a wooden tray at a street stall, others standing around, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "modern_sushi_counter",
+   "n": 2,
+   "seed": 320,
+   "prompt": "photorealistic photo, a modern luxury sushi restaurant with a long light hinoki wood counter and elegant nigiri sushi on a plate, bright daylight, high-key, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "three_yatai",
+   "n": 2,
+   "seed": 330,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a row of three small wooden food stalls on a lively street, one selling sushi, one selling soba noodles, one frying tempura on skewers, townspeople in cotton kimono gathering, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "standing_eat",
+   "n": 2,
+   "seed": 340,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful carpenter with chonmage topknot standing at a street stall eating a big piece of nigiri sushi with his fingers, smiling, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "coins_counter",
+   "n": 2,
+   "seed": 350,
+   "prompt": "photorealistic close-up photo, Edo period Japan 1830s, a few round copper mon coins with square holes placed on a wooden stall counter next to nigiri sushi on a bamboo leaf, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "soba_bowl",
+   "n": 2,
+   "seed": 360,
+   "prompt": "photorealistic food photo, a simple bowl of hot kake soba buckwheat noodles in dark broth with chopped green onion on a wooden stall counter, steam rising, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "id": "big_nigiri",
+   "n": 2,
+   "seed": 370,
+   "prompt": "photorealistic macro food photo, an extra large old-style nigiri sushi as big as a rice ball, topped with silvery vinegared gizzard shad kohada, on a bamboo leaf on light wood, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "id": "nigiri_in_hand",
+   "n": 2,
+   "seed": 380,
+   "prompt": "photorealistic close-up photo, a big old-style nigiri sushi the size of a rice ball held in a man's hand, cotton kimono sleeve, outdoor street stall, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "kohada_vinegar",
+   "n": 2,
+   "seed": 390,
+   "prompt": "photorealistic food photo, fillets of silvery gizzard shad kohada and boiled conger eel anago marinating in a shallow wooden tub with vinegar, traditional Japanese kitchen, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "id": "men_street",
+   "n": 2,
+   "seed": 400,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a busy Edo street full of young working men with chonmage topknots in short cotton happi coats and headbands, carrying tools and baskets, wooden shops, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "carpenters_lunch",
+   "n": 2,
+   "seed": 410,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a group of carpenters with chonmage topknots and headbands taking a lunch break at a street food stall, eating sushi and soba standing up, laughing, wooden building frame behind, sunny midday, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "hurry_eat",
+   "n": 2,
+   "seed": 420,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a busy townsman with chonmage topknot quickly popping a nigiri sushi into his mouth while already walking away from a street stall, motion, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "sushi_hands",
+   "n": 2,
+   "seed": 430,
+   "prompt": "photorealistic close-up photo, Edo period Japan 1830s, the hands of a sushi maker pressing rice and fish into nigiri sushi at a wooden street stall counter, cotton kimono sleeves tied back, sunny day, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "sento_street_day",
+   "n": 2,
+   "seed": 440,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, exterior of a traditional wooden public bathhouse sento with a big blue noren curtain at the entrance, townspeople in cotton kimono carrying small towels walking in, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "no": 2,
+ "title": "江戸の寿司、屋台の立ち食いだった",
+ "punch": [
+  "寿司は",
+  "立ち食い!?"
+ ],
+ "topline": "江戸の寿司＝屋台メシ",
+ "next": "江戸の銭湯",
+ "sources": {
+  "s_nippon_sushi": {
+   "name": "nippon.com「寿司は江戸の昔からお手軽ファストフードだった：『守貞漫稿』(その3)」",
+   "url": "https://www.nippon.com/ja/japan-topics/g00962/"
+  },
+  "s_waraku_sushi": {
+   "name": "和樂web「江戸の寿司屋のほとんどは屋台」",
+   "url": "https://intojapanwaraku.com/culture/90843/"
+  },
+  "s_gendai": {
+   "name": "FRaU（現代ビジネス）「江戸の三大食 寿司・そば・天ぷら」",
+   "url": "https://gendai.media/articles/-/62638"
+  },
+  "s_tsunagu": {
+   "name": "tsunagu Japan「寿司・蕎麦・天ぷらは江戸のファストフード」",
+   "url": "https://www.tsunagujapan.com/ja/wow_01605/"
+  },
+  "s_serai_kuruma": {
+   "name": "サライ.jp「握り寿司誕生の裏に『お酢の革命』あり！」（車浮代）",
+   "url": "https://serai.jp/hobby/1047042"
+  },
+  "s_kobe": {
+   "name": "神戸新聞NEXT「サイズは2～3倍！江戸時代の握り寿司事情」",
+   "url": "https://www.kobe-np.co.jp/rentoku/omoshiro/202109/sp/0014715379.shtml?pg=amp"
+  },
+  "s_serai_quiz": {
+   "name": "サライ.jp「江戸の食べ物クイズ」",
+   "url": "https://serai.jp/hobby/1023599/2"
+  },
+  "s_tokyo_arch": {
+   "name": "東京都公文書館「天保改革と江戸の食」",
+   "url": "https://www.soumu.metro.tokyo.lg.jp/01soumu/archives/0601ooedo10.pdf"
+  },
+  "s_kikkoman": {
+   "name": "キッコーマン食文化研究「FOOD CULTURE No.12」（江戸の外食）",
+   "url": "https://www.kikkoman.com/jp/kiifc/publication/foodculture/pdf/no12_j_002_006.pdf"
+  },
+  "s_bunshun": {
+   "name": "文春オンライン「立ち食いは屋台として誕生した」",
+   "url": "https://bunshun.jp/articles/-/12887"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の寿司は、屋台の立ち食いでした。",
+   "voice": "江戸の寿司は、屋台の、立ち食いでした。",
+   "style": "shout",
+   "caption": "寿司＝立ち食い!?",
+   "shots": [
+    "sushi_yatai_crowd",
+    "grab_nigiri"
+   ],
+   "sources": [
+    "s_waraku_sushi",
+    "s_nippon_sushi",
+    "s_bunshun"
+   ]
+  },
+  {
+   "say": "今は高級なイメージなのに、なぜ？",
+   "voice": "今は、高級なイメージなのに、なぜ？",
+   "caption": "なぜ？",
+   "shots": [
+    "modern_sushi_counter"
+   ],
+   "fact": false
+  },
+  {
+   "say": "寿司・そば・天ぷらは、江戸のファストフード。",
+   "voice": "寿司、そば、天ぷらは、江戸の、ファストフード。",
+   "caption": "江戸のファストフード",
+   "shots": [
+    "three_yatai"
+   ],
+   "sources": [
+    "s_gendai",
+    "s_tsunagu",
+    "s_nippon_sushi"
+   ]
+  },
+  {
+   "say": "立ったままサッと食べる、手軽な外食。",
+   "voice": "立ったまま、サッと食べる、手軽な外食。",
+   "caption": "サッと食べる",
+   "shots": [
+    "standing_eat"
+   ],
+   "sources": [
+    "s_bunshun",
+    "s_gendai"
+   ]
+  },
+  {
+   "say": "寿司1貫は8文ほど。そば1杯は16文。",
+   "voice": "寿司いっかんは、はちもんほど。そばいっぱいは、じゅうろくもん。",
+   "caption": "寿司8文・そば16文",
+   "shots": [
+    "coins_counter",
+    "soba_bowl"
+   ],
+   "sources": [
+    "s_nippon_sushi",
+    "s_serai_kuruma",
+    "s_serai_quiz",
+    "s_tokyo_arch"
+   ]
+  },
+  {
+   "say": "でも1貫の大きさは、今の2〜3倍！",
+   "voice": "でも、いっかんの大きさは、今の、にさんばい！",
+   "caption": "大きさ2〜3倍!",
+   "shots": [
+    "big_nigiri"
+   ],
+   "sources": [
+    "s_kobe",
+    "s_serai_kuruma"
+   ]
+  },
+  {
+   "say": "まるで、おにぎりのようなサイズです。",
+   "voice": "まるで、おにぎりのような、サイズです。",
+   "caption": "おにぎりサイズ",
+   "shots": [
+    "nigiri_in_hand"
+   ],
+   "sources": [
+    "s_serai_kuruma",
+    "s_gendai"
+   ]
+  },
+  {
+   "say": "冷蔵庫がないので、ネタは酢でしめたもの。",
+   "voice": "冷蔵庫がないので、ネタは、酢でしめたもの。",
+   "caption": "ネタは酢じめ",
+   "shots": [
+    "kohada_vinegar"
+   ],
+   "sources": [
+    "s_kobe",
+    "s_nippon_sushi"
+   ]
+  },
+  {
+   "say": "なぜ屋台が人気？江戸は独身男性の町。",
+   "voice": "なぜ、屋台が人気？江戸は、独身男性の町。",
+   "caption": "独身男性だらけ",
+   "shots": [
+    "men_street"
+   ],
+   "sources": [
+    "s_waraku_sushi",
+    "s_tsunagu",
+    "s_kikkoman"
+   ]
+  },
+  {
+   "say": "体を使う職人は、昼めしを屋台ですませた。",
+   "voice": "体を使う職人は、ひるめしを、屋台ですませた。",
+   "caption": "職人の昼めし",
+   "shots": [
+    "carpenters_lunch"
+   ],
+   "sources": [
+    "s_gendai",
+    "s_kikkoman"
+   ]
+  },
+  {
+   "say": "せっかちな江戸っ子にぴったりだったといわれます。",
+   "voice": "せっかちな江戸っ子に、ぴったりだったと、いわれます。",
+   "caption": "せっかちにぴったり",
+   "shots": [
+    "hurry_eat"
+   ],
+   "sources": [
+    "s_tsunagu",
+    "s_serai_kuruma"
+   ]
+  },
+  {
+   "say": "握り寿司が生まれたのも、江戸の後期です。",
+   "voice": "にぎりずしが生まれたのも、江戸の後期です。",
+   "caption": "握りは江戸生まれ",
+   "shots": [
+    "sushi_hands"
+   ],
+   "sources": [
+    "s_nippon_sushi",
+    "s_serai_quiz"
+   ]
+  },
+  {
+   "say": "次回は、江戸の銭湯。フォローして待っててね！",
+   "voice": "次回は、江戸の、せんとう。フォローして、待っててね！",
+   "caption": "次回：江戸の銭湯",
+   "shots": [
+    "sento_street_day"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ]
+}
