@@ -1,0 +1,198 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "otoro_bright_0.jpg",
+   "id": "otoro_bright",
+   "seed": 100,
+   "prompt": "photorealistic macro food photo, a thick slab of premium fatty tuna otoro with beautiful white fat marbling, glistening, on a light hinoki wood board, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "otoro_bright_1.jpg",
+   "id": "otoro_bright",
+   "seed": 101,
+   "prompt": "photorealistic macro food photo, a thick slab of premium fatty tuna otoro with beautiful white fat marbling, glistening, on a light hinoki wood board, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "toss_bucket_0.jpg",
+   "id": "toss_bucket",
+   "seed": 110,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a fishmonger with chonmage topknot tossing a piece of fatty pale pink tuna belly into a wooden scrap bucket at an outdoor fish stall, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "toss_bucket_1.jpg",
+   "id": "toss_bucket",
+   "seed": 111,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a fishmonger with chonmage topknot tossing a piece of fatty pale pink tuna belly into a wooden scrap bucket at an outdoor fish stall, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "modern_otoro_nigiri_0.jpg",
+   "id": "modern_otoro_nigiri",
+   "seed": 120,
+   "prompt": "photorealistic food photo, two pieces of otoro fatty tuna nigiri sushi on a light wooden sushi counter, modern high-end sushi restaurant, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "modern_otoro_nigiri_1.jpg",
+   "id": "modern_otoro_nigiri",
+   "seed": 121,
+   "prompt": "photorealistic food photo, two pieces of otoro fatty tuna nigiri sushi on a light wooden sushi counter, modern high-end sushi restaurant, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "uogashi_day_0.jpg",
+   "id": "uogashi_day",
+   "seed": 130,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, busy riverside fish market in morning sunshine, a whole giant bluefin tuna lying on wooden planks, fishmongers with chonmage topknots in short indigo happi coats, straw-roofed stalls, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "uogashi_day_1.jpg",
+   "id": "uogashi_day",
+   "seed": 131,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, busy riverside fish market in morning sunshine, a whole giant bluefin tuna lying on wooden planks, fishmongers with chonmage topknots in short indigo happi coats, straw-roofed stalls, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "tai_katsuo_0.jpg",
+   "id": "tai_katsuo",
+   "seed": 140,
+   "prompt": "photorealistic food photo, a whole red sea bream tai and a whole skipjack bonito katsuo displayed on a bamboo tray at a traditional Japanese fish stall, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "tai_katsuo_1.jpg",
+   "id": "tai_katsuo",
+   "seed": 141,
+   "prompt": "photorealistic food photo, a whole red sea bream tai and a whole skipjack bonito katsuo displayed on a bamboo tray at a traditional Japanese fish stall, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "open_sea_sunny_0.jpg",
+   "id": "open_sea_sunny",
+   "seed": 150,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, small wooden fishing boats with square sails far out on the blue open ocean, sunny sky, white waves, aerial view, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "open_sea_sunny_1.jpg",
+   "id": "open_sea_sunny",
+   "seed": 151,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, small wooden fishing boats with square sails far out on the blue open ocean, sunny sky, white waves, aerial view, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "boat_rowing_0.jpg",
+   "id": "boat_rowing",
+   "seed": 160,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, fishermen in headbands rowing a long wooden boat hard across the sea toward a distant coast, splashing oars, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "boat_rowing_1.jpg",
+   "id": "boat_rowing",
+   "seed": 161,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, fishermen in headbands rowing a long wooden boat hard across the sea toward a distant coast, splashing oars, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "tuna_on_boat_0.jpg",
+   "id": "tuna_on_boat",
+   "seed": 170,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a big bluefin tuna lying on the deck of a wooden fishing boat under the hot sun, fishermen wiping sweat, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "tuna_on_boat_1.jpg",
+   "id": "tuna_on_boat",
+   "seed": 171,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a big bluefin tuna lying on the deck of a wooden fishing boat under the hot sun, fishermen wiping sweat, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "zuke_0.jpg",
+   "id": "zuke",
+   "seed": 180,
+   "prompt": "photorealistic food photo, deep red lean tuna akami slices marinating in dark soy sauce in a small wooden tub, traditional Japanese kitchen, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "zuke_1.jpg",
+   "id": "zuke",
+   "seed": 181,
+   "prompt": "photorealistic food photo, deep red lean tuna akami slices marinating in dark soy sauce in a small wooden tub, traditional Japanese kitchen, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "sushi_yatai_0.jpg",
+   "id": "sushi_yatai",
+   "seed": 190,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a street sushi stall yatai with a wooden counter and noren curtain, a sushi maker with chonmage serving red tuna nigiri to cheerful townspeople, daytime, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "sushi_yatai_1.jpg",
+   "id": "sushi_yatai",
+   "seed": 191,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a street sushi stall yatai with a wooden counter and noren curtain, a sushi maker with chonmage serving red tuna nigiri to cheerful townspeople, daytime, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "toro_soy_0.jpg",
+   "id": "toro_soy",
+   "seed": 200,
+   "prompt": "photorealistic macro food photo, fatty tuna toro with white fat marbling, drops of soy sauce beading up and rolling off its oily surface, light wood board, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "toro_soy_1.jpg",
+   "id": "toro_soy",
+   "seed": 201,
+   "prompt": "photorealistic macro food photo, fatty tuna toro with white fat marbling, drops of soy sauce beading up and rolling off its oily surface, light wood board, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "toro_cheap_0.jpg",
+   "id": "toro_cheap",
+   "seed": 210,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a fishmonger cheerfully handing a large chunk of fatty tuna toro wrapped in a bamboo leaf to a smiling townswoman for almost nothing, outdoor market, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "toro_cheap_1.jpg",
+   "id": "toro_cheap",
+   "seed": 211,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a fishmonger cheerfully handing a large chunk of fatty tuna toro wrapped in a bamboo leaf to a smiling townswoman for almost nothing, outdoor market, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "nabe_closeup_0.jpg",
+   "id": "nabe_closeup",
+   "seed": 220,
+   "prompt": "photorealistic food photo, an iron hot pot of tuna chunks and long green onion negi simmering in soy broth, steam rising, traditional Japanese setting, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "nabe_closeup_1.jpg",
+   "id": "nabe_closeup",
+   "seed": 221,
+   "prompt": "photorealistic food photo, an iron hot pot of tuna chunks and long green onion negi simmering in soy broth, steam rising, traditional Japanese setting, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "people_eating_0.jpg",
+   "id": "people_eating",
+   "seed": 230,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, cheerful common townspeople in plain cotton kimono eating tuna and green onion hot pot together in a bright tatami room with open shoji, laughing, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "people_eating_1.jpg",
+   "id": "people_eating",
+   "seed": 231,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, cheerful common townspeople in plain cotton kimono eating tuna and green onion hot pot together in a bright tatami room with open shoji, laughing, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "yakitori_0.jpg",
+   "id": "yakitori",
+   "seed": 240,
+   "prompt": "photorealistic food photo, negima yakitori skewers of grilled chicken and long green onion with glossy sauce on a plate, bright izakaya counter, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "yakitori_1.jpg",
+   "id": "yakitori",
+   "seed": 241,
+   "prompt": "photorealistic food photo, negima yakitori skewers of grilled chicken and long green onion with glossy sauce on a plate, bright izakaya counter, bright natural daylight, high-key, vivid appetizing colors, professional food photography, sharp focus, highly detailed"
+  },
+  {
+   "file": "edo_street_day_0.jpg",
+   "id": "edo_street_day",
+   "seed": 250,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, lively merchant street in Edo on a sunny day, wooden shops with noren curtains, townspeople in colorful kimono walking, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "edo_street_day_1.jpg",
+   "id": "edo_street_day",
+   "seed": 251,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, lively merchant street in Edo on a sunny day, wooden shops with noren curtains, townspeople in colorful kimono walking, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 1056.5550673007965
+}
