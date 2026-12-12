@@ -1,0 +1,42 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "board_partition_0.jpg",
+   "id": "board_partition",
+   "seed": 900,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, interior of a wooden public bathhouse, one long rectangular wooden bathtub full of steaming water, a single tall plain wooden plank wall standing upright in the middle of the bathtub splitting it into a left half and a right half, wooden walls, sunlight through a window, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "board_partition_1.jpg",
+   "id": "board_partition",
+   "seed": 901,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, interior of a wooden public bathhouse, one long rectangular wooden bathtub full of steaming water, a single tall plain wooden plank wall standing upright in the middle of the bathtub splitting it into a left half and a right half, wooden walls, sunlight through a window, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "zakuroguchi_0.jpg",
+   "id": "zakuroguchi",
+   "seed": 910,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, inside a public bathhouse, a wooden wall with a very low wide opening at the bottom, only waist high, above it an ornate carved and colorfully painted wooden gable like a small shrine roof, steam drifting out of the low opening, wooden washing floor with small wooden buckets in front, warm light, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "zakuroguchi_1.jpg",
+   "id": "zakuroguchi",
+   "seed": 911,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, inside a public bathhouse, a wooden wall with a very low wide opening at the bottom, only waist high, above it an ornate carved and colorfully painted wooden gable like a small shrine roof, steam drifting out of the low opening, wooden washing floor with small wooden buckets in front, warm light, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "couple_walk_in_0.jpg",
+   "id": "couple_walk_in",
+   "seed": 920,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling middle-aged townsman with chonmage topknot in a plain brown cotton kimono and his wife with a simple bun hairstyle in a plain striped cotton kimono, both fully dressed, each holding a small wooden bucket and a cotton tenugui towel, walking together toward a bathhouse entrance with an indigo noren curtain, sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "couple_walk_in_1.jpg",
+   "id": "couple_walk_in",
+   "seed": 921,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling middle-aged townsman with chonmage topknot in a plain brown cotton kimono and his wife with a simple bun hairstyle in a plain striped cotton kimono, both fully dressed, each holding a small wooden bucket and a cotton tenugui towel, walking together toward a bathhouse entrance with an indigo noren curtain, sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 226.04853463172913
+}
