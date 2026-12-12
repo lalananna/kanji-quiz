@@ -1,11 +1,12 @@
 {
  "no": 1,
- "title": "江戸っ子、大トロを捨てていた",
- "hook": [
-  "江戸っ子、",
-  "大トロを捨てていた"
+ "title": "大トロ、江戸ではゴミだった",
+ "punch": [
+  "大トロ＝",
+  "ゴミ!?"
  ],
- "next": "江戸のファストフード「屋台」",
+ "topline": "江戸っ子、大トロを捨ててた",
+ "next": "江戸の屋台メシ",
  "sources": {
   "s_serai_maguro": {
    "name": "サライ.jp「日本人はいつからまぐろを食べていたのか」（東京海洋大学 河野博教授）",
@@ -48,147 +49,181 @@
    "url": "https://ddnavi.com/article/d679049/a/"
   }
  },
- "scenes": [
+ "lines": [
   {
-   "img": "nihonbashi_asa",
-   "caption": "大トロ＝ゴミ扱い",
-   "move": "in",
-   "say": [
-    "今や高級寿司の代名詞、大トロ。",
-    "江戸の人は、これを捨てていました。"
+   "say": "大トロ、江戸ではゴミでした。",
+   "voice": "おおトロ、江戸では、ゴミでした。",
+   "style": "shout",
+   "caption": "大トロ＝ゴミ!?",
+   "shots": [
+    "otoro_bright",
+    "toss_bucket"
    ],
    "sources": [
     "s_serai_negima",
     "s_macaroni",
     "s_pres_kuruma"
-   ],
-   "ai": "edo/ai/ep001/s5_toro_soy_1.jpg"
+   ]
   },
   {
-   "img": "uogashi",
-   "caption": "マグロ＝格下の魚",
-   "move": "pan",
-   "say": [
-    "そもそも江戸で、マグロは格下の魚。",
-    "人気はタイやカツオでした。"
+   "say": "今は高級寿司の代名詞なのに、なぜ？",
+   "voice": "今は、高級寿司の代名詞なのに、なぜ？",
+   "caption": "なぜ？",
+   "shots": [
+    "modern_otoro_nigiri"
    ],
-   "voice": [
-    "そもそも江戸で、マグロは、かくしたの魚。",
-    "人気は、タイや、カツオでした。"
+   "fact": false
+  },
+  {
+   "say": "そもそも江戸では、マグロ自体が格下の魚。",
+   "voice": "そもそも江戸では、マグロ自体が、かくしたの魚。",
+   "caption": "マグロ＝格下",
+   "shots": [
+    "uogashi_day"
    ],
    "sources": [
     "s_pres_kuruma",
     "s_serai_maguro",
     "s_pres_nagasaki"
-   ],
-   "ai": "edo/ai/ep001/s2_uogashi_tuna_1.jpg"
+   ]
   },
   {
-   "img": "tosa_katsuo",
-   "caption": "魚河岸まで数日",
-   "move": "up",
-   "say": [
-    "マグロが獲れるのは、沖の外海。",
-    "魚河岸まで早船でも数日。冷蔵庫もなく、すぐ傷みました。"
+   "say": "人気はタイやカツオでした。",
+   "voice": "人気は、タイや、カツオでした。",
+   "caption": "人気はタイ・カツオ",
+   "shots": [
+    "tai_katsuo"
    ],
-   "voice": [
-    "マグロがとれるのは、沖の、そとうみ。",
-    "うおがしまで、はやぶねでも数日。冷蔵庫もなく、すぐ、いたみました。"
+   "sources": [
+    "s_pres_kuruma",
+    "s_pres_nagasaki"
+   ]
+  },
+  {
+   "say": "理由は、遠い沖でしか獲れないから。",
+   "voice": "理由は、遠い沖でしか、とれないから。",
+   "caption": "獲れるのは遠い沖",
+   "shots": [
+    "open_sea_sunny"
    ],
    "sources": [
     "s_serai_maguro",
     "s_nazology"
-   ],
-   "ai": "edo/ai/ep001/s3_open_sea_2.jpg"
+   ]
   },
   {
-   "img": "sushi_bowl",
-   "caption": "醤油に漬ける＝ヅケ",
-   "move": "in",
-   "say": [
-    "そこで江戸の後半、醤油に漬けて傷みにくくする「ヅケ」が広まり、",
-    "赤身は人気者に。"
+   "say": "冷蔵庫もなく、魚河岸に着くころには傷んでいた。",
+   "voice": "冷蔵庫もなく、うおがしに着くころには、いたんでいた。",
+   "caption": "着く前に傷む",
+   "shots": [
+    "boat_rowing",
+    "tuna_on_boat"
    ],
-   "voice": [
-    "そこで江戸の後半、しょうゆに漬けて、いたみにくくする、ヅケが広まり、",
-    "あかみは、人気者に。"
+   "sources": [
+    "s_serai_maguro",
+    "s_nazology"
+   ]
+  },
+  {
+   "say": "そこで広まったのが、醤油漬けの「ヅケ」。",
+   "voice": "そこで広まったのが、しょうゆづけの、ヅケ。",
+   "caption": "醤油漬け＝ヅケ",
+   "shots": [
+    "zuke"
    ],
    "sources": [
     "s_serai_maguro",
     "s_sowa"
-   ],
-   "ai": "edo/ai/ep001/s4_zuke_1.jpg"
+   ]
   },
   {
-   "img": "sushi_plate",
-   "caption": "トロは醤油がしみない",
-   "move": "in",
-   "say": [
-    "でも脂の多いトロは、醤油がしみ込まず傷みやすい。",
-    "昭和の初めまでタダ同然でした。"
-   ],
-   "voice": [
-    "でも、あぶらの多いトロは、しょうゆが、しみこまず、いたみやすい。",
-    "昭和のはじめまで、タダ同然でした。"
+   "say": "赤身は一気に人気者に。",
+   "voice": "あかみは、一気に、人気者に。",
+   "caption": "赤身、大出世",
+   "shots": [
+    "sushi_yatai"
    ],
    "sources": [
     "s_serai_maguro",
-    "s_pres_kuruma",
-    "s_serai_meibutsu"
-   ],
-   "ai": "edo/ai/ep001/s5_toro_soy_2.jpg"
+    "s_sowa"
+   ]
   },
   {
-   "img": "nihonbashi_yuki",
-   "caption": "ねぎま鍋",
-   "move": "down",
-   "say": [
-    "そこで庶民は、トロをネギと醤油で煮て食べた。",
-    "これが「ねぎま鍋」。"
+   "say": "でもトロは、脂で醤油がしみず、すぐ傷む。",
+   "voice": "でもトロは、あぶらで、しょうゆがしみず、すぐいたむ。",
+   "caption": "トロは醤油をはじく",
+   "shots": [
+    "toro_soy"
    ],
-   "voice": [
-    "そこで、しょみんは、トロを、ネギと、しょうゆで煮て食べた。",
-    "これが、ねぎまなべ。"
+   "sources": [
+    "s_serai_maguro",
+    "s_serai_meibutsu"
+   ]
+  },
+  {
+   "say": "だから昭和の初めまで、タダ同然。",
+   "voice": "だから、昭和のはじめまで、タダ同然。",
+   "caption": "昭和までタダ同然",
+   "shots": [
+    "toro_cheap"
+   ],
+   "sources": [
+    "s_pres_kuruma",
+    "s_serai_maguro"
+   ]
+  },
+  {
+   "say": "庶民はネギと煮て食べた。これが「ねぎま鍋」。",
+   "voice": "しょみんは、ネギと煮て食べた。これが、ねぎまなべ。",
+   "caption": "ねぎま鍋",
+   "shots": [
+    "nabe_closeup",
+    "people_eating"
    ],
    "sources": [
     "s_serai_negima",
     "s_serai_meibutsu"
-   ],
-   "ai": "edo/ai/ep001/s6_negima_nabe_1.jpg"
+   ]
   },
   {
-   "img": "nihonbashi_dori",
-   "caption": "ねぎまの「ま」はマグロ",
-   "move": "in",
-   "say": [
-    "焼き鳥の「ねぎま」。",
-    "あの「ま」は、もともとマグロの「ま」だといわれています。"
-   ],
-   "voice": [
-    "焼き鳥の、ねぎま。",
-    "あの、まは、もともと、マグロの、まだと、いわれています。"
+   "say": "焼き鳥の「ねぎま」の「ま」も、もとはマグロといわれます。",
+   "voice": "焼き鳥の、ねぎまの、まも、もとは、マグロといわれます。",
+   "caption": "ねぎまの「ま」＝マグロ",
+   "shots": [
+    "yakitori"
    ],
    "sources": [
     "s_nippon",
     "s_ddnavi"
-   ],
-   "ai": "edo/ai/ep001/s7_yakitori_0.jpg"
+   ]
   },
   {
-   "img": "nihonbashi_asa",
-   "caption": "江戸の常識は、今の非常識",
-   "move": "out",
-   "end": true,
-   "say": [
-    "江戸の常識は、今の非常識。",
-    "次回は、江戸のファストフード「屋台」の話です。"
+   "say": "次回は、江戸の屋台メシ。フォローして待っててね！",
+   "voice": "次回は、江戸の、屋台メシ。フォローして、待っててね！",
+   "caption": "次回：江戸の屋台メシ",
+   "shots": [
+    "edo_street_day"
    ],
-   "voice": [
-    "江戸の常識は、今の、ひじょうしき。",
-    "次回は、江戸のファストフード、屋台の話です。"
-   ],
-   "sources": [],
-   "ai": "edo/ai/ep001/s8_edo_street_0.jpg"
+   "fact": false,
+   "end": true
   }
- ]
+ ],
+ "pick": {
+  "otoro_bright": "otoro_bright_0",
+  "toss_bucket": "toss_bucket_0",
+  "modern_otoro_nigiri": "modern_otoro_nigiri_0",
+  "uogashi_day": "uogashi_day_0",
+  "tai_katsuo": "tai_katsuo_0",
+  "open_sea_sunny": "open_sea_sunny_0",
+  "boat_rowing": "boat_rowing_1",
+  "tuna_on_boat": "tuna_on_boat_0",
+  "zuke": "zuke_0",
+  "sushi_yatai": "sushi_yatai_0",
+  "toro_soy": "toro_soy_1",
+  "toro_cheap": "toro_cheap_0",
+  "nabe_closeup": "nabe_closeup_1",
+  "people_eating": "people_eating_0",
+  "yakitori": "yakitori_0",
+  "edo_street_day": "edo_street_day_1"
+ }
 }

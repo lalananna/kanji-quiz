@@ -35,7 +35,7 @@ jobs:
           VOICEVOX_URL: http://127.0.0.1:50021
         run: |
           mkdir -p out
-          if grep -q '"ai"' "${{ inputs.ep }}"; then python3 make_edo2.py "${{ inputs.ep }}" out/edo.mp4; else python3 make_edo.py "${{ inputs.ep }}" out/edo.mp4; fi
+          if grep -q '"lines"' "${{ inputs.ep }}"; then python3 make_edo3.py "${{ inputs.ep }}" out/edo.mp4; elif grep -q '"ai"' "${{ inputs.ep }}"; then python3 make_edo2.py "${{ inputs.ep }}" out/edo.mp4; else python3 make_edo.py "${{ inputs.ep }}" out/edo.mp4; fi
           python3 tools/edo_check.py "${{ inputs.ep }}" out/edo.json
       - name: 保存
         if: ${{ always() }}

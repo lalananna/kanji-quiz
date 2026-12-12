@@ -64,6 +64,9 @@ def _resample(x, sr):
 DEFAULT_STYLES = {"normal": [13, -0.08], "calm": [84, -0.08], "whisper": [86, -0.08], "shout": [81, -0.03]}
 
 
+SPEED_MUL = 1.0   # 呼び出し側でまとめて速くするとき（江戸の常識は 1.2 前後）
+
+
 def tts(text, style="normal"):
     """style: normal（ふつう）/ calm（しっとり）/ whisper（ささやき）/ shout（叫ぶ）"""
     url = os.environ.get("VOICEVOX_URL")
@@ -72,7 +75,7 @@ def tts(text, style="normal"):
         spk, pitch = (cfg.get("styles") or DEFAULT_STYLES).get(style, DEFAULT_STYLES["normal"])
         q = json.load(urllib.request.urlopen(urllib.request.Request(
             f"{url}/audio_query?text={urllib.parse.quote(text)}&speaker={spk}", method="POST"), timeout=120))
-        q["speedScale"] = float(cfg.get("speed", 1.05)) * (1.12 if style == "shout" else 1.0)
+        q["speedScale"] = float(cfg.get("speed", 1.05)) * (1.12 if style == "shout" else 1.0) * SPEED_MUL
         q["pitchScale"] = pitch
         q["intonationScale"] = 1.5 if style == "shout" else 1.15
         q["volumeScale"] = 1.0
@@ -89,7 +92,7 @@ def tts(text, style="normal"):
     else:  # 確認用（低い声に寄せる）
         import pyopenjtalk
         ht = {"normal": -3, "calm": -4, "whisper": -5, "shout": -1}.get(style, -3)
-        x, sr = pyopenjtalk.tts(text, speed=1.0 if style != "shout" else 1.15, half_tone=ht)
+        x, sr = pyopenjtalk.tts(text, speed=(1.0 if style != "shout" else 1.15) * SPEED_MUL, half_tone=ht)
         x = x.astype(np.float32) / 32768
     x = _resample(x, sr)
     x = x / (np.max(np.abs(x)) or 1) * 0.9
