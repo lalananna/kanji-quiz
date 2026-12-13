@@ -1,0 +1,66 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "bell_ring_0.jpg",
+   "id": "bell_ring",
+   "seed": 1500,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a huge dark bronze Japanese bonsho temple bell, cylindrical with rows of raised knobs, hanging under the tiled roof of a small open wooden bell house at a Buddhist temple, a monk pulling a rope to swing a horizontal wooden log beam against the bell, sunny, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "bell_ring_1.jpg",
+   "id": "bell_ring",
+   "seed": 1501,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a huge dark bronze Japanese bonsho temple bell, cylindrical with rows of raised knobs, hanging under the tiled roof of a small open wooden bell house at a Buddhist temple, a monk pulling a rope to swing a horizontal wooden log beam against the bell, sunny, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "wadokei_0.jpg",
+   "id": "wadokei",
+   "seed": 1510,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of an antique Japanese wadokei lantern clock in a brass case on top of a tall black lacquered wooden stand, the dial shows twelve Chinese zodiac kanji characters, single hour hand, small bell on top, bright tatami room with shoji, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "wadokei_1.jpg",
+   "id": "wadokei",
+   "seed": 1511,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of an antique Japanese wadokei lantern clock in a brass case on top of a tall black lacquered wooden stand, the dial shows twelve Chinese zodiac kanji characters, single hour hand, small bell on top, bright tatami room with shoji, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "shakudokei_0.jpg",
+   "id": "shakudokei",
+   "seed": 1520,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of an antique Japanese pillar clock shaku-dokei hanging on a wooden pillar, a long narrow vertical wooden case with a slot and small brass hour plates along the slot, bright tatami room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "shakudokei_1.jpg",
+   "id": "shakudokei",
+   "seed": 1521,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of an antique Japanese pillar clock shaku-dokei hanging on a wooden pillar, a long narrow vertical wooden case with a slot and small brass hour plates along the slot, bright tatami room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "oyatsu_0.jpg",
+   "id": "oyatsu",
+   "seed": 1530,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling mother and her young son in plain cotton kimono sitting on a wooden veranda, each holding a bamboo skewer of three round dango rice dumplings, a plate of dango and cups of green tea between them, sunny garden, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "oyatsu_1.jpg",
+   "id": "oyatsu",
+   "seed": 1531,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling mother and her young son in plain cotton kimono sitting on a wooden veranda, each holding a bamboo skewer of three round dango rice dumplings, a plate of dango and cups of green tea between them, sunny garden, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "meiji_clocktower_0.jpg",
+   "id": "meiji_clocktower",
+   "seed": 1540,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, Meiji era Japan 1870s, a two-story white wooden building with a small square clock tower on the roof, unpaved dirt street, a rickshaw, people in kimono with topknots walking, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "meiji_clocktower_1.jpg",
+   "id": "meiji_clocktower",
+   "seed": 1541,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, Meiji era Japan 1870s, a two-story white wooden building with a small square clock tower on the roof, unpaved dirt street, a rickshaw, people in kimono with topknots walking, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 339.847208738327
+}
