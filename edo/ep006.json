@@ -58,8 +58,8 @@
    ]
   },
   {
-   "say": "ただの魚に、なぜそんな大金を？",
-   "voice": "ただの、さかなに、なぜ、そんな、たいきんを？",
+   "say": "ただの魚に、なぜ大金を？",
+   "voice": "ただの、さかなに、なぜ、たいきんを？",
    "caption": "なぜ？",
    "shots": [
     "surprised_man"
@@ -80,19 +80,6 @@
    ]
   },
   {
-   "say": "季節は旧暦の4月ごろ、初夏のごちそう。",
-   "voice": "きせつは、きゅうれきの、しがつごろ、しょかの、ごちそう。",
-   "caption": "初夏のごちそう",
-   "shots": [
-    "green_hills"
-   ],
-   "sources": [
-    "s_imidas",
-    "s_waraku_katsuo",
-    "s_ndl_kaleido"
-   ]
-  },
-  {
    "say": "「目には青葉 山ほととぎす 初鰹」",
    "voice": "めには、あおば、やまほととぎす、はつがつお。",
    "caption": "目には青葉…",
@@ -106,25 +93,15 @@
    ]
   },
   {
-   "say": "カツオは鎌倉など、相模湾の沖でとれました。",
-   "voice": "かつおは、かまくらなど、さがみわんの、おきで、とれました。",
-   "caption": "鎌倉の沖でとれる",
-   "shots": [
-    "fishing_boats"
-   ],
-   "sources": [
-    "s_serai_quiz",
-    "s_imidas"
-   ]
-  },
-  {
-   "say": "魚は、こぎ手の多い速い船で江戸へ急ぎました。",
-   "voice": "さかなは、こぎての、おおい、はやい、ふねで、えどへ、いそぎました。",
-   "caption": "速い船で江戸へ",
+   "say": "カツオは鎌倉の沖から、速い船で江戸へ。",
+   "voice": "かつおは、かまくらの、おきから、はやい、ふねで、えどへ。",
+   "caption": "鎌倉沖から速い船で",
    "shots": [
     "fast_boat"
    ],
    "sources": [
+    "s_serai_quiz",
+    "s_imidas",
     "s_japanknowledge",
     "s_kikkoman"
    ]
@@ -142,8 +119,8 @@
    ]
   },
   {
-   "say": "今なら十数万円以上ともいわれる値段です。",
-   "voice": "いまなら、じゅうすうまんえん、いじょうとも、いわれる、ねだんです。",
+   "say": "今なら十数万円以上ともいわれます。",
+   "voice": "いまなら、じゅうすうまんえん、いじょうとも、いわれます。",
    "caption": "今なら十数万円以上!?",
    "shots": [
     "shock2"
@@ -214,9 +191,7 @@
   "surprised_man": "surprised_man_1",
   "shock2": "surprised_man_0",
   "katsuo_tub": "katsuo_tub_0",
-  "green_hills": "green_hills_0",
   "poet": "poet_1",
-  "fishing_boats": "fishing_boats_1",
   "fast_boat": "fast_boat_1",
   "actor_buy": "actor_buy_0",
   "angry_wife": "angry_wife_0",
