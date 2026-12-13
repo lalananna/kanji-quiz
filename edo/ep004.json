@@ -2,7 +2,7 @@
  "no": 4,
  "title": "江戸の1時間、季節で長さが変わった",
  "punch": [
-  "江戸の時間は",
+  "江戸の時間",
   "伸び縮み!?"
  ],
  "topline": "江戸の時刻、夏と冬でちがう",
@@ -133,18 +133,6 @@
    ]
   },
   {
-   "say": "四つの次は、また九つに戻ります。",
-   "voice": "よっつの次は、また、ここのつに、もどります。",
-   "caption": "四つの次は九つ",
-   "shots": [
-    "bell_tower_town"
-   ],
-   "sources": [
-    "s_waraku2",
-    "s_seiko"
-   ]
-  },
-  {
    "say": "昼の九つは、太陽が真南に来るとき。",
    "voice": "ひるの、ここのつは、たいようが、まみなみに来るとき。",
    "caption": "昼九つ＝お昼",
@@ -226,7 +214,6 @@
   "summer_field": "summer_field_0",
   "winter_hurry": "winter_hurry_1",
   "bell_ring": "bell_ring_0",
-  "bell_tower_town": "bell_tower_town_0",
   "noon_market": "noon_market_0",
   "listen_bell": "listen_bell_0",
   "oyatsu": "oyatsu_1",
