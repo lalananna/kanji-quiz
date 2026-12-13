@@ -80,6 +80,19 @@
    ]
   },
   {
+   "say": "旧暦4月ごろ、初夏の味でした。",
+   "voice": "きゅうれきの、しがつごろ、しょかの、あじでした。",
+   "caption": "初夏の味",
+   "shots": [
+    "green_hills"
+   ],
+   "sources": [
+    "s_imidas",
+    "s_waraku_katsuo",
+    "s_ndl_kaleido"
+   ]
+  },
+  {
    "say": "「目には青葉 山ほととぎす 初鰹」",
    "voice": "めには、あおば、やまほととぎす、はつがつお。",
    "caption": "目には青葉…",
@@ -197,6 +210,7 @@
   "angry_wife": "angry_wife_0",
   "proud_man": "proud_man_0",
   "sashimi": "cover_1",
-  "futon_carry": "futon_carry_1"
+  "futon_carry": "futon_carry_1",
+  "green_hills": "green_hills_0"
  }
 }
