@@ -1,0 +1,18 @@
+name: サムネの研究用に画像を集める
+on:
+  workflow_dispatch:
+    inputs:
+      list:
+        default: "research/thumbs.txt"
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/fetch_thumbs.py "${{ inputs.list }}" out
+      - run: |
+          cd out && git init -q && git checkout -q -b research-thumbs
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "研究用" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" research-thumbs
