@@ -146,7 +146,7 @@
    "voice": "いまなら、じゅうすうまんえん、いじょうとも、いわれる、ねだんです。",
    "caption": "今なら十数万円以上!?",
    "shots": [
-    "koban"
+    "shock2"
    ],
    "sources": [
     "s_kikkoman",
@@ -207,5 +207,21 @@
    "初鰹",
    "3両!?"
   ]
+ },
+ "pick": {
+  "cover": "cover_0",
+  "pay_gold": "pay_gold_0",
+  "surprised_man": "surprised_man_1",
+  "shock2": "surprised_man_0",
+  "katsuo_tub": "katsuo_tub_0",
+  "green_hills": "green_hills_0",
+  "poet": "poet_1",
+  "fishing_boats": "fishing_boats_1",
+  "fast_boat": "fast_boat_1",
+  "actor_buy": "actor_buy_0",
+  "angry_wife": "angry_wife_0",
+  "proud_man": "proud_man_0",
+  "sashimi": "cover_1",
+  "futon_carry": "futon_carry_1"
  }
 }
