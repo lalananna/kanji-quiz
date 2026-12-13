@@ -216,5 +216,22 @@
    "fact": false,
    "end": true
   }
- ]
+ ],
+ "pick": {
+  "summer_day": "summer_day_0",
+  "winter_day": "winter_day_0",
+  "puzzled_man": "puzzled_man_0",
+  "sunrise_bridge": "sunrise_bridge_0",
+  "shop_open": "shop_open_0",
+  "summer_field": "summer_field_0",
+  "winter_hurry": "winter_hurry_1",
+  "bell_ring": "bell_ring_0",
+  "bell_tower_town": "bell_tower_town_0",
+  "noon_market": "noon_market_0",
+  "listen_bell": "listen_bell_0",
+  "oyatsu": "oyatsu_1",
+  "wadokei": "wadokei_0",
+  "meiji_clocktower": "wadokei_1",
+  "recycle_peddler": "recycle_peddler_0"
+ }
 }

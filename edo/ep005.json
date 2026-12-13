@@ -36,7 +36,6 @@
    "style": "shout",
    "caption": "灰が売れる!?",
    "shots": [
-    "kamado_ash",
     "ash_buyer"
    ],
    "sources": [
@@ -201,5 +200,21 @@
    "fact": false,
    "end": true
   }
- ]
+ ],
+ "pick": {
+  "ash_buyer": "ash_buyer_0",
+  "surprised_wife": "surprised_wife_0",
+  "ash_trade": "ash_trade_0",
+  "dyed_cloth": "dyed_cloth_0",
+  "paper_buyer": "paper_buyer_1",
+  "paper_making": "paper_making_0",
+  "umbrella_frames": "umbrella_frames_0",
+  "candle_wax": "candle_wax_0",
+  "tinker_pot": "tinker_pot_0",
+  "bowl_repair": "bowl_repair_0",
+  "kimono_shop": "kimono_shop_1",
+  "farmer_buckets": "farmer_buckets_1",
+  "clean_town": "clean_town_0",
+  "katsuo": "katsuo_1"
+ }
 }
