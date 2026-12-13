@@ -176,18 +176,6 @@
    ]
   },
   {
-   "say": "江戸は「持たない暮らし」の町だったんです。",
-   "voice": "えどは、もたない、くらしの、まち、だったんです。",
-   "caption": "持たない暮らし",
-   "shots": [
-    "happy_family"
-   ],
-   "sources": [
-    "s_eonet",
-    "s_econews"
-   ]
-  },
-  {
    "say": "次回は、江戸の歯みがき。フォローして待っててね！",
    "voice": "じかいは、えどの、はみがき。フォローして、まっててね！",
    "caption": "次回：江戸の歯みがき",
@@ -224,7 +212,6 @@
   "pots": "pots_0",
   "haregi": "haregi_1",
   "cloth_shelf": "cloth_shelf_0",
-  "happy_family": "happy_family_1",
   "futon_carry": "cover_1"
  }
 }
