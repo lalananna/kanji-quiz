@@ -1,0 +1,100 @@
+{
+ "slug": "edo-ep005",
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "steps": 30,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "salmon, orange fish, nude, naked, nsfw, topless, bare chest, cleavage, bare skin, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres",
+ "items": [
+  {
+   "id": "kamado_ash",
+   "n": 2,
+   "seed": 1200,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a bright Edo kitchen with an earthen kamado stove, grey wood ash in the stove opening, wooden pot, sunlight from a window, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "ash_buyer",
+   "n": 2,
+   "seed": 1210,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling peddler with chonmage topknot carrying woven baskets full of grey ash on a shoulder pole, sunny Edo backstreet of wooden row houses, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "surprised_wife",
+   "n": 2,
+   "seed": 1220,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townswoman with a simple bun hairstyle in a plain striped cotton kimono looking surprised and delighted, holding a few copper coins, sunny doorway, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "ash_trade",
+   "n": 2,
+   "seed": 1230,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a townswoman pouring grey ash from a wooden box into a peddler's basket at the door of a wooden row house, the peddler handing her copper coins, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "dyed_cloth",
+   "n": 2,
+   "seed": 1240,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, long strips of freshly dyed cotton cloth in red, yellow and brown hanging to dry on bamboo poles in the sun, a craftsman working, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "paper_buyer",
+   "n": 2,
+   "seed": 1250,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a peddler with chonmage topknot carrying a big woven basket on his back stuffed with old waste paper, walking through a sunny Edo street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "paper_making",
+   "n": 2,
+   "seed": 1260,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a craftsman making washi paper, lifting a bamboo screen from a wooden vat of milky water, sheets of paper drying on boards in the sun, outdoor workshop, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "umbrella_frames",
+   "n": 2,
+   "seed": 1270,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, an outdoor workshop with old bamboo umbrella frames stacked up and a craftsman gluing fresh oiled paper onto a wagasa umbrella, colorful finished umbrellas drying in the sun, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "candle_wax",
+   "n": 2,
+   "seed": 1280,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a Japanese warosoku candle on a brass candlestick with melted wax drips running down, a hand collecting the wax drips into a small wooden box, bright room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "tinker_pot",
+   "n": 2,
+   "seed": 1290,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a tinker craftsman with chonmage topknot repairing a hole in an iron cooking pot with a small charcoal fire and hand bellows, sitting on a sunny street, curious child watching, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "bowl_repair",
+   "n": 2,
+   "seed": 1300,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a craftsman fixing broken ceramic rice bowls, fitting the pieces together carefully, many bowls on a wooden tray, sunny shop front, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "kimono_shop",
+   "n": 2,
+   "seed": 1310,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a used clothing shop in Edo with many plain cotton kimonos hanging on bamboo poles, a townswoman choosing one, the shopkeeper smiling, sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "farmer_buckets",
+   "n": 2,
+   "seed": 1320,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a farmer with a straw hat carrying two lidded wooden buckets on a shoulder pole walking from the town toward green vegetable fields, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "clean_town",
+   "n": 2,
+   "seed": 1330,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a clean tidy Edo street of wooden shops, swept ground, people in cotton kimono, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "katsuo",
+   "n": 2,
+   "seed": 1340,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful fishmonger with chonmage topknot carrying fresh whole bonito skipjack tuna fish with silver blue striped bellies in a wooden tub on a shoulder pole, running through a sunny Edo street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ]
+}
