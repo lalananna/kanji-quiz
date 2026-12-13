@@ -1,0 +1,168 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 3000,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a laughing townsman with chonmage topknot hairstyle, plain cotton kimono hugging a huge fluffy colorful patterned cotton futon quilt, motion, wooden shop behind, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 3001,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a laughing townsman with chonmage topknot hairstyle, plain cotton kimono hugging a huge fluffy colorful patterned cotton futon quilt, motion, wooden shop behind, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 3002,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a laughing townsman with chonmage topknot hairstyle, plain cotton kimono hugging a huge fluffy colorful patterned cotton futon quilt, motion, wooden shop behind, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_0.jpg",
+   "id": "surprised_man",
+   "seed": 3010,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a townsman with chonmage topknot hairstyle, plain cotton kimono looking very surprised with wide eyes and open mouth pointing at a folded futon quilt, sunny wooden street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_1.jpg",
+   "id": "surprised_man",
+   "seed": 3011,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a townsman with chonmage topknot hairstyle, plain cotton kimono looking very surprised with wide eyes and open mouth pointing at a folded futon quilt, sunny wooden street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "rental_shop_0.jpg",
+   "id": "rental_shop",
+   "seed": 3020,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, the open front of an Edo period shop with stacks of colorful folded cotton futon quilts, kimonos hanging on bamboo poles, wooden pots and mosquito nets on shelves, noren curtain, shopkeeper with chonmage smiling, sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "rental_shop_1.jpg",
+   "id": "rental_shop",
+   "seed": 3021,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, the open front of an Edo period shop with stacks of colorful folded cotton futon quilts, kimonos hanging on bamboo poles, wooden pots and mosquito nets on shelves, noren curtain, shopkeeper with chonmage smiling, sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "shop_counter_0.jpg",
+   "id": "shop_counter",
+   "seed": 3030,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling shopkeeper with chonmage topknot sitting at a low wooden counter with a wooden soroban abacus and a ledger book, handing a folded futon to a customer, bright shop interior, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "shop_counter_1.jpg",
+   "id": "shop_counter",
+   "seed": 3031,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling shopkeeper with chonmage topknot sitting at a low wooden counter with a wooden soroban abacus and a ledger book, handing a folded futon to a customer, bright shop interior, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "nagaya_room_0.jpg",
+   "id": "nagaya_room",
+   "seed": 3040,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a tiny bright Edo period nagaya row house room with four and a half tatami mats, a small earthen kitchen area with a clay stove, a folding screen, a few belongings, sunlight through paper shoji door, no closet, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "nagaya_room_1.jpg",
+   "id": "nagaya_room",
+   "seed": 3041,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a tiny bright Edo period nagaya row house room with four and a half tatami mats, a small earthen kitchen area with a clay stove, a folding screen, a few belongings, sunlight through paper shoji door, no closet, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "hikeshi_0.jpg",
+   "id": "hikeshi",
+   "seed": 3050,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, Edo period firemen hikeshi in indigo happi coats with a matoi standard on a wooden roof, crowd watching, daytime, blue sky, no flames, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "hikeshi_1.jpg",
+   "id": "hikeshi",
+   "seed": 3051,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, Edo period firemen hikeshi in indigo happi coats with a matoi standard on a wooden roof, crowd watching, daytime, blue sky, no flames, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "kaya_0.jpg",
+   "id": "kaya",
+   "seed": 3060,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a large light green Japanese kaya mosquito net hanging in a bright tatami room, a mother and child sitting inside smiling, summer, sliding doors open to a green garden, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "kaya_1.jpg",
+   "id": "kaya",
+   "seed": 3061,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a large light green Japanese kaya mosquito net hanging in a bright tatami room, a mother and child sitting inside smiling, summer, sliding doors open to a green garden, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "kaimaki_0.jpg",
+   "id": "kaimaki",
+   "seed": 3070,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a happy townsman with chonmage topknot hairstyle, plain cotton kimono wrapped in a thick padded kaimaki sleeping kimono quilt with sleeves, sitting on tatami next to a ceramic hibachi brazier, bright room, winter morning sunlight, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "kaimaki_1.jpg",
+   "id": "kaimaki",
+   "seed": 3071,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a happy townsman with chonmage topknot hairstyle, plain cotton kimono wrapped in a thick padded kaimaki sleeping kimono quilt with sleeves, sitting on tatami next to a ceramic hibachi brazier, bright room, winter morning sunlight, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "pots_0.jpg",
+   "id": "pots",
+   "seed": 3080,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, rows of black iron cooking pots, rice kettles with wooden lids and rolled tatami mats lined up in front of an Edo period shop, sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "pots_1.jpg",
+   "id": "pots",
+   "seed": 3081,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, rows of black iron cooking pots, rice kettles with wooden lids and rolled tatami mats lined up in front of an Edo period shop, sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "haregi_0.jpg",
+   "id": "haregi",
+   "seed": 3090,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling young townswoman with a traditional shimada hairstyle trying on a bright colorful festive silk kimono in a shop, shopkeeper holding the sleeve, natural makeup, bright room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "haregi_1.jpg",
+   "id": "haregi",
+   "seed": 3091,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling young townswoman with a traditional shimada hairstyle trying on a bright colorful festive silk kimono in a shop, shopkeeper holding the sleeve, natural makeup, bright room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cloth_shelf_0.jpg",
+   "id": "cloth_shelf",
+   "seed": 3100,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, neatly folded long white cotton cloth strips and plain cotton garments stacked on wooden shelves in an Edo shop, no people, bright, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cloth_shelf_1.jpg",
+   "id": "cloth_shelf",
+   "seed": 3101,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, neatly folded long white cotton cloth strips and plain cotton garments stacked on wooden shelves in an Edo shop, no people, bright, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "happy_family_0.jpg",
+   "id": "happy_family",
+   "seed": 3110,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a happy family, father with chonmage topknot hairstyle, plain cotton kimono, mother with a simple bun hairstyle and child, laughing in front of their wooden nagaya row house, sunny alley, well and laundry, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "happy_family_1.jpg",
+   "id": "happy_family",
+   "seed": 3111,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a happy family, father with chonmage topknot hairstyle, plain cotton kimono, mother with a simple bun hairstyle and child, laughing in front of their wooden nagaya row house, sunny alley, well and laundry, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "toothbrush_0.jpg",
+   "id": "toothbrush",
+   "seed": 3120,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of Edo period wooden fusayoji toothbrushes with frayed tips and a small paper packet of tooth powder on a wooden tray, bright, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "toothbrush_1.jpg",
+   "id": "toothbrush",
+   "seed": 3121,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of Edo period wooden fusayoji toothbrushes with frayed tips and a small paper packet of tooth powder on a wooden tray, bright, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 846.160772562027
+}
