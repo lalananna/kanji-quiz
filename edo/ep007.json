@@ -204,6 +204,27 @@
   "words": [
    "布団は",
    "借りる!?"
-  ]
+  ],
+  "focus": [
+   0.5,
+   1.0
+  ],
+  "zoom": 1.3
+ },
+ "pick": {
+  "cover": "cover_1",
+  "surprised_man": "surprised_man_2",
+  "toothbrush": "toothbrush_0",
+  "rental_shop": "rental_shop_0",
+  "shop_counter": "shop_counter_1",
+  "nagaya_room": "nagaya_room_0",
+  "hikeshi": "hikeshi_0",
+  "kaya": "kaya_0",
+  "kaimaki": "kaimaki_0",
+  "pots": "pots_0",
+  "haregi": "haregi_1",
+  "cloth_shelf": "cloth_shelf_0",
+  "happy_family": "happy_family_1",
+  "futon_carry": "cover_1"
  }
 }
