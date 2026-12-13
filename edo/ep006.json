@@ -1,0 +1,211 @@
+{
+ "no": 6,
+ "title": "江戸っ子、初鰹1本に3両払った",
+ "punch": [
+  "初鰹1本",
+  "3両!?"
+ ],
+ "topline": "江戸っ子は初物好き",
+ "next": "江戸のレンタル屋",
+ "sources": {
+  "s_imidas": {
+   "name": "imidas 歳時記「初鰹」（谷村鯛夢）",
+   "url": "https://imidas.jp/rekigyoji/detail/L-55-122-08-05-G222.html"
+  },
+  "s_waraku_katsuo": {
+   "name": "和樂web「初鰹」（森有貴子）",
+   "url": "https://intojapanwaraku.com/rock/gourmet-rock/87444/"
+  },
+  "s_tokyosports": {
+   "name": "東スポWEB「初ガツオ」（石原結實）",
+   "url": "https://www.tokyo-sports.co.jp/articles/-/167866"
+  },
+  "s_kikkoman": {
+   "name": "キッコーマン国際食文化研究センター『FOOD CULTURE』No.16「江戸の魚食文化」",
+   "url": "https://www.kikkoman.com/jp/kiifc/publication/foodculture/pdf/no16_j_005_010.pdf"
+  },
+  "s_serai_health": {
+   "name": "サライ.jp「江戸の初鰹」（車浮代）",
+   "url": "https://serai.jp/health/1078920"
+  },
+  "s_ndl_kaleido": {
+   "name": "国立国会図書館「本の万華鏡」第30回 江戸の食",
+   "url": "https://www.ndl.go.jp/kaleido/entry/30/2.html"
+  },
+  "s_serai_quiz": {
+   "name": "サライ.jp「江戸の狂歌クイズ」",
+   "url": "https://serai.jp/hobby/1023599/2"
+  },
+  "s_japanknowledge": {
+   "name": "ジャパンナレッジ「江戸の魚と押送船」",
+   "url": "https://japanknowledge.com/articles/edolove/002.html"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸っ子は、カツオ1本に3両も払いました。",
+   "voice": "えどっこは、かつお、いっぽんに、さんりょうも、はらいました。",
+   "style": "shout",
+   "caption": "カツオ1本3両!?",
+   "shots": [
+    "pay_gold"
+   ],
+   "sources": [
+    "s_imidas",
+    "s_waraku_katsuo",
+    "s_kikkoman",
+    "s_serai_health"
+   ]
+  },
+  {
+   "say": "ただの魚に、なぜそんな大金を？",
+   "voice": "ただの、さかなに、なぜ、そんな、たいきんを？",
+   "caption": "なぜ？",
+   "shots": [
+    "surprised_man"
+   ],
+   "fact": false
+  },
+  {
+   "say": "それは、その年はじめての「初鰹」だから。",
+   "voice": "それは、そのとし、はじめての、はつがつお、だから。",
+   "caption": "初鰹",
+   "shots": [
+    "katsuo_tub"
+   ],
+   "sources": [
+    "s_imidas",
+    "s_waraku_katsuo",
+    "s_kikkoman"
+   ]
+  },
+  {
+   "say": "季節は旧暦の4月ごろ、初夏のごちそう。",
+   "voice": "きせつは、きゅうれきの、しがつごろ、しょかの、ごちそう。",
+   "caption": "初夏のごちそう",
+   "shots": [
+    "green_hills"
+   ],
+   "sources": [
+    "s_imidas",
+    "s_waraku_katsuo",
+    "s_ndl_kaleido"
+   ]
+  },
+  {
+   "say": "「目には青葉 山ほととぎす 初鰹」",
+   "voice": "めには、あおば、やまほととぎす、はつがつお。",
+   "caption": "目には青葉…",
+   "shots": [
+    "poet"
+   ],
+   "sources": [
+    "s_imidas",
+    "s_waraku_katsuo",
+    "s_tokyosports"
+   ]
+  },
+  {
+   "say": "カツオは鎌倉など、相模湾の沖でとれました。",
+   "voice": "かつおは、かまくらなど、さがみわんの、おきで、とれました。",
+   "caption": "鎌倉の沖でとれる",
+   "shots": [
+    "fishing_boats"
+   ],
+   "sources": [
+    "s_serai_quiz",
+    "s_imidas"
+   ]
+  },
+  {
+   "say": "魚は、こぎ手の多い速い船で江戸へ急ぎました。",
+   "voice": "さかなは、こぎての、おおい、はやい、ふねで、えどへ、いそぎました。",
+   "caption": "速い船で江戸へ",
+   "shots": [
+    "fast_boat"
+   ],
+   "sources": [
+    "s_japanknowledge",
+    "s_kikkoman"
+   ]
+  },
+  {
+   "say": "歌舞伎役者の中村歌右衛門も、1本3両で買ったそう。",
+   "voice": "かぶきやくしゃの、なかむら、うたえもんも、いっぽん、さんりょうで、かったそう。",
+   "caption": "役者も3両で購入",
+   "shots": [
+    "actor_buy"
+   ],
+   "sources": [
+    "s_imidas",
+    "s_serai_health"
+   ]
+  },
+  {
+   "say": "今なら十数万円以上ともいわれる値段です。",
+   "voice": "いまなら、じゅうすうまんえん、いじょうとも、いわれる、ねだんです。",
+   "caption": "今なら十数万円以上!?",
+   "shots": [
+    "koban"
+   ],
+   "sources": [
+    "s_kikkoman",
+    "s_serai_health"
+   ]
+  },
+  {
+   "say": "「女房を質に入れても初鰹」という川柳まで。",
+   "voice": "にょうぼうを、しちに、いれても、はつがつお、という、せんりゅうまで。",
+   "caption": "女房を質に入れても",
+   "shots": [
+    "angry_wife"
+   ],
+   "sources": [
+    "s_waraku_katsuo",
+    "s_imidas"
+   ]
+  },
+  {
+   "say": "人より先に食べたい！という見栄でした。",
+   "voice": "ひとより、さきに、たべたい！という、みえでした。",
+   "caption": "江戸っ子の見栄",
+   "shots": [
+    "proud_man"
+   ],
+   "sources": [
+    "s_waraku_katsuo",
+    "s_ndl_kaleido"
+   ]
+  },
+  {
+   "say": "食べ方は、からし醤油が定番でした。",
+   "voice": "たべかたは、からしじょうゆが、ていばんでした。",
+   "caption": "からし醤油で",
+   "shots": [
+    "sashimi"
+   ],
+   "sources": [
+    "s_serai_health",
+    "s_tokyosports"
+   ]
+  },
+  {
+   "say": "次回は、江戸のレンタル屋。フォローして待っててね！",
+   "voice": "じかいは、えどの、レンタルや。フォローして、まっててね！",
+   "caption": "次回：江戸のレンタル屋",
+   "shots": [
+    "futon_carry"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸っ子が大金を払った魚",
+  "words": [
+   "初鰹",
+   "3両!?"
+  ]
+ }
+}

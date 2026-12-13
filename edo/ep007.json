@@ -1,0 +1,209 @@
+{
+ "no": 7,
+ "title": "江戸の布団は、借りるものだった",
+ "punch": [
+  "布団は",
+  "借りる!?"
+ ],
+ "topline": "江戸のレンタル屋",
+ "next": "江戸の歯みがき",
+ "sources": {
+  "s_softbank": {
+   "name": "ソフトバンクニュース「江戸時代のシェアリングエコノミー」（江戸東京博物館 市川寛明）",
+   "url": "https://www.softbank.jp/sbnews/entry/20200220_01"
+  },
+  "s_eonet": {
+   "name": "醤油の豆知識「江戸庶民の暮らし(1) 裏長屋と損料屋・古着屋」",
+   "url": "https://www.eonet.ne.jp/~shoyu/mametisiki/reference-8.html"
+  },
+  "s_econews": {
+   "name": "エコニュース「損料屋が支える物を持たない生活」",
+   "url": "https://econews.jp/column/imamukashi/5315/"
+  },
+  "s_koubo": {
+   "name": "公募ガイド「時代小説のいろは3：町人の生活・江戸のビジネス」",
+   "url": "https://koubo.jp/article/25616"
+  },
+  "s_spaceship": {
+   "name": "Spaceship Earth「江戸時代の暮らしに学ぶ」",
+   "url": "https://spaceshipearth.jp/edo/"
+  },
+  "s_waraku_rental": {
+   "name": "和樂web「江戸の貸本屋」",
+   "url": "https://intojapanwaraku.com/rock/culture-rock/128664/"
+  },
+  "s_waraku_fundoshi": {
+   "name": "和樂web「ふんどしの歴史」",
+   "url": "https://intojapanwaraku.com/rock/culture-rock/114676/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の庶民は、布団を買わずに借りていました。",
+   "voice": "えどの、しょみんは、ふとんを、かわずに、かりていました。",
+   "style": "shout",
+   "caption": "布団はレンタル!?",
+   "shots": [
+    "futon_carry"
+   ],
+   "sources": [
+    "s_softbank",
+    "s_eonet",
+    "s_econews"
+   ]
+  },
+  {
+   "say": "毎晩寝る布団まで借りる？なぜ？",
+   "voice": "まいばん、ねる、ふとんまで、かりる？なぜ？",
+   "caption": "なぜ？",
+   "shots": [
+    "surprised_man"
+   ],
+   "fact": false
+  },
+  {
+   "say": "貸していたのは「損料屋」というお店。",
+   "voice": "かしていたのは、そんりょうや、という、おみせ。",
+   "caption": "損料屋",
+   "shots": [
+    "rental_shop"
+   ],
+   "sources": [
+    "s_softbank",
+    "s_eonet",
+    "s_koubo"
+   ]
+  },
+  {
+   "say": "傷んだ分の代金「損料」をもらって貸しました。",
+   "voice": "いたんだ、ぶんの、だいきん、そんりょうを、もらって、かしました。",
+   "caption": "傷み代＝損料",
+   "shots": [
+    "shop_counter"
+   ],
+   "sources": [
+    "s_softbank",
+    "s_eonet"
+   ]
+  },
+  {
+   "say": "長屋の部屋は4畳半ほどで、押し入れもなし。",
+   "voice": "ながやの、へやは、よじょうはんほどで、おしいれも、なし。",
+   "caption": "4畳半・押し入れなし",
+   "shots": [
+    "nagaya_room"
+   ],
+   "sources": [
+    "s_koubo",
+    "s_eonet",
+    "s_spaceship"
+   ]
+  },
+  {
+   "say": "しかも火事が多く、物を持たないのが一番。",
+   "voice": "しかも、かじが、おおく、ものを、もたないのが、いちばん。",
+   "caption": "火事が多い",
+   "shots": [
+    "hikeshi"
+   ],
+   "sources": [
+    "s_softbank",
+    "s_eonet",
+    "s_econews"
+   ]
+  },
+  {
+   "say": "夏は、蚊帳を借りて蚊よけに。",
+   "voice": "なつは、かやを、かりて、かよけに。",
+   "caption": "夏は蚊帳",
+   "shots": [
+    "kaya"
+   ],
+   "sources": [
+    "s_softbank",
+    "s_econews",
+    "s_eonet"
+   ]
+  },
+  {
+   "say": "冬は、あったかい「かいまき」布団を借りました。",
+   "voice": "ふゆは、あったかい、かいまき、ぶとんを、かりました。",
+   "caption": "冬はかいまき",
+   "shots": [
+    "kaimaki"
+   ],
+   "sources": [
+    "s_econews",
+    "s_softbank"
+   ]
+  },
+  {
+   "say": "鍋や釜、畳まで借りられました。",
+   "voice": "なべや、かま、たたみまで、かりられました。",
+   "caption": "鍋も釜も畳も",
+   "shots": [
+    "pots"
+   ],
+   "sources": [
+    "s_eonet",
+    "s_econews",
+    "s_waraku_rental"
+   ]
+  },
+  {
+   "say": "お祝いの日の晴れ着も、借りて着ました。",
+   "voice": "おいわいの、ひの、はれぎも、かりて、きました。",
+   "caption": "晴れ着もレンタル",
+   "shots": [
+    "haregi"
+   ],
+   "sources": [
+    "s_eonet",
+    "s_econews",
+    "s_softbank"
+   ]
+  },
+  {
+   "say": "ふんどしまで借りた、という話もあるんです。",
+   "voice": "ふんどしまで、かりた、という、はなしも、あるんです。",
+   "caption": "ふんどしまで!?",
+   "shots": [
+    "cloth_shelf"
+   ],
+   "sources": [
+    "s_waraku_fundoshi",
+    "s_econews"
+   ]
+  },
+  {
+   "say": "江戸は「持たない暮らし」の町だったんです。",
+   "voice": "えどは、もたない、くらしの、まち、だったんです。",
+   "caption": "持たない暮らし",
+   "shots": [
+    "happy_family"
+   ],
+   "sources": [
+    "s_eonet",
+    "s_econews"
+   ]
+  },
+  {
+   "say": "次回は、江戸の歯みがき。フォローして待っててね！",
+   "voice": "じかいは、えどの、はみがき。フォローして、まっててね！",
+   "caption": "次回：江戸の歯みがき",
+   "shots": [
+    "toothbrush"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の庶民の常識",
+  "words": [
+   "布団は",
+   "借りる!?"
+  ]
+ }
+}
