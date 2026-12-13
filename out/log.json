@@ -1,0 +1,72 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 3500,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a laughing townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono carrying a huge rolled-up thick colorful patterned cotton futon quilt in both arms, walking toward the camera, sunny Edo street with wooden shops, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 3501,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a laughing townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono carrying a huge rolled-up thick colorful patterned cotton futon quilt in both arms, walking toward the camera, sunny Edo street with wooden shops, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 3502,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a laughing townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono carrying a huge rolled-up thick colorful patterned cotton futon quilt in both arms, walking toward the camera, sunny Edo street with wooden shops, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "futon_carry_0.jpg",
+   "id": "futon_carry",
+   "seed": 3510,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono carrying a big folded colorful cotton futon quilt on his back with a rope, walking out of a wooden shop with a noren curtain, sunny Edo street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "futon_carry_1.jpg",
+   "id": "futon_carry",
+   "seed": 3511,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono carrying a big folded colorful cotton futon quilt on his back with a rope, walking out of a wooden shop with a noren curtain, sunny Edo street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_0.jpg",
+   "id": "surprised_man",
+   "seed": 3520,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, comically shocked face, jaw dropped, eyes wide open, eyebrows raised high, both hands raised, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_1.jpg",
+   "id": "surprised_man",
+   "seed": 3521,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, comically shocked face, jaw dropped, eyes wide open, eyebrows raised high, both hands raised, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_2.jpg",
+   "id": "surprised_man",
+   "seed": 3522,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, comically shocked face, jaw dropped, eyes wide open, eyebrows raised high, both hands raised, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "toothbrush_0.jpg",
+   "id": "toothbrush",
+   "seed": 3530,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of Edo period fusayoji toothpicks, thin pale willow wood sticks with one end crushed into soft white fibers like a small tassel brush, lying on a plain wooden tray beside a small ceramic dish of white tooth powder, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "toothbrush_1.jpg",
+   "id": "toothbrush",
+   "seed": 3531,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of Edo period fusayoji toothpicks, thin pale willow wood sticks with one end crushed into soft white fibers like a small tassel brush, lying on a plain wooden tray beside a small ceramic dish of white tooth powder, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "toothbrush_2.jpg",
+   "id": "toothbrush",
+   "seed": 3532,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of Edo period fusayoji toothpicks, thin pale willow wood sticks with one end crushed into soft white fibers like a small tassel brush, lying on a plain wooden tray beside a small ceramic dish of white tooth powder, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 418.84334683418274
+}
