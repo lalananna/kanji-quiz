@@ -1,0 +1,42 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "kamado_ash_0.jpg",
+   "id": "kamado_ash",
+   "seed": 1700,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, inside a traditional Japanese doma kitchen with an earthen floor, a white clay kamado cooking stove with round iron rice pots with wooden lids on top, grey wood ash spilling out of the fire openings, firewood stacked nearby, sunlight through a wooden lattice window, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "kamado_ash_1.jpg",
+   "id": "kamado_ash",
+   "seed": 1701,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, inside a traditional Japanese doma kitchen with an earthen floor, a white clay kamado cooking stove with round iron rice pots with wooden lids on top, grey wood ash spilling out of the fire openings, firewood stacked nearby, sunlight through a wooden lattice window, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "ash_buyer_0.jpg",
+   "id": "ash_buyer",
+   "seed": 1710,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling peddler with chonmage topknot in a plain indigo cotton kimono carrying two woven baskets filled with grey ash hanging from a wooden shoulder pole, walking on an unpaved dirt backstreet between wooden row houses nagaya, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "ash_buyer_1.jpg",
+   "id": "ash_buyer",
+   "seed": 1711,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling peddler with chonmage topknot in a plain indigo cotton kimono carrying two woven baskets filled with grey ash hanging from a wooden shoulder pole, walking on an unpaved dirt backstreet between wooden row houses nagaya, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "candle_wax_0.jpg",
+   "id": "candle_wax",
+   "seed": 1720,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a Japanese warosoku candle, tapered and wider at the top, standing on the spike of a tall black iron Japanese candle stand shokudai, melted wax drips on the stand, a hand scraping the wax drips into a small wooden box, bright tatami room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "candle_wax_1.jpg",
+   "id": "candle_wax",
+   "seed": 1721,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a Japanese warosoku candle, tapered and wider at the top, standing on the spike of a tall black iron Japanese candle stand shokudai, melted wax drips on the stand, a hand scraping the wax drips into a small wooden box, bright tatami room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 222.6495668888092
+}
