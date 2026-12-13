@@ -25,6 +25,7 @@
 5. **絵の指示文**：edo/jobs/epNNN.json を ep001b.json と同じ形で（slug は "edo-epNNN"、各カット n=2、明るい昼・写真・江戸の指定、negative はそのまま）。
 6. **絵を作る**：kaggle_gen.yml を workflow_dispatch（inputs: script=kaggle/gen_images.py, job=edo/jobs/epNNN.json, branch=edo-epNNN-img, fetch_only=0）。終わったら branch を clone。順番待ちが60分を超えたら、slug を変えて送り直す。
 7. **絵を選ぶ**：一覧画像を作って目で見て、カットごとに良い方を選ぶ（上の5に当たるものは捨てる。両方だめなら指示文を直して作り直す）。選んだ jpg と _depth.png を edo/ai/epNNN/ に置き、台本の "pick" に書く。
+7.5 **サムネ**：絵の指示文に、サムネ専用のカット "cover"（n=3）を必ず入れる。サムネで勝つ絵＝「寄りのアップで動きがある」：料理なら湯気・炎・照り・したたり、人なら食べる口元や驚いた顔。明るく色が濃く。選んだら台本に "thumb": {"shot": "cover", "question": "小さい問い（14字以内）", "words": ["特大1行目（2〜5字）", "特大2行目（2〜6字）!?"]} を書く。`python3 make_thumb.py short edo/epNNN.json /tmp/t.jpg` で作って目で見る（文字が絵の主役を隠していないか、スマホの小ささで読めるか）。動画の最初の0.1秒は自動でこのサムネになり、Instagram のカバーになる。
 8. **動画**：edo_sample.yml（inputs: ep=edo/epNNN.json）→ branch edo-sample の edo.mp4 と edo.json。台本チェックが動画の長さまで OK であること。
 9. **目で確認**：数カ所のコマを抜いて、つかみ・明るさ・文字の重なり・変な絵がないか見る。だめなら直して作り直す。
 10. **公開置き場へ**：docs/videos/edo_epNNN.mp4 と .json にコピーして push。

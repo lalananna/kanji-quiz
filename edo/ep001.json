@@ -225,5 +225,17 @@
   "people_eating": "people_eating_0",
   "yakitori": "yakitori_0",
   "edo_street_day": "edo_street_day_1"
+ },
+ "thumb": {
+  "shot": "toss_bucket",
+  "question": "今は高級寿司なのに…",
+  "words": [
+   "大トロ",
+   "ゴミ扱い!?"
+  ],
+  "focus": [
+   0.5,
+   0.35
+  ]
  }
 }

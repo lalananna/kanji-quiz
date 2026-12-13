@@ -33,7 +33,7 @@ def main():
             inp["metadata"] = {"youtube": {"title": meta["title"][:100], "categoryId": "27", "privacy": "public",
                                            "madeForKids": False, "type": "short"}}
         else:
-            inp["assets"][0]["video"]["metadata"] = {"thumbnailOffset": 300}
+            inp["assets"][0]["video"]["metadata"] = {"thumbnailOffset": 0}
             inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
         try:
             r = R.gql(R.CREATE, {"input": inp})["createPost"]

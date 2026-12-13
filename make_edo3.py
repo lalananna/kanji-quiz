@@ -236,8 +236,19 @@ def build(ep_path, out):
                              "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
                              out[:-4] + ".tmp.mp4"], stdin=subprocess.PIPE)
     lay_cache = {}
+    cover = None
+    try:   # 最初の3コマ（0.1秒）をサムネ画像にする（Instagram のカバーと、YouTube のおすすめコマ用）
+        import make_thumb
+        cp = os.path.join(tempfile.mkdtemp(), "cover.jpg")
+        make_thumb.cover_short(ep, cp)
+        cover = Image.open(cp).convert("RGB").resize((W, H))
+    except Exception as e:
+        print("サムネを作れませんでした:", e)
     for fi in range(int(total * FPS)):
         tt = fi / FPS
+        if cover is not None and fi < 3:
+            proc.stdin.write(cover.tobytes())
+            continue
         p = next((q for q in plan if q["t0"] <= tt < q["t1"]), plan[-1])
         k = plan.index(p)
         frame = shot_frame(*imgs[p["shot"]], tt - p["t0"], p["t1"] - p["t0"], k)
