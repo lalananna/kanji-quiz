@@ -1,0 +1,186 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "summer_day_0.jpg",
+   "id": "summer_day",
+   "seed": 1000,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a lively Edo street in midsummer, strong sunshine, townspeople in light cotton yukata with folding fans, wind chimes at shop fronts, blue sky with white clouds, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "summer_day_1.jpg",
+   "id": "summer_day",
+   "seed": 1001,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a lively Edo street in midsummer, strong sunshine, townspeople in light cotton yukata with folding fans, wind chimes at shop fronts, blue sky with white clouds, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "winter_day_0.jpg",
+   "id": "winter_day",
+   "seed": 1010,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, an Edo street on a sunny winter day with fresh white snow on wooden roofs, townspeople in padded cotton kimono walking briskly, clear blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "winter_day_1.jpg",
+   "id": "winter_day",
+   "seed": 1011,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, an Edo street on a sunny winter day with fresh white snow on wooden roofs, townspeople in padded cotton kimono walking briskly, clear blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "puzzled_man_0.jpg",
+   "id": "puzzled_man",
+   "seed": 1020,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with chonmage topknot in a plain brown cotton kimono tilting his head with a puzzled funny expression, scratching his head, standing in a sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "puzzled_man_1.jpg",
+   "id": "puzzled_man",
+   "seed": 1021,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with chonmage topknot in a plain brown cotton kimono tilting his head with a puzzled funny expression, scratching his head, standing in a sunny street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "sunrise_bridge_0.jpg",
+   "id": "sunrise_bridge",
+   "seed": 1030,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, early morning, the sun rising above a wooden arched bridge over a river, townspeople starting to cross, clear sky, golden sunshine, bright and cheerful, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "sunrise_bridge_1.jpg",
+   "id": "sunrise_bridge",
+   "seed": 1031,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, early morning, the sun rising above a wooden arched bridge over a river, townspeople starting to cross, clear sky, golden sunshine, bright and cheerful, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "shop_open_0.jpg",
+   "id": "shop_open",
+   "seed": 1040,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, merchants opening the wooden shutters of their shops in the morning, sweeping the street, noren curtains being hung, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "shop_open_1.jpg",
+   "id": "shop_open",
+   "seed": 1041,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, merchants opening the wooden shutters of their shops in the morning, sweeping the street, noren curtains being hung, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "summer_field_0.jpg",
+   "id": "summer_field",
+   "seed": 1050,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, farmers in straw hats working in a vivid green rice paddy under a bright midsummer sun, blue sky, tall white clouds, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "summer_field_1.jpg",
+   "id": "summer_field",
+   "seed": 1051,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, farmers in straw hats working in a vivid green rice paddy under a bright midsummer sun, blue sky, tall white clouds, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "winter_hurry_0.jpg",
+   "id": "winter_hurry",
+   "seed": 1060,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, townspeople carrying goods hurrying along a snowy street on a clear bright winter afternoon, sun low but bright, white snow, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "winter_hurry_1.jpg",
+   "id": "winter_hurry",
+   "seed": 1061,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, townspeople carrying goods hurrying along a snowy street on a clear bright winter afternoon, sun low but bright, white snow, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "bell_ring_0.jpg",
+   "id": "bell_ring",
+   "seed": 1070,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a large bronze temple bell hanging in a wooden bell tower, a monk swinging the wooden log to strike it, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "bell_ring_1.jpg",
+   "id": "bell_ring",
+   "seed": 1071,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a large bronze temple bell hanging in a wooden bell tower, a monk swinging the wooden log to strike it, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "bell_tower_town_0.jpg",
+   "id": "bell_tower_town",
+   "seed": 1080,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a tall wooden bell tower rising above the tiled roofs of an Edo town district, busy street below, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "bell_tower_town_1.jpg",
+   "id": "bell_tower_town",
+   "seed": 1081,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a tall wooden bell tower rising above the tiled roofs of an Edo town district, busy street below, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "noon_market_0.jpg",
+   "id": "noon_market",
+   "seed": 1090,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a busy outdoor market street at noon, sun high overhead, short shadows, vendors and shoppers in cotton kimono, colorful goods, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "noon_market_1.jpg",
+   "id": "noon_market",
+   "seed": 1091,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a busy outdoor market street at noon, sun high overhead, short shadows, vendors and shoppers in cotton kimono, colorful goods, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "listen_bell_0.jpg",
+   "id": "listen_bell",
+   "seed": 1100,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, townspeople in a street stopping and looking up as they listen, a woman shading her eyes, a temple roof in the background, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "listen_bell_1.jpg",
+   "id": "listen_bell",
+   "seed": 1101,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, townspeople in a street stopping and looking up as they listen, a woman shading her eyes, a temple roof in the background, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "oyatsu_0.jpg",
+   "id": "oyatsu",
+   "seed": 1110,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling mother and small child in plain cotton kimono sitting on a wooden veranda engawa eating skewered dango and drinking green tea, sunny garden, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "oyatsu_1.jpg",
+   "id": "oyatsu",
+   "seed": 1111,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling mother and small child in plain cotton kimono sitting on a wooden veranda engawa eating skewered dango and drinking green tea, sunny garden, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "wadokei_0.jpg",
+   "id": "wadokei",
+   "seed": 1120,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of an antique Japanese wadokei clock, a brass lantern clock with a single hand and a dial of carved kanji, standing on a lacquered wooden stand in a bright tatami room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "wadokei_1.jpg",
+   "id": "wadokei",
+   "seed": 1121,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of an antique Japanese wadokei clock, a brass lantern clock with a single hand and a dial of carved kanji, standing on a lacquered wooden stand in a bright tatami room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "meiji_clocktower_0.jpg",
+   "id": "meiji_clocktower",
+   "seed": 1130,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, Meiji era Japan 1870s, a white wooden western-style clock tower with a round clock face in a Japanese town, people in kimono walking below, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "meiji_clocktower_1.jpg",
+   "id": "meiji_clocktower",
+   "seed": 1131,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, Meiji era Japan 1870s, a white wooden western-style clock tower with a round clock face in a Japanese town, people in kimono walking below, sunny day, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "recycle_peddler_0.jpg",
+   "id": "recycle_peddler",
+   "seed": 1140,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful peddler with chonmage topknot carrying two large woven baskets on a shoulder pole, walking down a sunny Edo backstreet of wooden row houses, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "recycle_peddler_1.jpg",
+   "id": "recycle_peddler",
+   "seed": 1141,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful peddler with chonmage topknot carrying two large woven baskets on a shoulder pole, walking down a sunny Edo backstreet of wooden row houses, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 954.1533915996552
+}
