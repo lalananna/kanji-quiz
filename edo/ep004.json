@@ -1,0 +1,220 @@
+{
+ "no": 4,
+ "title": "江戸の1時間、季節で長さが変わった",
+ "punch": [
+  "江戸の時間は",
+  "伸び縮み!?"
+ ],
+ "topline": "江戸の時刻、夏と冬でちがう",
+ "next": "江戸のリサイクル",
+ "sources": {
+  "s_naoj": {
+   "name": "国立天文台 暦Wiki「定時法と不定時法」",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/BBFEB9EF2FC4EABBFECBA1A4C8C9D4C4EABBFECBA1.html"
+  },
+  "s_seiko": {
+   "name": "セイコーミュージアム銀座「Time System in the Edo Period」",
+   "url": "https://museum.seiko.co.jp/en/knowledge/relation_16/"
+  },
+  "s_waraku2": {
+   "name": "和樂web「和時計」（2ページ目）",
+   "url": "https://intojapanwaraku.com/rock/craft-rock/2512/2/"
+  },
+  "s_waraku3": {
+   "name": "和樂web「和時計」（3ページ目）",
+   "url": "https://intojapanwaraku.com/rock/craft-rock/2512/3/"
+  },
+  "s_japanup": {
+   "name": "JapanUp! magazine「The Uniqueness of Japanese Time」",
+   "url": "https://japanupmagazine.com/?p=8268"
+  },
+  "s_maff": {
+   "name": "農林水産省 こどもの食育「おやつ」クイズの答え",
+   "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/oneday/quiz_a4.html"
+  },
+  "s_ddnavi": {
+   "name": "ダ・ヴィンチWeb「『八つ刻』に食べるから『おやつ』!」",
+   "url": "https://ddnavi.com/article/d712122/a/"
+  },
+  "s_allabout": {
+   "name": "All About「なぜ『3時のおやつ』なの?」",
+   "url": "https://news.allabout.co.jp/articles/o/47132/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の時間、夏と冬で長さがちがいました。",
+   "voice": "江戸の時間、なつと、ふゆで、長さがちがいました。",
+   "style": "shout",
+   "caption": "時間が伸び縮み!?",
+   "shots": [
+    "summer_day",
+    "winter_day"
+   ],
+   "sources": [
+    "s_naoj",
+    "s_waraku2",
+    "s_seiko"
+   ]
+  },
+  {
+   "say": "今なら大混乱。どういうこと？",
+   "voice": "今なら、だいこんらん。どういうこと？",
+   "caption": "なぜ？",
+   "shots": [
+    "puzzled_man"
+   ],
+   "fact": false
+  },
+  {
+   "say": "江戸の時刻は、夜明けと日暮れが基準。",
+   "voice": "江戸のじこくは、よあけと、ひぐれが、きじゅん。",
+   "caption": "夜明けと日暮れが基準",
+   "shots": [
+    "sunrise_bridge"
+   ],
+   "sources": [
+    "s_naoj",
+    "s_waraku2",
+    "s_allabout"
+   ]
+  },
+  {
+   "say": "昼と夜を、それぞれ6つに分けました。",
+   "voice": "ひると、よるを、それぞれ、むっつに分けました。",
+   "caption": "昼も夜も6等分",
+   "shots": [
+    "shop_open"
+   ],
+   "sources": [
+    "s_naoj",
+    "s_seiko",
+    "s_japanup",
+    "s_allabout"
+   ]
+  },
+  {
+   "say": "夏は昼が長いので、昼の一刻も長い。",
+   "voice": "なつは、ひるが長いので、ひるの、いっときも長い。",
+   "caption": "夏の昼は長い",
+   "shots": [
+    "summer_field"
+   ],
+   "sources": [
+    "s_waraku2",
+    "s_naoj",
+    "s_seiko"
+   ]
+  },
+  {
+   "say": "冬は逆。昼の一刻が短くなります。",
+   "voice": "ふゆは、ぎゃく。ひるの、いっときが、みじかくなります。",
+   "caption": "冬の昼は短い",
+   "shots": [
+    "winter_hurry"
+   ],
+   "sources": [
+    "s_waraku2",
+    "s_naoj",
+    "s_seiko"
+   ]
+  },
+  {
+   "say": "数え方は、九つ、八つ、七つと減っていく。",
+   "voice": "かぞえかたは、ここのつ、やっつ、ななつと、へっていく。",
+   "caption": "九つ→八つ→七つ",
+   "shots": [
+    "bell_ring"
+   ],
+   "sources": [
+    "s_waraku2",
+    "s_japanup",
+    "s_seiko"
+   ]
+  },
+  {
+   "say": "四つの次は、また九つに戻ります。",
+   "voice": "よっつの次は、また、ここのつに、もどります。",
+   "caption": "四つの次は九つ",
+   "shots": [
+    "bell_tower_town"
+   ],
+   "sources": [
+    "s_waraku2",
+    "s_seiko"
+   ]
+  },
+  {
+   "say": "昼の九つは、太陽が真南に来るとき。",
+   "voice": "ひるの、ここのつは、たいようが、まみなみに来るとき。",
+   "caption": "昼九つ＝お昼",
+   "shots": [
+    "noon_market"
+   ],
+   "sources": [
+    "s_naoj",
+    "s_seiko"
+   ]
+  },
+  {
+   "say": "時刻は、鐘を鳴らして町に知らせました。",
+   "voice": "じこくは、かねを鳴らして、町に知らせました。",
+   "caption": "鐘で時刻を知らせる",
+   "shots": [
+    "listen_bell"
+   ],
+   "sources": [
+    "s_japanup",
+    "s_allabout"
+   ]
+  },
+  {
+   "say": "おやつは、昼の「八つ」に食べたから。",
+   "voice": "おやつは、ひるの、やっつに、食べたから。",
+   "caption": "おやつ＝八つ",
+   "shots": [
+    "oyatsu"
+   ],
+   "sources": [
+    "s_maff",
+    "s_ddnavi",
+    "s_allabout"
+   ]
+  },
+  {
+   "say": "季節に合わせて調整する和時計も登場。",
+   "voice": "きせつに合わせて、ちょうせいする、わどけいも、とうじょう。",
+   "caption": "季節に合わせる和時計",
+   "shots": [
+    "wadokei"
+   ],
+   "sources": [
+    "s_waraku3",
+    "s_seiko",
+    "s_japanup"
+   ]
+  },
+  {
+   "say": "今の時刻になったのは、明治6年でした。",
+   "voice": "今のじこくに、なったのは、めいじろくねんでした。",
+   "caption": "明治6年に今の時刻へ",
+   "shots": [
+    "meiji_clocktower"
+   ],
+   "sources": [
+    "s_naoj",
+    "s_japanup"
+   ]
+  },
+  {
+   "say": "次回は、江戸のリサイクル。フォローして待っててね！",
+   "voice": "次回は、江戸の、リサイクル。フォローして、待っててね！",
+   "caption": "次回：江戸のリサイクル",
+   "shots": [
+    "recycle_peddler"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ]
+}

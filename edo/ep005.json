@@ -1,0 +1,205 @@
+{
+ "no": 5,
+ "title": "江戸では、かまどの灰が売れた",
+ "punch": [
+  "江戸では",
+  "灰が売れた!?"
+ ],
+ "topline": "江戸はリサイクル都市",
+ "next": "江戸の初物ブーム",
+ "sources": {
+  "s_nippon_recycle": {
+   "name": "nippon.com「江戸時代、日本は世界最先端のリサイクル&リユース社会だった：『守貞漫稿』(その6)」",
+   "url": "https://www.nippon.com/ja/japan-topics/g01023/"
+  },
+  "s_bepal": {
+   "name": "BE-PAL「目指せ、ゴミゼロ生活!～江戸時代のリサイクルに学ぶ～」",
+   "url": "https://www.bepal.net/archives/249142"
+  },
+  "s_waraku_recycle": {
+   "name": "和樂web「江戸のリサイクル」",
+   "url": "https://intojapanwaraku.com/culture/165560/"
+  },
+  "s_nazology": {
+   "name": "ナゾロジー「江戸の町も当初はゴミで溢れかえっていた」",
+   "url": "https://nazology.kusuguru.co.jp/archives/161894/2"
+  },
+  "s_tokyo_archives": {
+   "name": "東京都公文書館『東京市史稿』産業篇 解読の手引き「天保改革と紙屑買」",
+   "url": "https://www.soumu.metro.tokyo.lg.jp/01soumu/archives/0601ooedo11.pdf"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸では、かまどの灰が売れました。",
+   "voice": "江戸では、かまどの、はいが、売れました。",
+   "style": "shout",
+   "caption": "灰が売れる!?",
+   "shots": [
+    "kamado_ash",
+    "ash_buyer"
+   ],
+   "sources": [
+    "s_nippon_recycle",
+    "s_bepal",
+    "s_waraku_recycle"
+   ]
+  },
+  {
+   "say": "燃えカスがお金に？なぜ？",
+   "voice": "もえかすが、お金に？なぜ？",
+   "caption": "なぜ？",
+   "shots": [
+    "surprised_wife"
+   ],
+   "fact": false
+  },
+  {
+   "say": "買い取るのは「灰買い」という商売。",
+   "voice": "買い取るのは、はいがい、という、しょうばい。",
+   "caption": "灰買い",
+   "shots": [
+    "ash_trade"
+   ],
+   "sources": [
+    "s_nippon_recycle",
+    "s_bepal",
+    "s_waraku_recycle"
+   ]
+  },
+  {
+   "say": "灰は畑の肥料や、染め物に使われました。",
+   "voice": "はいは、はたけの、ひりょうや、そめものに、使われました。",
+   "caption": "肥料や染め物に",
+   "shots": [
+    "dyed_cloth"
+   ],
+   "sources": [
+    "s_nippon_recycle",
+    "s_waraku_recycle",
+    "s_bepal"
+   ]
+  },
+  {
+   "say": "紙くずも「紙くず買い」が買い取り。",
+   "voice": "かみくずも、かみくずがいが、買い取り。",
+   "caption": "紙くずも買い取り",
+   "shots": [
+    "paper_buyer"
+   ],
+   "sources": [
+    "s_nippon_recycle",
+    "s_tokyo_archives",
+    "s_nazology"
+   ]
+  },
+  {
+   "say": "すき直して、再生紙「浅草紙」に。",
+   "voice": "すきなおして、さいせいし、あさくさがみに。",
+   "caption": "再生紙「浅草紙」",
+   "shots": [
+    "paper_making"
+   ],
+   "sources": [
+    "s_nazology",
+    "s_tokyo_archives",
+    "s_nippon_recycle"
+   ]
+  },
+  {
+   "say": "こわれた傘も「古傘買い」が買い取り。",
+   "voice": "こわれた、かさも、ふるがさがいが、買い取り。",
+   "caption": "傘も買い取り",
+   "shots": [
+    "umbrella_frames"
+   ],
+   "sources": [
+    "s_nippon_recycle",
+    "s_bepal"
+   ]
+  },
+  {
+   "say": "ろうそくの、たれた蝋まで集めました。",
+   "voice": "ろうそくの、たれた、ろうまで、集めました。",
+   "caption": "たれた蝋も集める",
+   "shots": [
+    "candle_wax"
+   ],
+   "sources": [
+    "s_nippon_recycle",
+    "s_bepal"
+   ]
+  },
+  {
+   "say": "穴のあいた鍋は「鋳掛け屋」が直す。",
+   "voice": "あなの、あいた、なべは、いかけやが、なおす。",
+   "caption": "鍋は鋳掛け屋",
+   "shots": [
+    "tinker_pot"
+   ],
+   "sources": [
+    "s_nippon_recycle",
+    "s_nazology"
+   ]
+  },
+  {
+   "say": "割れた茶わんも「焼き継ぎ」でくっつけた。",
+   "voice": "われた、ちゃわんも、やきつぎで、くっつけた。",
+   "caption": "茶わんも直す",
+   "shots": [
+    "bowl_repair"
+   ],
+   "sources": [
+    "s_bepal",
+    "s_nazology"
+   ]
+  },
+  {
+   "say": "着物は古着屋で売り買い。何度も使い回し。",
+   "voice": "きものは、ふるぎやで、うりかい。なんども、つかいまわし。",
+   "caption": "着物は古着屋へ",
+   "shots": [
+    "kimono_shop"
+   ],
+   "sources": [
+    "s_nippon_recycle",
+    "s_waraku_recycle"
+   ]
+  },
+  {
+   "say": "トイレのものまで、肥料として売れました。",
+   "voice": "トイレのものまで、ひりょうとして、売れました。",
+   "caption": "トイレのものも!?",
+   "shots": [
+    "farmer_buckets"
+   ],
+   "sources": [
+    "s_tokyo_archives",
+    "s_waraku_recycle"
+   ]
+  },
+  {
+   "say": "江戸は、すごいリサイクル都市といわれます。",
+   "voice": "江戸は、すごい、リサイクル都市と、いわれます。",
+   "caption": "江戸＝リサイクル都市",
+   "shots": [
+    "clean_town"
+   ],
+   "sources": [
+    "s_nippon_recycle",
+    "s_bepal",
+    "s_waraku_recycle"
+   ]
+  },
+  {
+   "say": "次回は、江戸の初物ブーム。フォローして待っててね！",
+   "voice": "次回は、江戸の、はつものブーム。フォローして、待っててね！",
+   "caption": "次回：江戸の初物",
+   "shots": [
+    "katsuo"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ]
+}
