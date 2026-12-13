@@ -1,0 +1,180 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 2000,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up food photo of glistening fresh red bonito katsuo sashimi slices on a wooden plate with a dab of yellow mustard, chopsticks lifting one shiny slice, water droplets, fresh green leaves beside, appetizing, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 2001,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up food photo of glistening fresh red bonito katsuo sashimi slices on a wooden plate with a dab of yellow mustard, chopsticks lifting one shiny slice, water droplets, fresh green leaves beside, appetizing, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 2002,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up food photo of glistening fresh red bonito katsuo sashimi slices on a wooden plate with a dab of yellow mustard, chopsticks lifting one shiny slice, water droplets, fresh green leaves beside, appetizing, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "pay_gold_0.jpg",
+   "id": "pay_gold",
+   "seed": 2010,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, an excited townsman with chonmage topknot hairstyle, plain cotton kimono handing shiny oval gold koban coins to a fishmonger who holds up a big fresh whole bonito fish with silver blue stripes, sunny Edo street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "pay_gold_1.jpg",
+   "id": "pay_gold",
+   "seed": 2011,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, an excited townsman with chonmage topknot hairstyle, plain cotton kimono handing shiny oval gold koban coins to a fishmonger who holds up a big fresh whole bonito fish with silver blue stripes, sunny Edo street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_0.jpg",
+   "id": "surprised_man",
+   "seed": 2020,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a townsman with chonmage topknot hairstyle, plain cotton kimono looking shocked with wide eyes and open mouth, hands on cheeks, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_1.jpg",
+   "id": "surprised_man",
+   "seed": 2021,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a townsman with chonmage topknot hairstyle, plain cotton kimono looking shocked with wide eyes and open mouth, hands on cheeks, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "katsuo_tub_0.jpg",
+   "id": "katsuo_tub",
+   "seed": 2030,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, several fresh whole bonito skipjack tuna fish with silver blue striped bellies shining in a wooden tub with fresh green leaves, Edo fish market stall, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "katsuo_tub_1.jpg",
+   "id": "katsuo_tub",
+   "seed": 2031,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, several fresh whole bonito skipjack tuna fish with silver blue striped bellies shining in a wooden tub with fresh green leaves, Edo fish market stall, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "green_hills_0.jpg",
+   "id": "green_hills",
+   "seed": 2040,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, fresh green early summer hills and bright young green leaves of trees, a small thatched village and a wooden bridge, blue sky, Japanese countryside, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "green_hills_1.jpg",
+   "id": "green_hills",
+   "seed": 2041,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, fresh green early summer hills and bright young green leaves of trees, a small thatched village and a wooden bridge, blue sky, Japanese countryside, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "poet_0.jpg",
+   "id": "poet",
+   "seed": 2050,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, an elderly haiku poet with a small grey topknot in a plain brown cotton kimono sitting on a veranda writing with a brush on paper, fresh green garden, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "poet_1.jpg",
+   "id": "poet",
+   "seed": 2051,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, an elderly haiku poet with a small grey topknot in a plain brown cotton kimono sitting on a veranda writing with a brush on paper, fresh green garden, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "fishing_boats_0.jpg",
+   "id": "fishing_boats",
+   "seed": 2060,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, wooden Japanese fishing boats with fishermen in headbands catching bonito with bamboo poles on the bright blue sea, green coastal hills, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "fishing_boats_1.jpg",
+   "id": "fishing_boats",
+   "seed": 2061,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, wooden Japanese fishing boats with fishermen in headbands catching bonito with bamboo poles on the bright blue sea, green coastal hills, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "fast_boat_0.jpg",
+   "id": "fast_boat",
+   "seed": 2070,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a long narrow wooden Japanese boat with many oarsmen rowing fast together, splashing water, carrying wooden tubs of fish, bright blue sea, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "fast_boat_1.jpg",
+   "id": "fast_boat",
+   "seed": 2071,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a long narrow wooden Japanese boat with many oarsmen rowing fast together, splashing water, carrying wooden tubs of fish, bright blue sea, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "actor_buy_0.jpg",
+   "id": "actor_buy",
+   "seed": 2080,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a handsome kabuki actor in an elegant colorful silk kimono smiling and pointing at a big fresh bonito fish held by a fishmonger with chonmage, crowd of townspeople watching, sunny Edo street, natural makeup, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "actor_buy_1.jpg",
+   "id": "actor_buy",
+   "seed": 2081,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a handsome kabuki actor in an elegant colorful silk kimono smiling and pointing at a big fresh bonito fish held by a fishmonger with chonmage, crowd of townspeople watching, sunny Edo street, natural makeup, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "koban_0.jpg",
+   "id": "koban",
+   "seed": 2090,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a pile of shiny oval gold koban coins and copper mon coins on a wooden tray, warm sunlight, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "koban_1.jpg",
+   "id": "koban",
+   "seed": 2091,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a pile of shiny oval gold koban coins and copper mon coins on a wooden tray, warm sunlight, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "angry_wife_0.jpg",
+   "id": "angry_wife",
+   "seed": 2100,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a funny scene, a happy townsman with chonmage topknot hairstyle, plain cotton kimono running away hugging a whole bonito fish while his wife in a plain striped cotton kimono with a simple bun hairstyle chases him angrily, wooden row houses, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "angry_wife_1.jpg",
+   "id": "angry_wife",
+   "seed": 2101,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a funny scene, a happy townsman with chonmage topknot hairstyle, plain cotton kimono running away hugging a whole bonito fish while his wife in a plain striped cotton kimono with a simple bun hairstyle chases him angrily, wooden row houses, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "proud_man_0.jpg",
+   "id": "proud_man",
+   "seed": 2110,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a proud townsman with chonmage topknot hairstyle, plain cotton kimono showing off a whole fresh bonito fish to envious neighbors, big grin, sunny nagaya alley, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "proud_man_1.jpg",
+   "id": "proud_man",
+   "seed": 2111,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a proud townsman with chonmage topknot hairstyle, plain cotton kimono showing off a whole fresh bonito fish to envious neighbors, big grin, sunny nagaya alley, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "sashimi_0.jpg",
+   "id": "sashimi",
+   "seed": 2120,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, food photo of thick slices of red bonito sashimi on a wooden plate with yellow mustard and a small dish of soy sauce, chopsticks, bright tatami room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "sashimi_1.jpg",
+   "id": "sashimi",
+   "seed": 2121,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, food photo of thick slices of red bonito sashimi on a wooden plate with yellow mustard and a small dish of soy sauce, chopsticks, bright tatami room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "futon_carry_0.jpg",
+   "id": "futon_carry",
+   "seed": 2130,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with chonmage topknot hairstyle, plain cotton kimono carrying a big folded colorful cotton futon quilt on his back, walking out of a wooden shop, sunny Edo street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "futon_carry_1.jpg",
+   "id": "futon_carry",
+   "seed": 2131,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with chonmage topknot hairstyle, plain cotton kimono carrying a big folded colorful cotton futon quilt on his back, walking out of a wooden shop, sunny Edo street, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 889.5947568416595
+}
