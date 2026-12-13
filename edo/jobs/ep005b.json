@@ -1,0 +1,28 @@
+{
+ "slug": "edo-ep005-b",
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "steps": 30,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "asphalt road, road markings, utility pole, western clock, roman numerals, arabic numerals, chimney, iron stove, western church bell, glass window, salmon, orange fish, nude, naked, nsfw, topless, bare chest, cleavage, bare skin, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres",
+ "items": [
+  {
+   "id": "kamado_ash",
+   "n": 2,
+   "seed": 1700,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, inside a traditional Japanese doma kitchen with an earthen floor, a white clay kamado cooking stove with round iron rice pots with wooden lids on top, grey wood ash spilling out of the fire openings, firewood stacked nearby, sunlight through a wooden lattice window, no people, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "ash_buyer",
+   "n": 2,
+   "seed": 1710,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling peddler with chonmage topknot in a plain indigo cotton kimono carrying two woven baskets filled with grey ash hanging from a wooden shoulder pole, walking on an unpaved dirt backstreet between wooden row houses nagaya, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "candle_wax",
+   "n": 2,
+   "seed": 1720,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a Japanese warosoku candle, tapered and wider at the top, standing on the spike of a tall black iron Japanese candle stand shokudai, melted wax drips on the stand, a hand scraping the wax drips into a small wooden box, bright tatami room, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ]
+}
