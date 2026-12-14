@@ -1,0 +1,108 @@
+{
+ "slug": "edo-anime-ep001",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha",
+ "delete_before": [],
+ "items": [
+  {
+   "id": "otoro_bright",
+   "n": 2,
+   "seed": 7000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, no humans, food focus, close-up, thick slab of fatty tuna otoro, pink with white fat marbling, glistening, on hinoki wood cutting board, sparkle"
+  },
+  {
+   "id": "toss_bucket",
+   "n": 2,
+   "seed": 7010,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, fishmonger, chonmage, hachimaki, short indigo happi coat, comical, throwing a piece of pink fatty tuna into a wooden bucket, disgusted face, outdoor fish stall, motion lines"
+  },
+  {
+   "id": "modern_otoro_nigiri",
+   "n": 2,
+   "seed": 7020,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, no humans, food focus, two pieces of fatty tuna nigiri sushi, pink with white marbling, on wooden sushi counter, modern sushi restaurant, sparkle"
+  },
+  {
+   "id": "uogashi_day",
+   "n": 2,
+   "seed": 7030,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, fish market by a river, morning sun, a giant bluefin tuna lying on wooden planks, fishmongers with chonmage topknots, straw roofs, wide shot"
+  },
+  {
+   "id": "tai_katsuo",
+   "n": 2,
+   "seed": 7040,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, no humans, food focus, a whole red sea bream and a whole bonito fish on a bamboo tray, japanese fish stall, sparkle"
+  },
+  {
+   "id": "open_sea_sunny",
+   "n": 2,
+   "seed": 7050,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, small wooden fishing boats with square sails on blue open ocean, white waves, blue sky, clouds, wide shot"
+  },
+  {
+   "id": "boat_rowing",
+   "n": 2,
+   "seed": 7060,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, multiple boys, fishermen with headbands rowing a long wooden boat hard, splashing water, sea, determined expression, motion lines"
+  },
+  {
+   "id": "tuna_on_boat",
+   "n": 2,
+   "seed": 7070,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, fisherman wiping sweat, big bluefin tuna lying on the deck of a wooden boat, hot sun, tired face"
+  },
+  {
+   "id": "zuke",
+   "n": 2,
+   "seed": 7080,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, no humans, food focus, deep red tuna slices soaking in dark soy sauce in a small wooden tub, japanese kitchen"
+  },
+  {
+   "id": "sushi_yatai",
+   "n": 2,
+   "seed": 7090,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, sushi chef with chonmage at a street sushi stall with noren curtain, serving red tuna nigiri to happy townspeople, smile, daytime"
+  },
+  {
+   "id": "toro_soy",
+   "n": 2,
+   "seed": 7100,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, no humans, food focus, close-up, fatty tuna toro, drops of soy sauce beading and rolling off its oily surface, wood board"
+  },
+  {
+   "id": "toro_cheap",
+   "n": 2,
+   "seed": 7110,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, fishmonger cheerfully handing a big chunk of fatty tuna wrapped in bamboo leaf to a smiling townswoman in kimono, outdoor market"
+  },
+  {
+   "id": "nabe_closeup",
+   "n": 2,
+   "seed": 7120,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, no humans, food focus, iron hot pot with tuna chunks and long green onions simmering in soy broth, steam, japanese setting"
+  },
+  {
+   "id": "people_eating",
+   "n": 2,
+   "seed": 7130,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, multiple boys, 1girl, common townspeople in plain cotton kimono eating hot pot together, tatami room, open shoji, laughing, steam"
+  },
+  {
+   "id": "yakitori",
+   "n": 2,
+   "seed": 7140,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, no humans, food focus, negima yakitori skewers of grilled chicken and green onion, glossy sauce, plate, izakaya counter"
+  },
+  {
+   "id": "edo_street_day",
+   "n": 2,
+   "seed": 7150,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, lively merchant street, wooden shops with noren curtains, townspeople in colorful kimono walking, blue sky, wide shot"
+  }
+ ]
+}

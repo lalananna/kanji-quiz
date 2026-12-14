@@ -6,8 +6,16 @@ import torch
 from diffusers import StableDiffusionXLPipeline, DPMSolverMultistepScheduler
 t0 = time.time()
 model = JOB.get("model", "RunDiffusion/Juggernaut-XL-v9")
-pipe = StableDiffusionXLPipeline.from_pretrained(model, torch_dtype=torch.float16, variant="fp16", use_safetensors=True)
-pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True)
+try:
+    pipe = StableDiffusionXLPipeline.from_pretrained(model, torch_dtype=torch.float16, variant="fp16", use_safetensors=True)
+except Exception as e:
+    print("fp16 variant なし → 通常版を読む:", e)
+    pipe = StableDiffusionXLPipeline.from_pretrained(model, torch_dtype=torch.float16, use_safetensors=True)
+if JOB.get("scheduler") == "euler_a":
+    from diffusers import EulerAncestralDiscreteScheduler
+    pipe.scheduler = EulerAncestralDiscreteScheduler.from_config(pipe.scheduler.config)
+else:
+    pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True)
 pipe = pipe.to("cuda")
 os.makedirs("/kaggle/working/out", exist_ok=True)
 log = []
