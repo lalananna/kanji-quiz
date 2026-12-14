@@ -1,0 +1,212 @@
+{
+ "no": 8,
+ "title": "江戸の歯ブラシ、木の枝だった",
+ "punch": [
+  "歯ブラシは",
+  "木の枝!?"
+ ],
+ "topline": "江戸の歯みがき",
+ "next": "江戸のウナギ",
+ "sources": {
+  "s_kanagawa": {
+   "name": "神奈川県歯科医師会「江戸時代の歯ブラシは？」",
+   "url": "https://www.dent-kng.or.jp/museum/ja/hanohaku02/"
+  },
+  "s_lion": {
+   "name": "ライオン歯科衛生研究所「歯オタへの道 vol.17」",
+   "url": "https://www.lion-dent-health.or.jp/haota_road/haota_017/"
+  },
+  "s_sunstar": {
+   "name": "クラブサンスター「昔の人は木で歯をみがいていた!?『歯の博物館』で歯みがきの歴史を学んできた!」",
+   "url": "https://www.club-sunstar.jp/article/column/oral/5135/"
+  },
+  "s_nagasaki": {
+   "name": "長崎県歯科医師会「歯の歴史博物館」",
+   "url": "https://www.nda.or.jp/study/history"
+  },
+  "s_waraku": {
+   "name": "和樂web「入れ歯・口臭など江戸流のオーラルケアを徹底リサーチ」",
+   "url": "https://intojapanwaraku.com/rock/culture-rock/158135/"
+  },
+  "s_zatsuneta": {
+   "name": "雑学ネタ帳「江戸時代の歯ブラシと歯磨き粉とは」",
+   "url": "https://zatsuneta.com/archives/005556.html"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の歯ブラシは、木の枝でした。",
+   "voice": "えどの、はブラシは、きの、えだでした。",
+   "caption": "歯ブラシ＝木の枝!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "s_kanagawa",
+    "s_waraku",
+    "s_zatsuneta"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "枝で歯をみがく？どうやって？",
+   "voice": "えだで、はを、みがく？どうやって？",
+   "caption": "どうやって？",
+   "shots": [
+    "surprised_man"
+   ],
+   "fact": false
+  },
+  {
+   "say": "その名も「房楊枝」。",
+   "voice": "そのなも、ふさようじ。",
+   "caption": "房楊枝",
+   "shots": [
+    "toothbrush"
+   ],
+   "sources": [
+    "s_kanagawa",
+    "s_nagasaki",
+    "s_lion"
+   ]
+  },
+  {
+   "say": "柳などの枝の先を叩いて、ふさふさの房に。",
+   "voice": "やなぎなどの、えだの、さきを、たたいて、ふさふさの、ふさに。",
+   "caption": "叩いてふさふさに",
+   "shots": [
+    "pointed_end"
+   ],
+   "sources": [
+    "s_kanagawa",
+    "s_waraku",
+    "s_zatsuneta"
+   ]
+  },
+  {
+   "say": "反対のとがった先で、歯のすきまや舌もお掃除。",
+   "voice": "はんたいの、とがった、さきで、はの、すきまや、したも、おそうじ。",
+   "caption": "歯のすきまも舌も",
+   "shots": [
+    "fusayoji"
+   ],
+   "sources": [
+    "s_zatsuneta",
+    "s_sunstar",
+    "s_waraku"
+   ]
+  },
+  {
+   "say": "歯みがき粉もありました。中身は、細かい砂。",
+   "voice": "はみがきこも、ありました。なかみは、こまかい、すな。",
+   "caption": "みがき粉は砂!?",
+   "shots": [
+    "powder"
+   ],
+   "sources": [
+    "s_waraku",
+    "s_zatsuneta"
+   ]
+  },
+  {
+   "say": "丁子などの香りをつけ、口のにおい消しにも。",
+   "voice": "ちょうじなどの、かおりを、つけ、くちの、においけしにも。",
+   "caption": "香りつき",
+   "shots": [
+    "cloves"
+   ],
+   "sources": [
+    "s_waraku",
+    "s_zatsuneta"
+   ]
+  },
+  {
+   "say": "売っていたのは、銭湯やお寺の境内。",
+   "voice": "うっていたのは、せんとうや、おてらの、けいだい。",
+   "caption": "銭湯やお寺で販売",
+   "shots": [
+    "stall"
+   ],
+   "sources": [
+    "s_waraku",
+    "s_zatsuneta"
+   ]
+  },
+  {
+   "say": "浅草寺には、楊枝屋がずらりと並びました。",
+   "voice": "せんそうじには、ようじやが、ずらりと、ならびました。",
+   "caption": "浅草寺に楊枝屋",
+   "shots": [
+    "asakusa_row"
+   ],
+   "sources": [
+    "s_kanagawa",
+    "s_lion",
+    "s_zatsuneta"
+   ]
+  },
+  {
+   "say": "店には看板娘。用もないのに通う客もいたとか。",
+   "voice": "みせには、かんばんむすめ。ようも、ないのに、かよう、きゃくも、いたとか。",
+   "caption": "看板娘が大人気",
+   "shots": [
+    "kanban_musume"
+   ],
+   "sources": [
+    "s_lion",
+    "s_kanagawa",
+    "s_waraku"
+   ]
+  },
+  {
+   "say": "白い歯は、江戸っ子のおしゃれだったんです。",
+   "voice": "しろいはは、えどっこの、おしゃれ、だったんです。",
+   "caption": "白い歯＝粋",
+   "shots": [
+    "white_teeth"
+   ],
+   "sources": [
+    "s_sunstar",
+    "s_waraku",
+    "s_zatsuneta"
+   ]
+  },
+  {
+   "say": "次回は、江戸のウナギ。フォローして待っててね！",
+   "voice": "じかいは、えどの、ウナギ。フォローして、まっててね！",
+   "caption": "次回：江戸のウナギ",
+   "shots": [
+    "unagi"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の庶民の常識",
+  "words": [
+   "歯ブラシは",
+   "木の枝!?"
+  ],
+  "focus": [
+   0.5,
+   1.0
+  ],
+  "zoom": 1.3
+ },
+ "pick": {
+  "cover": "cover_1",
+  "surprised_man": "surprised_man_0",
+  "toothbrush": "toothbrush_0",
+  "pointed_end": "pointed_end_1",
+  "fusayoji": "fusayoji_0",
+  "powder": "powder_1",
+  "cloves": "cloves_1",
+  "stall": "stall_1",
+  "asakusa_row": "asakusa_row_0",
+  "kanban_musume": "kanban_musume_0",
+  "white_teeth": "white_teeth_1",
+  "unagi": "unagi_1"
+ }
+}
