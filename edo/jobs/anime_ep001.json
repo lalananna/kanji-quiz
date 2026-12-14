@@ -1,5 +1,5 @@
 {
- "slug": "edo-anime-ep001",
+ "slug": "edo-anime-ep001-b",
  "model": "cagliostrolab/animagine-xl-4.0",
  "scheduler": "euler_a",
  "steps": 28,
