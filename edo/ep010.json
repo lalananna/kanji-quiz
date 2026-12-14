@@ -1,0 +1,33 @@
+{
+ "no": 10,
+ "title": "江戸のゆで卵、そばより高かった",
+ "punch": ["卵は", "高級品!?"],
+ "topline": "江戸の卵",
+ "next": "二八そばの謎",
+ "sources": {
+  "s_serai_kasu": {"name": "サライ.jp「粕漬け卵」（江戸の卵料理）", "url": "https://serai.jp/gourmet/196696"},
+  "s_serai_isona": {"name": "サライ.jp「磯菜卵」（江戸の卵料理）", "url": "https://serai.jp/health/104213"},
+  "s_wiki": {"name": "Wikipedia「ゆで卵」", "url": "https://ja.wikipedia.org/wiki/%E3%82%86%E3%81%A7%E5%8D%B5"},
+  "s_diamond": {"name": "ダイヤモンド・オンライン「江戸時代、高級品だった『卵』は…」", "url": "https://diamond.jp/articles/-/15968"},
+  "s_kabuki": {"name": "歌舞伎座「江戸食文化紀行 no.11 江戸時代の卵料理」", "url": "https://www.kabuki-za.co.jp/syoku/2/no11.html"},
+  "s_umekiki": {"name": "Umekiki「年間約330個の卵を食べる日本人の卵歴」", "url": "https://www.umekiki.jp/food-study/column/1049/"},
+  "s_kikkoman": {"name": "キッコーマン食文化研究「野菜の利用と江戸時代の食生活（三）」", "url": "https://www.kikkoman.com/jp/kiifc/publication/foodculture/pdf/no1920_j_009_015.pdf"},
+  "s_jcast": {"name": "J-CAST「江戸の料理本レシピをネット公開」", "url": "https://www.j-cast.com/2016/11/25284442.html"},
+  "s_macaroni": {"name": "macaroni「江戸時代の料理本『万宝料理秘密箱』」", "url": "https://macaro-ni.jp/37873?page=2"}
+ },
+ "lines": [
+  {"say": "江戸のゆで卵は、そばより高かったんです。", "voice": "えどの、ゆでたまごは、そばより、たかかったんです。", "style": "shout", "caption": "ゆで卵＞そば!?", "shots": ["cover"], "sources": ["s_wiki", "s_diamond", "s_umekiki", "s_serai_kasu"]},
+  {"say": "卵が高級品？いったいなぜ？", "voice": "たまごが、こうきゅうひん？いったい、なぜ？", "caption": "なぜ高い？", "shots": ["surprised_man"], "fact": false},
+  {"say": "ゆで卵は、1個20文。", "voice": "ゆでたまごは、いっこ、にじゅうもん。", "caption": "ゆで卵＝20文", "shots": ["boiled_egg"], "sources": ["s_wiki", "s_diamond", "s_umekiki", "s_kabuki", "s_serai_kasu"]},
+  {"say": "かけそば1杯は16文。卵の方が上！", "voice": "かけそば、いっぱいは、じゅうろくもん。たまごの、ほうが、うえ！", "caption": "そば＝16文", "shots": ["soba"], "sources": ["s_wiki", "s_diamond", "s_umekiki", "s_kabuki"]},
+  {"say": "昔は仏教の影響で、卵は避けられていました。", "voice": "むかしは、ぶっきょうの、えいきょうで、たまごは、さけられていました。", "caption": "卵は避けられた", "shots": ["temple"], "sources": ["s_serai_isona", "s_serai_kasu", "s_wiki"]},
+  {"say": "鶏は闘鶏や愛玩用で、卵はとても貴重。", "voice": "にわとりは、とうけいや、あいがんようで、たまごは、とても、きちょう。", "caption": "卵は貴重品", "shots": ["rooster"], "sources": ["s_serai_kasu", "s_diamond", "s_kabuki"]},
+  {"say": "江戸後期、卵をとるための養鶏が始まります。", "voice": "えどこうき、たまごを、とるための、ようけいが、はじまります。", "caption": "卵のための養鶏", "shots": ["hens"], "sources": ["s_serai_kasu", "s_kabuki"]},
+  {"say": "町には「ゆで卵売り」も登場。", "voice": "まちには、ゆでたまごうりも、とうじょう。", "caption": "ゆで卵売り", "shots": ["vendor"], "sources": ["s_kikkoman", "s_kabuki", "s_serai_isona"]},
+  {"say": "料理本「卵百珍」には、卵料理が100種以上！", "voice": "りょうりぼん、たまごひゃくちんには、たまごりょうりが、ひゃくしゅいじょう！", "caption": "卵料理100種超", "shots": ["dishes"], "sources": ["s_wiki", "s_jcast", "s_macaroni"]},
+  {"say": "幕末にかけて、卵は庶民にも広まりました。", "voice": "ばくまつに、かけて、たまごは、しょみんにも、ひろまりました。", "caption": "庶民にも広まる", "shots": ["family"], "sources": ["s_serai_isona", "s_serai_kasu", "s_umekiki"]},
+  {"say": "今は毎日の卵も、江戸ではごちそうでした。", "voice": "いまは、まいにちの、たまごも、えどでは、ごちそうでした。", "caption": "卵＝ごちそう", "shots": ["tamagoyaki"], "sources": ["s_wiki", "s_diamond", "s_kabuki"]},
+  {"say": "次回は、二八そばの「二八」の謎。フォローして待っててね！", "voice": "じかいは、にはちそばの、にはちの、なぞ。フォローして、まっててね！", "caption": "次回：二八そばの謎", "shots": ["soba_next"], "fact": false, "end": true}
+ ],
+ "thumb": {"shot": "cover", "question": "江戸の庶民の常識", "words": ["ゆで卵が", "そば超え!?"]}
+}
