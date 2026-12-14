@@ -1,0 +1,168 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 4000,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a grinning townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono brushing his bright white teeth with a thin pale willow wood stick with one end crushed into soft white wood fibers like a small tassel, the tassel end in his mouth, foam, sunny wooden street behind, motion, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 4001,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a grinning townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono brushing his bright white teeth with a thin pale willow wood stick with one end crushed into soft white wood fibers like a small tassel, the tassel end in his mouth, foam, sunny wooden street behind, motion, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 4002,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a grinning townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono brushing his bright white teeth with a thin pale willow wood stick with one end crushed into soft white wood fibers like a small tassel, the tassel end in his mouth, foam, sunny wooden street behind, motion, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "brush_man_0.jpg",
+   "id": "brush_man",
+   "seed": 4010,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono crouching by a wooden well in a sunny alley, brushing his teeth with a thin pale willow wood stick with one end crushed into soft white wood fibers like a small tassel, wooden bucket, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "brush_man_1.jpg",
+   "id": "brush_man",
+   "seed": 4011,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono crouching by a wooden well in a sunny alley, brushing his teeth with a thin pale willow wood stick with one end crushed into soft white wood fibers like a small tassel, wooden bucket, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_0.jpg",
+   "id": "surprised_man",
+   "seed": 4020,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, comically shocked face, jaw dropped, eyes wide open, eyebrows raised high, holding a thin pale willow wood stick with one end crushed into soft white wood fibers like a small tassel, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_1.jpg",
+   "id": "surprised_man",
+   "seed": 4021,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, comically shocked face, jaw dropped, eyes wide open, eyebrows raised high, holding a thin pale willow wood stick with one end crushed into soft white wood fibers like a small tassel, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "fusayoji_0.jpg",
+   "id": "fusayoji",
+   "seed": 4030,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of several Edo period fusayoji toothpicks, each a thin pale willow wood stick with one end crushed into soft white wood fibers like a small tassel, the other end sharpened to a point, lying on a plain wooden tray, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "fusayoji_1.jpg",
+   "id": "fusayoji",
+   "seed": 4031,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of several Edo period fusayoji toothpicks, each a thin pale willow wood stick with one end crushed into soft white wood fibers like a small tassel, the other end sharpened to a point, lying on a plain wooden tray, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "pounding_0.jpg",
+   "id": "pounding",
+   "seed": 4040,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling craftsman townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono sitting on tatami in a bright workshop, tapping the end of a thin willow stick with a small wooden mallet on a wooden block, bundles of willow sticks beside him, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "pounding_1.jpg",
+   "id": "pounding",
+   "seed": 4041,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling craftsman townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono sitting on tatami in a bright workshop, tapping the end of a thin willow stick with a small wooden mallet on a wooden block, bundles of willow sticks beside him, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "pointed_end_0.jpg",
+   "id": "pointed_end",
+   "seed": 4050,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of a hand holding a wooden fusayoji toothpick, the sharp pointed end in focus, the frayed white tassel end blurred, plain wooden background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "pointed_end_1.jpg",
+   "id": "pointed_end",
+   "seed": 4051,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of a hand holding a wooden fusayoji toothpick, the sharp pointed end in focus, the frayed white tassel end blurred, plain wooden background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "powder_0.jpg",
+   "id": "powder",
+   "seed": 4060,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a small ceramic dish heaped with fine pale beige sand-like tooth powder, small folded washi paper packets, a wooden spoon, on a wooden tray, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "powder_1.jpg",
+   "id": "powder",
+   "seed": 4061,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a small ceramic dish heaped with fine pale beige sand-like tooth powder, small folded washi paper packets, a wooden spoon, on a wooden tray, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cloves_0.jpg",
+   "id": "cloves",
+   "seed": 4070,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of dried cloves and fine pale beige powder in a wooden mortar with a pestle, small heap of cloves beside it, on a wooden table, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cloves_1.jpg",
+   "id": "cloves",
+   "seed": 4071,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of dried cloves and fine pale beige powder in a wooden mortar with a pestle, small heap of cloves beside it, on a wooden table, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "stall_0.jpg",
+   "id": "stall",
+   "seed": 4080,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a small outdoor wooden stall on the grounds of a Buddhist temple selling bundles of wooden toothpicks and folded paper packets, vermilion temple gate behind, smiling vendor townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, customers, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "stall_1.jpg",
+   "id": "stall",
+   "seed": 4081,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a small outdoor wooden stall on the grounds of a Buddhist temple selling bundles of wooden toothpicks and folded paper packets, vermilion temple gate behind, smiling vendor townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, customers, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "asakusa_row_0.jpg",
+   "id": "asakusa_row",
+   "seed": 4090,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a long row of small wooden shops with noren curtains along a stone temple approach, a large vermilion temple gate in the background, crowds in cotton kimono, blue sky, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "asakusa_row_1.jpg",
+   "id": "asakusa_row",
+   "seed": 4091,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a long row of small wooden shops with noren curtains along a stone temple approach, a large vermilion temple gate in the background, crowds in cotton kimono, blue sky, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "kanban_musume_0.jpg",
+   "id": "kanban_musume",
+   "seed": 4100,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling young townswoman with a simple shimada hairstyle and natural makeup, plain colorful cotton kimono, sitting at a small wooden shop counter holding bundles of wooden toothpicks, a grinning customer with chonmage in front, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "kanban_musume_1.jpg",
+   "id": "kanban_musume",
+   "seed": 4101,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a smiling young townswoman with a simple shimada hairstyle and natural makeup, plain colorful cotton kimono, sitting at a small wooden shop counter holding bundles of wooden toothpicks, a grinning customer with chonmage in front, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "white_teeth_0.jpg",
+   "id": "white_teeth",
+   "seed": 4110,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a proud laughing townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono showing clean bright white teeth, thumbs up, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "white_teeth_1.jpg",
+   "id": "white_teeth",
+   "seed": 4111,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a proud laughing townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono showing clean bright white teeth, thumbs up, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "unagi_0.jpg",
+   "id": "unagi",
+   "seed": 4120,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of skewered grilled eel kabayaki on bamboo skewers over a charcoal grill at an Edo street food stall, glossy sweet soy sauce glaze, smoke rising, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "unagi_1.jpg",
+   "id": "unagi",
+   "seed": 4121,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of skewered grilled eel kabayaki on bamboo skewers over a charcoal grill at an Edo street food stall, glossy sweet soy sauce glaze, smoke rising, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 829.0995817184448
+}
