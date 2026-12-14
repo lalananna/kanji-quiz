@@ -142,7 +142,7 @@
    "voice": "まちには、ゆでたまごうりも、とうじょう。",
    "caption": "ゆで卵売り",
    "shots": [
-    "vendor"
+    "egg_basket"
    ],
    "sources": [
     "s_kikkoman",
@@ -168,7 +168,7 @@
    "voice": "ばくまつに、かけて、たまごは、しょみんにも、ひろまりました。",
    "caption": "庶民にも広まる",
    "shots": [
-    "family"
+    "happy_eater"
    ],
    "sources": [
     "s_serai_isona",
@@ -221,10 +221,10 @@
   "temple": "temple_1",
   "rooster": "rooster_0",
   "hens": "hens_0",
-  "vendor": "vendor_0",
   "dishes": "dishes_0",
-  "family": "family_0",
   "tamagoyaki": "tamagoyaki_0",
-  "soba_next": "soba_next_1"
+  "soba_next": "soba_next_1",
+  "egg_basket": "boiled_egg_1",
+  "happy_eater": "cover_2"
  }
 }
