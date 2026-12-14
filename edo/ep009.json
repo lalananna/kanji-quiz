@@ -1,0 +1,29 @@
+{
+ "no": 9,
+ "title": "江戸のウナギ、屋台の安メシだった",
+ "punch": ["ウナギは", "安メシ!?"],
+ "topline": "江戸のウナギ",
+ "next": "江戸の卵",
+ "sources": {
+  "s_nippon": {"name": "nippon.com「江戸が誇ったブランド『江戸前鰻』は関西の鰻とどこが違うのか?：『守貞漫稿』(その4)」", "url": "https://www.nippon.com/ja/japan-topics/g00988/"},
+  "s_serai": {"name": "サライ.jp（車浮代）鰻の蒲焼きの歴史", "url": "https://serai.jp/gourmet/1082549"},
+  "s_allabout": {"name": "All About「うなぎと江戸時代」", "url": "https://allabout.co.jp/gm/gc/207038"},
+  "s_livejapan": {"name": "LIVE JAPAN「うなぎ」", "url": "https://livejapan.com/ja/article-a0000340/"},
+  "s_president": {"name": "PRESIDENT Online（勝川俊雄）「江戸時代のうな重は『寿司3人前』の値段」", "url": "https://president.jp/articles/-/13114"}
+ },
+ "lines": [
+  {"say": "江戸のウナギは、屋台の安いメシでした。", "voice": "えどの、ウナギは、やたいの、やすい、メシでした。", "style": "shout", "caption": "ウナギ＝安メシ!?", "shots": ["cover"], "sources": ["s_allabout", "s_livejapan", "s_nippon"]},
+  {"say": "今は高級品なのに？どういうこと？", "voice": "いまは、こうきゅうひんなのに？どういうこと？", "caption": "今は高級なのに？", "shots": ["surprised_man"], "fact": false},
+  {"say": "昔のウナギは、開かずに筒のままぶつ切り。", "voice": "むかしの、ウナギは、ひらかずに、つつのまま、ぶつぎり。", "caption": "開かずにぶつ切り", "shots": ["butsugiri"], "sources": ["s_serai", "s_allabout"]},
+  {"say": "串を刺して、そのまま焼いていました。", "voice": "くしを、さして、そのまま、やいていました。", "caption": "串に刺して丸焼き", "shots": ["skewer_grill"], "sources": ["s_serai", "s_allabout", "s_nippon"]},
+  {"say": "その形が蒲の穂に似ていて「蒲焼」。", "voice": "そのかたちが、がまのほに、にていて、かばやき。", "caption": "蒲の穂＝蒲焼", "shots": ["gama"], "sources": ["s_serai", "s_allabout"]},
+  {"say": "屋台や売り歩きの、手軽なファストフード。", "voice": "やたいや、うりあるきの、てがるな、ファストフード。", "caption": "江戸のファストフード", "shots": ["yatai"], "sources": ["s_allabout", "s_nippon"]},
+  {"say": "ちょっと下品な食べ物とされていたんです。", "voice": "ちょっと、げひんな、たべものと、されていたんです。", "caption": "下品な食べ物!?", "shots": ["eating"], "sources": ["s_serai", "s_allabout"]},
+  {"say": "やがて、開いて焼く方法が広まります。", "voice": "やがて、ひらいて、やく、ほうほうが、ひろまります。", "caption": "開いて焼く", "shots": ["opened"], "sources": ["s_serai", "s_allabout"]},
+  {"say": "江戸では、醤油とみりんの甘辛だれ。", "voice": "えどでは、しょうゆと、みりんの、あまからだれ。", "caption": "醤油＋みりん", "shots": ["glaze"], "sources": ["s_serai", "s_nippon"]},
+  {"say": "「江戸前」も、もとはウナギのことでした。", "voice": "えどまえも、もとは、ウナギの、ことでした。", "caption": "江戸前＝ウナギ!?", "shots": ["shop"], "sources": ["s_president", "s_serai", "s_nippon"]},
+  {"say": "土用の丑の日は、平賀源内の発案という説も。", "voice": "どようの、うしのひは、ひらがげんないの、はつあん、というせつも。", "caption": "土用の丑の日", "shots": ["summer"], "sources": ["s_serai", "s_nippon", "s_allabout"]},
+  {"say": "次回は、江戸の卵。フォローして待っててね！", "voice": "じかいは、えどの、たまご。フォローして、まっててね！", "caption": "次回：江戸の卵", "shots": ["eggs"], "fact": false, "end": true}
+ ],
+ "thumb": {"shot": "cover", "question": "江戸の庶民の常識", "words": ["ウナギは", "安メシ!?"]}
+}
