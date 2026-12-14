@@ -1,12 +1,14 @@
 {
- "slug": "edo-anime-ep001",
+ "slug": "edo-anime-ep001-c",
  "model": "cagliostrolab/animagine-xl-4.0",
  "scheduler": "euler_a",
  "steps": 28,
  "cfg": 5.0,
- "wait": 60,
+ "wait": 3000,
  "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha",
- "delete_before": [],
+ "delete_before": [
+  "edo-anime-ep001"
+ ],
  "items": [
   {
    "id": "otoro_bright",
