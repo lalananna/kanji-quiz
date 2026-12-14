@@ -1,0 +1,67 @@
+{
+ "slug": "edo-ep009d",
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "steps": 30,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "asphalt road, road markings, utility pole, western clock, roman numerals, arabic numerals, chimney, iron stove, western church bell, glass window, salmon, orange fish, nude, naked, nsfw, topless, bare chest, cleavage, bare skin, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, futon mattress on a bed frame, western bed, pillow with lace, plastic toothbrush, nylon bristles, paint brush, packaging, printed paper, salmon, sushi, plate of pasta, fork, western restaurant, fried egg, bacon, plate with fork, frying pan, western breakfast, telephone pole, utility pole, overhead wires, cables, silk kimono, floral kimono, hair ornament made of eggs",
+ "delete_before": [
+  "edo-ep009c"
+ ],
+ "items": [
+  {
+   "id": "cover",
+   "n": 3,
+   "seed": 5200,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of a bamboo skewer of thick round grilled eel chunks held up in front of a glowing charcoal grill at a street food stall, glossy brown glaze dripping, flames and smoke rising, motion, appetizing food photography, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "surprised_man",
+   "n": 2,
+   "seed": 5210,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up portrait of a middle-aged townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, comically shocked face, mouth wide open, eyes wide open, eyebrows raised high, both hands on his cheeks, sunny wooden street background, nothing in his hands, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "modern_unaju",
+   "n": 2,
+   "seed": 5220,
+   "prompt": "photorealistic photo, modern Japanese restaurant, close-up of a luxurious black lacquer box of unaju, glossy grilled eel fillets over white rice, small dish of pickles, bright clean natural light, vivid warm colors, clean and sharp, highly detailed, professional food photography"
+  },
+  {
+   "id": "butsugiri",
+   "n": 2,
+   "seed": 5230,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of fresh raw eel cut crosswise into thick short round cylinder pieces with dark grey skin and white flesh, lined up on a wooden cutting board, a Japanese knife, wooden kitchen, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "gama",
+   "n": 2,
+   "seed": 5240,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of cattail plants (typha latifolia) with thick dark brown sausage-shaped cylindrical flower spikes on tall green stems in a sunny pond, blue sky, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "glaze",
+   "n": 2,
+   "seed": 5250,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of grilled eel fillets on bamboo skewers over a charcoal grill being brushed with glossy dark sweet soy sauce using a brush, sauce dripping, smoke, outdoor stall, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "summer",
+   "n": 2,
+   "seed": 5260,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono eating grilled eel over rice from a ceramic bowl with chopsticks at a wooden table, summer day, bamboo blinds, bright sunny room, glossy eel visible on the rice, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "e10_vendor",
+   "n": 3,
+   "seed": 6300,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful street vendor townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono walking with a bamboo basket full of white boiled eggs on his arm along a sunny dirt street lined with low wooden shops with tiled roofs, blue sky, no poles, no wires, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "id": "e10_family",
+   "n": 2,
+   "seed": 6310,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a happy Edo commoner family, father with chonmage topknot and mother with simple hair, both in plain striped cotton kimono, a small child, sitting on tatami around a low wooden tray table eating rice and boiled eggs, bright sunny room of a small wooden row house, shoji open, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ]
+}
