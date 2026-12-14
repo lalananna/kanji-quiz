@@ -31,7 +31,7 @@ for i, ln in enumerate(ep.get("lines", []), 1):
         errs.append(f"{i}行目: ナレーションが長い（{len(ln['say'])}字）")
     for sh in ln["shots"]:
         f = ep.get("pick", {}).get(sh, sh + "_0")
-        for p in (f"edo/ai/{no}/{f}.jpg", f"edo/ai/{no}/{f}_depth.png"):
+        for p in (f"{ep.get('ai_dir', 'edo/ai/' + no)}/{f}.jpg", f"{ep.get('ai_dir', 'edo/ai/' + no)}/{f}_depth.png"):
             if not os.path.exists(os.path.join(ROOT, p)):
                 errs.append(f"{i}行目: 絵 {p} がない")
 if len(sys.argv) > 2 and os.path.exists(sys.argv[2]):

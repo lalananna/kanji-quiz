@@ -45,15 +45,32 @@ def grade(im):
     return cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2RGB)
 
 
-def load(path):
+def load(path, soft=False):
     im = cv2.cvtColor(cv2.imread(os.path.join(ROOT, path)), cv2.COLOR_BGR2RGB)
-    im = grade(im)
+    im = im if soft else grade(im)
     dp = cv2.imread(os.path.join(ROOT, path[:-4] + "_depth.png"), cv2.IMREAD_GRAYSCALE)
     s = max(W / im.shape[1], H / im.shape[0]) * 1.1
     size = (int(im.shape[1] * s), int(im.shape[0] * s))
     im = cv2.resize(im, size, interpolation=cv2.INTER_LANCZOS4)
     dp = cv2.GaussianBlur(cv2.resize(dp, size).astype(np.float32) / 255.0, (0, 0), 9)
     return im, dp
+
+
+def focus_lines(seed):
+    """漫画の集中線（中心はあける）。RGBA"""
+    rng = np.random.default_rng(seed)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    cx, cy, R = W / 2, H * 0.47, 2400
+    a = 0.0
+    while a < 2 * np.pi:
+        w = rng.uniform(0.002, 0.007)
+        r0 = rng.uniform(0.42, 0.62)
+        x0, y0 = cx + np.cos(a) * W * r0, cy + np.sin(a) * W * r0 * 1.25
+        pts = [(x0, y0), (cx + np.cos(a - w) * R, cy + np.sin(a - w) * R), (cx + np.cos(a + w) * R, cy + np.sin(a + w) * R)]
+        d.polygon(pts, fill=(15, 15, 15, 230))
+        a += w * 2 + rng.uniform(0.003, 0.012)
+    return lay
 
 
 def shot_frame(im, dp, t, dur, k):
@@ -229,7 +246,9 @@ def build(ep_path, out):
     with wave.open(wav, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((mix * 32767).astype("<i2").tobytes())
-    imgs = {p["shot"]: load(f"edo/ai/{no}/{ep.get('pick', {}).get(p['shot'], p['shot'] + '_0')}.jpg") for p in plan}
+    manga = ep.get("style") == "manga"
+    fls = [focus_lines(i) for i in range(3)] if manga else []
+    imgs = {p["shot"]: load(f"{ep.get('ai_dir', 'edo/ai/' + no)}/{ep.get('pick', {}).get(p['shot'], p['shot'] + '_0')}.jpg", manga) for p in plan}
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                              "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav, "-map", "0:v", "-map", "1:a",
                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
@@ -252,8 +271,13 @@ def build(ep_path, out):
         p = next((q for q in plan if q["t0"] <= tt < q["t1"]), plan[-1])
         k = plan.index(p)
         frame = shot_frame(*imgs[p["shot"]], tt - p["t0"], p["t1"] - p["t0"], k)
-        im = Image.fromarray(frame)
         ln = lines[p["line"]]
+        if manga and tt - p["t0"] < 2 / FPS and k > 0:   # カットの頭に白フラッシュ（漫画のコマ替わり）
+            frame = cv2.addWeighted(frame, 0.45, np.full_like(frame, 255), 0.55, 0)
+        im = Image.fromarray(frame)
+        if manga and (p["line"] == 0 or ln.get("fx") == "focus"):
+            fl = fls[(fi // 2) % 3]
+            im.paste(fl, (0, 0), fl)
         first = p["line"] == 0
         key = (p["line"], min(8, int((tt - ln["_t"][0]) / 0.02)), first and tt < 2.4)
         if key not in lay_cache:

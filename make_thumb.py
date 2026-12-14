@@ -78,7 +78,7 @@ def cover_short(ep, out):
     shot = th.get("shot") or ep["lines"][0]["shots"][0]
     f = ep.get("pick", {}).get(shot, shot + "_0")
     W, H = 1080, 1920
-    im = hero(f"edo/ai/{no}/{f}.jpg", W, H, tuple(th.get("focus", (0.5, 0.45))), th.get("zoom", 1.08)).convert("RGB")
+    im = hero(f"{ep.get('ai_dir', 'edo/ai/' + no)}/{f}.jpg", W, H, tuple(th.get("focus", (0.5, 0.45))), th.get("zoom", 1.08)).convert("RGB")
     d = ImageDraw.Draw(im)
     # 看板（4:5 の範囲の上端より下に置く）
     x = badge(d, 60, 300, "江戸の常識", 58)
