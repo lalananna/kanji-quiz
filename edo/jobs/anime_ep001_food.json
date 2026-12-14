@@ -1,0 +1,57 @@
+{
+ "slug": "edo-anime-ep001-e",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, cake, bread, mochi, daifuku, dessert, tofu, sweets, pastry, cheese, fruit, pastel colors",
+ "delete_before": [
+  "edo-anime-ep001-d",
+  "edo-anime-ep001-c"
+ ],
+ "items": [
+  {
+   "id": "otoro_bright",
+   "n": 3,
+   "seed": 8000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, a block of raw tuna belly sashimi meat on a wooden cutting board, pale pink flesh with many thin white fat stripes like marble, raw fish, glossy wet surface, knife beside it, sparkle"
+  },
+  {
+   "id": "modern_otoro_nigiri",
+   "n": 3,
+   "seed": 8010,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, nigirizushi, two pieces of sushi, each is a slice of pale pink raw fatty tuna with white fat lines draped over a small oval ball of white rice grains, on a black plate, sushi counter"
+  },
+  {
+   "id": "toro_soy",
+   "n": 3,
+   "seed": 8020,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, one slice of pale pink raw fatty tuna sashimi with white fat lines, dark soy sauce droplets beading on its oily surface, small soy sauce dish, wooden board"
+  },
+  {
+   "id": "zuke",
+   "n": 3,
+   "seed": 8030,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, slices of deep red raw tuna sashimi, lean red fish meat, marinating in dark brown soy sauce in a small wooden bowl, japanese kitchen, wooden table"
+  },
+  {
+   "id": "nabe_closeup",
+   "n": 3,
+   "seed": 8040,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, cast iron hot pot, chunks of cooked tuna fish meat and long cut green onions simmering in brown soy broth, steam, wooden table, japanese room"
+  },
+  {
+   "id": "tuna_on_boat",
+   "n": 3,
+   "seed": 8050,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, edo period japan, 1boy, fisherman with headband sitting tired next to a huge bluefin tuna fish, giant silver and dark blue fish with pointed fins and tail, lying on the deck of a wooden boat, sea, hot sun"
+  },
+  {
+   "id": "uogashi_day",
+   "n": 3,
+   "seed": 8060,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, edo period japan, fish market by a river, morning, a huge silver bluefin tuna fish lying on wooden planks in the foreground, fishmongers with chonmage topknots and happi coats around it, straw roofs, crowd"
+  }
+ ]
+}
