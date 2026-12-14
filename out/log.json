@@ -1,0 +1,156 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 6000,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a grinning amazed townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono holding up a peeled shiny white boiled egg between his fingers, steam rising, sunny wooden street behind, motion, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 6001,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a grinning amazed townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono holding up a peeled shiny white boiled egg between his fingers, steam rising, sunny wooden street behind, motion, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 6002,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a grinning amazed townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono holding up a peeled shiny white boiled egg between his fingers, steam rising, sunny wooden street behind, motion, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_0.jpg",
+   "id": "surprised_man",
+   "seed": 6010,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, comically shocked face, jaw dropped, eyes wide open, eyebrows raised high, holding a white boiled egg, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "surprised_man_1.jpg",
+   "id": "surprised_man",
+   "seed": 6011,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono, comically shocked face, jaw dropped, eyes wide open, eyebrows raised high, holding a white boiled egg, sunny wooden street background, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "boiled_egg_0.jpg",
+   "id": "boiled_egg",
+   "seed": 6020,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of several peeled and unpeeled boiled chicken eggs in a small woven bamboo basket on a wooden counter, steam, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "boiled_egg_1.jpg",
+   "id": "boiled_egg",
+   "seed": 6021,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of several peeled and unpeeled boiled chicken eggs in a small woven bamboo basket on a wooden counter, steam, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "soba_0.jpg",
+   "id": "soba",
+   "seed": 6030,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a ceramic bowl of hot kake soba buckwheat noodles in clear brown broth with chopped green onion, wooden chopsticks, wooden counter of a street stall, steam, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "soba_1.jpg",
+   "id": "soba",
+   "seed": 6031,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a ceramic bowl of hot kake soba buckwheat noodles in clear brown broth with chopped green onion, wooden chopsticks, wooden counter of a street stall, steam, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "temple_0.jpg",
+   "id": "temple",
+   "seed": 6040,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a peaceful Japanese Buddhist temple with a wooden main hall and a vermilion gate, a monk in simple robes sweeping the stone path, blue sky, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "temple_1.jpg",
+   "id": "temple",
+   "seed": 6041,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a peaceful Japanese Buddhist temple with a wooden main hall and a vermilion gate, a monk in simple robes sweeping the stone path, blue sky, sunny, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "rooster_0.jpg",
+   "id": "rooster",
+   "seed": 6050,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a proud colorful Japanese rooster standing on a wooden fence in a sunny farmhouse yard, a smiling townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono beside it, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "rooster_1.jpg",
+   "id": "rooster",
+   "seed": 6051,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a proud colorful Japanese rooster standing on a wooden fence in a sunny farmhouse yard, a smiling townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono beside it, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "hens_0.jpg",
+   "id": "hens",
+   "seed": 6060,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, many brown hens pecking grain in a sunny farmhouse yard with a thatched roof barn, a smiling farmer woman in cotton kimono collecting eggs into a bamboo basket, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "hens_1.jpg",
+   "id": "hens",
+   "seed": 6061,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, many brown hens pecking grain in a sunny farmhouse yard with a thatched roof barn, a smiling farmer woman in cotton kimono collecting eggs into a bamboo basket, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "vendor_0.jpg",
+   "id": "vendor",
+   "seed": 6070,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful street vendor townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono carrying a wooden shoulder pole with two bamboo baskets full of boiled eggs, walking along a sunny busy street, wooden shops, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "vendor_1.jpg",
+   "id": "vendor",
+   "seed": 6071,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a cheerful street vendor townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono carrying a wooden shoulder pole with two bamboo baskets full of boiled eggs, walking along a sunny busy street, wooden shops, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "dishes_0.jpg",
+   "id": "dishes",
+   "seed": 6080,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, overhead view of many small traditional Japanese egg dishes in ceramic bowls and lacquer trays on a wooden table: rolled omelette, steamed egg custard, boiled eggs, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "dishes_1.jpg",
+   "id": "dishes",
+   "seed": 6081,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, overhead view of many small traditional Japanese egg dishes in ceramic bowls and lacquer trays on a wooden table: rolled omelette, steamed egg custard, boiled eggs, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "family_0.jpg",
+   "id": "family",
+   "seed": 6090,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a happy Edo commoner family in cotton kimono sitting on tatami around low wooden tray tables eating rice and rolled omelette, bright sunny room, shoji screens open, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "family_1.jpg",
+   "id": "family",
+   "seed": 6091,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a happy Edo commoner family in cotton kimono sitting on tatami around low wooden tray tables eating rice and rolled omelette, bright sunny room, shoji screens open, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "tamagoyaki_0.jpg",
+   "id": "tamagoyaki",
+   "seed": 6100,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of a fluffy golden Japanese rolled omelette tamagoyaki being sliced on a wooden board, steam, glossy, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "tamagoyaki_1.jpg",
+   "id": "tamagoyaki",
+   "seed": 6101,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of a fluffy golden Japanese rolled omelette tamagoyaki being sliced on a wooden board, steam, glossy, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "soba_next_0.jpg",
+   "id": "soba_next",
+   "seed": 6110,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a soba noodle craftsman townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono cutting buckwheat noodle dough with a large square knife on a wooden board, flour dust, bright workshop, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "soba_next_1.jpg",
+   "id": "soba_next",
+   "seed": 6111,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a soba noodle craftsman townsman with shaved pate chonmage topknot hairstyle, plain indigo cotton kimono cutting buckwheat noodle dough with a large square knife on a wooden board, flour dust, bright workshop, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 775.6821672916412
+}
