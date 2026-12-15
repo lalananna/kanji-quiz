@@ -1,0 +1,461 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "a_cover_0.jpg",
+   "id": "a_cover",
+   "seed": 21000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, one ceramic bowl of hot soba, thin brown buckwheat noodles, dark brown soy broth, sliced green onions, one pair of wooden chopsticks lifting brown noodles above the bowl, white steam, wooden table, vibrant"
+  },
+  {
+   "file": "a_cover_1.jpg",
+   "id": "a_cover",
+   "seed": 21001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, one ceramic bowl of hot soba, thin brown buckwheat noodles, dark brown soy broth, sliced green onions, one pair of wooden chopsticks lifting brown noodles above the bowl, white steam, wooden table, vibrant"
+  },
+  {
+   "file": "a_cover_2.jpg",
+   "id": "a_cover",
+   "seed": 21002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, one ceramic bowl of hot soba, thin brown buckwheat noodles, dark brown soy broth, sliced green onions, one pair of wooden chopsticks lifting brown noodles above the bowl, white steam, wooden table, vibrant"
+  },
+  {
+   "file": "a_cover_3.jpg",
+   "id": "a_cover",
+   "seed": 21003,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, one ceramic bowl of hot soba, thin brown buckwheat noodles, dark brown soy broth, sliced green onions, one pair of wooden chopsticks lifting brown noodles above the bowl, white steam, wooden table, vibrant"
+  },
+  {
+   "file": "a_stall_0.jpg",
+   "id": "a_stall",
+   "seed": 21030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, hachimaki, soba noodle vendor at a small wooden street food stall with a roof, handing over a bowl of steaming brown soba noodles, big smile, outdoors, blue sky"
+  },
+  {
+   "file": "a_stall_1.jpg",
+   "id": "a_stall",
+   "seed": 21031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, hachimaki, soba noodle vendor at a small wooden street food stall with a roof, handing over a bowl of steaming brown soba noodles, big smile, outdoors, blue sky"
+  },
+  {
+   "file": "a_stall_2.jpg",
+   "id": "a_stall",
+   "seed": 21032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, hachimaki, soba noodle vendor at a small wooden street food stall with a roof, handing over a bowl of steaming brown soba noodles, big smile, outdoors, blue sky"
+  },
+  {
+   "file": "a_man_eating_0.jpg",
+   "id": "a_man_eating",
+   "seed": 21040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, slurping brown soba noodles with chopsticks, noodles hanging from mouth to a ceramic bowl, steam, happy closed eyes, street food stall, upper body, close-up"
+  },
+  {
+   "file": "a_man_eating_1.jpg",
+   "id": "a_man_eating",
+   "seed": 21041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, slurping brown soba noodles with chopsticks, noodles hanging from mouth to a ceramic bowl, steam, happy closed eyes, street food stall, upper body, close-up"
+  },
+  {
+   "file": "a_man_eating_2.jpg",
+   "id": "a_man_eating",
+   "seed": 21042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, slurping brown soba noodles with chopsticks, noodles hanging from mouth to a ceramic bowl, steam, happy closed eyes, street food stall, upper body, close-up"
+  },
+  {
+   "file": "a_man_eating_3.jpg",
+   "id": "a_man_eating",
+   "seed": 21043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, slurping brown soba noodles with chopsticks, noodles hanging from mouth to a ceramic bowl, steam, happy closed eyes, street food stall, upper body, close-up"
+  },
+  {
+   "file": "a_kneading_0.jpg",
+   "id": "a_kneading",
+   "seed": 21050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, hachimaki, soba craftsman rolling out a big flat sheet of grayish brown dough with a long wooden rolling pin on a wooden board, flour, wooden kitchen, focused smile, from front"
+  },
+  {
+   "file": "a_kneading_1.jpg",
+   "id": "a_kneading",
+   "seed": 21051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, hachimaki, soba craftsman rolling out a big flat sheet of grayish brown dough with a long wooden rolling pin on a wooden board, flour, wooden kitchen, focused smile, from front"
+  },
+  {
+   "file": "a_kneading_2.jpg",
+   "id": "a_kneading",
+   "seed": 21052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, middle-aged townsman, shaved pate, chonmage, black hair, thick eyebrows, stubble, plain cotton kimono, hachimaki, soba craftsman rolling out a big flat sheet of grayish brown dough with a long wooden rolling pin on a wooden board, flour, wooden kitchen, focused smile, from front"
+  },
+  {
+   "file": "a_knife_0.jpg",
+   "id": "a_knife",
+   "seed": 21060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, cutting board with folded gray-brown soba dough being cut into thin noodles with a big rectangular soba knife, fresh raw brown soba noodles in neat bundles, flour dust, wooden table"
+  },
+  {
+   "file": "a_knife_1.jpg",
+   "id": "a_knife",
+   "seed": 21061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, cutting board with folded gray-brown soba dough being cut into thin noodles with a big rectangular soba knife, fresh raw brown soba noodles in neat bundles, flour dust, wooden table"
+  },
+  {
+   "file": "a_knife_2.jpg",
+   "id": "a_knife",
+   "seed": 21062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, cutting board with folded gray-brown soba dough being cut into thin noodles with a big rectangular soba knife, fresh raw brown soba noodles in neat bundles, flour dust, wooden table"
+  },
+  {
+   "file": "a_girl_puzzled_0.jpg",
+   "id": "a_girl_puzzled",
+   "seed": 21070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, confused face, frowning, raised eyebrow, finger on cheek, looking at viewer, question marks, plain sky background, upper body"
+  },
+  {
+   "file": "a_girl_puzzled_1.jpg",
+   "id": "a_girl_puzzled",
+   "seed": 21071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, confused face, frowning, raised eyebrow, finger on cheek, looking at viewer, question marks, plain sky background, upper body"
+  },
+  {
+   "file": "a_girl_puzzled_2.jpg",
+   "id": "a_girl_puzzled",
+   "seed": 21072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, confused face, frowning, raised eyebrow, finger on cheek, looking at viewer, question marks, plain sky background, upper body"
+  },
+  {
+   "file": "a_girl_puzzled_3.jpg",
+   "id": "a_girl_puzzled",
+   "seed": 21073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, confused face, frowning, raised eyebrow, finger on cheek, looking at viewer, question marks, plain sky background, upper body"
+  },
+  {
+   "file": "a_girl_shrug_0.jpg",
+   "id": "a_girl_shrug",
+   "seed": 21080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, wry smile, closed eyes, head tilt, shrugging, sweatdrop, simple street background, upper body"
+  },
+  {
+   "file": "a_girl_shrug_1.jpg",
+   "id": "a_girl_shrug",
+   "seed": 21081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, wry smile, closed eyes, head tilt, shrugging, sweatdrop, simple street background, upper body"
+  },
+  {
+   "file": "a_girl_shrug_2.jpg",
+   "id": "a_girl_shrug",
+   "seed": 21082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, wry smile, closed eyes, head tilt, shrugging, sweatdrop, simple street background, upper body"
+  },
+  {
+   "file": "a_girl_shrug_3.jpg",
+   "id": "a_girl_shrug",
+   "seed": 21083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, wry smile, closed eyes, head tilt, shrugging, sweatdrop, simple street background, upper body"
+  },
+  {
+   "file": "b_cover_0.jpg",
+   "id": "b_cover",
+   "seed": 21090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, laughing with open mouth, sparkling star eyes, greedy, holding a handful of shiny plain gold coins, gold coins raining, small wooden outhouse behind him, dynamic angle, close-up, foreshortening"
+  },
+  {
+   "file": "b_cover_1.jpg",
+   "id": "b_cover",
+   "seed": 21091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, laughing with open mouth, sparkling star eyes, greedy, holding a handful of shiny plain gold coins, gold coins raining, small wooden outhouse behind him, dynamic angle, close-up, foreshortening"
+  },
+  {
+   "file": "b_cover_2.jpg",
+   "id": "b_cover",
+   "seed": 21092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, laughing with open mouth, sparkling star eyes, greedy, holding a handful of shiny plain gold coins, gold coins raining, small wooden outhouse behind him, dynamic angle, close-up, foreshortening"
+  },
+  {
+   "file": "b_cover_3.jpg",
+   "id": "b_cover",
+   "seed": 21093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, laughing with open mouth, sparkling star eyes, greedy, holding a handful of shiny plain gold coins, gold coins raining, small wooden outhouse behind him, dynamic angle, close-up, foreshortening"
+  },
+  {
+   "file": "b_cover_4.jpg",
+   "id": "b_cover",
+   "seed": 21094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, laughing with open mouth, sparkling star eyes, greedy, holding a handful of shiny plain gold coins, gold coins raining, small wooden outhouse behind him, dynamic angle, close-up, foreshortening"
+  },
+  {
+   "file": "b_room_0.jpg",
+   "id": "b_room",
+   "seed": 21100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, interior of a tiny one-room wooden tenement, small tatami room next to an earthen floor kitchen with clay kamado stove, wooden buckets, big ceramic water jar, folded futon in corner, no humans, sunlight from open sliding door, cozy, from above"
+  },
+  {
+   "file": "b_room_1.jpg",
+   "id": "b_room",
+   "seed": 21101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, interior of a tiny one-room wooden tenement, small tatami room next to an earthen floor kitchen with clay kamado stove, wooden buckets, big ceramic water jar, folded futon in corner, no humans, sunlight from open sliding door, cozy, from above"
+  },
+  {
+   "file": "b_room_2.jpg",
+   "id": "b_room",
+   "seed": 21102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, interior of a tiny one-room wooden tenement, small tatami room next to an earthen floor kitchen with clay kamado stove, wooden buckets, big ceramic water jar, folded futon in corner, no humans, sunlight from open sliding door, cozy, from above"
+  },
+  {
+   "file": "b_room_3.jpg",
+   "id": "b_room",
+   "seed": 21103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, interior of a tiny one-room wooden tenement, small tatami room next to an earthen floor kitchen with clay kamado stove, wooden buckets, big ceramic water jar, folded futon in corner, no humans, sunlight from open sliding door, cozy, from above"
+  },
+  {
+   "file": "b_rent_0.jpg",
+   "id": "b_rent",
+   "seed": 21110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, looking disappointed at a few small bronze coins on his open palm, sweatdrop, comical, wooden row house background, upper body"
+  },
+  {
+   "file": "b_rent_1.jpg",
+   "id": "b_rent",
+   "seed": 21111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, looking disappointed at a few small bronze coins on his open palm, sweatdrop, comical, wooden row house background, upper body"
+  },
+  {
+   "file": "b_rent_2.jpg",
+   "id": "b_rent",
+   "seed": 21112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, looking disappointed at a few small bronze coins on his open palm, sweatdrop, comical, wooden row house background, upper body"
+  },
+  {
+   "file": "b_rent_3.jpg",
+   "id": "b_rent",
+   "seed": 21113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, looking disappointed at a few small bronze coins on his open palm, sweatdrop, comical, wooden row house background, upper body"
+  },
+  {
+   "file": "b_farm_0.jpg",
+   "id": "b_farm",
+   "seed": 21120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, male focus, mature male, farmer, straw hat, stubble, cotton work kimono, big smile, pulling a white daikon radish with leafy green top out of brown soil, vegetable field rows, blue sky"
+  },
+  {
+   "file": "b_farm_1.jpg",
+   "id": "b_farm",
+   "seed": 21121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, male focus, mature male, farmer, straw hat, stubble, cotton work kimono, big smile, pulling a white daikon radish with leafy green top out of brown soil, vegetable field rows, blue sky"
+  },
+  {
+   "file": "b_farm_2.jpg",
+   "id": "b_farm",
+   "seed": 21122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, male focus, mature male, farmer, straw hat, stubble, cotton work kimono, big smile, pulling a white daikon radish with leafy green top out of brown soil, vegetable field rows, blue sky"
+  },
+  {
+   "file": "b_daikon_0.jpg",
+   "id": "b_daikon",
+   "seed": 21130,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, pile of fresh white daikon radishes with green leafy tops and green vegetables in a big bamboo basket, vegetable field background, blue sky"
+  },
+  {
+   "file": "b_daikon_1.jpg",
+   "id": "b_daikon",
+   "seed": 21131,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, pile of fresh white daikon radishes with green leafy tops and green vegetables in a big bamboo basket, vegetable field background, blue sky"
+  },
+  {
+   "file": "b_daikon_2.jpg",
+   "id": "b_daikon",
+   "seed": 21132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, pile of fresh white daikon radishes with green leafy tops and green vegetables in a big bamboo basket, vegetable field background, blue sky"
+  },
+  {
+   "file": "b_mochi_0.jpg",
+   "id": "b_mochi",
+   "seed": 21140,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, male focus, mature male, stubble, chonmage, hachimaki, swinging a big wooden mallet over a wooden mortar filled with sticky white mochi rice dough, mochitsuki, steam, laughing, outdoors, blue sky, dynamic"
+  },
+  {
+   "file": "b_mochi_1.jpg",
+   "id": "b_mochi",
+   "seed": 21141,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, male focus, mature male, stubble, chonmage, hachimaki, swinging a big wooden mallet over a wooden mortar filled with sticky white mochi rice dough, mochitsuki, steam, laughing, outdoors, blue sky, dynamic"
+  },
+  {
+   "file": "b_mochi_2.jpg",
+   "id": "b_mochi",
+   "seed": 21142,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, male focus, mature male, stubble, chonmage, hachimaki, swinging a big wooden mallet over a wooden mortar filled with sticky white mochi rice dough, mochitsuki, steam, laughing, outdoors, blue sky, dynamic"
+  },
+  {
+   "file": "b_mochi_3.jpg",
+   "id": "b_mochi",
+   "seed": 21143,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, male focus, mature male, stubble, chonmage, hachimaki, swinging a big wooden mallet over a wooden mortar filled with sticky white mochi rice dough, mochitsuki, steam, laughing, outdoors, blue sky, dynamic"
+  },
+  {
+   "file": "b_ooya_mochi_0.jpg",
+   "id": "b_ooya_mochi",
+   "seed": 21160,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, blissful face, eating a stretchy white mochi, mochi stretching from mouth to hand, puffed cheeks, tatami room, sunlight, upper body"
+  },
+  {
+   "file": "b_ooya_mochi_1.jpg",
+   "id": "b_ooya_mochi",
+   "seed": 21161,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, blissful face, eating a stretchy white mochi, mochi stretching from mouth to hand, puffed cheeks, tatami room, sunlight, upper body"
+  },
+  {
+   "file": "b_ooya_mochi_2.jpg",
+   "id": "b_ooya_mochi",
+   "seed": 21162,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, blissful face, eating a stretchy white mochi, mochi stretching from mouth to hand, puffed cheeks, tatami room, sunlight, upper body"
+  },
+  {
+   "file": "b_ooya_mochi_3.jpg",
+   "id": "b_ooya_mochi",
+   "seed": 21163,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, blissful face, eating a stretchy white mochi, mochi stretching from mouth to hand, puffed cheeks, tatami room, sunlight, upper body"
+  },
+  {
+   "file": "b_ooya_0.jpg",
+   "id": "b_ooya",
+   "seed": 21170,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, friendly smile, broom in hand, sweeping in front of wooden row houses, blue sky, upper body"
+  },
+  {
+   "file": "b_ooya_1.jpg",
+   "id": "b_ooya",
+   "seed": 21171,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, friendly smile, broom in hand, sweeping in front of wooden row houses, blue sky, upper body"
+  },
+  {
+   "file": "b_ooya_2.jpg",
+   "id": "b_ooya",
+   "seed": 21172,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, solo, male focus, mature male, old plump landlord, shaved pate, chonmage, black hair, thick eyebrows, small mustache, brown haori, friendly smile, broom in hand, sweeping in front of wooden row houses, blue sky, upper body"
+  },
+  {
+   "file": "a_cover_real_0.jpg",
+   "id": "a_cover_real",
+   "seed": 21010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up side view of one ceramic bowl of hot kake soba, exactly one pair of wooden chopsticks lifting thin brown buckwheat noodles out of dark broth, sliced green onion, rising white steam, sunny wooden table, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "a_cover_real_1.jpg",
+   "id": "a_cover_real",
+   "seed": 21011,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up side view of one ceramic bowl of hot kake soba, exactly one pair of wooden chopsticks lifting thin brown buckwheat noodles out of dark broth, sliced green onion, rising white steam, sunny wooden table, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "a_cover_real_2.jpg",
+   "id": "a_cover_real",
+   "seed": 21012,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up side view of one ceramic bowl of hot kake soba, exactly one pair of wooden chopsticks lifting thin brown buckwheat noodles out of dark broth, sliced green onion, rising white steam, sunny wooden table, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "a_cover_real_3.jpg",
+   "id": "a_cover_real",
+   "seed": 21013,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up side view of one ceramic bowl of hot kake soba, exactly one pair of wooden chopsticks lifting thin brown buckwheat noodles out of dark broth, sliced green onion, rising white steam, sunny wooden table, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "a_flour_real_0.jpg",
+   "id": "a_flour_real",
+   "seed": 21020,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, top view of two wooden bowls side by side on a wooden table, one very large bowl heaped with gray-brown speckled buckwheat flour powder and one small bowl heaped with snow white wheat flour powder, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "a_flour_real_1.jpg",
+   "id": "a_flour_real",
+   "seed": 21021,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, top view of two wooden bowls side by side on a wooden table, one very large bowl heaped with gray-brown speckled buckwheat flour powder and one small bowl heaped with snow white wheat flour powder, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "a_flour_real_2.jpg",
+   "id": "a_flour_real",
+   "seed": 21022,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, top view of two wooden bowls side by side on a wooden table, one very large bowl heaped with gray-brown speckled buckwheat flour powder and one small bowl heaped with snow white wheat flour powder, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "b_mochi_food_real_0.jpg",
+   "id": "b_mochi_food_real",
+   "seed": 21150,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of round white japanese mochi rice cakes toasting on a wire grill over charcoal, one puffed up like a balloon with golden brown marks, steam, sunny japanese wooden room, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "b_mochi_food_real_1.jpg",
+   "id": "b_mochi_food_real",
+   "seed": 21151,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of round white japanese mochi rice cakes toasting on a wire grill over charcoal, one puffed up like a balloon with golden brown marks, steam, sunny japanese wooden room, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "b_mochi_food_real_2.jpg",
+   "id": "b_mochi_food_real",
+   "seed": 21152,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of round white japanese mochi rice cakes toasting on a wire grill over charcoal, one puffed up like a balloon with golden brown marks, steam, sunny japanese wooden room, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 1642.2865300178528
+}
