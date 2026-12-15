@@ -1,0 +1,279 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "c_stall_0.jpg",
+   "id": "c_stall",
+   "seed": 31000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, small wooden yatai food stall with a wooden roof and plain red noren curtain, two bowls of hot brown soba noodles with steam on the wooden counter, wooden chopsticks, street with wooden houses, blue sky"
+  },
+  {
+   "file": "c_stall_1.jpg",
+   "id": "c_stall",
+   "seed": 31001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, small wooden yatai food stall with a wooden roof and plain red noren curtain, two bowls of hot brown soba noodles with steam on the wooden counter, wooden chopsticks, street with wooden houses, blue sky"
+  },
+  {
+   "file": "c_stall_2.jpg",
+   "id": "c_stall",
+   "seed": 31002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, small wooden yatai food stall with a wooden roof and plain red noren curtain, two bowls of hot brown soba noodles with steam on the wooden counter, wooden chopsticks, street with wooden houses, blue sky"
+  },
+  {
+   "file": "c_stall_3.jpg",
+   "id": "c_stall",
+   "seed": 31003,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, small wooden yatai food stall with a wooden roof and plain red noren curtain, two bowls of hot brown soba noodles with steam on the wooden counter, wooden chopsticks, street with wooden houses, blue sky"
+  },
+  {
+   "file": "c_toki_0.jpg",
+   "id": "c_toki",
+   "seed": 31010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, happily eating hot noodles from a bowl with chopsticks, noodles in mouth, steam, smile, street food stall, upper body"
+  },
+  {
+   "file": "c_toki_1.jpg",
+   "id": "c_toki",
+   "seed": 31011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, happily eating hot noodles from a bowl with chopsticks, noodles in mouth, steam, smile, street food stall, upper body"
+  },
+  {
+   "file": "c_toki_2.jpg",
+   "id": "c_toki",
+   "seed": 31012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, happily eating hot noodles from a bowl with chopsticks, noodles in mouth, steam, smile, street food stall, upper body"
+  },
+  {
+   "file": "c_toki_3.jpg",
+   "id": "c_toki",
+   "seed": 31013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, happily eating hot noodles from a bowl with chopsticks, noodles in mouth, steam, smile, street food stall, upper body"
+  },
+  {
+   "file": "c_toki_4.jpg",
+   "id": "c_toki",
+   "seed": 31014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, happily eating hot noodles from a bowl with chopsticks, noodles in mouth, steam, smile, street food stall, upper body"
+  },
+  {
+   "file": "c_laugh_0.jpg",
+   "id": "c_laugh",
+   "seed": 31020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, laughing with open mouth, pointing up with index finger, proud, having a clever idea, light bulb moment sparkle, street background, upper body"
+  },
+  {
+   "file": "c_laugh_1.jpg",
+   "id": "c_laugh",
+   "seed": 31021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, laughing with open mouth, pointing up with index finger, proud, having a clever idea, light bulb moment sparkle, street background, upper body"
+  },
+  {
+   "file": "c_laugh_2.jpg",
+   "id": "c_laugh",
+   "seed": 31022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, laughing with open mouth, pointing up with index finger, proud, having a clever idea, light bulb moment sparkle, street background, upper body"
+  },
+  {
+   "file": "c_laugh_3.jpg",
+   "id": "c_laugh",
+   "seed": 31023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, laughing with open mouth, pointing up with index finger, proud, having a clever idea, light bulb moment sparkle, street background, upper body"
+  },
+  {
+   "file": "c_knead_0.jpg",
+   "id": "c_knead",
+   "seed": 31030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, kneading a ball of gray brown dough with both hands in a big red lacquer bowl, flour dust, wooden kitchen, smile, upper body"
+  },
+  {
+   "file": "c_knead_1.jpg",
+   "id": "c_knead",
+   "seed": 31031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, kneading a ball of gray brown dough with both hands in a big red lacquer bowl, flour dust, wooden kitchen, smile, upper body"
+  },
+  {
+   "file": "c_knead_2.jpg",
+   "id": "c_knead",
+   "seed": 31032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, kneading a ball of gray brown dough with both hands in a big red lacquer bowl, flour dust, wooden kitchen, smile, upper body"
+  },
+  {
+   "file": "c_knead_3.jpg",
+   "id": "c_knead",
+   "seed": 31033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, kneading a ball of gray brown dough with both hands in a big red lacquer bowl, flour dust, wooden kitchen, smile, upper body"
+  },
+  {
+   "file": "c_shop_0.jpg",
+   "id": "c_shop",
+   "seed": 31040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, front view of a one-story wooden japanese noodle shop with a plain indigo noren curtain and sliding doors, wooden bench in front with a bowl of noodles, blue sky, cherry tree, sunny"
+  },
+  {
+   "file": "c_shop_1.jpg",
+   "id": "c_shop",
+   "seed": 31041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, front view of a one-story wooden japanese noodle shop with a plain indigo noren curtain and sliding doors, wooden bench in front with a bowl of noodles, blue sky, cherry tree, sunny"
+  },
+  {
+   "file": "c_shop_2.jpg",
+   "id": "c_shop",
+   "seed": 31042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, front view of a one-story wooden japanese noodle shop with a plain indigo noren curtain and sliding doors, wooden bench in front with a bowl of noodles, blue sky, cherry tree, sunny"
+  },
+  {
+   "file": "c_shop_3.jpg",
+   "id": "c_shop",
+   "seed": 31043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, front view of a one-story wooden japanese noodle shop with a plain indigo noren curtain and sliding doors, wooden bench in front with a bowl of noodles, blue sky, cherry tree, sunny"
+  },
+  {
+   "file": "c_room_0.jpg",
+   "id": "c_room",
+   "seed": 31050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, very small japanese room with only four tatami mats, plain wooden walls, one folded blue futon in the corner, a small low wooden table with a rice bowl, open shoji door, sunlight, simple, empty, clean"
+  },
+  {
+   "file": "c_room_1.jpg",
+   "id": "c_room",
+   "seed": 31051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, very small japanese room with only four tatami mats, plain wooden walls, one folded blue futon in the corner, a small low wooden table with a rice bowl, open shoji door, sunlight, simple, empty, clean"
+  },
+  {
+   "file": "c_room_2.jpg",
+   "id": "c_room",
+   "seed": 31052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, very small japanese room with only four tatami mats, plain wooden walls, one folded blue futon in the corner, a small low wooden table with a rice bowl, open shoji door, sunlight, simple, empty, clean"
+  },
+  {
+   "file": "c_room_3.jpg",
+   "id": "c_room",
+   "seed": 31053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, very small japanese room with only four tatami mats, plain wooden walls, one folded blue futon in the corner, a small low wooden table with a rice bowl, open shoji door, sunlight, simple, empty, clean"
+  },
+  {
+   "file": "c_room_4.jpg",
+   "id": "c_room",
+   "seed": 31054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, very small japanese room with only four tatami mats, plain wooden walls, one folded blue futon in the corner, a small low wooden table with a rice bowl, open shoji door, sunlight, simple, empty, clean"
+  },
+  {
+   "file": "c_mochi_0.jpg",
+   "id": "c_mochi",
+   "seed": 31060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, swinging a big wooden hammer mallet above his head, pounding white sticky mochi dough in a wooden mortar, mochitsuki, steam, laughing, outdoors, blue sky"
+  },
+  {
+   "file": "c_mochi_1.jpg",
+   "id": "c_mochi",
+   "seed": 31061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, swinging a big wooden hammer mallet above his head, pounding white sticky mochi dough in a wooden mortar, mochitsuki, steam, laughing, outdoors, blue sky"
+  },
+  {
+   "file": "c_mochi_2.jpg",
+   "id": "c_mochi",
+   "seed": 31062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, swinging a big wooden hammer mallet above his head, pounding white sticky mochi dough in a wooden mortar, mochitsuki, steam, laughing, outdoors, blue sky"
+  },
+  {
+   "file": "c_mochi_3.jpg",
+   "id": "c_mochi",
+   "seed": 31063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, swinging a big wooden hammer mallet above his head, pounding white sticky mochi dough in a wooden mortar, mochitsuki, steam, laughing, outdoors, blue sky"
+  },
+  {
+   "file": "c_mochi_4.jpg",
+   "id": "c_mochi",
+   "seed": 31064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, swinging a big wooden hammer mallet above his head, pounding white sticky mochi dough in a wooden mortar, mochitsuki, steam, laughing, outdoors, blue sky"
+  },
+  {
+   "file": "c_ooya_eat_0.jpg",
+   "id": "c_ooya_eat",
+   "seed": 31070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, eating a round white rice cake held in his hand, puffed cheeks, blissful closed eyes, tatami room, upper body"
+  },
+  {
+   "file": "c_ooya_eat_1.jpg",
+   "id": "c_ooya_eat",
+   "seed": 31071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, eating a round white rice cake held in his hand, puffed cheeks, blissful closed eyes, tatami room, upper body"
+  },
+  {
+   "file": "c_ooya_eat_2.jpg",
+   "id": "c_ooya_eat",
+   "seed": 31072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, eating a round white rice cake held in his hand, puffed cheeks, blissful closed eyes, tatami room, upper body"
+  },
+  {
+   "file": "c_ooya_eat_3.jpg",
+   "id": "c_ooya_eat",
+   "seed": 31073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, eating a round white rice cake held in his hand, puffed cheeks, blissful closed eyes, tatami room, upper body"
+  },
+  {
+   "file": "c_ooya_0.jpg",
+   "id": "c_ooya",
+   "seed": 31080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, friendly smile, holding a bamboo broom, wooden row house alley, upper body"
+  },
+  {
+   "file": "c_ooya_1.jpg",
+   "id": "c_ooya",
+   "seed": 31081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, friendly smile, holding a bamboo broom, wooden row house alley, upper body"
+  },
+  {
+   "file": "c_ooya_2.jpg",
+   "id": "c_ooya",
+   "seed": 31082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, friendly smile, holding a bamboo broom, wooden row house alley, upper body"
+  },
+  {
+   "file": "c_ooya_3.jpg",
+   "id": "c_ooya",
+   "seed": 31083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, friendly smile, holding a bamboo broom, wooden row house alley, upper body"
+  }
+ ],
+ "sec": 1135.4520099163055
+}
