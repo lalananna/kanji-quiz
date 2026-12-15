@@ -70,7 +70,8 @@
    "voice": "今は、高級寿司の代名詞なのに、なぜ？",
    "caption": "なぜ？",
    "shots": [
-    "modern_otoro_nigiri"
+    "modern_otoro_nigiri",
+    "girl_think"
    ],
    "fact": false,
    "fx": "focus"
@@ -181,7 +182,7 @@
    "caption": "ねぎま鍋",
    "shots": [
     "nabe_closeup",
-    "people_eating"
+    "girls_nabe"
    ],
    "sources": [
     "s_serai_negima",
@@ -205,7 +206,7 @@
    "voice": "次回は、江戸の、屋台メシ。フォローして、待っててね！",
    "caption": "次回：江戸の屋台メシ",
    "shots": [
-    "edo_street_day"
+    "girl_wave"
    ],
    "fact": false,
    "end": true
@@ -227,7 +228,10 @@
   "nabe_closeup": "nabe_closeup_2",
   "people_eating": "people_eating_0",
   "yakitori": "yakitori_1",
-  "edo_street_day": "edo_street_day_0"
+  "edo_street_day": "edo_street_day_0",
+  "girl_think": "girl_think_1",
+  "girls_nabe": "girls_nabe_0",
+  "girl_wave": "girl_wave_0"
  },
  "thumb": {
   "shot": "toss_bucket",
