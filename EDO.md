@@ -45,3 +45,8 @@
 ## 記録
 - edo/plan.json に使った題材と予約日時を書く。
 - 成績は stats.json（series「江戸の常識」）で見る。週1の振り返りで、伸びた題材の傾向を plan.json の題材選びに反映する。
+
+## 予約済みの動画を直すとき
+- 予約を消して入れ直さない（Buffer は消した予約も1日の YouTube 上限に数えることがあり、枠を失う。2026-12-16 の #7 で実際に起きた）。
+- 直した動画を docs/videos/edo_epNNNv2.mp4（.json も）として push し、buffer_swap_video.yml（inputs: file, post_id=その回の YouTube と Instagram の post_id をスペース区切り）で動画だけ差し替える。確かめは buffer_inspect.yml（what=post, ids=post_id）。
+
