@@ -216,7 +216,7 @@ def build(ep_path, out):
     t, plan, voice = 0.0, [], []
     for li, ln in enumerate(lines):
         a = V.tts(ln.get("voice") or ln["say"], ln.get("style", "normal"))
-        dur = len(a) / SR + (0.12 if li < len(lines) - 1 else 0.6)
+        dur = len(a) / SR + ((0.02 if ln["say"].rstrip().endswith("、") else 0.08) if li < len(lines) - 1 else 0.6)
         voice.append((t, a))
         k = len(ln["shots"])
         for si, sh in enumerate(ln["shots"]):

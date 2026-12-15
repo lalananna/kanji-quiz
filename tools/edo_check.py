@@ -29,6 +29,10 @@ for i, ln in enumerate(ep.get("lines", []), 1):
         errs.append(f"{i}行目: 大テロップが長い（{ln['caption']}）")
     if len(ln["say"]) > 32:
         errs.append(f"{i}行目: ナレーションが長い（{len(ln['say'])}字）")
+    v = ln.get("voice") or ln["say"]
+    segs = [x for x in v.replace("？", "。").replace("！", "。").replace("。", "、").split("、") if x.strip()]
+    if v.count("、") > 3 or (v.count("、") >= 2 and sum(map(len, segs)) / len(segs) < 7):
+        errs.append(f"{i}行目: 読み上げの「、」が多すぎて切れ切れになる（{v}）。「、」は息継ぎする所だけに")
     for sh in ln["shots"]:
         f = ep.get("pick", {}).get(sh, sh + "_0")
         for p in (f"{ep.get('ai_dir', 'edo/ai/' + no)}/{f}.jpg", f"{ep.get('ai_dir', 'edo/ai/' + no)}/{f}_depth.png"):

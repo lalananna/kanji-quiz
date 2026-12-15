@@ -80,7 +80,7 @@ def tts(text, style="normal"):
         q["intonationScale"] = 1.5 if style == "shout" else 1.15
         q["volumeScale"] = 1.0
         q["prePhonemeLength"] = 0.05
-        q["postPhonemeLength"] = 0.08
+        q["postPhonemeLength"] = 0.08 if SPEED_MUL == 1.0 else 0.03
         wav = urllib.request.urlopen(urllib.request.Request(
             f"{url}/synthesis?speaker={spk}", data=json.dumps(q).encode(),
             headers={"Content-Type": "application/json"}, method="POST"), timeout=300).read()
