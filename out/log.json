@@ -1,0 +1,186 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "girl_shock_0.jpg",
+   "id": "girl_shock",
+   "seed": 9000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, shocked face, wide eyes, open mouth, hands on cheeks, at an outdoor fish stall, in the background a fishmonger throws a pink chunk of fatty tuna into a wooden bucket, upper body, motion lines"
+  },
+  {
+   "file": "girl_shock_1.jpg",
+   "id": "girl_shock",
+   "seed": 9001,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, shocked face, wide eyes, open mouth, hands on cheeks, at an outdoor fish stall, in the background a fishmonger throws a pink chunk of fatty tuna into a wooden bucket, upper body, motion lines"
+  },
+  {
+   "file": "girl_shock_2.jpg",
+   "id": "girl_shock",
+   "seed": 9002,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, shocked face, wide eyes, open mouth, hands on cheeks, at an outdoor fish stall, in the background a fishmonger throws a pink chunk of fatty tuna into a wooden bucket, upper body, motion lines"
+  },
+  {
+   "file": "girl_think_0.jpg",
+   "id": "girl_think",
+   "seed": 9010,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on chin, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_think_1.jpg",
+   "id": "girl_think",
+   "seed": 9011,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on chin, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_think_2.jpg",
+   "id": "girl_think",
+   "seed": 9012,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on chin, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_uogashi_0.jpg",
+   "id": "girl_uogashi",
+   "seed": 9020,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, pouting, pinching her nose, standing next to a huge silver bluefin tuna lying on wooden planks at a riverside fish market, fishmongers in background"
+  },
+  {
+   "file": "girl_uogashi_1.jpg",
+   "id": "girl_uogashi",
+   "seed": 9021,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, pouting, pinching her nose, standing next to a huge silver bluefin tuna lying on wooden planks at a riverside fish market, fishmongers in background"
+  },
+  {
+   "file": "girl_uogashi_2.jpg",
+   "id": "girl_uogashi",
+   "seed": 9022,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, pouting, pinching her nose, standing next to a huge silver bluefin tuna lying on wooden planks at a riverside fish market, fishmongers in background"
+  },
+  {
+   "file": "girl_tai_0.jpg",
+   "id": "girl_tai",
+   "seed": 9030,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, big happy smile, holding up a whole red sea bream fish with both hands, fish stall, sparkle"
+  },
+  {
+   "file": "girl_tai_1.jpg",
+   "id": "girl_tai",
+   "seed": 9031,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, big happy smile, holding up a whole red sea bream fish with both hands, fish stall, sparkle"
+  },
+  {
+   "file": "girl_tai_2.jpg",
+   "id": "girl_tai",
+   "seed": 9032,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, big happy smile, holding up a whole red sea bream fish with both hands, fish stall, sparkle"
+  },
+  {
+   "file": "girl_zuke_0.jpg",
+   "id": "girl_zuke",
+   "seed": 9040,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, cooking, dipping slices of red raw tuna into a small wooden tub of dark soy sauce with chopsticks, japanese kitchen, focused cute expression"
+  },
+  {
+   "file": "girl_zuke_1.jpg",
+   "id": "girl_zuke",
+   "seed": 9041,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, cooking, dipping slices of red raw tuna into a small wooden tub of dark soy sauce with chopsticks, japanese kitchen, focused cute expression"
+  },
+  {
+   "file": "girl_zuke_2.jpg",
+   "id": "girl_zuke",
+   "seed": 9042,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, cooking, dipping slices of red raw tuna into a small wooden tub of dark soy sauce with chopsticks, japanese kitchen, focused cute expression"
+  },
+  {
+   "file": "girl_sushi_0.jpg",
+   "id": "girl_sushi",
+   "seed": 9050,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, eating, holding a piece of red tuna nigiri sushi near her mouth, delighted closed eyes smile, sitting at a street sushi stall with noren curtain, sushi chef with chonmage in background"
+  },
+  {
+   "file": "girl_sushi_1.jpg",
+   "id": "girl_sushi",
+   "seed": 9051,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, eating, holding a piece of red tuna nigiri sushi near her mouth, delighted closed eyes smile, sitting at a street sushi stall with noren curtain, sushi chef with chonmage in background"
+  },
+  {
+   "file": "girl_sushi_2.jpg",
+   "id": "girl_sushi",
+   "seed": 9052,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, eating, holding a piece of red tuna nigiri sushi near her mouth, delighted closed eyes smile, sitting at a street sushi stall with noren curtain, sushi chef with chonmage in background"
+  },
+  {
+   "file": "girl_cheap_0.jpg",
+   "id": "girl_cheap",
+   "seed": 9060,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, surprised happy face, receiving a big chunk of pink fatty tuna wrapped in bamboo leaf from a laughing fishmonger, outdoor market, sparkle"
+  },
+  {
+   "file": "girl_cheap_1.jpg",
+   "id": "girl_cheap",
+   "seed": 9061,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, surprised happy face, receiving a big chunk of pink fatty tuna wrapped in bamboo leaf from a laughing fishmonger, outdoor market, sparkle"
+  },
+  {
+   "file": "girl_cheap_2.jpg",
+   "id": "girl_cheap",
+   "seed": 9062,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, surprised happy face, receiving a big chunk of pink fatty tuna wrapped in bamboo leaf from a laughing fishmonger, outdoor market, sparkle"
+  },
+  {
+   "file": "girls_nabe_0.jpg",
+   "id": "girls_nabe",
+   "seed": 9070,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2girls, cute young women in colorful kimono, black hair in japanese bun, eating from a steaming iron hot pot with chopsticks, tatami room, open shoji, laughing, steam"
+  },
+  {
+   "file": "girls_nabe_1.jpg",
+   "id": "girls_nabe",
+   "seed": 9071,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2girls, cute young women in colorful kimono, black hair in japanese bun, eating from a steaming iron hot pot with chopsticks, tatami room, open shoji, laughing, steam"
+  },
+  {
+   "file": "girls_nabe_2.jpg",
+   "id": "girls_nabe",
+   "seed": 9072,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2girls, cute young women in colorful kimono, black hair in japanese bun, eating from a steaming iron hot pot with chopsticks, tatami room, open shoji, laughing, steam"
+  },
+  {
+   "file": "girl_yakitori_0.jpg",
+   "id": "girl_yakitori",
+   "seed": 9080,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, eating a skewer of negima yakitori, happy, cheek bulge, izakaya counter, warm light"
+  },
+  {
+   "file": "girl_yakitori_1.jpg",
+   "id": "girl_yakitori",
+   "seed": 9081,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, eating a skewer of negima yakitori, happy, cheek bulge, izakaya counter, warm light"
+  },
+  {
+   "file": "girl_yakitori_2.jpg",
+   "id": "girl_yakitori",
+   "seed": 9082,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, eating a skewer of negima yakitori, happy, cheek bulge, izakaya counter, warm light"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 9090,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, walking on a lively edo merchant street with noren curtains, blue sky, cowboy shot"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 9091,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, walking on a lively edo merchant street with noren curtains, blue sky, cowboy shot"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 9092,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, walking on a lively edo merchant street with noren curtains, blue sky, cowboy shot"
+  }
+ ],
+ "sec": 890.8807260990143
+}
