@@ -8,6 +8,10 @@ on:
       at:
         description: "公開日時（日本時間 例 2026-12-13T07:30）"
         required: true
+      only:
+        description: "片方だけ出すとき youtube または instagram（空なら両方）"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -22,7 +26,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           PAGES_URL: https://lalananna.github.io/kanji-quiz
-        run: python3 tools/edo_post.py "${{ inputs.file }}" "${{ inputs.at }}"
+        run: python3 tools/edo_post.py "${{ inputs.file }}" "${{ inputs.at }}" "${{ inputs.only }}"
       - name: 記録
         if: ${{ always() }}
         run: |
