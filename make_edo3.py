@@ -28,7 +28,7 @@ W, H, FPS, SR = 1080, 1920, 30, V.SR
 F, MARU_K, MARU_B, SERIF = V.F, V.MARU_K, V.MARU_B, V.SERIF
 YELLOW = (255, 214, 0)
 RED = (235, 45, 45)
-V.SPEED_MUL = 1.22
+V.SPEED_MUL = 1.08   # 1.22 は「、」の間が多かったときの値。自然な話し言葉では毎秒9音くらいに
 _YS, _XS = np.mgrid[0:H, 0:W].astype(np.float32)
 
 
