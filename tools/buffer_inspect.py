@@ -12,3 +12,7 @@ if what == "mutations":
             print(t, json.dumps(r, ensure_ascii=False)[:1500])
         except Exception as e:
             print(t, e)
+if what == "post":
+    for pid in sys.argv[2:]:
+        r = R.gql("""query P($id: PostId!) { post(input: {id: $id}) { id dueAt status assets { ... on VideoAsset { source thumbnail } } } }""", {"id": pid})
+        print(json.dumps(r, ensure_ascii=False))
