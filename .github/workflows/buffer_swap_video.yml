@@ -1,0 +1,25 @@
+name: 予約の動画だけ差し替える
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        required: true
+      post_id:
+        required: true
+permissions:
+  contents: write
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PAGES_URL: https://lalananna.github.io/kanji-quiz
+        run: python3 tools/buffer_swap_video.py "${{ inputs.file }}" ${{ inputs.post_id }}
+      - name: 記録
+        if: ${{ always() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add postlog.json && git commit -m "予約の動画を差し替え" && git pull --rebase && git push || true
