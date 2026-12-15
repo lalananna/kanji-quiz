@@ -1,0 +1,314 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 11000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, extreme close-up, japanese soba, thin gray-brown buckwheat noodles being lifted high by wooden chopsticks from a ceramic bowl of hot brown broth, chopped green onions, big white steam, dynamic angle, glossy dripping broth"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 11001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, extreme close-up, japanese soba, thin gray-brown buckwheat noodles being lifted high by wooden chopsticks from a ceramic bowl of hot brown broth, chopped green onions, big white steam, dynamic angle, glossy dripping broth"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 11002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, extreme close-up, japanese soba, thin gray-brown buckwheat noodles being lifted high by wooden chopsticks from a ceramic bowl of hot brown broth, chopped green onions, big white steam, dynamic angle, glossy dripping broth"
+  },
+  {
+   "file": "flour_0.jpg",
+   "id": "flour",
+   "seed": 11020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, two round wooden bowls side by side, a big wooden bowl heaped with light grayish buckwheat flour powder and a small bowl heaped with pure white wheat flour powder, wooden scoop, buckwheat grains scattered on a wooden table, bundle of raw soba noodles"
+  },
+  {
+   "file": "flour_1.jpg",
+   "id": "flour",
+   "seed": 11021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, two round wooden bowls side by side, a big wooden bowl heaped with light grayish buckwheat flour powder and a small bowl heaped with pure white wheat flour powder, wooden scoop, buckwheat grains scattered on a wooden table, bundle of raw soba noodles"
+  },
+  {
+   "file": "flour_2.jpg",
+   "id": "flour",
+   "seed": 11022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, two round wooden bowls side by side, a big wooden bowl heaped with light grayish buckwheat flour powder and a small bowl heaped with pure white wheat flour powder, wooden scoop, buckwheat grains scattered on a wooden table, bundle of raw soba noodles"
+  },
+  {
+   "file": "udon_0.jpg",
+   "id": "udon",
+   "seed": 11040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, japanese udon, very thick white wheat noodles in a ceramic bowl of clear golden brown broth, chopped green onions, wooden chopsticks, steam, wooden table"
+  },
+  {
+   "file": "udon_1.jpg",
+   "id": "udon",
+   "seed": 11041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, japanese udon, very thick white wheat noodles in a ceramic bowl of clear golden brown broth, chopped green onions, wooden chopsticks, steam, wooden table"
+  },
+  {
+   "file": "udon_2.jpg",
+   "id": "udon",
+   "seed": 11042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, japanese udon, very thick white wheat noodles in a ceramic bowl of clear golden brown broth, chopped green onions, wooden chopsticks, steam, wooden table"
+  },
+  {
+   "file": "soba_bowl_0.jpg",
+   "id": "soba_bowl",
+   "seed": 11060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, a ceramic bowl of hot kake soba, thin gray-brown buckwheat noodles in dark brown broth, chopped green onions, wooden chopsticks, steam, on a wooden counter of a street stall"
+  },
+  {
+   "file": "soba_bowl_1.jpg",
+   "id": "soba_bowl",
+   "seed": 11061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, a ceramic bowl of hot kake soba, thin gray-brown buckwheat noodles in dark brown broth, chopped green onions, wooden chopsticks, steam, on a wooden counter of a street stall"
+  },
+  {
+   "file": "soba_bowl_2.jpg",
+   "id": "soba_bowl",
+   "seed": 11062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, a ceramic bowl of hot kake soba, thin gray-brown buckwheat noodles in dark brown broth, chopped green onions, wooden chopsticks, steam, on a wooden counter of a street stall"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 11080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on chin, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 11081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on chin, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 11082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on chin, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_shrug_0.jpg",
+   "id": "girl_shrug",
+   "seed": 11090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, troubled smile, thinking, arms crossed, looking up, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_shrug_1.jpg",
+   "id": "girl_shrug",
+   "seed": 11091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, troubled smile, thinking, arms crossed, looking up, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_shrug_2.jpg",
+   "id": "girl_shrug",
+   "seed": 11092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, troubled smile, thinking, arms crossed, looking up, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 11100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 11101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 11102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "file": "stall_0.jpg",
+   "id": "stall",
+   "seed": 11110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, cheerful soba noodle vendor, chonmage topknot hairstyle, hachimaki, cotton kimono, at a small wooden portable soba street stall with a roof, serving a bowl of soba noodles with steam, sunny street, smile"
+  },
+  {
+   "file": "stall_1.jpg",
+   "id": "stall",
+   "seed": 11111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, cheerful soba noodle vendor, chonmage topknot hairstyle, hachimaki, cotton kimono, at a small wooden portable soba street stall with a roof, serving a bowl of soba noodles with steam, sunny street, smile"
+  },
+  {
+   "file": "stall_2.jpg",
+   "id": "stall",
+   "seed": 11112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, cheerful soba noodle vendor, chonmage topknot hairstyle, hachimaki, cotton kimono, at a small wooden portable soba street stall with a roof, serving a bowl of soba noodles with steam, sunny street, smile"
+  },
+  {
+   "file": "coins_0.jpg",
+   "id": "coins",
+   "seed": 11120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, sixteen old japanese bronze coins with square center hole lined up neatly in rows on a wooden counter, next to a bowl of hot soba noodles with steam"
+  },
+  {
+   "file": "coins_1.jpg",
+   "id": "coins",
+   "seed": 11121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, sixteen old japanese bronze coins with square center hole lined up neatly in rows on a wooden counter, next to a bowl of hot soba noodles with steam"
+  },
+  {
+   "file": "coins_2.jpg",
+   "id": "coins",
+   "seed": 11122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, sixteen old japanese bronze coins with square center hole lined up neatly in rows on a wooden counter, next to a bowl of hot soba noodles with steam"
+  },
+  {
+   "file": "man_eating_0.jpg",
+   "id": "man_eating",
+   "seed": 11130,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, townsman with chonmage topknot hairstyle, plain cotton kimono, happily slurping soba noodles from a ceramic bowl with wooden chopsticks, steam, puffed cheeks, outdoor street stall, close-up"
+  },
+  {
+   "file": "man_eating_1.jpg",
+   "id": "man_eating",
+   "seed": 11131,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, townsman with chonmage topknot hairstyle, plain cotton kimono, happily slurping soba noodles from a ceramic bowl with wooden chopsticks, steam, puffed cheeks, outdoor street stall, close-up"
+  },
+  {
+   "file": "man_eating_2.jpg",
+   "id": "man_eating",
+   "seed": 11132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, townsman with chonmage topknot hairstyle, plain cotton kimono, happily slurping soba noodles from a ceramic bowl with wooden chopsticks, steam, puffed cheeks, outdoor street stall, close-up"
+  },
+  {
+   "file": "street_0.jpg",
+   "id": "street",
+   "seed": 11140,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, lively merchant street, wooden soba restaurant with plain indigo noren curtain, townspeople with topknots in cotton kimono walking, blue sky, wide shot"
+  },
+  {
+   "file": "street_1.jpg",
+   "id": "street",
+   "seed": 11141,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, lively merchant street, wooden soba restaurant with plain indigo noren curtain, townspeople with topknots in cotton kimono walking, blue sky, wide shot"
+  },
+  {
+   "file": "street_2.jpg",
+   "id": "street",
+   "seed": 11142,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, lively merchant street, wooden soba restaurant with plain indigo noren curtain, townspeople with topknots in cotton kimono walking, blue sky, wide shot"
+  },
+  {
+   "file": "kneading_0.jpg",
+   "id": "kneading",
+   "seed": 11150,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, soba craftsman, chonmage topknot hairstyle, hachimaki, tasuki, kneading gray-brown soba dough in a big red lacquer bowl, flour dust, wooden kitchen, sunlight, dynamic"
+  },
+  {
+   "file": "kneading_1.jpg",
+   "id": "kneading",
+   "seed": 11151,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, soba craftsman, chonmage topknot hairstyle, hachimaki, tasuki, kneading gray-brown soba dough in a big red lacquer bowl, flour dust, wooden kitchen, sunlight, dynamic"
+  },
+  {
+   "file": "kneading_2.jpg",
+   "id": "kneading",
+   "seed": 11152,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, soba craftsman, chonmage topknot hairstyle, hachimaki, tasuki, kneading gray-brown soba dough in a big red lacquer bowl, flour dust, wooden kitchen, sunlight, dynamic"
+  },
+  {
+   "file": "cover_real_0.jpg",
+   "id": "cover_real",
+   "seed": 11010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of thin gray-brown soba buckwheat noodles lifted by wooden chopsticks from a ceramic bowl of hot dark brown broth, chopped green onion, rising steam, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "cover_real_1.jpg",
+   "id": "cover_real",
+   "seed": 11011,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of thin gray-brown soba buckwheat noodles lifted by wooden chopsticks from a ceramic bowl of hot dark brown broth, chopped green onion, rising steam, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "flour_real_0.jpg",
+   "id": "flour_real",
+   "seed": 11030,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, two wooden bowls on a wooden table, a big bowl heaped with grayish buckwheat flour and a small bowl heaped with white wheat flour, wooden scoop, fresh cut raw soba noodles beside them, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "flour_real_1.jpg",
+   "id": "flour_real",
+   "seed": 11031,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, two wooden bowls on a wooden table, a big bowl heaped with grayish buckwheat flour and a small bowl heaped with white wheat flour, wooden scoop, fresh cut raw soba noodles beside them, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "udon_real_0.jpg",
+   "id": "udon_real",
+   "seed": 11050,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a ceramic bowl of hot udon, very thick glossy white wheat noodles in clear golden broth, chopped green onion, wooden chopsticks, steam, wooden table, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "udon_real_1.jpg",
+   "id": "udon_real",
+   "seed": 11051,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of a ceramic bowl of hot udon, very thick glossy white wheat noodles in clear golden broth, chopped green onion, wooden chopsticks, steam, wooden table, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "soba_bowl_real_0.jpg",
+   "id": "soba_bowl_real",
+   "seed": 11070,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a ceramic bowl of hot kake soba, thin gray-brown buckwheat noodles in clear dark brown broth, chopped green onion, wooden chopsticks on a wooden counter, steam, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "soba_bowl_real_1.jpg",
+   "id": "soba_bowl_real",
+   "seed": 11071,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, a ceramic bowl of hot kake soba, thin gray-brown buckwheat noodles in clear dark brown broth, chopped green onion, wooden chopsticks on a wooden counter, steam, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 1438.9912390708923
+}
