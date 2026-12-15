@@ -16,7 +16,8 @@ JST = dt.timezone(dt.timedelta(hours=9))
 def main():
     mp4, when_s = sys.argv[1], sys.argv[2]
     only = [x for x in (sys.argv[3] if len(sys.argv) > 3 else "").split(",") if x]   # 例 youtube だけ出し直す
-    when = dt.datetime.fromisoformat(when_s).replace(tzinfo=JST)
+    now = when_s == "now"   # すぐ公開
+    when = dt.datetime.now(JST) if now else dt.datetime.fromisoformat(when_s).replace(tzinfo=JST)
     meta = json.load(open(mp4[:-4] + ".json", encoding="utf-8"))
     url = f"{os.environ['PAGES_URL'].rstrip('/')}/videos/{os.path.basename(mp4)}"
     R.wait_url(url)
@@ -30,6 +31,9 @@ def main():
     for c in [c for c in chans if c["service"] in (only or ("youtube", "instagram"))]:
         inp = {"channelId": c["id"], "text": meta["description"], "schedulingType": "automatic",
                "mode": "customScheduled", "dueAt": R.utc(when), "assets": [{"video": {"url": url}}]}
+        if now:
+            inp["mode"] = "shareNow"
+            inp.pop("dueAt")
         if c["service"] == "youtube":
             inp["metadata"] = {"youtube": {"title": meta["title"][:100], "categoryId": "27", "privacy": "public",
                                            "madeForKids": False, "type": "short"}}
