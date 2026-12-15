@@ -1,0 +1,102 @@
+{
+ "slug": "edo-ep012",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, salmon, flower kimono",
+ "delete_before": [],
+ "items": [
+  {
+   "id": "cover",
+   "n": 3,
+   "seed": 12000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, laughing greedily, sparkling eyes, holding up shiny oval gold koban coins in both hands, standing in front of a small wooden outhouse in a nagaya alley, gold sparkle, dynamic angle, close-up"
+  },
+  {
+   "id": "girl_puzzled",
+   "n": 3,
+   "seed": 12010,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on chin, question mark above head, wooden row house alley background, upper body"
+  },
+  {
+   "id": "girl_surprised",
+   "n": 3,
+   "seed": 12020,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, surprised, wide eyes, open mouth, hands on cheeks, sparkle, wooden row house alley background, upper body"
+  },
+  {
+   "id": "girl_wave",
+   "n": 3,
+   "seed": 12030,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "id": "room",
+   "n": 3,
+   "seed": 12040,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, interior of a tiny tenement room, small tatami room of four mats, earthen floor entrance with clay kamado stove, water jar, folded futon in the corner, small family in cotton kimono sitting, open shoji, sunlight, cozy"
+  },
+  {
+   "id": "alley",
+   "n": 3,
+   "seed": 12050,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, narrow alley between wooden nagaya row houses, shared wooden well, laundry hanging, small wooden outhouse with a half door at the end, townspeople in cotton kimono chatting, blue sky, wide shot"
+  },
+  {
+   "id": "ooya",
+   "n": 3,
+   "seed": 12060,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, bowing politely with a friendly smile, holding a paper ledger book, in front of wooden row houses with sliding doors"
+  },
+  {
+   "id": "rent",
+   "n": 3,
+   "seed": 12070,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, receiving a string of old bronze coins from a young townsman with chonmage in cotton kimono, at the sliding door of a wooden row house, smile"
+  },
+  {
+   "id": "toilet",
+   "n": 3,
+   "seed": 12080,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, small clean wooden outhouse with half-height wooden door in a nagaya alley, two wooden buckets with lids and a carrying pole beside it, plants, blue sky, comical sparkle"
+  },
+  {
+   "id": "gold",
+   "n": 3,
+   "seed": 12090,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, close-up, pile of shiny oval gold koban coins on a wooden tray, glittering, tatami floor, sunlight"
+  },
+  {
+   "id": "farm",
+   "n": 3,
+   "seed": 12100,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, farmer with straw hat and cotton work kimono, smiling, in a green vegetable field full of big white daikon radishes with green leaves, holding a big daikon radish, blue sky"
+  },
+  {
+   "id": "farmer_visit",
+   "n": 3,
+   "seed": 12110,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, farmer with chonmage and headband carrying two wooden buckets with lids on a shoulder pole, walking through a wooden nagaya alley, cheerful, daytime"
+  },
+  {
+   "id": "mochi",
+   "n": 3,
+   "seed": 12120,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, townsmen with chonmage in cotton kimono pounding mochi rice cake with a wooden mallet in a big wooden mortar, steam, sticky white mochi, laughing, outdoor alley, dynamic"
+  },
+  {
+   "id": "neighbors",
+   "n": 3,
+   "seed": 12130,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, multiple boys, multiple girls, townspeople in cotton kimono laughing together in a nagaya alley, eating white round mochi rice cakes, cheerful, sunny"
+  },
+  {
+   "id": "neighbors2",
+   "n": 3,
+   "seed": 12140,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, happily eating a stretchy white grilled mochi rice cake with chopsticks, blissful smile, tatami room, open shoji, sunlight"
+  }
+ ]
+}

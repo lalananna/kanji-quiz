@@ -1,0 +1,225 @@
+{
+ "no": 12,
+ "title": "江戸の大家、トイレの中身で稼いでた",
+ "style": "manga",
+ "punch": [
+  "トイレが",
+  "お宝!?"
+ ],
+ "topline": "江戸の大家のヒミツ",
+ "next": "年2回しかない江戸の休日",
+ "sources": {
+  "pres": {
+   "name": "プレジデントオンライン（磯田道史監修『新版 江戸の家計簿』より）",
+   "url": "https://president.jp/articles/-/85985"
+  },
+  "serai": {
+   "name": "サライ.jp「江戸クイズ」裏長屋の店賃と糞尿",
+   "url": "https://serai.jp/hobby/1028201/2"
+  },
+  "culture": {
+   "name": "文化プロ「長屋の便所とごみ溜」",
+   "url": "https://www.culture-pro.co.jp/2022/06/17/%E9%95%B7%E5%B1%8B%E3%81%AE%E4%BE%BF%E6%89%80%E3%81%A8%E3%81%94%E3%81%BF%E6%BA%9C/"
+  },
+  "toyo": {
+   "name": "東洋経済オンライン（大石学）「江戸の庶民の住まい」",
+   "url": "https://toyokeizai.net/articles/-/455909?page=3"
+  },
+  "waraku2": {
+   "name": "和樂web「江戸っ子は宵越しの銭は持たない？」",
+   "url": "https://intojapanwaraku.com/rock/culture-rock/102379/"
+  },
+  "waraku": {
+   "name": "和樂web「大家の仕事」",
+   "url": "https://intojapanwaraku.com/culture/130722/"
+  },
+  "japaaan": {
+   "name": "Japaaan「江戸時代、長屋の大家は店子の糞尿で稼ぐ！？」",
+   "url": "https://mag.japaaan.com/archives/116160"
+  },
+  "yanbe": {
+   "name": "三遊亭兼好 大江戸笑百科「長屋の巻」",
+   "url": "https://engei-yanbe.com/archives/4652"
+  },
+  "circ": {
+   "name": "熊坂仁美の日本循環紀行「江戸時代に栄えた循環型経済の正体」",
+   "url": "https://circulareconomy.tokyo/column/5737"
+  },
+  "edo100": {
+   "name": "edo100「江戸のリサイクル4」",
+   "url": "https://edo100.tokyo/recycle4/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の大家さん、トイレの中身で稼いでました！",
+   "voice": "江戸のおおやさん、トイレの中身でかせいでました！",
+   "caption": "トイレで稼ぐ!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "pres",
+    "serai",
+    "culture"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "家賃じゃなくてトイレ？いったいどういうこと？",
+   "voice": "家賃じゃなくてトイレ？いったいどういうこと？",
+   "caption": "どういうこと？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "庶民の長屋は、3坪ほどのワンルーム。",
+   "voice": "しょみんの長屋は、みつぼほどのワンルーム。",
+   "caption": "約3坪のワンルーム",
+   "shots": [
+    "room"
+   ],
+   "sources": [
+    "pres",
+    "toyo",
+    "serai"
+   ]
+  },
+  {
+   "say": "お風呂はなくて、トイレは共同でした。",
+   "voice": "お風呂はなくて、トイレは共同でした。",
+   "caption": "トイレは共同",
+   "shots": [
+    "alley"
+   ],
+   "sources": [
+    "pres",
+    "waraku2",
+    "toyo"
+   ]
+  },
+  {
+   "say": "大家さんは持ち主ではなく、雇われの管理人。",
+   "voice": "おおやさんは持ち主ではなく、雇われの管理人。",
+   "caption": "大家＝管理人",
+   "shots": [
+    "ooya"
+   ],
+   "sources": [
+    "pres",
+    "waraku"
+   ]
+  },
+  {
+   "say": "もらえるのは、家賃の5%ほどだったそうです。",
+   "voice": "もらえるのは、家賃のごパーセントほどだったそうです。",
+   "caption": "取り分は約5%",
+   "shots": [
+    "rent"
+   ],
+   "sources": [
+    "japaaan",
+    "yanbe",
+    "waraku"
+   ]
+  },
+  {
+   "say": "ところが、共同トイレにたまった物を売ると、",
+   "voice": "ところが、共同トイレにたまった物を売ると、",
+   "caption": "トイレの中身が…",
+   "shots": [
+    "toilet"
+   ],
+   "sources": [
+    "serai",
+    "culture",
+    "pres"
+   ]
+  },
+  {
+   "say": "そのお金は、大家さんの収入になったんです！",
+   "voice": "そのお金は、おおやさんの収入になったんです！",
+   "caption": "大家の収入に！",
+   "shots": [
+    "gold"
+   ],
+   "sources": [
+    "serai",
+    "culture",
+    "pres"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "買うのは農家で、野菜を育てる肥料にしました。",
+   "voice": "買うのは農家で、野菜を育てるひりょうにしました。",
+   "caption": "農家が肥料に",
+   "shots": [
+    "farm"
+   ],
+   "sources": [
+    "serai",
+    "culture",
+    "circ"
+   ]
+  },
+  {
+   "say": "その額、多い大家さんで年に30両以上とか！",
+   "voice": "そのがく、多いおおやさんで、年にさんじゅうりょう以上とか！",
+   "caption": "年30両以上!?",
+   "shots": [
+    "girl_surprised"
+   ],
+   "sources": [
+    "japaaan",
+    "yanbe"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "川柳にも「店中の尻で大家は餅をつき」。",
+   "voice": "せんりゅうにも、たなじゅうのしりで、おおやはもちをつき。",
+   "caption": "川柳にもなった",
+   "shots": [
+    "mochi"
+   ],
+   "sources": [
+    "culture",
+    "edo100"
+   ]
+  },
+  {
+   "say": "みんなのお尻のおかげで、お餅が食べられたんです。",
+   "voice": "みんなのおしりのおかげで、お餅が食べられたんです。",
+   "caption": "みんなのおかげ",
+   "shots": [
+    "neighbors"
+   ],
+   "sources": [
+    "culture",
+    "edo100"
+   ]
+  },
+  {
+   "say": "次回は、年2回しかない江戸の休日。フォローしてね！",
+   "voice": "次回は、年に2回しかない江戸の休日。フォローしてね！",
+   "caption": "次回：江戸の休日",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の大家のヒミツ",
+  "words": [
+   "トイレで",
+   "大もうけ!?"
+  ]
+ },
+ "pick": {}
+}

@@ -1,0 +1,217 @@
+{
+ "no": 11,
+ "title": "二八そばの「二八」、粉の割合じゃない!?",
+ "style": "manga",
+ "punch": [
+  "粉の割合",
+  "じゃない!?"
+ ],
+ "topline": "二八そばの謎",
+ "next": "江戸の大家のヒミツの稼ぎ",
+ "sources": {
+  "nichimen": {
+   "name": "そばの散歩道（日本麺類業団体連合会）「二八そば」",
+   "url": "https://nichimen.or.jp/know/aiueo/ni/"
+  },
+  "nippon": {
+   "name": "nippon.com「江戸は蕎麦、京坂はうどん！『守貞漫稿』（その2）」",
+   "url": "https://www.nippon.com/ja/japan-topics/g00940/"
+  },
+  "itomen": {
+   "name": "イトメン「二八そばの名前の由来」",
+   "url": "https://www.itomen.com/brand/28soba/lp/history/"
+  },
+  "nissyoku": {
+   "name": "日本食糧新聞「東京二八そばの日」",
+   "url": "https://news.nissyoku.co.jp/today/624795"
+  },
+  "nkg": {
+   "name": "日穀製粉 用語辞典「二八そば」",
+   "url": "https://www.nikkoku.co.jp/entertainment/glossary/post-83.php"
+  },
+  "nk023": {
+   "name": "日穀製粉 そば辞典「二八そばの二と八は何のこと」",
+   "url": "https://www.nikkoku.co.jp/entertainment/sobajiten/023.php"
+  },
+  "macaroni": {
+   "name": "macaroni「二八蕎麦ってどんな蕎麦？」",
+   "url": "https://macaro-ni.jp/100463"
+  },
+  "gendai": {
+   "name": "現代ビジネス（俣野敏子『そば学大全』より）",
+   "url": "https://gendai.media/articles/-/98517"
+  },
+  "fuji": {
+   "name": "フジクリーン工業 水の話「蕎麦」",
+   "url": "https://www.fujiclean.co.jp/fujiclean/story/vol20/part103.html"
+  },
+  "fij": {
+   "name": "Food in Japan「Nihachi Soba」",
+   "url": "https://foodinjapan.org/japan/nihachi-soba"
+  }
+ },
+ "lines": [
+  {
+   "say": "二八そばの「二八」、粉の割合じゃないかも！",
+   "voice": "にはちそばのにはち、粉の割合じゃないかも！",
+   "caption": "粉の割合じゃない!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "nichimen",
+    "nippon",
+    "itomen"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "そば粉8割、小麦粉2割。今はそう言いますよね。",
+   "voice": "そばこ8割、小麦粉2割。今はそう言いますよね。",
+   "caption": "そば粉8：小麦粉2",
+   "shots": [
+    "flour"
+   ],
+   "sources": [
+    "nissyoku",
+    "nkg"
+   ]
+  },
+  {
+   "say": "ところが江戸には「二八うどん」もあったんです。",
+   "voice": "ところが江戸には、にはちうどんもあったんです。",
+   "caption": "二八うどん!?",
+   "shots": [
+    "udon"
+   ],
+   "sources": [
+    "nichimen",
+    "nk023",
+    "itomen",
+    "nippon"
+   ]
+  },
+  {
+   "say": "うどんは小麦粉だけなのに、二八っておかしい！",
+   "voice": "うどんは小麦粉だけなのに、にはちっておかしい！",
+   "caption": "なんで「二八」？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "sources": [
+    "nippon",
+    "nichimen"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "そこで有力なのが、値段のシャレだという説。",
+   "voice": "そこで有力なのが、値段のシャレだという説。",
+   "caption": "値段のシャレ説",
+   "shots": [
+    "stall"
+   ],
+   "sources": [
+    "nichimen",
+    "itomen",
+    "nippon"
+   ]
+  },
+  {
+   "say": "2×8＝16で、そば1杯が16文だったから！",
+   "voice": "にはちじゅうろくで、そば1杯がじゅうろくもんだったから！",
+   "caption": "2×8＝16文",
+   "shots": [
+    "coins"
+   ],
+   "sources": [
+    "nichimen",
+    "nk023",
+    "nkg"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "落語の「時そば」でも、お代は16文なんです。",
+   "voice": "落語のときそばでも、おだいはじゅうろくもんなんです。",
+   "caption": "時そばも16文",
+   "shots": [
+    "man_eating"
+   ],
+   "sources": [
+    "macaroni",
+    "itomen"
+   ]
+  },
+  {
+   "say": "でも「二八」の名が出てきた享保のころ、",
+   "voice": "でも、にはちの名が出てきたきょうほうのころ、",
+   "caption": "名前は享保から",
+   "shots": [
+    "street"
+   ],
+   "sources": [
+    "nichimen",
+    "gendai",
+    "fuji"
+   ]
+  },
+  {
+   "say": "そばはもっと安かった、という話もあるんです。",
+   "voice": "そばはもっと安かった、という話もあるんです。",
+   "caption": "16文より安い!?",
+   "shots": [
+    "soba_bowl"
+   ],
+   "sources": [
+    "gendai",
+    "fuji"
+   ]
+  },
+  {
+   "say": "幕末に20文を超えると、今度は粉の割合の意味に。",
+   "voice": "ばくまつに、にじゅうもんを超えると、今度は粉の割合の意味に。",
+   "caption": "幕末に意味が変化",
+   "shots": [
+    "kneading"
+   ],
+   "sources": [
+    "nichimen",
+    "nkg",
+    "itomen"
+   ]
+  },
+  {
+   "say": "本当の由来は、今もはっきりしていません。",
+   "voice": "本当の由来は、今もはっきりしていません。",
+   "caption": "答えは今もナゾ",
+   "shots": [
+    "girl_shrug"
+   ],
+   "sources": [
+    "nk023",
+    "fij",
+    "fuji"
+   ]
+  },
+  {
+   "say": "次回は、江戸の大家のヒミツの稼ぎ。フォローしてね！",
+   "voice": "次回は、江戸のおおやのヒミツのかせぎ。フォローしてね！",
+   "caption": "次回：大家の稼ぎ",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "そば粉8割じゃないの？",
+  "words": [
+   "二八そば",
+   "ナゾの数字"
+  ]
+ },
+ "pick": {}
+}
