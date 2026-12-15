@@ -1,0 +1,41 @@
+{
+ "slug": "edo-epNNN",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face",
+ "delete_before": [],
+ "items": [
+  {
+   "id": "scene_example",
+   "n": 2,
+   "seed": 1000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, ...（場面）"
+  },
+  {
+   "id": "girl_react",
+   "n": 3,
+   "seed": 1100,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, ...（表情だけ：surprised / puzzled / happy smile / waving）, upper body"
+  },
+  {
+   "id": "food_example",
+   "n": 3,
+   "seed": 1200,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, ...（形・色・切り方・器を細かく）"
+  },
+  {
+   "id": "food_example_real",
+   "n": 2,
+   "seed": 1300,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres",
+   "prompt": "（ep001b.json と同じ実写の書き方で同じ食べ物）"
+  }
+ ]
+}
