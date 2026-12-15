@@ -1,0 +1,132 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "otoro_bright_0.jpg",
+   "id": "otoro_bright",
+   "seed": 8000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, a block of raw tuna belly sashimi meat on a wooden cutting board, pale pink flesh with many thin white fat stripes like marble, raw fish, glossy wet surface, knife beside it, sparkle"
+  },
+  {
+   "file": "otoro_bright_1.jpg",
+   "id": "otoro_bright",
+   "seed": 8001,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, a block of raw tuna belly sashimi meat on a wooden cutting board, pale pink flesh with many thin white fat stripes like marble, raw fish, glossy wet surface, knife beside it, sparkle"
+  },
+  {
+   "file": "otoro_bright_2.jpg",
+   "id": "otoro_bright",
+   "seed": 8002,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, a block of raw tuna belly sashimi meat on a wooden cutting board, pale pink flesh with many thin white fat stripes like marble, raw fish, glossy wet surface, knife beside it, sparkle"
+  },
+  {
+   "file": "modern_otoro_nigiri_0.jpg",
+   "id": "modern_otoro_nigiri",
+   "seed": 8010,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, nigirizushi, two pieces of sushi, each is a slice of pale pink raw fatty tuna with white fat lines draped over a small oval ball of white rice grains, on a black plate, sushi counter"
+  },
+  {
+   "file": "modern_otoro_nigiri_1.jpg",
+   "id": "modern_otoro_nigiri",
+   "seed": 8011,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, nigirizushi, two pieces of sushi, each is a slice of pale pink raw fatty tuna with white fat lines draped over a small oval ball of white rice grains, on a black plate, sushi counter"
+  },
+  {
+   "file": "modern_otoro_nigiri_2.jpg",
+   "id": "modern_otoro_nigiri",
+   "seed": 8012,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, nigirizushi, two pieces of sushi, each is a slice of pale pink raw fatty tuna with white fat lines draped over a small oval ball of white rice grains, on a black plate, sushi counter"
+  },
+  {
+   "file": "toro_soy_0.jpg",
+   "id": "toro_soy",
+   "seed": 8020,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, one slice of pale pink raw fatty tuna sashimi with white fat lines, dark soy sauce droplets beading on its oily surface, small soy sauce dish, wooden board"
+  },
+  {
+   "file": "toro_soy_1.jpg",
+   "id": "toro_soy",
+   "seed": 8021,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, one slice of pale pink raw fatty tuna sashimi with white fat lines, dark soy sauce droplets beading on its oily surface, small soy sauce dish, wooden board"
+  },
+  {
+   "file": "toro_soy_2.jpg",
+   "id": "toro_soy",
+   "seed": 8022,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, close-up, one slice of pale pink raw fatty tuna sashimi with white fat lines, dark soy sauce droplets beading on its oily surface, small soy sauce dish, wooden board"
+  },
+  {
+   "file": "zuke_0.jpg",
+   "id": "zuke",
+   "seed": 8030,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, slices of deep red raw tuna sashimi, lean red fish meat, marinating in dark brown soy sauce in a small wooden bowl, japanese kitchen, wooden table"
+  },
+  {
+   "file": "zuke_1.jpg",
+   "id": "zuke",
+   "seed": 8031,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, slices of deep red raw tuna sashimi, lean red fish meat, marinating in dark brown soy sauce in a small wooden bowl, japanese kitchen, wooden table"
+  },
+  {
+   "file": "zuke_2.jpg",
+   "id": "zuke",
+   "seed": 8032,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, slices of deep red raw tuna sashimi, lean red fish meat, marinating in dark brown soy sauce in a small wooden bowl, japanese kitchen, wooden table"
+  },
+  {
+   "file": "nabe_closeup_0.jpg",
+   "id": "nabe_closeup",
+   "seed": 8040,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, cast iron hot pot, chunks of cooked tuna fish meat and long cut green onions simmering in brown soy broth, steam, wooden table, japanese room"
+  },
+  {
+   "file": "nabe_closeup_1.jpg",
+   "id": "nabe_closeup",
+   "seed": 8041,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, cast iron hot pot, chunks of cooked tuna fish meat and long cut green onions simmering in brown soy broth, steam, wooden table, japanese room"
+  },
+  {
+   "file": "nabe_closeup_2.jpg",
+   "id": "nabe_closeup",
+   "seed": 8042,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, no humans, food focus, still life, cast iron hot pot, chunks of cooked tuna fish meat and long cut green onions simmering in brown soy broth, steam, wooden table, japanese room"
+  },
+  {
+   "file": "tuna_on_boat_0.jpg",
+   "id": "tuna_on_boat",
+   "seed": 8050,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, edo period japan, 1boy, fisherman with headband sitting tired next to a huge bluefin tuna fish, giant silver and dark blue fish with pointed fins and tail, lying on the deck of a wooden boat, sea, hot sun"
+  },
+  {
+   "file": "tuna_on_boat_1.jpg",
+   "id": "tuna_on_boat",
+   "seed": 8051,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, edo period japan, 1boy, fisherman with headband sitting tired next to a huge bluefin tuna fish, giant silver and dark blue fish with pointed fins and tail, lying on the deck of a wooden boat, sea, hot sun"
+  },
+  {
+   "file": "tuna_on_boat_2.jpg",
+   "id": "tuna_on_boat",
+   "seed": 8052,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, edo period japan, 1boy, fisherman with headband sitting tired next to a huge bluefin tuna fish, giant silver and dark blue fish with pointed fins and tail, lying on the deck of a wooden boat, sea, hot sun"
+  },
+  {
+   "file": "uogashi_day_0.jpg",
+   "id": "uogashi_day",
+   "seed": 8060,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, edo period japan, fish market by a river, morning, a huge silver bluefin tuna fish lying on wooden planks in the foreground, fishmongers with chonmage topknots and happi coats around it, straw roofs, crowd"
+  },
+  {
+   "file": "uogashi_day_1.jpg",
+   "id": "uogashi_day",
+   "seed": 8061,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, edo period japan, fish market by a river, morning, a huge silver bluefin tuna fish lying on wooden planks in the foreground, fishmongers with chonmage topknots and happi coats around it, straw roofs, crowd"
+  },
+  {
+   "file": "uogashi_day_2.jpg",
+   "id": "uogashi_day",
+   "seed": 8062,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, detailed food illustration, bright daylight, edo period japan, fish market by a river, morning, a huge silver bluefin tuna fish lying on wooden planks in the foreground, fishmongers with chonmage topknots and happi coats around it, straw roofs, crowd"
+  }
+ ],
+ "sec": 634.636666059494
+}
