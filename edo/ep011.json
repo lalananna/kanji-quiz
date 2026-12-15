@@ -109,7 +109,7 @@
    "voice": "そこで有力なのが、値段のシャレだという説。",
    "caption": "値段のシャレ説",
    "shots": [
-    "stall"
+    "joke"
    ],
    "sources": [
     "nichimen",
@@ -122,7 +122,7 @@
    "voice": "にはちじゅうろくで、そば1杯がじゅうろくもんだったから！",
    "caption": "2×8＝16文",
    "shots": [
-    "coins"
+    "coins16"
    ],
    "sources": [
     "nichimen",
@@ -148,7 +148,7 @@
    "voice": "でも、にはちの名が出てきたきょうほうのころ、",
    "caption": "名前は享保から",
    "shots": [
-    "street"
+    "shop"
    ],
    "sources": [
     "nichimen",
@@ -173,7 +173,7 @@
    "voice": "ばくまつに、にじゅうもんを超えると、今度は粉の割合の意味に。",
    "caption": "幕末に意味が変化",
    "shots": [
-    "kneading"
+    "flour2"
    ],
    "sources": [
     "nichimen",
@@ -186,7 +186,7 @@
    "voice": "本当の由来は、今もはっきりしていません。",
    "caption": "答えは今もナゾ",
    "shots": [
-    "girl_shrug"
+    "girl_think"
    ],
    "sources": [
     "nk023",
@@ -207,10 +207,14 @@
  ],
  "thumb": {
   "shot": "cover",
-  "question": "そば粉8割じゃないの？",
+  "question": "粉の割合じゃない？",
   "words": [
-   "二八そば",
-   "ナゾの数字"
+   "二八って",
+   "何の数!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
   ]
  },
  "pick": {}

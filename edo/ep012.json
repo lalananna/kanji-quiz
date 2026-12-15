@@ -157,6 +157,7 @@
    "voice": "買うのは農家で、野菜を育てるひりょうにしました。",
    "caption": "農家が肥料に",
    "shots": [
+    "farmer_visit",
     "farm"
    ],
    "sources": [
@@ -195,7 +196,7 @@
    "voice": "みんなのおしりのおかげで、お餅が食べられたんです。",
    "caption": "みんなのおかげ",
    "shots": [
-    "neighbors"
+    "mochi_food"
    ],
    "sources": [
     "culture",
@@ -219,7 +220,12 @@
   "words": [
    "トイレで",
    "大もうけ!?"
-  ]
+  ],
+  "focus": [
+   0.5,
+   1.0
+  ],
+  "zoom": 1.25
  },
  "pick": {}
 }
