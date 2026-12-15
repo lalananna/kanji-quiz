@@ -1,0 +1,72 @@
+{
+ "slug": "edo-ep011c",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, salmon, flower kimono",
+ "delete_before": [],
+ "items": [
+  {
+   "id": "c_stall",
+   "n": 4,
+   "seed": 31000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, small wooden yatai food stall with a wooden roof and plain red noren curtain, two bowls of hot brown soba noodles with steam on the wooden counter, wooden chopsticks, street with wooden houses, blue sky"
+  },
+  {
+   "id": "c_toki",
+   "n": 5,
+   "seed": 31010,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, happily eating hot noodles from a bowl with chopsticks, noodles in mouth, steam, smile, street food stall, upper body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, salmon, flower kimono, 1girl, female, woman, breasts, ponytail, makeup, cake, dessert, modern haircut, short hair, muscular, serious, angry, frown"
+  },
+  {
+   "id": "c_laugh",
+   "n": 4,
+   "seed": 31020,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, laughing with open mouth, pointing up with index finger, proud, having a clever idea, light bulb moment sparkle, street background, upper body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, salmon, flower kimono, 1girl, female, woman, breasts, ponytail, makeup, cake, dessert, modern haircut, short hair, muscular, serious, angry, frown"
+  },
+  {
+   "id": "c_knead",
+   "n": 4,
+   "seed": 31030,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, kneading a ball of gray brown dough with both hands in a big red lacquer bowl, flour dust, wooden kitchen, smile, upper body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, salmon, flower kimono, 1girl, female, woman, breasts, ponytail, makeup, cake, dessert, modern haircut, short hair, muscular, serious, angry, frown"
+  },
+  {
+   "id": "c_shop",
+   "n": 4,
+   "seed": 31040,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, front view of a one-story wooden japanese noodle shop with a plain indigo noren curtain and sliding doors, wooden bench in front with a bowl of noodles, blue sky, cherry tree, sunny"
+  },
+  {
+   "id": "c_room",
+   "n": 5,
+   "seed": 31050,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, very small japanese room with only four tatami mats, plain wooden walls, one folded blue futon in the corner, a small low wooden table with a rice bowl, open shoji door, sunlight, simple, empty, clean"
+  },
+  {
+   "id": "c_mochi",
+   "n": 5,
+   "seed": 31060,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, blue cotton kimono, hachimaki, swinging a big wooden hammer mallet above his head, pounding white sticky mochi dough in a wooden mortar, mochitsuki, steam, laughing, outdoors, blue sky",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, salmon, flower kimono, 1girl, female, woman, breasts, ponytail, makeup, cake, dessert, modern haircut, short hair, muscular, serious, angry, frown"
+  },
+  {
+   "id": "c_ooya_eat",
+   "n": 4,
+   "seed": 31070,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, eating a round white rice cake held in his hand, puffed cheeks, blissful closed eyes, tatami room, upper body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, salmon, flower kimono, 1girl, female, woman, breasts, ponytail, makeup, cake, dessert, modern haircut, short hair, muscular, serious, angry, frown"
+  },
+  {
+   "id": "c_ooya",
+   "n": 4,
+   "seed": 31080,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, friendly smile, holding a bamboo broom, wooden row house alley, upper body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, salmon, flower kimono, 1girl, female, woman, breasts, ponytail, makeup, cake, dessert, modern haircut, short hair, muscular, serious, angry, frown"
+  }
+ ]
+}
