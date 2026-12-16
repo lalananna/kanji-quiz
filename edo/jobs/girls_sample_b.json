@@ -1,0 +1,32 @@
+{
+ "slug": "edo-girls-sample-b",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, blurry, jpeg artifacts, photorealistic, 3d, extra eyes, deformed face, explicit, nsfw, nude, nipples, underwear, panties, upskirt, cleavage focus, crotch focus, child, loli, petite, school uniform, modern clothing",
+ "delete_before": [
+  "edo-girls-sample-a"
+ ],
+ "items": [
+  {
+   "id": "iro_bath",
+   "n": 3,
+   "seed": 13000,
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, after bath, white yukata slipping off one shoulder, off shoulder, bare shoulder, collarbone, wet hair, looking back at viewer, blush, steam, wooden bathhouse, upper body"
+  },
+  {
+   "id": "iro_nape",
+   "n": 3,
+   "seed": 13010,
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, from behind, looking back at viewer, nape, kimono pulled down off shoulders, bare back, bare shoulders, alluring smile, evening, paper lantern light, upper body"
+  },
+  {
+   "id": "iro_fan",
+   "n": 3,
+   "seed": 13020,
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, hot summer, kimono slipping off shoulders, off shoulder, bare shoulders, collarbone, fanning herself with uchiwa, sweat, blush, veranda, wind chime, upper body"
+  }
+ ]
+}
