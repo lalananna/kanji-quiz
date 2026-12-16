@@ -1,0 +1,111 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "J_ohina_a_0.jpg",
+   "id": "J_ohina_a",
+   "seed": 18000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, short bob orange-brown hair with yellow hair clip, big round amber eyes, beaming smile, wide open smile, innocent cheerful expression, sunflower yellow kimono with white polka dots, red obi, sunny merchant street, cherry blossoms, upper body"
+  },
+  {
+   "file": "J_ohina_a_1.jpg",
+   "id": "J_ohina_a",
+   "seed": 18001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, short bob orange-brown hair with yellow hair clip, big round amber eyes, beaming smile, wide open smile, innocent cheerful expression, sunflower yellow kimono with white polka dots, red obi, sunny merchant street, cherry blossoms, upper body"
+  },
+  {
+   "file": "J_ohina_a_2.jpg",
+   "id": "J_ohina_a",
+   "seed": 18002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, short bob orange-brown hair with yellow hair clip, big round amber eyes, beaming smile, wide open smile, innocent cheerful expression, sunflower yellow kimono with white polka dots, red obi, sunny merchant street, cherry blossoms, upper body"
+  },
+  {
+   "file": "J_ohina_b_0.jpg",
+   "id": "J_ohina_b",
+   "seed": 18010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, short bob orange-brown hair with yellow hair clip, big round amber eyes, beaming smile, wide open smile, innocent cheerful expression, sunflower yellow kimono with white polka dots, red obi, closed eyes laughing, tea house, upper body"
+  },
+  {
+   "file": "J_ohina_b_1.jpg",
+   "id": "J_ohina_b",
+   "seed": 18011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, short bob orange-brown hair with yellow hair clip, big round amber eyes, beaming smile, wide open smile, innocent cheerful expression, sunflower yellow kimono with white polka dots, red obi, closed eyes laughing, tea house, upper body"
+  },
+  {
+   "file": "J_ohina_b_2.jpg",
+   "id": "J_ohina_b",
+   "seed": 18012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, short bob orange-brown hair with yellow hair clip, big round amber eyes, beaming smile, wide open smile, innocent cheerful expression, sunflower yellow kimono with white polka dots, red obi, closed eyes laughing, tea house, upper body"
+  },
+  {
+   "file": "K_wakadanna_0.jpg",
+   "id": "K_wakadanna",
+   "seed": 18020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, long silky black hair tied loosely at the back, gentle violet eyes, mole under eye, refined smile, elegant pale lavender kimono with dark purple haori, rich young merchant, holding a folding fan, shop with noren curtain, upper body"
+  },
+  {
+   "file": "K_wakadanna_1.jpg",
+   "id": "K_wakadanna",
+   "seed": 18021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, long silky black hair tied loosely at the back, gentle violet eyes, mole under eye, refined smile, elegant pale lavender kimono with dark purple haori, rich young merchant, holding a folding fan, shop with noren curtain, upper body"
+  },
+  {
+   "file": "K_wakadanna_2.jpg",
+   "id": "K_wakadanna",
+   "seed": 18022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, long silky black hair tied loosely at the back, gentle violet eyes, mole under eye, refined smile, elegant pale lavender kimono with dark purple haori, rich young merchant, holding a folding fan, shop with noren curtain, upper body"
+  },
+  {
+   "file": "L_samurai_0.jpg",
+   "id": "L_samurai",
+   "seed": 18030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, calm cool expression, dark navy hakama and white kimono, katana at waist, tall, castle gate background, upper body"
+  },
+  {
+   "file": "L_samurai_1.jpg",
+   "id": "L_samurai",
+   "seed": 18031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, calm cool expression, dark navy hakama and white kimono, katana at waist, tall, castle gate background, upper body"
+  },
+  {
+   "file": "L_samurai_2.jpg",
+   "id": "L_samurai",
+   "seed": 18032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, calm cool expression, dark navy hakama and white kimono, katana at waist, tall, castle gate background, upper body"
+  },
+  {
+   "file": "M_yakusha_0.jpg",
+   "id": "M_yakusha",
+   "seed": 18040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, kabuki actor off stage, long dark red hair, golden eyes, alluring smile, light makeup, flamboyant red and gold kimono, hair ornament, backstage of kabuki theater, paper lanterns, upper body"
+  },
+  {
+   "file": "M_yakusha_1.jpg",
+   "id": "M_yakusha",
+   "seed": 18041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, kabuki actor off stage, long dark red hair, golden eyes, alluring smile, light makeup, flamboyant red and gold kimono, hair ornament, backstage of kabuki theater, paper lanterns, upper body"
+  },
+  {
+   "file": "M_yakusha_2.jpg",
+   "id": "M_yakusha",
+   "seed": 18042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, kabuki actor off stage, long dark red hair, golden eyes, alluring smile, light makeup, flamboyant red and gold kimono, hair ornament, backstage of kabuki theater, paper lanterns, upper body"
+  }
+ ],
+ "sec": 467.94076681137085
+}
