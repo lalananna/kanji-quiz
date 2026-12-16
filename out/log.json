@@ -1,0 +1,146 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cute_A_0.jpg",
+   "id": "cute_A",
+   "seed": 11000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, cheerful smile, peace sign, edo merchant street, cherry blossoms, upper body"
+  },
+  {
+   "file": "cute_A_1.jpg",
+   "id": "cute_A",
+   "seed": 11001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, cheerful smile, peace sign, edo merchant street, cherry blossoms, upper body"
+  },
+  {
+   "file": "cute_B_0.jpg",
+   "id": "cute_B",
+   "seed": 11010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, gentle smile, holding oil-paper umbrella, light rain, hydrangea, upper body"
+  },
+  {
+   "file": "cute_B_1.jpg",
+   "id": "cute_B",
+   "seed": 11011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, gentle smile, holding oil-paper umbrella, light rain, hydrangea, upper body"
+  },
+  {
+   "file": "cute_C_0.jpg",
+   "id": "cute_C",
+   "seed": 11020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, laughing with closed eyes, eating dango skewer, tea house bench, sunny, upper body"
+  },
+  {
+   "file": "cute_C_1.jpg",
+   "id": "cute_C",
+   "seed": 11021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, laughing with closed eyes, eating dango skewer, tea house bench, sunny, upper body"
+  },
+  {
+   "file": "cute_D_0.jpg",
+   "id": "cute_D",
+   "seed": 11030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, elegant smile, holding folding fan near mouth, lantern lit evening street, upper body"
+  },
+  {
+   "file": "cute_D_1.jpg",
+   "id": "cute_D",
+   "seed": 11031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, elegant smile, holding folding fan near mouth, lantern lit evening street, upper body"
+  },
+  {
+   "file": "cute_E_0.jpg",
+   "id": "cute_E",
+   "seed": 11040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, silver hair in twin buns with blue ribbons, blue eyes, light pink yukata with goldfish pattern, holding a goldfish bag, summer festival, smile, upper body"
+  },
+  {
+   "file": "cute_E_1.jpg",
+   "id": "cute_E",
+   "seed": 11041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, silver hair in twin buns with blue ribbons, blue eyes, light pink yukata with goldfish pattern, holding a goldfish bag, summer festival, smile, upper body"
+  },
+  {
+   "file": "iro_bath_0.jpg",
+   "id": "iro_bath",
+   "seed": 12000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, after bath, loose white yukata slipping off one shoulder, bare shoulder, wet hair, looking back over shoulder, blush, steam, wooden bathhouse, upper body"
+  },
+  {
+   "file": "iro_bath_1.jpg",
+   "id": "iro_bath",
+   "seed": 12001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, after bath, loose white yukata slipping off one shoulder, bare shoulder, wet hair, looking back over shoulder, blush, steam, wooden bathhouse, upper body"
+  },
+  {
+   "file": "iro_nape_0.jpg",
+   "id": "iro_nape",
+   "seed": 12010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, from behind, looking back, exposed nape, kimono collar pulled back, bare upper back, alluring smile, evening, paper lantern light, upper body"
+  },
+  {
+   "file": "iro_nape_1.jpg",
+   "id": "iro_nape",
+   "seed": 12011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, from behind, looking back, exposed nape, kimono collar pulled back, bare upper back, alluring smile, evening, paper lantern light, upper body"
+  },
+  {
+   "file": "iro_river_0.jpg",
+   "id": "iro_river",
+   "seed": 12020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, sitting on riverbank, yukata hem lifted to knees, bare legs, feet in river water, splashing, summer, smile, full body"
+  },
+  {
+   "file": "iro_river_1.jpg",
+   "id": "iro_river",
+   "seed": 12021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, sitting on riverbank, yukata hem lifted to knees, bare legs, feet in river water, splashing, summer, smile, full body"
+  },
+  {
+   "file": "iro_fan_0.jpg",
+   "id": "iro_fan",
+   "seed": 12030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, hot summer, loosened kimono collar, bare shoulders, fanning herself with uchiwa, sweat, blush, veranda, wind chime, upper body"
+  },
+  {
+   "file": "iro_fan_1.jpg",
+   "id": "iro_fan",
+   "seed": 12031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, hot summer, loosened kimono collar, bare shoulders, fanning herself with uchiwa, sweat, blush, veranda, wind chime, upper body"
+  },
+  {
+   "file": "iro_run_0.jpg",
+   "id": "iro_run",
+   "seed": 12040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, silver hair in twin buns with blue ribbons, blue eyes, light pink yukata, running, yukata hem fluttering, thighs, sandals, motion lines, festival street, smile, full body"
+  },
+  {
+   "file": "iro_run_1.jpg",
+   "id": "iro_run",
+   "seed": 12041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, silver hair in twin buns with blue ribbons, blue eyes, light pink yukata, running, yukata hem fluttering, thighs, sandals, motion lines, festival street, smile, full body"
+  }
+ ],
+ "sec": 596.702241897583
+}
