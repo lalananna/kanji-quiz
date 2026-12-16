@@ -1,0 +1,34 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "H_oran2_0.jpg",
+   "id": "H_oran2",
+   "seed": 17000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, pointing at viewer playfully, one eye closed, holding folding fan, merchant street, upper body"
+  },
+  {
+   "file": "H_oran2_1.jpg",
+   "id": "H_oran2",
+   "seed": 17001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, pointing at viewer playfully, one eye closed, holding folding fan, merchant street, upper body"
+  },
+  {
+   "file": "H_oran2_2.jpg",
+   "id": "H_oran2",
+   "seed": 17002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, pointing at viewer playfully, one eye closed, holding folding fan, merchant street, upper body"
+  },
+  {
+   "file": "H_oran2_3.jpg",
+   "id": "H_oran2",
+   "seed": 17003,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, pointing at viewer playfully, one eye closed, holding folding fan, merchant street, upper body"
+  }
+ ],
+ "sec": 133.2147500514984
+}
