@@ -1,0 +1,391 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 14000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, kind elderly japanese man with gray chonmage topknot hairstyle, gray plain kimono, delighted surprised face with sparkling eyes and open mouth, receiving a big bamboo basket full of white daikon radishes with green leaves and purple eggplants from a smiling boy in navy kimono, wooden school room, close-up, dynamic angle"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 14001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, kind elderly japanese man with gray chonmage topknot hairstyle, gray plain kimono, delighted surprised face with sparkling eyes and open mouth, receiving a big bamboo basket full of white daikon radishes with green leaves and purple eggplants from a smiling boy in navy kimono, wooden school room, close-up, dynamic angle"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 14002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, kind elderly japanese man with gray chonmage topknot hairstyle, gray plain kimono, delighted surprised face with sparkling eyes and open mouth, receiving a big bamboo basket full of white daikon radishes with green leaves and purple eggplants from a smiling boy in navy kimono, wooden school room, close-up, dynamic angle"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 14003,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, kind elderly japanese man with gray chonmage topknot hairstyle, gray plain kimono, delighted surprised face with sparkling eyes and open mouth, receiving a big bamboo basket full of white daikon radishes with green leaves and purple eggplants from a smiling boy in navy kimono, wooden school room, close-up, dynamic angle"
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 14010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, big proud smile, holding up a huge white daikon radish with green leaves with both arms toward viewer, foreshortening, low wooden desks room background, close-up"
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 14011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, big proud smile, holding up a huge white daikon radish with green leaves with both arms toward viewer, foreshortening, low wooden desks room background, close-up"
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 14012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, big proud smile, holding up a huge white daikon radish with green leaves with both arms toward viewer, foreshortening, low wooden desks room background, close-up"
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 14013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, big proud smile, holding up a huge white daikon radish with green leaves with both arms toward viewer, foreshortening, low wooden desks room background, close-up"
+  },
+  {
+   "file": "veg_0.jpg",
+   "id": "veg",
+   "seed": 14020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, food focus, still life, a big woven bamboo basket filled with fresh vegetables, white daikon radishes with green leaves, long green onions, purple eggplants, round white turnips with green leaves, on a wooden engawa veranda, sunlight"
+  },
+  {
+   "file": "veg_1.jpg",
+   "id": "veg",
+   "seed": 14021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, food focus, still life, a big woven bamboo basket filled with fresh vegetables, white daikon radishes with green leaves, long green onions, purple eggplants, round white turnips with green leaves, on a wooden engawa veranda, sunlight"
+  },
+  {
+   "file": "veg_2.jpg",
+   "id": "veg",
+   "seed": 14022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, food focus, still life, a big woven bamboo basket filled with fresh vegetables, white daikon radishes with green leaves, long green onions, purple eggplants, round white turnips with green leaves, on a wooden engawa veranda, sunlight"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 14040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, tilting head, puzzled, index finger on chin, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 14041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, tilting head, puzzled, index finger on chin, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 14042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, tilting head, puzzled, index finger on chin, question mark above head, merchant street background, upper body"
+  },
+  {
+   "file": "girl_surprised_0.jpg",
+   "id": "girl_surprised",
+   "seed": 14050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, surprised, wide eyes, open mouth, hands on cheeks, japanese room background, upper body"
+  },
+  {
+   "file": "girl_surprised_1.jpg",
+   "id": "girl_surprised",
+   "seed": 14051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, surprised, wide eyes, open mouth, hands on cheeks, japanese room background, upper body"
+  },
+  {
+   "file": "girl_surprised_2.jpg",
+   "id": "girl_surprised",
+   "seed": 14052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, surprised, wide eyes, open mouth, hands on cheeks, japanese room background, upper body"
+  },
+  {
+   "file": "girl_teacher_0.jpg",
+   "id": "girl_teacher",
+   "seed": 14060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, gentle smile, sitting behind a low wooden desk with an ink brush and white paper, teacher, tatami room, shoji, sunlight, upper body"
+  },
+  {
+   "file": "girl_teacher_1.jpg",
+   "id": "girl_teacher",
+   "seed": 14061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, gentle smile, sitting behind a low wooden desk with an ink brush and white paper, teacher, tatami room, shoji, sunlight, upper body"
+  },
+  {
+   "file": "girl_teacher_2.jpg",
+   "id": "girl_teacher",
+   "seed": 14062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, gentle smile, sitting behind a low wooden desk with an ink brush and white paper, teacher, tatami room, shoji, sunlight, upper body"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 14070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 14071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 14072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "file": "classroom_0.jpg",
+   "id": "classroom",
+   "seed": 14080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, multiple boys, multiple girls, japanese children in plain cotton kimono sitting on tatami at low wooden desks writing calligraphy with ink brushes, spacious wooden room, open shoji, sunlight, cheerful, wide shot"
+  },
+  {
+   "file": "classroom_1.jpg",
+   "id": "classroom",
+   "seed": 14081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, multiple boys, multiple girls, japanese children in plain cotton kimono sitting on tatami at low wooden desks writing calligraphy with ink brushes, spacious wooden room, open shoji, sunlight, cheerful, wide shot"
+  },
+  {
+   "file": "classroom_2.jpg",
+   "id": "classroom",
+   "seed": 14082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, multiple boys, multiple girls, japanese children in plain cotton kimono sitting on tatami at low wooden desks writing calligraphy with ink brushes, spacious wooden room, open shoji, sunlight, cheerful, wide shot"
+  },
+  {
+   "file": "enter_0.jpg",
+   "id": "enter",
+   "seed": 14090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, kind japanese mother with simple black bun hair, plain brown cotton kimono, holding hands with her little son in navy kimono, walking to the entrance of a wooden japanese house, cherry blossoms, smile, sunny"
+  },
+  {
+   "file": "enter_1.jpg",
+   "id": "enter",
+   "seed": 14091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, kind japanese mother with simple black bun hair, plain brown cotton kimono, holding hands with her little son in navy kimono, walking to the entrance of a wooden japanese house, cherry blossoms, smile, sunny"
+  },
+  {
+   "file": "enter_2.jpg",
+   "id": "enter",
+   "seed": 14092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, kind japanese mother with simple black bun hair, plain brown cotton kimono, holding hands with her little son in navy kimono, walking to the entrance of a wooden japanese house, cherry blossoms, smile, sunny"
+  },
+  {
+   "file": "run_0.jpg",
+   "id": "run",
+   "seed": 14100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, two japanese boys in colorful cotton kimono running and laughing along a wooden merchant street, blue sky, dynamic, from front"
+  },
+  {
+   "file": "run_1.jpg",
+   "id": "run",
+   "seed": 14101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, two japanese boys in colorful cotton kimono running and laughing along a wooden merchant street, blue sky, dynamic, from front"
+  },
+  {
+   "file": "run_2.jpg",
+   "id": "run",
+   "seed": 14102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, two japanese boys in colorful cotton kimono running and laughing along a wooden merchant street, blue sky, dynamic, from front"
+  },
+  {
+   "file": "mixed_0.jpg",
+   "id": "mixed",
+   "seed": 14110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, multiple boys, japanese children in cotton kimono in a tatami room, each doing a different thing, one writing calligraphy, one reading a book, one using a soroban abacus, low wooden desks facing different directions, from above, cheerful"
+  },
+  {
+   "file": "mixed_1.jpg",
+   "id": "mixed",
+   "seed": 14111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, multiple boys, japanese children in cotton kimono in a tatami room, each doing a different thing, one writing calligraphy, one reading a book, one using a soroban abacus, low wooden desks facing different directions, from above, cheerful"
+  },
+  {
+   "file": "mixed_2.jpg",
+   "id": "mixed",
+   "seed": 14112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, multiple boys, japanese children in cotton kimono in a tatami room, each doing a different thing, one writing calligraphy, one reading a book, one using a soroban abacus, low wooden desks facing different directions, from above, cheerful"
+  },
+  {
+   "file": "tehon_0.jpg",
+   "id": "tehon",
+   "seed": 14120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, kind elderly japanese man with gray chonmage topknot hairstyle, gray plain kimono, writing calligraphy with a brush on white paper for a boy in navy kimono sitting across a low wooden desk, kind smile, tatami room, sunlight"
+  },
+  {
+   "file": "tehon_1.jpg",
+   "id": "tehon",
+   "seed": 14121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, kind elderly japanese man with gray chonmage topknot hairstyle, gray plain kimono, writing calligraphy with a brush on white paper for a boy in navy kimono sitting across a low wooden desk, kind smile, tatami room, sunlight"
+  },
+  {
+   "file": "tehon_2.jpg",
+   "id": "tehon",
+   "seed": 14122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, kind elderly japanese man with gray chonmage topknot hairstyle, gray plain kimono, writing calligraphy with a brush on white paper for a boy in navy kimono sitting across a low wooden desk, kind smile, tatami room, sunlight"
+  },
+  {
+   "file": "merchant_kid_0.jpg",
+   "id": "merchant_kid",
+   "seed": 14130,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, using a wooden soroban abacus on a low wooden desk, confident smile, wooden merchant shop interior, upper body"
+  },
+  {
+   "file": "merchant_kid_1.jpg",
+   "id": "merchant_kid",
+   "seed": 14131,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, using a wooden soroban abacus on a low wooden desk, confident smile, wooden merchant shop interior, upper body"
+  },
+  {
+   "file": "merchant_kid_2.jpg",
+   "id": "merchant_kid",
+   "seed": 14132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, using a wooden soroban abacus on a low wooden desk, confident smile, wooden merchant shop interior, upper body"
+  },
+  {
+   "file": "farm_kid_0.jpg",
+   "id": "farm_kid",
+   "seed": 14140,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, reading an open old japanese book, green rice fields and thatched farmhouse behind, smile, blue sky, upper body"
+  },
+  {
+   "file": "farm_kid_1.jpg",
+   "id": "farm_kid",
+   "seed": 14141,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, reading an open old japanese book, green rice fields and thatched farmhouse behind, smile, blue sky, upper body"
+  },
+  {
+   "file": "farm_kid_2.jpg",
+   "id": "farm_kid",
+   "seed": 14142,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, reading an open old japanese book, green rice fields and thatched farmhouse behind, smile, blue sky, upper body"
+  },
+  {
+   "file": "books_0.jpg",
+   "id": "books",
+   "seed": 14150,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, still life, huge tall piles of old japanese thread-bound books with plain blue covers, stacked on tatami floor, wooden room, sunlight, sparkle, low angle"
+  },
+  {
+   "file": "books_1.jpg",
+   "id": "books",
+   "seed": 14151,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, still life, huge tall piles of old japanese thread-bound books with plain blue covers, stacked on tatami floor, wooden room, sunlight, sparkle, low angle"
+  },
+  {
+   "file": "books_2.jpg",
+   "id": "books",
+   "seed": 14152,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, still life, huge tall piles of old japanese thread-bound books with plain blue covers, stacked on tatami floor, wooden room, sunlight, sparkle, low angle"
+  },
+  {
+   "file": "together_0.jpg",
+   "id": "together",
+   "seed": 14160,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, japanese boy in navy kimono and japanese girl in pink kimono sitting side by side at low wooden desks, smiling, holding ink brushes, white paper, tatami room, sunlight"
+  },
+  {
+   "file": "together_1.jpg",
+   "id": "together",
+   "seed": 14161,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, japanese boy in navy kimono and japanese girl in pink kimono sitting side by side at low wooden desks, smiling, holding ink brushes, white paper, tatami room, sunlight"
+  },
+  {
+   "file": "together_2.jpg",
+   "id": "together",
+   "seed": 14162,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, japanese boy in navy kimono and japanese girl in pink kimono sitting side by side at low wooden desks, smiling, holding ink brushes, white paper, tatami room, sunlight"
+  },
+  {
+   "file": "townsfolk_0.jpg",
+   "id": "townsfolk",
+   "seed": 14170,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, two cheerful townsman men with chonmage topknot hairstyle, shaved forehead, plain cotton kimono, reading a large sheet of paper together, excited, smile, merchant street, blue sky, upper body"
+  },
+  {
+   "file": "townsfolk_1.jpg",
+   "id": "townsfolk",
+   "seed": 14171,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, two cheerful townsman men with chonmage topknot hairstyle, shaved forehead, plain cotton kimono, reading a large sheet of paper together, excited, smile, merchant street, blue sky, upper body"
+  },
+  {
+   "file": "townsfolk_2.jpg",
+   "id": "townsfolk",
+   "seed": 14172,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, two cheerful townsman men with chonmage topknot hairstyle, shaved forehead, plain cotton kimono, reading a large sheet of paper together, excited, smile, merchant street, blue sky, upper body"
+  },
+  {
+   "file": "veg_real_0.jpg",
+   "id": "veg_real",
+   "seed": 14030,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photo of a big woven bamboo basket filled with fresh vegetables, white daikon radishes with green leaves, long green onions, purple eggplants, round white turnips with green leaves on a wooden japanese veranda, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  },
+  {
+   "file": "veg_real_1.jpg",
+   "id": "veg_real",
+   "seed": 14031,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photo of a big woven bamboo basket filled with fresh vegetables, white daikon radishes with green leaves, long green onions, purple eggplants, round white turnips with green leaves on a wooden japanese veranda, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography"
+  }
+ ],
+ "sec": 1606.221195936203
+}
