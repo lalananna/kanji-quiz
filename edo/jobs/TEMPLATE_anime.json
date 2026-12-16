@@ -46,16 +46,16 @@
   }
  ],
  "heroines": {
-  "A_osuzu": "1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki",
-  "B_ochiyo": "1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi",
-  "C_okiku": "1girl, solo focus, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic",
-  "D_oran": "1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile",
-  "E_oyuki": "1girl, solo focus, adult woman, young adult, 20s, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile",
-  "F_obeni": "1girl, solo focus, adult woman, young adult, 20s, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern",
-  "G_oshino": "1girl, solo focus, adult woman, young adult, 20s, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern",
-  "I_ohana": "1girl, solo focus, adult woman, young adult, 20s, silver hair in twin buns with blue ribbons, blue eyes, light pink yukata with goldfish pattern, cheerful smile",
-  "H_oran2": "1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern",
-  "J_ohina": "1girl, solo focus, adult woman, young adult, 20s, short bob orange-brown hair with yellow hair clip, big round amber eyes, beaming smile, wide open smile, innocent cheerful expression, sunflower yellow kimono with white polka dots, red obi"
+  "A_osuzu": "1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki",
+  "B_ochiyo": "1girl, solo focus, cute young woman, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi",
+  "C_okiku": "1girl, solo focus, cute young woman, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic",
+  "D_oran": "1girl, solo focus, cute young woman, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile",
+  "E_oyuki": "1girl, solo focus, cute young woman, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile",
+  "F_obeni": "1girl, solo focus, cute young woman, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern",
+  "G_oshino": "1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern",
+  "I_ohana": "1girl, solo focus, cute young woman, round face, big sparkling eyes, silver hair in twin buns with blue ribbons, blue eyes, light pink yukata with goldfish pattern, cheerful smile",
+  "H_oran2": "1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern",
+  "J_ohina": "1girl, solo focus, cute young woman, round face, big sparkling eyes, short bob orange-brown hair with yellow hair clip and red ribbon, amber eyes, big open-mouth smile, beaming, ^ ^, sparkles, sunflower yellow kimono with white polka dots, red obi"
  },
  "heroines_order": [
   "A_osuzu",
@@ -75,5 +75,11 @@
   "L_samurai": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, flat chest, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, katana sheathed at left hip, hand on sword hilt",
   "M_yakusha": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, flat chest, beautiful detailed eyes, kabuki actor off stage, long dark red hair, golden eyes, alluring smirk, flamboyant red and gold kimono"
  },
- "negative_ikemen_extra": "1girl, female, feminine, woman, breasts, makeup lipstick, western clothes, necktie, coat with buttons, glass window"
+ "negative_ikemen_extra": "1girl, female, feminine, woman, breasts, makeup lipstick, western clothes, necktie, coat with buttons, glass window",
+ "irokke_heroines": [
+  "B_ochiyo",
+  "D_oran",
+  "F_obeni"
+ ],
+ "irokke_style": "1girl, solo focus, mature female, adult woman, 20s, "
 }
