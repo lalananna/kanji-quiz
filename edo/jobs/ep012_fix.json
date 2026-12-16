@@ -5,10 +5,8 @@
  "steps": 28,
  "cfg": 5.0,
  "wait": 5400,
- "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands",
- "delete_before": [
-  "edo-girls-sample-c"
- ],
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western building, cap, hat",
+ "delete_before": [],
  "items": [
   {
    "id": "gold",
@@ -32,13 +30,13 @@
    "id": "girl_puzzled",
    "n": 4,
    "seed": 15030,
-   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on cheek, question mark, nagaya alley background, upper body"
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on cheek, question mark, nagaya alley background, upper body"
   },
   {
    "id": "girl_surprised",
    "n": 4,
    "seed": 15040,
-   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, very surprised, wide eyes, open mouth, both hands raised, sparkles, upper body"
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, very surprised, wide eyes, open mouth, sparkles, upper body"
   }
  ]
 }
