@@ -1,0 +1,398 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 13000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, jumping high with joy, both fists raised, huge open mouth smile, sparkling eyes, furoshiki bundle tied on his back, merchant street with wooden shops behind, blue sky, confetti sparkle, dynamic angle, from below, upper body close-up"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 13001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, jumping high with joy, both fists raised, huge open mouth smile, sparkling eyes, furoshiki bundle tied on his back, merchant street with wooden shops behind, blue sky, confetti sparkle, dynamic angle, from below, upper body close-up"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 13002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, jumping high with joy, both fists raised, huge open mouth smile, sparkling eyes, furoshiki bundle tied on his back, merchant street with wooden shops behind, blue sky, confetti sparkle, dynamic angle, from below, upper body close-up"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 13003,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, jumping high with joy, both fists raised, huge open mouth smile, sparkling eyes, furoshiki bundle tied on his back, merchant street with wooden shops behind, blue sky, confetti sparkle, dynamic angle, from below, upper body close-up"
+  },
+  {
+   "file": "girl_surprised_0.jpg",
+   "id": "girl_surprised",
+   "seed": 13010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, surprised, wide eyes, open mouth, hands on cheeks, merchant street background, upper body"
+  },
+  {
+   "file": "girl_surprised_1.jpg",
+   "id": "girl_surprised",
+   "seed": 13011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, surprised, wide eyes, open mouth, hands on cheeks, merchant street background, upper body"
+  },
+  {
+   "file": "girl_surprised_2.jpg",
+   "id": "girl_surprised",
+   "seed": 13012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, surprised, wide eyes, open mouth, hands on cheeks, merchant street background, upper body"
+  },
+  {
+   "file": "girl_happy_0.jpg",
+   "id": "girl_happy",
+   "seed": 13020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, happy smile, clapping hands together, sparkle, closed mouth smile, looking at viewer, merchant street background, upper body"
+  },
+  {
+   "file": "girl_happy_1.jpg",
+   "id": "girl_happy",
+   "seed": 13021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, happy smile, clapping hands together, sparkle, closed mouth smile, looking at viewer, merchant street background, upper body"
+  },
+  {
+   "file": "girl_happy_2.jpg",
+   "id": "girl_happy",
+   "seed": 13022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, happy smile, clapping hands together, sparkle, closed mouth smile, looking at viewer, merchant street background, upper body"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 13030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 13031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 13032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, waving at viewer, bright smile, merchant street with noren curtains, blue sky, upper body"
+  },
+  {
+   "file": "shop_new_0.jpg",
+   "id": "shop_new",
+   "seed": 13040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, front view of a closed wooden merchant shop with sliding wooden shutters, new year kadomatsu bamboo and pine decoration at the entrance, light snow on the roof, blue sky, sunny winter morning"
+  },
+  {
+   "file": "shop_new_1.jpg",
+   "id": "shop_new",
+   "seed": 13041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, front view of a closed wooden merchant shop with sliding wooden shutters, new year kadomatsu bamboo and pine decoration at the entrance, light snow on the roof, blue sky, sunny winter morning"
+  },
+  {
+   "file": "shop_new_2.jpg",
+   "id": "shop_new",
+   "seed": 13042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, front view of a closed wooden merchant shop with sliding wooden shutters, new year kadomatsu bamboo and pine decoration at the entrance, light snow on the roof, blue sky, sunny winter morning"
+  },
+  {
+   "file": "shop_summer_0.jpg",
+   "id": "shop_summer",
+   "seed": 13050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, wooden merchant street in midsummer, morning glory flowers in pots, paper wind chime lantern, white cumulonimbus clouds, bright blue sky, wooden shops with plain noren"
+  },
+  {
+   "file": "shop_summer_1.jpg",
+   "id": "shop_summer",
+   "seed": 13051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, wooden merchant street in midsummer, morning glory flowers in pots, paper wind chime lantern, white cumulonimbus clouds, bright blue sky, wooden shops with plain noren"
+  },
+  {
+   "file": "shop_summer_2.jpg",
+   "id": "shop_summer",
+   "seed": 13052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, scenery, no humans, wooden merchant street in midsummer, morning glory flowers in pots, paper wind chime lantern, white cumulonimbus clouds, bright blue sky, wooden shops with plain noren"
+  },
+  {
+   "file": "sweep_0.jpg",
+   "id": "sweep",
+   "seed": 13060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, apron, sweeping the ground in front of a wooden merchant shop with a bamboo broom, sweat drop, hard working, full body, morning sun"
+  },
+  {
+   "file": "sweep_1.jpg",
+   "id": "sweep",
+   "seed": 13061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, apron, sweeping the ground in front of a wooden merchant shop with a bamboo broom, sweat drop, hard working, full body, morning sun"
+  },
+  {
+   "file": "sweep_2.jpg",
+   "id": "sweep",
+   "seed": 13062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, apron, sweeping the ground in front of a wooden merchant shop with a bamboo broom, sweat drop, hard working, full body, morning sun"
+  },
+  {
+   "file": "carry_0.jpg",
+   "id": "carry",
+   "seed": 13070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, apron, carrying a tall stack of folded kimono cloth rolls in a wooden merchant shop interior, tatami floor, busy, sweat drop, upper body"
+  },
+  {
+   "file": "carry_1.jpg",
+   "id": "carry",
+   "seed": 13071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, apron, carrying a tall stack of folded kimono cloth rolls in a wooden merchant shop interior, tatami floor, busy, sweat drop, upper body"
+  },
+  {
+   "file": "carry_2.jpg",
+   "id": "carry",
+   "seed": 13072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, apron, carrying a tall stack of folded kimono cloth rolls in a wooden merchant shop interior, tatami floor, busy, sweat drop, upper body"
+  },
+  {
+   "file": "empty_purse_0.jpg",
+   "id": "empty_purse",
+   "seed": 13080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, holding an empty open cloth drawstring purse upside down, troubled face, sweatdrop, comical, wooden shop background, upper body"
+  },
+  {
+   "file": "empty_purse_1.jpg",
+   "id": "empty_purse",
+   "seed": 13081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, holding an empty open cloth drawstring purse upside down, troubled face, sweatdrop, comical, wooden shop background, upper body"
+  },
+  {
+   "file": "empty_purse_2.jpg",
+   "id": "empty_purse",
+   "seed": 13082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, holding an empty open cloth drawstring purse upside down, troubled face, sweatdrop, comical, wooden shop background, upper body"
+  },
+  {
+   "file": "gift_0.jpg",
+   "id": "gift",
+   "seed": 13090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, plump cheerful middle-aged merchant man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, handing a neatly folded new blue kimono to a happy young apprentice boy in plain navy kimono, wooden shop interior, tatami, warm smile, sunlight"
+  },
+  {
+   "file": "gift_1.jpg",
+   "id": "gift",
+   "seed": 13091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, plump cheerful middle-aged merchant man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, handing a neatly folded new blue kimono to a happy young apprentice boy in plain navy kimono, wooden shop interior, tatami, warm smile, sunlight"
+  },
+  {
+   "file": "gift_2.jpg",
+   "id": "gift",
+   "seed": 13092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 2boys, plump cheerful middle-aged merchant man with chonmage topknot hairstyle, shaved forehead, brown haori over plain kimono, handing a neatly folded new blue kimono to a happy young apprentice boy in plain navy kimono, wooden shop interior, tatami, warm smile, sunlight"
+  },
+  {
+   "file": "kimono_coins_0.jpg",
+   "id": "kimono_coins",
+   "seed": 13100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, still life, a neatly folded new indigo striped kimono on a wooden tray, a small cloth drawstring purse and a wrapped gift box in furoshiki cloth beside it, tatami floor, sunlight"
+  },
+  {
+   "file": "kimono_coins_1.jpg",
+   "id": "kimono_coins",
+   "seed": 13101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, still life, a neatly folded new indigo striped kimono on a wooden tray, a small cloth drawstring purse and a wrapped gift box in furoshiki cloth beside it, tatami floor, sunlight"
+  },
+  {
+   "file": "kimono_coins_2.jpg",
+   "id": "kimono_coins",
+   "seed": 13102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, still life, a neatly folded new indigo striped kimono on a wooden tray, a small cloth drawstring purse and a wrapped gift box in furoshiki cloth beside it, tatami floor, sunlight"
+  },
+  {
+   "file": "run_home_0.jpg",
+   "id": "run_home",
+   "seed": 13110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, furoshiki bundle on his back, running along a country road between green rice fields toward a thatched roof farmhouse, big smile, blue sky, dynamic, from front"
+  },
+  {
+   "file": "run_home_1.jpg",
+   "id": "run_home",
+   "seed": 13111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, furoshiki bundle on his back, running along a country road between green rice fields toward a thatched roof farmhouse, big smile, blue sky, dynamic, from front"
+  },
+  {
+   "file": "run_home_2.jpg",
+   "id": "run_home",
+   "seed": 13112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 10 year old japanese boy, short black topknot hair, plain navy blue cotton kimono, furoshiki bundle on his back, running along a country road between green rice fields toward a thatched roof farmhouse, big smile, blue sky, dynamic, from front"
+  },
+  {
+   "file": "mother_0.jpg",
+   "id": "mother",
+   "seed": 13120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, kind japanese mother with simple black bun hair, plain brown cotton kimono, hugging her son, a boy in navy blue kimono, happy tears, smile, in front of a thatched roof farmhouse, plum blossoms, sunny"
+  },
+  {
+   "file": "mother_1.jpg",
+   "id": "mother",
+   "seed": 13121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, kind japanese mother with simple black bun hair, plain brown cotton kimono, hugging her son, a boy in navy blue kimono, happy tears, smile, in front of a thatched roof farmhouse, plum blossoms, sunny"
+  },
+  {
+   "file": "mother_2.jpg",
+   "id": "mother",
+   "seed": 13122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, 1girl, kind japanese mother with simple black bun hair, plain brown cotton kimono, hugging her son, a boy in navy blue kimono, happy tears, smile, in front of a thatched roof farmhouse, plum blossoms, sunny"
+  },
+  {
+   "file": "theater_0.jpg",
+   "id": "theater",
+   "seed": 13130,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, lively edo kabuki theater street, big wooden theater building with a yagura drum tower, rows of colorful nobori banners, red paper lanterns, townspeople in cotton kimono, blue sky, wide shot"
+  },
+  {
+   "file": "theater_1.jpg",
+   "id": "theater",
+   "seed": 13131,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, lively edo kabuki theater street, big wooden theater building with a yagura drum tower, rows of colorful nobori banners, red paper lanterns, townspeople in cotton kimono, blue sky, wide shot"
+  },
+  {
+   "file": "theater_2.jpg",
+   "id": "theater",
+   "seed": 13132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, lively edo kabuki theater street, big wooden theater building with a yagura drum tower, rows of colorful nobori banners, red paper lanterns, townspeople in cotton kimono, blue sky, wide shot"
+  },
+  {
+   "file": "fair_0.jpg",
+   "id": "fair",
+   "seed": 13140,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, sunny temple fair street with wooden stalls selling toys, pinwheels, paper masks, young townsmen in kimono shopping, cheerful, blue sky"
+  },
+  {
+   "file": "fair_1.jpg",
+   "id": "fair",
+   "seed": 13141,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, sunny temple fair street with wooden stalls selling toys, pinwheels, paper masks, young townsmen in kimono shopping, cheerful, blue sky"
+  },
+  {
+   "file": "fair_2.jpg",
+   "id": "fair",
+   "seed": 13142,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, sunny temple fair street with wooden stalls selling toys, pinwheels, paper masks, young townsmen in kimono shopping, cheerful, blue sky"
+  },
+  {
+   "file": "oni_0.jpg",
+   "id": "oni",
+   "seed": 13150,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, one cute chubby red oni demon with two small horns, tiger skin loincloth, sleeping happily on a tatami mat, snot bubble, iron club lying beside, next to a big closed iron cauldron with a lid, comical, bright pastel background"
+  },
+  {
+   "file": "oni_1.jpg",
+   "id": "oni",
+   "seed": 13151,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, one cute chubby red oni demon with two small horns, tiger skin loincloth, sleeping happily on a tatami mat, snot bubble, iron club lying beside, next to a big closed iron cauldron with a lid, comical, bright pastel background"
+  },
+  {
+   "file": "oni_2.jpg",
+   "id": "oni",
+   "seed": 13152,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, one cute chubby red oni demon with two small horns, tiger skin loincloth, sleeping happily on a tatami mat, snot bubble, iron club lying beside, next to a big closed iron cauldron with a lid, comical, bright pastel background"
+  },
+  {
+   "file": "oni_3.jpg",
+   "id": "oni",
+   "seed": 13153,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, no humans, one cute chubby red oni demon with two small horns, tiger skin loincloth, sleeping happily on a tatami mat, snot bubble, iron club lying beside, next to a big closed iron cauldron with a lid, comical, bright pastel background"
+  },
+  {
+   "file": "feast_0.jpg",
+   "id": "feast",
+   "seed": 13160,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, happy townspeople in cotton kimono dancing and laughing together, arms raised, new year pine decorations and summer festival paper lanterns, confetti, blue sky, festive"
+  },
+  {
+   "file": "feast_1.jpg",
+   "id": "feast",
+   "seed": 13161,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, happy townspeople in cotton kimono dancing and laughing together, arms raised, new year pine decorations and summer festival paper lanterns, confetti, blue sky, festive"
+  },
+  {
+   "file": "feast_2.jpg",
+   "id": "feast",
+   "seed": 13162,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, crowd, happy townspeople in cotton kimono dancing and laughing together, arms raised, new year pine decorations and summer festival paper lanterns, confetti, blue sky, festive"
+  },
+  {
+   "file": "modern_home_0.jpg",
+   "id": "modern_home",
+   "seed": 13170,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, modern japan, family of four in casual modern clothes with a suitcase arriving at a traditional japanese countryside house, grandmother and grandfather waving at the entrance, summer, blue sky, green mountains, happy"
+  },
+  {
+   "file": "modern_home_1.jpg",
+   "id": "modern_home",
+   "seed": 13171,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, modern japan, family of four in casual modern clothes with a suitcase arriving at a traditional japanese countryside house, grandmother and grandfather waving at the entrance, summer, blue sky, green mountains, happy"
+  },
+  {
+   "file": "modern_home_2.jpg",
+   "id": "modern_home",
+   "seed": 13172,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, modern japan, family of four in casual modern clothes with a suitcase arriving at a traditional japanese countryside house, grandmother and grandfather waving at the entrance, summer, blue sky, green mountains, happy"
+  }
+ ],
+ "sec": 1483.4202842712402
+}
