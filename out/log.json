@@ -1,0 +1,69 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "iro_bath_0.jpg",
+   "id": "iro_bath",
+   "seed": 13000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, after bath, white yukata slipping off one shoulder, off shoulder, bare shoulder, collarbone, wet hair, looking back at viewer, blush, steam, wooden bathhouse, upper body"
+  },
+  {
+   "file": "iro_bath_1.jpg",
+   "id": "iro_bath",
+   "seed": 13001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, after bath, white yukata slipping off one shoulder, off shoulder, bare shoulder, collarbone, wet hair, looking back at viewer, blush, steam, wooden bathhouse, upper body"
+  },
+  {
+   "file": "iro_bath_2.jpg",
+   "id": "iro_bath",
+   "seed": 13002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, after bath, white yukata slipping off one shoulder, off shoulder, bare shoulder, collarbone, wet hair, looking back at viewer, blush, steam, wooden bathhouse, upper body"
+  },
+  {
+   "file": "iro_nape_0.jpg",
+   "id": "iro_nape",
+   "seed": 13010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, from behind, looking back at viewer, nape, kimono pulled down off shoulders, bare back, bare shoulders, alluring smile, evening, paper lantern light, upper body"
+  },
+  {
+   "file": "iro_nape_1.jpg",
+   "id": "iro_nape",
+   "seed": 13011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, from behind, looking back at viewer, nape, kimono pulled down off shoulders, bare back, bare shoulders, alluring smile, evening, paper lantern light, upper body"
+  },
+  {
+   "file": "iro_nape_2.jpg",
+   "id": "iro_nape",
+   "seed": 13012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, from behind, looking back at viewer, nape, kimono pulled down off shoulders, bare back, bare shoulders, alluring smile, evening, paper lantern light, upper body"
+  },
+  {
+   "file": "iro_fan_0.jpg",
+   "id": "iro_fan",
+   "seed": 13020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, hot summer, kimono slipping off shoulders, off shoulder, bare shoulders, collarbone, fanning herself with uchiwa, sweat, blush, veranda, wind chime, upper body"
+  },
+  {
+   "file": "iro_fan_1.jpg",
+   "id": "iro_fan",
+   "seed": 13021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, hot summer, kimono slipping off shoulders, off shoulder, bare shoulders, collarbone, fanning herself with uchiwa, sweat, blush, veranda, wind chime, upper body"
+  },
+  {
+   "file": "iro_fan_2.jpg",
+   "id": "iro_fan",
+   "seed": 13022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, sensitive, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, hot summer, kimono slipping off shoulders, off shoulder, bare shoulders, collarbone, fanning herself with uchiwa, sweat, blush, veranda, wind chime, upper body"
+  }
+ ],
+ "sec": 281.09909892082214
+}
