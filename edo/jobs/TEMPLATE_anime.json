@@ -69,5 +69,10 @@
   "I_ohana",
   "J_ohina"
  ],
- "negative_heroine_extra": "tongue, tongue out, open mouth wide"
+ "negative_heroine_extra": "tongue, tongue out, open mouth wide",
+ "ikemen": {
+  "K_wakadanna": "1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, long silky black hair tied loosely at the back, gentle violet eyes, mole under eye, refined smile, elegant pale lavender kimono with dark purple haori, rich young merchant, holding a folding fan",
+  "L_samurai": "1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, calm cool expression, dark navy hakama and white kimono, katana at waist, tall",
+  "M_yakusha": "1boy, solo focus, adult man, 20s, handsome, bishounen, beautiful detailed eyes, kabuki actor off stage, long dark red hair, golden eyes, alluring smile, light makeup, flamboyant red and gold kimono, hair ornament"
+ }
 }
