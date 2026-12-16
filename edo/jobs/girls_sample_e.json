@@ -1,0 +1,20 @@
+{
+ "slug": "edo-girls-sample-e",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, tongue, tongue out, open mouth wide",
+ "delete_before": [
+  "edo-girls-sample-d"
+ ],
+ "items": [
+  {
+   "id": "H_oran2",
+   "n": 4,
+   "seed": 17000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, pointing at viewer playfully, one eye closed, holding folding fan, merchant street, upper body"
+  }
+ ]
+}
