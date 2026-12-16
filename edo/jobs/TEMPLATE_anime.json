@@ -54,7 +54,8 @@
   "F_obeni": "1girl, solo focus, adult woman, young adult, 20s, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern",
   "G_oshino": "1girl, solo focus, adult woman, young adult, 20s, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern",
   "I_ohana": "1girl, solo focus, adult woman, young adult, 20s, silver hair in twin buns with blue ribbons, blue eyes, light pink yukata with goldfish pattern, cheerful smile",
-  "H_oran2": "1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern"
+  "H_oran2": "1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern",
+  "J_ohina": "1girl, solo focus, adult woman, young adult, 20s, short bob orange-brown hair with yellow hair clip, big round amber eyes, beaming smile, wide open smile, innocent cheerful expression, sunflower yellow kimono with white polka dots, red obi"
  },
  "heroines_order": [
   "A_osuzu",
@@ -65,7 +66,8 @@
   "F_obeni",
   "G_oshino",
   "H_oran2",
-  "I_ohana"
+  "I_ohana",
+  "J_ohina"
  ],
  "negative_heroine_extra": "tongue, tongue out, open mouth wide"
 }
