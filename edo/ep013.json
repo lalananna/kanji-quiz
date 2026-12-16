@@ -1,0 +1,240 @@
+{
+ "no": 13,
+ "title": "江戸の奉公人、休みは年に2日だけだった",
+ "style": "manga",
+ "punch": [
+  "休みは",
+  "年2日!?"
+ ],
+ "topline": "江戸の休日がすごい",
+ "next": "江戸の子どもの学校「寺子屋」",
+ "sources": {
+  "precious": {
+   "name": "Precious.jp「藪入り」とは",
+   "url": "https://precious.jp/articles/-/52304"
+  },
+  "imidas": {
+   "name": "imidas 歳時記「薮入り」（谷村鯛夢）",
+   "url": "https://imidas.jp/rekigyoji/detail/L-55-206-09-01-G222.html"
+  },
+  "hug1": {
+   "name": "HugKum「落語『藪入り』はどんな話？」",
+   "url": "https://hugkum.sho.jp/521858"
+  },
+  "hug2": {
+   "name": "HugKum「「藪入り」って何？」",
+   "url": "https://hugkum.sho.jp/490234"
+  },
+  "pres": {
+   "name": "プレジデントオンライン（森田健司）江戸の丁稚",
+   "url": "https://president.jp/articles/-/27679"
+  },
+  "bunshun": {
+   "name": "文春オンライン（小池新）丁稚の制度",
+   "url": "https://bunshun.jp/articles/-/36736?page=4"
+  },
+  "kobe": {
+   "name": "神戸大学博士論文「江戸時代における商家の決算報告に関する研究」",
+   "url": "https://da.lib.kobe-u.ac.jp/da/kernel/D1006838/D1006838.pdf"
+  },
+  "tabi": {
+   "name": "tabi-mag「閻魔賽日」",
+   "url": "https://tabi-mag.jp/enma/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸のお店の奉公人、休みは年にたった2日！",
+   "voice": "江戸のお店のほうこうにん、休みはねんにたったふつか！",
+   "caption": "休みは年2日!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "hug1",
+    "precious",
+    "imidas"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "えっ、たった2日？いつ休めばいいの？",
+   "voice": "えっ、たったふつか？いつ休めばいいの？",
+   "caption": "いつ休むの？",
+   "shots": [
+    "girl_surprised"
+   ],
+   "fact": false
+  },
+  {
+   "say": "お正月の1月16日と、お盆の7月16日だけ。",
+   "voice": "お正月のいちがつじゅうろくにちと、お盆のしちがつじゅうろくにちだけ。",
+   "caption": "1/16と7/16だけ",
+   "shots": [
+    "shop_new",
+    "shop_summer"
+   ],
+   "sources": [
+    "hug1",
+    "precious",
+    "imidas"
+   ]
+  },
+  {
+   "say": "この休みを「藪入り」と呼びました。",
+   "voice": "この休みを、やぶいりと呼びました。",
+   "caption": "その名も「藪入り」",
+   "shots": [
+    "fair"
+   ],
+   "sources": [
+    "precious",
+    "imidas",
+    "hug1"
+   ]
+  },
+  {
+   "say": "お店に入るのは10歳前後。住み込みで働きます。",
+   "voice": "お店に入るのはじゅっさい前後。すみこみで働きます。",
+   "caption": "10歳前後で住み込み",
+   "shots": [
+    "sweep",
+    "carry"
+   ],
+   "sources": [
+    "pres",
+    "bunshun"
+   ]
+  },
+  {
+   "say": "見習いのうちは、お給料も出なかったそうです。",
+   "voice": "見習いのうちは、お給料も出なかったそうです。",
+   "caption": "お給料もナシ!?",
+   "shots": [
+    "empty_purse"
+   ],
+   "sources": [
+    "pres",
+    "kobe"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "でも藪入りには、新しい着物がもらえて、",
+   "voice": "でもやぶいりには、新しい着物がもらえて、",
+   "caption": "新しい着物！",
+   "shots": [
+    "gift"
+   ],
+   "sources": [
+    "hug1",
+    "precious",
+    "imidas"
+   ]
+  },
+  {
+   "say": "お小遣いやお土産まで持たせてくれたんです。",
+   "voice": "おこづかいやおみやげまで持たせてくれたんです。",
+   "caption": "お小遣いとお土産も",
+   "shots": [
+    "kimono_coins"
+   ],
+   "sources": [
+    "hug1",
+    "hug2",
+    "precious"
+   ]
+  },
+  {
+   "say": "それを抱えて、親の待つ家へ一直線！",
+   "voice": "それを抱えて、親の待つ家へ一直線！",
+   "caption": "親の待つ家へ！",
+   "shots": [
+    "run_home",
+    "mother"
+   ],
+   "sources": [
+    "hug1",
+    "hug2",
+    "precious"
+   ]
+  },
+  {
+   "say": "遠くて帰れない人は、お芝居や買い物へ。",
+   "voice": "遠くて帰れない人は、おしばいや買い物へ。",
+   "caption": "帰れない人は芝居へ",
+   "shots": [
+    "theater"
+   ],
+   "sources": [
+    "hug1",
+    "precious",
+    "hug2"
+   ]
+  },
+  {
+   "say": "この日は、地獄の鬼まで休みといわれました。",
+   "voice": "この日は、じごくのおにまで休みといわれました。",
+   "caption": "地獄の鬼もお休み",
+   "shots": [
+    "oni"
+   ],
+   "sources": [
+    "imidas",
+    "hug2",
+    "tabi"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "「盆と正月が一緒に来た」も、ここからだとか。",
+   "voice": "ぼんと正月がいっしょに来た、もここからだとか。",
+   "caption": "あの言葉の由来!?",
+   "shots": [
+    "girl_happy"
+   ],
+   "sources": [
+    "hug1",
+    "precious",
+    "hug2"
+   ]
+  },
+  {
+   "say": "今の帰省ラッシュも、その名残といわれます。",
+   "voice": "今のきせいラッシュも、そのなごりといわれます。",
+   "caption": "今の帰省の名残",
+   "shots": [
+    "modern_home"
+   ],
+   "sources": [
+    "hug2",
+    "hug1",
+    "precious"
+   ]
+  },
+  {
+   "say": "次回は、江戸の子どもの学校。フォローしてね！",
+   "voice": "次回は、江戸の子どもの学校。フォローしてね！",
+   "caption": "次回：寺子屋",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の休日がすごい",
+  "words": [
+   "休みは",
+   "年2日!?"
+  ],
+  "focus": [
+   0.5,
+   1.0
+  ],
+  "zoom": 1.22
+ },
+ "pick": {}
+}

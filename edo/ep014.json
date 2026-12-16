@@ -1,0 +1,229 @@
+{
+ "no": 14,
+ "title": "江戸の学校、授業料は野菜でもよかった",
+ "style": "manga",
+ "punch": [
+  "授業料が",
+  "野菜!?"
+ ],
+ "topline": "江戸の学校が自由すぎる",
+ "next": "江戸の歩くお店「棒手振り」",
+ "sources": {
+  "hug": {
+   "name": "HugKum「寺子屋」「寺小屋」どちらが正しい？",
+   "url": "https://hugkum.sho.jp/446424"
+  },
+  "nippon": {
+   "name": "nippon.com「寺子屋：驚くべき江戸時代の教育力」（高橋敏）",
+   "url": "https://www.nippon.com/ja/japan-topics/g01005/"
+  },
+  "serai": {
+   "name": "サライ.jp「江戸クイズ」寺子屋",
+   "url": "https://serai.jp/hobby/1038122/2"
+  },
+  "serai1": {
+   "name": "サライ.jp「江戸クイズ」寺子屋（問題編）",
+   "url": "https://serai.jp/hobby/1038122"
+  },
+  "waraku": {
+   "name": "和樂web「寺子屋」",
+   "url": "https://intojapanwaraku.com/rock/culture-rock/182791/"
+  },
+  "tokyo": {
+   "name": "東京都教育庁「日本の伝統・文化に関する教育推進資料」第47号",
+   "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/dentou_suishinsiryo047"
+  },
+  "aichi": {
+   "name": "愛知県総合教育センター研究紀要 第99集「寺子屋師匠の教育力」",
+   "url": "https://apec.aichi-c.ed.jp/kenkyu/chousa/kiyo/99syuu/terakoya/terakoya.pdf"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の学校、授業料は野菜でもOKでした！",
+   "voice": "江戸の学校、授業料は野菜でもオーケーでした！",
+   "caption": "授業料が野菜!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "hug",
+    "aichi"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "お金じゃなくていいの？どんな学校なの？",
+   "voice": "お金じゃなくていいの？どんな学校なの？",
+   "caption": "お金じゃないの？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "それが「寺子屋」。読み書きを習う所です。",
+   "voice": "それが、てらこや。読み書きを習う所です。",
+   "caption": "江戸の学校＝寺子屋",
+   "shots": [
+    "classroom"
+   ],
+   "sources": [
+    "serai1",
+    "hug"
+   ]
+  },
+  {
+   "say": "入るのは7、8歳ごろ。でも決まりはなくて、",
+   "voice": "入るのはしち、はっさいごろ。でも決まりはなくて、",
+   "caption": "7〜8歳ごろから",
+   "shots": [
+    "enter"
+   ],
+   "sources": [
+    "serai1",
+    "aichi",
+    "hug"
+   ]
+  },
+  {
+   "say": "入るのもやめるのも、自由だったんです！",
+   "voice": "入るのもやめるのも、自由だったんです！",
+   "caption": "入るのもやめるのも自由",
+   "shots": [
+    "run"
+   ],
+   "sources": [
+    "nippon",
+    "hug"
+   ]
+  },
+  {
+   "say": "お礼の額もいろいろで、野菜で払ってもよかった。",
+   "voice": "お礼のがくもいろいろで、野菜で払ってもよかった。",
+   "caption": "野菜で払ってもOK",
+   "shots": [
+    "veg"
+   ],
+   "sources": [
+    "hug",
+    "aichi"
+   ]
+  },
+  {
+   "say": "しかも、みんなで同じ授業は受けません！",
+   "voice": "しかも、みんなで同じ授業は受けません！",
+   "caption": "同じ授業がない!?",
+   "shots": [
+    "mixed"
+   ],
+   "sources": [
+    "nippon",
+    "serai",
+    "tokyo"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "先生が一人ひとりに、お手本を書いてくれました。",
+   "voice": "先生がひとりひとりに、お手本を書いてくれました。",
+   "caption": "全員が個別指導",
+   "shots": [
+    "tehon"
+   ],
+   "sources": [
+    "nippon",
+    "aichi",
+    "serai"
+   ]
+  },
+  {
+   "say": "商人の子は商売、農家の子は農業のことを。",
+   "voice": "しょうにんの子は商売、のうかの子は農業のことを。",
+   "caption": "将来の仕事に合わせて",
+   "shots": [
+    "merchant_kid",
+    "farm_kid"
+   ],
+   "sources": [
+    "tokyo",
+    "hug"
+   ]
+  },
+  {
+   "say": "教科書は、およそ7000種類もあったとか！",
+   "voice": "教科書は、およそななせん種類もあったとか！",
+   "caption": "教科書 約7000種類!?",
+   "shots": [
+    "books"
+   ],
+   "sources": [
+    "hug",
+    "nippon"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "江戸の町には、女性のお師匠さんもいました。",
+   "voice": "江戸の町には、女性のおししょうさんもいました。",
+   "caption": "女性の先生もいた",
+   "shots": [
+    "girl_teacher"
+   ],
+   "sources": [
+    "tokyo",
+    "waraku",
+    "hug"
+   ]
+  },
+  {
+   "say": "男の子も女の子も、ここで学んだんです。",
+   "voice": "男の子も女の子も、ここで学んだんです。",
+   "caption": "男の子も女の子も",
+   "shots": [
+    "together"
+   ],
+   "sources": [
+    "nippon",
+    "waraku",
+    "aichi"
+   ]
+  },
+  {
+   "say": "江戸の人が字を読めたのは、寺子屋のおかげ。",
+   "voice": "江戸の人が字を読めたのは、てらこやのおかげ。",
+   "caption": "読み書きを支えた",
+   "shots": [
+    "townsfolk"
+   ],
+   "sources": [
+    "tokyo",
+    "hug"
+   ]
+  },
+  {
+   "say": "次回は、江戸の「歩くお店」。フォローしてね！",
+   "voice": "次回は、江戸の歩くお店。フォローしてね！",
+   "caption": "次回：歩くお店",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の学校が自由すぎる",
+  "words": [
+   "授業料が",
+   "野菜!?"
+  ],
+  "focus": [
+   0.5,
+   1.0
+  ],
+  "zoom": 1.22
+ },
+ "pick": {}
+}
