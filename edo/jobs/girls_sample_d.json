@@ -1,0 +1,38 @@
+{
+ "slug": "edo-girls-sample-d",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands",
+ "delete_before": [
+  "edo-girls-sample-c"
+ ],
+ "items": [
+  {
+   "id": "E_white_fuwa",
+   "n": 3,
+   "seed": 16000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, soft lighting, cherry blossoms, upper body"
+  },
+  {
+   "id": "F_white_koakuma",
+   "n": 3,
+   "seed": 16010,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, white hair in high ponytail with red ribbon, red eyes, smug smile, one eye closed, finger on lips, teasing, black and red kimono with spider lily pattern, upper body"
+  },
+  {
+   "id": "G_black_fuwa",
+   "n": 3,
+   "seed": 16020,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, holding a book, tea house, upper body"
+  },
+  {
+   "id": "H_black_koakuma",
+   "n": 3,
+   "seed": 16030,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous grin, tongue out slightly, sticking out tongue playfully, holding folding fan, purple kimono with butterfly pattern, upper body"
+  }
+ ]
+}
