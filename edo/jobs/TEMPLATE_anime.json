@@ -5,7 +5,7 @@
  "steps": 28,
  "cfg": 5.0,
  "wait": 5400,
- "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands",
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
  "delete_before": [],
  "items": [
   {
@@ -34,14 +34,14 @@
    "scheduler": "dpm",
    "steps": 30,
    "cfg": 5.0,
-   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands",
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
    "prompt": "（ep001b.json と同じ実写の書き方で同じ食べ物）"
   },
   {
    "id": "irokke_example",
    "n": 3,
    "seed": 1400,
-   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, child, loli, petite, school uniform, underwear, panties, upskirt, nipples, nude, cleavage focus, crotch focus",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, child, loli, petite, school uniform, underwear, panties, upskirt, nipples, nude, cleavage focus, crotch focus, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
    "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, {HEROINE}, after bath, loose yukata slipping off one shoulder, bare shoulder, nape, looking back over shoulder, gentle smile, steam, wooden bathhouse, upper body"
   }
  ],
