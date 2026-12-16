@@ -1,0 +1,79 @@
+{
+ "slug": "edo-girls-sample-a",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands",
+ "delete_before": [
+  "edo-anime-ep001-f"
+ ],
+ "items": [
+  {
+   "id": "cute_A",
+   "n": 2,
+   "seed": 11000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, cheerful smile, peace sign, edo merchant street, cherry blossoms, upper body"
+  },
+  {
+   "id": "cute_B",
+   "n": 2,
+   "seed": 11010,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, gentle smile, holding oil-paper umbrella, light rain, hydrangea, upper body"
+  },
+  {
+   "id": "cute_C",
+   "n": 2,
+   "seed": 11020,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, laughing with closed eyes, eating dango skewer, tea house bench, sunny, upper body"
+  },
+  {
+   "id": "cute_D",
+   "n": 2,
+   "seed": 11030,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, elegant smile, holding folding fan near mouth, lantern lit evening street, upper body"
+  },
+  {
+   "id": "cute_E",
+   "n": 2,
+   "seed": 11040,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, silver hair in twin buns with blue ribbons, blue eyes, light pink yukata with goldfish pattern, holding a goldfish bag, summer festival, smile, upper body"
+  },
+  {
+   "id": "iro_bath",
+   "n": 2,
+   "seed": 12000,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, after bath, loose white yukata slipping off one shoulder, bare shoulder, wet hair, looking back over shoulder, blush, steam, wooden bathhouse, upper body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, child, loli, petite, school uniform, underwear, panties, upskirt, nipples, nude, cleavage focus, crotch focus"
+  },
+  {
+   "id": "iro_nape",
+   "n": 2,
+   "seed": 12010,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, from behind, looking back, exposed nape, kimono collar pulled back, bare upper back, alluring smile, evening, paper lantern light, upper body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, child, loli, petite, school uniform, underwear, panties, upskirt, nipples, nude, cleavage focus, crotch focus"
+  },
+  {
+   "id": "iro_river",
+   "n": 2,
+   "seed": 12020,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, sitting on riverbank, yukata hem lifted to knees, bare legs, feet in river water, splashing, summer, smile, full body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, child, loli, petite, school uniform, underwear, panties, upskirt, nipples, nude, cleavage focus, crotch focus"
+  },
+  {
+   "id": "iro_fan",
+   "n": 2,
+   "seed": 12030,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, hot summer, loosened kimono collar, bare shoulders, fanning herself with uchiwa, sweat, blush, veranda, wind chime, upper body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, child, loli, petite, school uniform, underwear, panties, upskirt, nipples, nude, cleavage focus, crotch focus"
+  },
+  {
+   "id": "iro_run",
+   "n": 2,
+   "seed": 12040,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, silver hair in twin buns with blue ribbons, blue eyes, light pink yukata, running, yukata hem fluttering, thighs, sandals, motion lines, festival street, smile, full body",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, child, loli, petite, school uniform, underwear, panties, upskirt, nipples, nude, cleavage focus, crotch focus"
+  }
+ ]
+}
