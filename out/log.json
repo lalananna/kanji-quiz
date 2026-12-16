@@ -1,0 +1,90 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "E_white_fuwa_0.jpg",
+   "id": "E_white_fuwa",
+   "seed": 16000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, soft lighting, cherry blossoms, upper body"
+  },
+  {
+   "file": "E_white_fuwa_1.jpg",
+   "id": "E_white_fuwa",
+   "seed": 16001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, soft lighting, cherry blossoms, upper body"
+  },
+  {
+   "file": "E_white_fuwa_2.jpg",
+   "id": "E_white_fuwa",
+   "seed": 16002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, soft lighting, cherry blossoms, upper body"
+  },
+  {
+   "file": "F_white_koakuma_0.jpg",
+   "id": "F_white_koakuma",
+   "seed": 16010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, white hair in high ponytail with red ribbon, red eyes, smug smile, one eye closed, finger on lips, teasing, black and red kimono with spider lily pattern, upper body"
+  },
+  {
+   "file": "F_white_koakuma_1.jpg",
+   "id": "F_white_koakuma",
+   "seed": 16011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, white hair in high ponytail with red ribbon, red eyes, smug smile, one eye closed, finger on lips, teasing, black and red kimono with spider lily pattern, upper body"
+  },
+  {
+   "file": "F_white_koakuma_2.jpg",
+   "id": "F_white_koakuma",
+   "seed": 16012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, white hair in high ponytail with red ribbon, red eyes, smug smile, one eye closed, finger on lips, teasing, black and red kimono with spider lily pattern, upper body"
+  },
+  {
+   "file": "G_black_fuwa_0.jpg",
+   "id": "G_black_fuwa",
+   "seed": 16020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, holding a book, tea house, upper body"
+  },
+  {
+   "file": "G_black_fuwa_1.jpg",
+   "id": "G_black_fuwa",
+   "seed": 16021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, holding a book, tea house, upper body"
+  },
+  {
+   "file": "G_black_fuwa_2.jpg",
+   "id": "G_black_fuwa",
+   "seed": 16022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, holding a book, tea house, upper body"
+  },
+  {
+   "file": "H_black_koakuma_0.jpg",
+   "id": "H_black_koakuma",
+   "seed": 16030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous grin, tongue out slightly, sticking out tongue playfully, holding folding fan, purple kimono with butterfly pattern, upper body"
+  },
+  {
+   "file": "H_black_koakuma_1.jpg",
+   "id": "H_black_koakuma",
+   "seed": 16031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous grin, tongue out slightly, sticking out tongue playfully, holding folding fan, purple kimono with butterfly pattern, upper body"
+  },
+  {
+   "file": "H_black_koakuma_2.jpg",
+   "id": "H_black_koakuma",
+   "seed": 16032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, 1girl, solo focus, adult woman, young adult, 20s, long straight black hair with hime cut, purple eyes, mischievous grin, tongue out slightly, sticking out tongue playfully, holding folding fan, purple kimono with butterfly pattern, upper body"
+  }
+ ],
+ "sec": 338.726514339447
+}
