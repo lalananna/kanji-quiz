@@ -1,0 +1,56 @@
+{
+ "slug": "edo-girls-sample-c",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, blurry, jpeg artifacts, photorealistic, 3d, extra eyes, deformed face, explicit, nsfw, nude, nipples, underwear, panties, upskirt, cleavage focus, crotch focus, child, loli, petite, school uniform, modern clothing",
+ "delete_before": [
+  "edo-girls-sample-b"
+ ],
+ "items": [
+  {
+   "id": "iro_bath",
+   "n": 3,
+   "seed": 14000,
+   "prompt": "1girl, off shoulder, bare shoulders, yukata slipping, collarbone, after bath, wet hair, steam, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, looking at viewer, blush, wooden bathhouse, upper body"
+  },
+  {
+   "id": "iro_nape",
+   "n": 3,
+   "seed": 14010,
+   "prompt": "1girl, from behind, back, nape, bare shoulders, kimono pulled down, looking back, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, alluring smile, evening lantern light, upper body"
+  },
+  {
+   "id": "eat_dango",
+   "n": 3,
+   "seed": 14020,
+   "prompt": "1girl, eating, holding dango skewer, three colored dango, bite, happy, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, tea house bench, red parasol, sunny, upper body"
+  },
+  {
+   "id": "eat_onigiri",
+   "n": 3,
+   "seed": 14030,
+   "prompt": "1girl, eating, holding rice ball onigiri with both hands, nori seaweed wrap, white rice, cheek bulge, happy, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, riverside, sunny, upper body"
+  },
+  {
+   "id": "eat_soba",
+   "n": 3,
+   "seed": 14040,
+   "prompt": "1girl, eating, slurping soba noodles with chopsticks, bowl of soba in hand, steam, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, soba stall, noren curtain, upper body"
+  },
+  {
+   "id": "iro_eat_watermelon",
+   "n": 3,
+   "seed": 14050,
+   "prompt": "1girl, off shoulder, bare shoulders, loose yukata, collarbone, eating watermelon slice, red watermelon with black seeds, summer, sweat, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, veranda, wind chime, blush, upper body"
+  },
+  {
+   "id": "iro_eat_bath_milk",
+   "n": 3,
+   "seed": 14060,
+   "prompt": "1girl, off shoulder, bare shoulder, yukata slipping, after bath, wet hair, eating dango skewer, steam, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, bathhouse lounge, tatami, relaxed smile, upper body"
+  }
+ ]
+}
