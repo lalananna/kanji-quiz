@@ -18,7 +18,7 @@
    "id": "girl_react",
    "n": 3,
    "seed": 1100,
-   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, ...（表情だけ：surprised / puzzled / happy smile / waving）, upper body"
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, {HEROINE}, ...（表情だけ：surprised / puzzled / happy smile / waving）, upper body"
   },
   {
    "id": "food_example",
@@ -36,6 +36,19 @@
    "cfg": 5.0,
    "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands",
    "prompt": "（ep001b.json と同じ実写の書き方で同じ食べ物）"
+  },
+  {
+   "id": "irokke_example",
+   "n": 3,
+   "seed": 1400,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, child, loli, petite, school uniform, underwear, panties, upskirt, nipples, nude, cleavage focus, crotch focus",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, {HEROINE}, after bath, loose yukata slipping off one shoulder, bare shoulder, nape, looking back over shoulder, gentle smile, steam, wooden bathhouse, upper body"
   }
- ]
+ ],
+ "heroines": {
+  "A_osuzu": "1girl, solo focus, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki",
+  "B_ochiyo": "1girl, solo focus, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi",
+  "C_okiku": "1girl, solo focus, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic",
+  "D_oran": "1girl, solo focus, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile"
+ }
 }
