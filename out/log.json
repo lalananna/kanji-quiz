@@ -1,0 +1,146 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "gold_0.jpg",
+   "id": "gold",
+   "seed": 15000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, sitting on tatami, happily counting long strings of round bronze mon coins with square holes, wooden money box, big grin, indoor, upper body"
+  },
+  {
+   "file": "gold_1.jpg",
+   "id": "gold",
+   "seed": 15001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, sitting on tatami, happily counting long strings of round bronze mon coins with square holes, wooden money box, big grin, indoor, upper body"
+  },
+  {
+   "file": "gold_2.jpg",
+   "id": "gold",
+   "seed": 15002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, sitting on tatami, happily counting long strings of round bronze mon coins with square holes, wooden money box, big grin, indoor, upper body"
+  },
+  {
+   "file": "gold_3.jpg",
+   "id": "gold",
+   "seed": 15003,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, sitting on tatami, happily counting long strings of round bronze mon coins with square holes, wooden money box, big grin, indoor, upper body"
+  },
+  {
+   "file": "rent_0.jpg",
+   "id": "rent",
+   "seed": 15010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, looking sadly at three small bronze coins in his open palm, sigh, sweat drop, nagaya alley background, upper body"
+  },
+  {
+   "file": "rent_1.jpg",
+   "id": "rent",
+   "seed": 15011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, looking sadly at three small bronze coins in his open palm, sigh, sweat drop, nagaya alley background, upper body"
+  },
+  {
+   "file": "rent_2.jpg",
+   "id": "rent",
+   "seed": 15012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, looking sadly at three small bronze coins in his open palm, sigh, sweat drop, nagaya alley background, upper body"
+  },
+  {
+   "file": "rent_3.jpg",
+   "id": "rent",
+   "seed": 15013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, looking sadly at three small bronze coins in his open palm, sigh, sweat drop, nagaya alley background, upper body"
+  },
+  {
+   "file": "mochi_0.jpg",
+   "id": "mochi",
+   "seed": 15020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, happily pounding white mochi with a big wooden mallet in a wooden mortar, steam, new year, laughing, full body"
+  },
+  {
+   "file": "mochi_1.jpg",
+   "id": "mochi",
+   "seed": 15021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, happily pounding white mochi with a big wooden mallet in a wooden mortar, steam, new year, laughing, full body"
+  },
+  {
+   "file": "mochi_2.jpg",
+   "id": "mochi",
+   "seed": 15022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, happily pounding white mochi with a big wooden mallet in a wooden mortar, steam, new year, laughing, full body"
+  },
+  {
+   "file": "mochi_3.jpg",
+   "id": "mochi",
+   "seed": 15023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1boy, plump middle-aged landlord man with chonmage topknot hairstyle, brown haori over plain kimono, happily pounding white mochi with a big wooden mallet in a wooden mortar, steam, new year, laughing, full body"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 15030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on cheek, question mark, nagaya alley background, upper body"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 15031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on cheek, question mark, nagaya alley background, upper body"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 15032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on cheek, question mark, nagaya alley background, upper body"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 15033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, tilting head, puzzled, index finger on cheek, question mark, nagaya alley background, upper body"
+  },
+  {
+   "file": "girl_surprised_0.jpg",
+   "id": "girl_surprised",
+   "seed": 15040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, very surprised, wide eyes, open mouth, sparkles, upper body"
+  },
+  {
+   "file": "girl_surprised_1.jpg",
+   "id": "girl_surprised",
+   "seed": 15041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, very surprised, wide eyes, open mouth, sparkles, upper body"
+  },
+  {
+   "file": "girl_surprised_2.jpg",
+   "id": "girl_surprised",
+   "seed": 15042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, very surprised, wide eyes, open mouth, sparkles, upper body"
+  },
+  {
+   "file": "girl_surprised_3.jpg",
+   "id": "girl_surprised",
+   "seed": 15043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, very surprised, wide eyes, open mouth, sparkles, upper body"
+  }
+ ],
+ "sec": 526.7171876430511
+}
