@@ -1,0 +1,90 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "J_ohina_0.jpg",
+   "id": "J_ohina",
+   "seed": 20000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, short bob orange-brown hair with yellow hair clip and red ribbon, amber eyes, big open-mouth smile, beaming, ^ ^, sparkles, sunflower yellow kimono with white polka dots, red obi, merchant street, upper body"
+  },
+  {
+   "file": "J_ohina_1.jpg",
+   "id": "J_ohina",
+   "seed": 20001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, short bob orange-brown hair with yellow hair clip and red ribbon, amber eyes, big open-mouth smile, beaming, ^ ^, sparkles, sunflower yellow kimono with white polka dots, red obi, merchant street, upper body"
+  },
+  {
+   "file": "J_ohina_2.jpg",
+   "id": "J_ohina",
+   "seed": 20002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, short bob orange-brown hair with yellow hair clip and red ribbon, amber eyes, big open-mouth smile, beaming, ^ ^, sparkles, sunflower yellow kimono with white polka dots, red obi, merchant street, upper body"
+  },
+  {
+   "file": "E_oyuki_0.jpg",
+   "id": "E_oyuki",
+   "seed": 20010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, cherry blossoms, upper body"
+  },
+  {
+   "file": "E_oyuki_1.jpg",
+   "id": "E_oyuki",
+   "seed": 20011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, cherry blossoms, upper body"
+  },
+  {
+   "file": "E_oyuki_2.jpg",
+   "id": "E_oyuki",
+   "seed": 20012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, cherry blossoms, upper body"
+  },
+  {
+   "file": "F_obeni_0.jpg",
+   "id": "F_obeni",
+   "seed": 20020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, one eye closed, finger on lips, upper body"
+  },
+  {
+   "file": "F_obeni_1.jpg",
+   "id": "F_obeni",
+   "seed": 20021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, one eye closed, finger on lips, upper body"
+  },
+  {
+   "file": "F_obeni_2.jpg",
+   "id": "F_obeni",
+   "seed": 20022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, one eye closed, finger on lips, upper body"
+  },
+  {
+   "file": "H_oran2_0.jpg",
+   "id": "H_oran2",
+   "seed": 20030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, folding fan, merchant street, upper body"
+  },
+  {
+   "file": "H_oran2_1.jpg",
+   "id": "H_oran2",
+   "seed": 20031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, folding fan, merchant street, upper body"
+  },
+  {
+   "file": "H_oran2_2.jpg",
+   "id": "H_oran2",
+   "seed": 20032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, bright daylight, edo period japan, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, folding fan, merchant street, upper body"
+  }
+ ],
+ "sec": 338.17527079582214
+}
