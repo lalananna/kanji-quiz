@@ -1,0 +1,153 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "iro_bath_0.jpg",
+   "id": "iro_bath",
+   "seed": 14000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, off shoulder, bare shoulders, yukata slipping, collarbone, after bath, wet hair, steam, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, looking at viewer, blush, wooden bathhouse, upper body"
+  },
+  {
+   "file": "iro_bath_1.jpg",
+   "id": "iro_bath",
+   "seed": 14001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, off shoulder, bare shoulders, yukata slipping, collarbone, after bath, wet hair, steam, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, looking at viewer, blush, wooden bathhouse, upper body"
+  },
+  {
+   "file": "iro_bath_2.jpg",
+   "id": "iro_bath",
+   "seed": 14002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, off shoulder, bare shoulders, yukata slipping, collarbone, after bath, wet hair, steam, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, looking at viewer, blush, wooden bathhouse, upper body"
+  },
+  {
+   "file": "iro_nape_0.jpg",
+   "id": "iro_nape",
+   "seed": 14010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, from behind, back, nape, bare shoulders, kimono pulled down, looking back, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, alluring smile, evening lantern light, upper body"
+  },
+  {
+   "file": "iro_nape_1.jpg",
+   "id": "iro_nape",
+   "seed": 14011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, from behind, back, nape, bare shoulders, kimono pulled down, looking back, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, alluring smile, evening lantern light, upper body"
+  },
+  {
+   "file": "iro_nape_2.jpg",
+   "id": "iro_nape",
+   "seed": 14012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, from behind, back, nape, bare shoulders, kimono pulled down, looking back, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, mature female, adult woman, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, confident smile, alluring smile, evening lantern light, upper body"
+  },
+  {
+   "file": "eat_dango_0.jpg",
+   "id": "eat_dango",
+   "seed": 14020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating, holding dango skewer, three colored dango, bite, happy, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, tea house bench, red parasol, sunny, upper body"
+  },
+  {
+   "file": "eat_dango_1.jpg",
+   "id": "eat_dango",
+   "seed": 14021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating, holding dango skewer, three colored dango, bite, happy, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, tea house bench, red parasol, sunny, upper body"
+  },
+  {
+   "file": "eat_dango_2.jpg",
+   "id": "eat_dango",
+   "seed": 14022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating, holding dango skewer, three colored dango, bite, happy, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, tea house bench, red parasol, sunny, upper body"
+  },
+  {
+   "file": "eat_onigiri_0.jpg",
+   "id": "eat_onigiri",
+   "seed": 14030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating, holding rice ball onigiri with both hands, nori seaweed wrap, white rice, cheek bulge, happy, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, riverside, sunny, upper body"
+  },
+  {
+   "file": "eat_onigiri_1.jpg",
+   "id": "eat_onigiri",
+   "seed": 14031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating, holding rice ball onigiri with both hands, nori seaweed wrap, white rice, cheek bulge, happy, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, riverside, sunny, upper body"
+  },
+  {
+   "file": "eat_onigiri_2.jpg",
+   "id": "eat_onigiri",
+   "seed": 14032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating, holding rice ball onigiri with both hands, nori seaweed wrap, white rice, cheek bulge, happy, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, riverside, sunny, upper body"
+  },
+  {
+   "file": "eat_soba_0.jpg",
+   "id": "eat_soba",
+   "seed": 14040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating, slurping soba noodles with chopsticks, bowl of soba in hand, steam, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, soba stall, noren curtain, upper body"
+  },
+  {
+   "file": "eat_soba_1.jpg",
+   "id": "eat_soba",
+   "seed": 14041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating, slurping soba noodles with chopsticks, bowl of soba in hand, steam, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, soba stall, noren curtain, upper body"
+  },
+  {
+   "file": "eat_soba_2.jpg",
+   "id": "eat_soba",
+   "seed": 14042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating, slurping soba noodles with chopsticks, bowl of soba in hand, steam, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, soba stall, noren curtain, upper body"
+  },
+  {
+   "file": "iro_eat_watermelon_0.jpg",
+   "id": "iro_eat_watermelon",
+   "seed": 14050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, off shoulder, bare shoulders, loose yukata, collarbone, eating watermelon slice, red watermelon with black seeds, summer, sweat, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, veranda, wind chime, blush, upper body"
+  },
+  {
+   "file": "iro_eat_watermelon_1.jpg",
+   "id": "iro_eat_watermelon",
+   "seed": 14051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, off shoulder, bare shoulders, loose yukata, collarbone, eating watermelon slice, red watermelon with black seeds, summer, sweat, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, veranda, wind chime, blush, upper body"
+  },
+  {
+   "file": "iro_eat_watermelon_2.jpg",
+   "id": "iro_eat_watermelon",
+   "seed": 14052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, off shoulder, bare shoulders, loose yukata, collarbone, eating watermelon slice, red watermelon with black seeds, summer, sweat, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, black hair in japanese bun hairstyle, red kanzashi hair ornament, big brown eyes, red and white checkered kimono, yellow obi, tasuki, veranda, wind chime, blush, upper body"
+  },
+  {
+   "file": "iro_eat_bath_milk_0.jpg",
+   "id": "iro_eat_bath_milk",
+   "seed": 14060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, off shoulder, bare shoulder, yukata slipping, after bath, wet hair, eating dango skewer, steam, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, bathhouse lounge, tatami, relaxed smile, upper body"
+  },
+  {
+   "file": "iro_eat_bath_milk_1.jpg",
+   "id": "iro_eat_bath_milk",
+   "seed": 14061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, off shoulder, bare shoulder, yukata slipping, after bath, wet hair, eating dango skewer, steam, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, bathhouse lounge, tatami, relaxed smile, upper body"
+  },
+  {
+   "file": "iro_eat_bath_milk_2.jpg",
+   "id": "iro_eat_bath_milk",
+   "seed": 14062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, off shoulder, bare shoulder, yukata slipping, after bath, wet hair, eating dango skewer, steam, sensitive, masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, vivid colors, very aesthetic, beautiful detailed eyes, edo period japan, adult woman, young adult, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, energetic, bathhouse lounge, tatami, relaxed smile, upper body"
+  }
+ ],
+ "sec": 528.6150748729706
+}
