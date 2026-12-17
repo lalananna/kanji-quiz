@@ -1,0 +1,168 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "A_old_butsugiri_0.jpg",
+   "id": "A_old_butsugiri",
+   "seed": 22000,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of fresh raw eel cut crosswise into thick short round cylinder pieces with dark grey skin and white flesh, lined up on a wooden cutting board, a Japanese knife, wooden kitchen, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography",
+   "blind": "Sliced mackerel on cutting board",
+   "blind_pass": false
+  },
+  {
+   "file": "A_old_butsugiri_1.jpg",
+   "id": "A_old_butsugiri",
+   "seed": 22001,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of fresh raw eel cut crosswise into thick short round cylinder pieces with dark grey skin and white flesh, lined up on a wooden cutting board, a Japanese knife, wooden kitchen, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography",
+   "blind": "Sliced mackerel fillet",
+   "blind_pass": false
+  },
+  {
+   "file": "A_old_butsugiri_2.jpg",
+   "id": "A_old_butsugiri",
+   "seed": 22002,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of fresh raw eel cut crosswise into thick short round cylinder pieces with dark grey skin and white flesh, lined up on a wooden cutting board, a Japanese knife, wooden kitchen, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography",
+   "blind": "Raw fish fillets",
+   "blind_pass": false
+  },
+  {
+   "file": "A_old_cover_0.jpg",
+   "id": "A_old_cover",
+   "seed": 22010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of a bamboo skewer of thick round grilled eel chunks held up in front of a glowing charcoal grill at a street food stall, glossy brown glaze dripping, flames and smoke rising, motion, appetizing food photography, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography",
+   "blind": "Grilled skewered fish",
+   "blind_pass": false
+  },
+  {
+   "file": "A_old_cover_1.jpg",
+   "id": "A_old_cover",
+   "seed": 22011,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of a bamboo skewer of thick round grilled eel chunks held up in front of a glowing charcoal grill at a street food stall, glossy brown glaze dripping, flames and smoke rising, motion, appetizing food photography, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography",
+   "blind": "Grilled Chicken Yakitori Skewers",
+   "blind_pass": false
+  },
+  {
+   "file": "A_old_cover_2.jpg",
+   "id": "A_old_cover",
+   "seed": 22012,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of a bamboo skewer of thick round grilled eel chunks held up in front of a glowing charcoal grill at a street food stall, glossy brown glaze dripping, flames and smoke rising, motion, appetizing food photography, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography",
+   "blind": "Barbecue skewers with grilled meat",
+   "blind_pass": false
+  },
+  {
+   "file": "B_kabayaki_skewer_0.jpg",
+   "id": "B_kabayaki_skewer",
+   "seed": 22020,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, unagi kabayaki, Japanese grilled freshwater eel fillets butterflied and skewered on bamboo skewers, glossy dark brown tare glaze, charred edges, over binchotan charcoal grill",
+   "blind": "Grilled Tuna Skewers",
+   "blind_pass": false
+  },
+  {
+   "file": "B_kabayaki_skewer_1.jpg",
+   "id": "B_kabayaki_skewer",
+   "seed": 22021,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, unagi kabayaki, Japanese grilled freshwater eel fillets butterflied and skewered on bamboo skewers, glossy dark brown tare glaze, charred edges, over binchotan charcoal grill",
+   "blind": "Grilled eel skewers",
+   "blind_pass": true
+  },
+  {
+   "file": "B_kabayaki_skewer_2.jpg",
+   "id": "B_kabayaki_skewer",
+   "seed": 22022,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, unagi kabayaki, Japanese grilled freshwater eel fillets butterflied and skewered on bamboo skewers, glossy dark brown tare glaze, charred edges, over binchotan charcoal grill",
+   "blind": "Eggplant skewers",
+   "blind_pass": false
+  },
+  {
+   "file": "B_unagi_whole_0.jpg",
+   "id": "B_unagi_whole",
+   "seed": 22030,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, several live Japanese freshwater eels, long slender dark olive bodies, swimming in a shallow wooden tub of clear water, top view",
+   "blind": "Pickled anchovies in seaweed broth",
+   "blind_pass": false
+  },
+  {
+   "file": "B_unagi_whole_1.jpg",
+   "id": "B_unagi_whole",
+   "seed": 22031,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, several live Japanese freshwater eels, long slender dark olive bodies, swimming in a shallow wooden tub of clear water, top view",
+   "blind": "Eel in wooden bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "B_unagi_whole_2.jpg",
+   "id": "B_unagi_whole",
+   "seed": 22032,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, several live Japanese freshwater eels, long slender dark olive bodies, swimming in a shallow wooden tub of clear water, top view",
+   "blind": "Eel in bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "B_otoro_0.jpg",
+   "id": "B_otoro",
+   "seed": 22040,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, otoro sashimi, several slices of fatty bluefin tuna belly, pale pink with white marbled fat lines, on a hinoki board with wasabi",
+   "blind": "Raw tuna sashimi",
+   "blind_pass": true
+  },
+  {
+   "file": "B_otoro_1.jpg",
+   "id": "B_otoro",
+   "seed": 22041,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, otoro sashimi, several slices of fatty bluefin tuna belly, pale pink with white marbled fat lines, on a hinoki board with wasabi",
+   "blind": "Tuna sashimi",
+   "blind_pass": true
+  },
+  {
+   "file": "B_otoro_2.jpg",
+   "id": "B_otoro",
+   "seed": 22042,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, otoro sashimi, several slices of fatty bluefin tuna belly, pale pink with white marbled fat lines, on a hinoki board with wasabi",
+   "blind": "Purple Tuna Sashimi",
+   "blind_pass": true
+  },
+  {
+   "file": "B_katsuo_0.jpg",
+   "id": "B_katsuo",
+   "seed": 22050,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, one whole fresh skipjack tuna bonito fish lying on its side on crushed ice, silver belly with dark horizontal stripes, side view, single fish, one visible eye",
+   "blind": "Fresh tuna on ice",
+   "blind_pass": true
+  },
+  {
+   "file": "B_katsuo_1.jpg",
+   "id": "B_katsuo",
+   "seed": 22051,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, one whole fresh skipjack tuna bonito fish lying on its side on crushed ice, silver belly with dark horizontal stripes, side view, single fish, one visible eye",
+   "blind": "Fresh fish on ice",
+   "blind_pass": false
+  },
+  {
+   "file": "B_katsuo_2.jpg",
+   "id": "B_katsuo",
+   "seed": 22052,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, one whole fresh skipjack tuna bonito fish lying on its side on crushed ice, silver belly with dark horizontal stripes, side view, single fish, one visible eye",
+   "blind": "Raw tuna fish",
+   "blind_pass": true
+  }
+ ],
+ "sec": 618.6328978538513
+}
