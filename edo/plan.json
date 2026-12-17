@@ -53,7 +53,8 @@
    "no": 9,
    "topic": "ウナギは屋台の安い串焼きだった（筒切り・蒲の穂・江戸前＝ウナギ）",
    "file": "docs/videos/edo_ep009.mp4",
-   "due": "2026-12-17T12:00"
+   "due": "2026-12-17T12:00",
+   "note": "Instagram は公開済み。YouTube は 12/17 12:00 に1日の上限エラーで失敗し、未公開"
   },
   {
    "no": 10,
@@ -102,7 +103,8 @@
   "2026-12-16: #7 損料屋の YouTube は、入れ直しのとき1日の上限に当たって未予約のまま（Instagram は 12/16 12:00 に予約済み）。docs/videos/edo_ep007v2.mp4 はあるので、YouTube の枠が空く日に only=youtube で出せる。",
   "2026-12-16 要注意：Buffer の YouTube の上限が、エラー文では「a day (1)」＝1日1本になっている（12/15 夜の #7 の出し直しと、12/18 19:00 の #12 で発生。12/17 は前に入れた2本が予約済みのまま残っている）。12/18 は YouTube が #11 の1本だけなのに2本目が断られた。理由は未確認。#12 は docs/videos/edo_ep012.mp4 を only=youtube で別の日に出せる。1日1本が続くなら、YouTube を1日1本にするかは持ち主に決めてもらう。",
   "2026-12-16（見回り）: #6 初鰹の YouTube（12/15 19:00）は「daily posting limit」で失敗し未公開。Instagram は公開済み。YouTube が未公開・未予約なのは #6・#7・#12。12/17 は YouTube が2本予約済みなので、19:00 の #10 も同じ理由で失敗するおそれがある（結果は 12/18 朝の stats.json で確認）。docs/videos/edo_ep006.mp4 は読み上げを直す前の版。YouTube を1日1本にするかは持ち主に確認中なので、決まるまで EDO.md の本数は変えていない。",
-  "2026-12-17: #13 藪入りを 12/19 12:00（41.4秒・YouTube と Instagram）、#14 寺子屋を 12/19 19:00（40.4秒・Instagram だけ）に予約。YouTube が未公開・未予約なのは #6・#7・#12・#14（上限は今回も1日1本）。Kaggle は順番待ちなし・約25〜30分。【指示文の語順】『masterpiece…』の品質の言葉と {HEROINE} を先に書くと、後ろの表情・動作が長さの上限で切れて無表情になる。『1girl, 表情・動作, {HEROINE の残り}, 背景, edo period japan, anime coloring, … masterpiece』の順にすると表情が出た（edo/jobs/ep014s.json が見本）。背景を merchant street と書くと洋風の町（木組み・れんが）になる→ 'japanese room, shouji, tatami' か 'east asian architecture, sliding doors, noren, dirt road' にして、negative に 'western architecture, half-timbered, brick' を入れる。動画で見えるのは絵の横の中央約75%だけで、手を振る手が端にあると切れる。テロップの黄色い帯（y=1170〜1310）に子どもの顔が隠れないか見る。AIは和とじ本を描けず洋書になる。野菜はアニメ版が別物に見えたので大根の実写版を使った。"
+  "2026-12-17: #13 藪入りを 12/19 12:00（41.4秒・YouTube と Instagram）、#14 寺子屋を 12/19 19:00（40.4秒・Instagram だけ）に予約。YouTube が未公開・未予約なのは #6・#7・#12・#14（上限は今回も1日1本）。Kaggle は順番待ちなし・約25〜30分。【指示文の語順】『masterpiece…』の品質の言葉と {HEROINE} を先に書くと、後ろの表情・動作が長さの上限で切れて無表情になる。『1girl, 表情・動作, {HEROINE の残り}, 背景, edo period japan, anime coloring, … masterpiece』の順にすると表情が出た（edo/jobs/ep014s.json が見本）。背景を merchant street と書くと洋風の町（木組み・れんが）になる→ 'japanese room, shouji, tatami' か 'east asian architecture, sliding doors, noren, dirt road' にして、negative に 'western architecture, half-timbered, brick' を入れる。動画で見えるのは絵の横の中央約75%だけで、手を振る手が端にあると切れる。テロップの黄色い帯（y=1170〜1310）に子どもの顔が隠れないか見る。AIは和とじ本を描けず洋書になる。野菜はアニメ版が別物に見えたので大根の実写版を使った。",
+  "2026-12-17（13時の回・予約なし）: 12/19 19:00 までの枠は予約済みなので新作なし。12/17 12:00 の #9 ウナギの YouTube が「daily posting limit」で失敗し未公開（Instagram は公開済み）。YouTube が未公開・未予約なのは #6・#7・#9・#12・#14。前回成功は 12/16 19:01 の #8 で、日付は違うのに断られた。上限は暦の日ではなく「直前の24時間で1本」の可能性がある（推測・未確認）。そうなら 12/17 19:00 の #10 が出ると、12/18 12:00 の #11 の YouTube も失敗するおそれ。YouTube を毎日同じ時刻（例：19:00）の1本にそろえる案は持ち主の返事待ちで、予約は動かしていない。"
  ],
  "note": "2026-12-14：#1と#2の差は、公開からの時間差（18h vs 6h）と初回の配信量の振れが主な原因と見る。平均視聴秒数は#2の方が長く（13.9s vs 13.0s）、内容が劣る証拠はない。題材の型の判断は、同じ経過時間（24h/48h）でそろえた比較と、視聴率・スワイプ率で行う。並び順は仮。"
 }
