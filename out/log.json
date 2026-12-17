@@ -1,0 +1,724 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 15510,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, big open mouth smile, headband, blue kimono, walking toward viewer, shoulder carrying pole, two big baskets hanging by ropes on both sides, baskets full of white daikon radish and green leafy vegetables, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bok choy"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 15511,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, big open mouth smile, headband, blue kimono, walking toward viewer, shoulder carrying pole, two big baskets hanging by ropes on both sides, baskets full of white daikon radish and green leafy vegetables, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Large radish"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 15512,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, big open mouth smile, headband, blue kimono, walking toward viewer, shoulder carrying pole, two big baskets hanging by ropes on both sides, baskets full of white daikon radish and green leafy vegetables, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler with bamboo baskets"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 15513,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, big open mouth smile, headband, blue kimono, walking toward viewer, shoulder carrying pole, two big baskets hanging by ropes on both sides, baskets full of white daikon radish and green leafy vegetables, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bok choy"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 15514,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, big open mouth smile, headband, blue kimono, walking toward viewer, shoulder carrying pole, two big baskets hanging by ropes on both sides, baskets full of white daikon radish and green leafy vegetables, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bok choy in baskets"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 15515,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, big open mouth smile, headband, blue kimono, walking toward viewer, shoulder carrying pole, two big baskets hanging by ropes on both sides, baskets full of white daikon radish and green leafy vegetables, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bok choy"
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 15516,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, big open mouth smile, headband, blue kimono, walking toward viewer, shoulder carrying pole, two big baskets hanging by ropes on both sides, baskets full of white daikon radish and green leafy vegetables, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White radish"
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 15517,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, big open mouth smile, headband, blue kimono, walking toward viewer, shoulder carrying pole, two big baskets hanging by ropes on both sides, baskets full of white daikon radish and green leafy vegetables, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bok choy"
+  },
+  {
+   "file": "cover_c_0.jpg",
+   "id": "cover_c",
+   "seed": 15520,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young man, short black topknot, white headband, blue short kimono, carrying pole balanced on shoulder, yoke, two hanging baskets, white daikon radish, green vegetables, open mouth smile, running toward viewer, wooden row houses, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White radish"
+  },
+  {
+   "file": "cover_c_1.jpg",
+   "id": "cover_c",
+   "seed": 15521,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young man, short black topknot, white headband, blue short kimono, carrying pole balanced on shoulder, yoke, two hanging baskets, white daikon radish, green vegetables, open mouth smile, running toward viewer, wooden row houses, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White radish"
+  },
+  {
+   "file": "cover_c_2.jpg",
+   "id": "cover_c",
+   "seed": 15522,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young man, short black topknot, white headband, blue short kimono, carrying pole balanced on shoulder, yoke, two hanging baskets, white daikon radish, green vegetables, open mouth smile, running toward viewer, wooden row houses, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bok choy"
+  },
+  {
+   "file": "cover_c_3.jpg",
+   "id": "cover_c",
+   "seed": 15523,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young man, short black topknot, white headband, blue short kimono, carrying pole balanced on shoulder, yoke, two hanging baskets, white daikon radish, green vegetables, open mouth smile, running toward viewer, wooden row houses, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White radish"
+  },
+  {
+   "file": "cover_c_4.jpg",
+   "id": "cover_c",
+   "seed": 15524,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young man, short black topknot, white headband, blue short kimono, carrying pole balanced on shoulder, yoke, two hanging baskets, white daikon radish, green vegetables, open mouth smile, running toward viewer, wooden row houses, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Turnip"
+  },
+  {
+   "file": "cover_c_5.jpg",
+   "id": "cover_c",
+   "seed": 15525,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young man, short black topknot, white headband, blue short kimono, carrying pole balanced on shoulder, yoke, two hanging baskets, white daikon radish, green vegetables, open mouth smile, running toward viewer, wooden row houses, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White radish"
+  },
+  {
+   "file": "buy_0.jpg",
+   "id": "buy",
+   "seed": 15540,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, japanese housewife, young adult, black hair bun, plain light brown kimono, holding a bamboo basket full of white daikon radish with green leaves, happy smile, wooden sliding door, narrow alley, wooden row houses, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White radish"
+  },
+  {
+   "file": "buy_1.jpg",
+   "id": "buy",
+   "seed": 15541,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, japanese housewife, young adult, black hair bun, plain light brown kimono, holding a bamboo basket full of white daikon radish with green leaves, happy smile, wooden sliding door, narrow alley, wooden row houses, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White radish"
+  },
+  {
+   "file": "buy_2.jpg",
+   "id": "buy",
+   "seed": 15542,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, japanese housewife, young adult, black hair bun, plain light brown kimono, holding a bamboo basket full of white daikon radish with green leaves, happy smile, wooden sliding door, narrow alley, wooden row houses, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White radish"
+  },
+  {
+   "file": "buy_3.jpg",
+   "id": "buy",
+   "seed": 15543,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, japanese housewife, young adult, black hair bun, plain light brown kimono, holding a bamboo basket full of white daikon radish with green leaves, happy smile, wooden sliding door, narrow alley, wooden row houses, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bokashi (fermented rice cake)"
+  },
+  {
+   "file": "buy_4.jpg",
+   "id": "buy",
+   "seed": 15544,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, japanese housewife, young adult, black hair bun, plain light brown kimono, holding a bamboo basket full of white daikon radish with green leaves, happy smile, wooden sliding door, narrow alley, wooden row houses, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo shoot and radish"
+  },
+  {
+   "file": "buy_5.jpg",
+   "id": "buy",
+   "seed": 15545,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, japanese housewife, young adult, black hair bun, plain light brown kimono, holding a bamboo basket full of white daikon radish with green leaves, happy smile, wooden sliding door, narrow alley, wooden row houses, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kimono"
+  },
+  {
+   "file": "oyakata_0.jpg",
+   "id": "oyakata",
+   "seed": 15550,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, neat collar, covered chest, holding a small drawstring money pouch, japanese shop interior, shouji, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food"
+  },
+  {
+   "file": "oyakata_1.jpg",
+   "id": "oyakata",
+   "seed": 15551,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, neat collar, covered chest, holding a small drawstring money pouch, japanese shop interior, shouji, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese money and currency"
+  },
+  {
+   "file": "oyakata_2.jpg",
+   "id": "oyakata",
+   "seed": 15552,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, neat collar, covered chest, holding a small drawstring money pouch, japanese shop interior, shouji, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "oyakata_3.jpg",
+   "id": "oyakata",
+   "seed": 15553,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, neat collar, covered chest, holding a small drawstring money pouch, japanese shop interior, shouji, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "oyakata_4.jpg",
+   "id": "oyakata",
+   "seed": 15554,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, neat collar, covered chest, holding a small drawstring money pouch, japanese shop interior, shouji, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food"
+  },
+  {
+   "file": "oyakata_5.jpg",
+   "id": "oyakata",
+   "seed": 15555,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, neat collar, covered chest, holding a small drawstring money pouch, japanese shop interior, shouji, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "street_0.jpg",
+   "id": "street",
+   "seed": 15560,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo town street, wooden machiya shops with blue noren curtains, tiled roofs, dirt road, blue sky, white clouds, sunny, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "stone path"
+  },
+  {
+   "file": "street_1.jpg",
+   "id": "street",
+   "seed": 15561,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo town street, wooden machiya shops with blue noren curtains, tiled roofs, dirt road, blue sky, white clouds, sunny, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden houses"
+  },
+  {
+   "file": "street_2.jpg",
+   "id": "street",
+   "seed": 15562,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo town street, wooden machiya shops with blue noren curtains, tiled roofs, dirt road, blue sky, white clouds, sunny, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "stone path"
+  },
+  {
+   "file": "street_3.jpg",
+   "id": "street",
+   "seed": 15563,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo town street, wooden machiya shops with blue noren curtains, tiled roofs, dirt road, blue sky, white clouds, sunny, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food stall"
+  },
+  {
+   "file": "street_4.jpg",
+   "id": "street",
+   "seed": 15564,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo town street, wooden machiya shops with blue noren curtains, tiled roofs, dirt road, blue sky, white clouds, sunny, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "stone path, wooden houses"
+  },
+  {
+   "file": "street_5.jpg",
+   "id": "street",
+   "seed": 15565,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo town street, wooden machiya shops with blue noren curtains, tiled roofs, dirt road, blue sky, white clouds, sunny, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese street with mountains in the background"
+  },
+  {
+   "file": "vendor2_0.jpg",
+   "id": "vendor2",
+   "seed": 15570,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young japanese man, short black topknot, white headband, blue short kimono, rolled up sleeve, fist pump, confident smile, wooden row houses, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue Robe, Fist, Wooden Path"
+  },
+  {
+   "file": "vendor2_1.jpg",
+   "id": "vendor2",
+   "seed": 15571,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young japanese man, short black topknot, white headband, blue short kimono, rolled up sleeve, fist pump, confident smile, wooden row houses, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue headband, blue eyes, blue hair"
+  },
+  {
+   "file": "vendor2_2.jpg",
+   "id": "vendor2",
+   "seed": 15572,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young japanese man, short black topknot, white headband, blue short kimono, rolled up sleeve, fist pump, confident smile, wooden row houses, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue Robe, Fist, Blue Hair"
+  },
+  {
+   "file": "vendor2_3.jpg",
+   "id": "vendor2",
+   "seed": 15573,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young japanese man, short black topknot, white headband, blue short kimono, rolled up sleeve, fist pump, confident smile, wooden row houses, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white kimono"
+  },
+  {
+   "file": "vendor2_4.jpg",
+   "id": "vendor2",
+   "seed": 15574,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young japanese man, short black topknot, white headband, blue short kimono, rolled up sleeve, fist pump, confident smile, wooden row houses, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white kimono"
+  },
+  {
+   "file": "vendor2_5.jpg",
+   "id": "vendor2",
+   "seed": 15575,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful young japanese man, short black topknot, white headband, blue short kimono, rolled up sleeve, fist pump, confident smile, wooden row houses, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kagura's kimono"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 15580,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, finger on own chin, raised eyebrow, question mark, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono with waves"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 15581,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, finger on own chin, raised eyebrow, question mark, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono with wave patterns"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 15582,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, finger on own chin, raised eyebrow, question mark, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, white kimono, blue and white pattern"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 15583,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, finger on own chin, raised eyebrow, question mark, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white patterned kimono"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 15584,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, finger on own chin, raised eyebrow, question mark, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 15585,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, finger on own chin, raised eyebrow, question mark, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple gemstone"
+  },
+  {
+   "file": "girl_surprised_0.jpg",
+   "id": "girl_surprised",
+   "seed": 15590,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue kimono"
+  },
+  {
+   "file": "girl_surprised_1.jpg",
+   "id": "girl_surprised",
+   "seed": 15591,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono with waves"
+  },
+  {
+   "file": "girl_surprised_2.jpg",
+   "id": "girl_surprised",
+   "seed": 15592,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, white kimono"
+  },
+  {
+   "file": "girl_surprised_3.jpg",
+   "id": "girl_surprised",
+   "seed": 15593,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono with purple accents"
+  },
+  {
+   "file": "girl_surprised_4.jpg",
+   "id": "girl_surprised",
+   "seed": 15594,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, blue eyes, anime girl, kimono"
+  },
+  {
+   "file": "girl_surprised_5.jpg",
+   "id": "girl_surprised",
+   "seed": 15595,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue kimono with waves"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 15600,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand near face, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, blue sky, clouds, green hills, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, blue hair, white kimono"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 15601,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand near face, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, blue sky, clouds, green hills, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, white hair, blue kimono"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 15602,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand near face, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, blue sky, clouds, green hills, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, blue kimono"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 15603,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand near face, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, blue sky, clouds, green hills, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono with purple eyes"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 15604,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand near face, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, blue sky, clouds, green hills, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue kimono"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 15605,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand near face, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, blue sky, clouds, green hills, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white kimono"
+  },
+  {
+   "file": "vendor_real_0.jpg",
+   "id": "vendor_real",
+   "seed": 15530,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photo of a japanese street vendor man in indigo happi coat and straw sandals carrying a long bamboo shoulder pole across his shoulder with a big round basket of vegetables hanging from each end, walking along an old wooden japanese street, full body, side view, bright natural daylight, high-key, vivid colors, sharp",
+   "blind": "Basket of green leaves",
+   "blind_pass": true
+  },
+  {
+   "file": "vendor_real_1.jpg",
+   "id": "vendor_real",
+   "seed": 15531,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photo of a japanese street vendor man in indigo happi coat and straw sandals carrying a long bamboo shoulder pole across his shoulder with a big round basket of vegetables hanging from each end, walking along an old wooden japanese street, full body, side view, bright natural daylight, high-key, vivid colors, sharp",
+   "blind": "wicker basket",
+   "blind_pass": true
+  },
+  {
+   "file": "vendor_real_2.jpg",
+   "id": "vendor_real",
+   "seed": 15532,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photo of a japanese street vendor man in indigo happi coat and straw sandals carrying a long bamboo shoulder pole across his shoulder with a big round basket of vegetables hanging from each end, walking along an old wooden japanese street, full body, side view, bright natural daylight, high-key, vivid colors, sharp",
+   "blind": "Basket of rice",
+   "blind_pass": true
+  },
+  {
+   "file": "vendor_real_3.jpg",
+   "id": "vendor_real",
+   "seed": 15533,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photo of a japanese street vendor man in indigo happi coat and straw sandals carrying a long bamboo shoulder pole across his shoulder with a big round basket of vegetables hanging from each end, walking along an old wooden japanese street, full body, side view, bright natural daylight, high-key, vivid colors, sharp",
+   "blind": "Basket of vegetables",
+   "blind_pass": true
+  },
+  {
+   "file": "vendor_real_4.jpg",
+   "id": "vendor_real",
+   "seed": 15534,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photo of a japanese street vendor man in indigo happi coat and straw sandals carrying a long bamboo shoulder pole across his shoulder with a big round basket of vegetables hanging from each end, walking along an old wooden japanese street, full body, side view, bright natural daylight, high-key, vivid colors, sharp",
+   "blind": "Vegetables in baskets",
+   "blind_pass": true
+  },
+  {
+   "file": "vendor_real_5.jpg",
+   "id": "vendor_real",
+   "seed": 15535,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photo of a japanese street vendor man in indigo happi coat and straw sandals carrying a long bamboo shoulder pole across his shoulder with a big round basket of vegetables hanging from each end, walking along an old wooden japanese street, full body, side view, bright natural daylight, high-key, vivid colors, sharp",
+   "blind": "Basket and cane",
+   "blind_pass": true
+  },
+  {
+   "file": "natto_0.jpg",
+   "id": "natto",
+   "seed": 15610,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, natto on a bowl of white rice, sticky brown fermented soybeans with white foamy sticky strings, chopped green onion, steam rising from hot rice, close-up",
+   "blind": "Natto and rice",
+   "blind_pass": true
+  },
+  {
+   "file": "natto_1.jpg",
+   "id": "natto",
+   "seed": 15611,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, natto on a bowl of white rice, sticky brown fermented soybeans with white foamy sticky strings, chopped green onion, steam rising from hot rice, close-up",
+   "blind": "Natto and rice",
+   "blind_pass": true
+  },
+  {
+   "file": "natto_2.jpg",
+   "id": "natto",
+   "seed": 15612,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, natto on a bowl of white rice, sticky brown fermented soybeans with white foamy sticky strings, chopped green onion, steam rising from hot rice, close-up",
+   "blind": "Natto and rice",
+   "blind_pass": true
+  },
+  {
+   "file": "natto_3.jpg",
+   "id": "natto",
+   "seed": 15613,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, natto on a bowl of white rice, sticky brown fermented soybeans with white foamy sticky strings, chopped green onion, steam rising from hot rice, close-up",
+   "blind": "Natto and rice",
+   "blind_pass": true
+  },
+  {
+   "file": "natto_4.jpg",
+   "id": "natto",
+   "seed": 15614,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, natto on a bowl of white rice, sticky brown fermented soybeans with white foamy sticky strings, chopped green onion, steam rising from hot rice, close-up",
+   "blind": "Natto and rice",
+   "blind_pass": true
+  },
+  {
+   "file": "natto_5.jpg",
+   "id": "natto",
+   "seed": 15615,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, natto on a bowl of white rice, sticky brown fermented soybeans with white foamy sticky strings, chopped green onion, steam rising from hot rice, close-up",
+   "blind": "Natto and rice",
+   "blind_pass": true
+  },
+  {
+   "file": "shijimi_0.jpg",
+   "id": "shijimi",
+   "seed": 15620,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, asari clam miso soup, small round clams with open shells in a red lacquer bowl of brown miso soup, steam rising, chopped green onion, close-up",
+   "blind": "Clam and pea soup",
+   "blind_pass": true
+  },
+  {
+   "file": "shijimi_1.jpg",
+   "id": "shijimi",
+   "seed": 15621,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, asari clam miso soup, small round clams with open shells in a red lacquer bowl of brown miso soup, steam rising, chopped green onion, close-up",
+   "blind": "Clam miso soup",
+   "blind_pass": true
+  },
+  {
+   "file": "shijimi_2.jpg",
+   "id": "shijimi",
+   "seed": 15622,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, asari clam miso soup, small round clams with open shells in a red lacquer bowl of brown miso soup, steam rising, chopped green onion, close-up",
+   "blind": "Clam soup with green onions",
+   "blind_pass": true
+  },
+  {
+   "file": "shijimi_3.jpg",
+   "id": "shijimi",
+   "seed": 15623,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, asari clam miso soup, small round clams with open shells in a red lacquer bowl of brown miso soup, steam rising, chopped green onion, close-up",
+   "blind": "Clam miso soup",
+   "blind_pass": true
+  },
+  {
+   "file": "shijimi_4.jpg",
+   "id": "shijimi",
+   "seed": 15624,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, asari clam miso soup, small round clams with open shells in a red lacquer bowl of brown miso soup, steam rising, chopped green onion, close-up",
+   "blind": "Onion soup",
+   "blind_pass": false
+  },
+  {
+   "file": "shijimi_5.jpg",
+   "id": "shijimi",
+   "seed": 15625,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, asari clam miso soup, small round clams with open shells in a red lacquer bowl of brown miso soup, steam rising, chopped green onion, close-up",
+   "blind": "Miso soup with mushrooms",
+   "blind_pass": false
+  },
+  {
+   "file": "fish_0.jpg",
+   "id": "fish",
+   "seed": 15630,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tai sashimi, neat thin white slices of sea bream sashimi with pink edge arranged on a japanese ceramic plate, shiso leaf, shredded daikon, wasabi",
+   "blind": "Sliced radish sashimi",
+   "blind_pass": true
+  },
+  {
+   "file": "fish_1.jpg",
+   "id": "fish",
+   "seed": 15631,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tai sashimi, neat thin white slices of sea bream sashimi with pink edge arranged on a japanese ceramic plate, shiso leaf, shredded daikon, wasabi",
+   "blind": "Lotus root slices",
+   "blind_pass": false
+  },
+  {
+   "file": "fish_2.jpg",
+   "id": "fish",
+   "seed": 15632,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tai sashimi, neat thin white slices of sea bream sashimi with pink edge arranged on a japanese ceramic plate, shiso leaf, shredded daikon, wasabi",
+   "blind": "Sashimi of pink fish",
+   "blind_pass": true
+  },
+  {
+   "file": "fish_3.jpg",
+   "id": "fish",
+   "seed": 15633,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tai sashimi, neat thin white slices of sea bream sashimi with pink edge arranged on a japanese ceramic plate, shiso leaf, shredded daikon, wasabi",
+   "blind": "Glass fish sushi",
+   "blind_pass": false
+  },
+  {
+   "file": "fish_4.jpg",
+   "id": "fish",
+   "seed": 15634,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tai sashimi, neat thin white slices of sea bream sashimi with pink edge arranged on a japanese ceramic plate, shiso leaf, shredded daikon, wasabi",
+   "blind": "Pink pickled radish",
+   "blind_pass": false
+  },
+  {
+   "file": "fish_5.jpg",
+   "id": "fish",
+   "seed": 15635,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tai sashimi, neat thin white slices of sea bream sashimi with pink edge arranged on a japanese ceramic plate, shiso leaf, shredded daikon, wasabi",
+   "blind": "Pink glass fish",
+   "blind_pass": false
+  },
+  {
+   "file": "shiratama_0.jpg",
+   "id": "shiratama",
+   "seed": 15640,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, smooth glossy white round mochi balls, shiratama, in clear sugar syrup with cold water in a small ceramic bowl, simple, japanese summer dessert, close-up",
+   "blind": "White balls in bowl",
+   "blind_pass": false
+  },
+  {
+   "file": "shiratama_1.jpg",
+   "id": "shiratama",
+   "seed": 15641,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, smooth glossy white round mochi balls, shiratama, in clear sugar syrup with cold water in a small ceramic bowl, simple, japanese summer dessert, close-up",
+   "blind": "White snowballs in bowl",
+   "blind_pass": false
+  },
+  {
+   "file": "shiratama_2.jpg",
+   "id": "shiratama",
+   "seed": 15642,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, smooth glossy white round mochi balls, shiratama, in clear sugar syrup with cold water in a small ceramic bowl, simple, japanese summer dessert, close-up",
+   "blind": "White rice balls",
+   "blind_pass": true
+  },
+  {
+   "file": "shiratama_3.jpg",
+   "id": "shiratama",
+   "seed": 15643,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, smooth glossy white round mochi balls, shiratama, in clear sugar syrup with cold water in a small ceramic bowl, simple, japanese summer dessert, close-up",
+   "blind": "White sugar balls",
+   "blind_pass": false
+  },
+  {
+   "file": "shiratama_4.jpg",
+   "id": "shiratama",
+   "seed": 15644,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, smooth glossy white round mochi balls, shiratama, in clear sugar syrup with cold water in a small ceramic bowl, simple, japanese summer dessert, close-up",
+   "blind": "Eggs in a bowl",
+   "blind_pass": false
+  },
+  {
+   "file": "shiratama_5.jpg",
+   "id": "shiratama",
+   "seed": 15645,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, smooth glossy white round mochi balls, shiratama, in clear sugar syrup with cold water in a small ceramic bowl, simple, japanese summer dessert, close-up",
+   "blind": "White sugar balls",
+   "blind_pass": false
+  }
+ ],
+ "sec": 2306.8582541942596
+}
