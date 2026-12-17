@@ -1,0 +1,75 @@
+{
+ "slug": "edo-foodcheck-test",
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "steps": 30,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "asphalt road, road markings, utility pole, western clock, roman numerals, arabic numerals, chimney, iron stove, western church bell, glass window, salmon, orange fish, nude, naked, nsfw, topless, bare chest, cleavage, bare skin, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, futon mattress on a bed frame, western bed, pillow with lace, plastic toothbrush, nylon bristles, paint brush, packaging, printed paper, salmon, sushi, plate of pasta, fork, western restaurant, fried egg, bacon, plate with fork, frying pan, western breakfast, telephone pole, utility pole, overhead wires, cables, silk kimono, floral kimono, hair ornament made of eggs, extra eyes, multiple eyes, deformed fish, many holes, trypophobia",
+ "delete_before": [
+  "edo-ikemen-sample-i"
+ ],
+ "depth": false,
+ "items": [
+  {
+   "id": "A_old_butsugiri",
+   "n": 3,
+   "seed": 22000,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, close-up of fresh raw eel cut crosswise into thick short round cylinder pieces with dark grey skin and white flesh, lined up on a wooden cutting board, a Japanese knife, wooden kitchen, no text, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography",
+   "expect": [
+    "eel"
+   ]
+  },
+  {
+   "id": "A_old_cover",
+   "n": 3,
+   "seed": 22010,
+   "prompt": "photorealistic photo, Edo period Japan 1830s, extreme close-up of a bamboo skewer of thick round grilled eel chunks held up in front of a glowing charcoal grill at a street food stall, glossy brown glaze dripping, flames and smoke rising, motion, appetizing food photography, bright natural daylight, high-key, vivid warm colors, clean and sharp, highly detailed, professional photography",
+   "expect": [
+    "eel"
+   ]
+  },
+  {
+   "id": "B_kabayaki_skewer",
+   "n": 3,
+   "seed": 22020,
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, unagi kabayaki, Japanese grilled freshwater eel fillets butterflied and skewered on bamboo skewers, glossy dark brown tare glaze, charred edges, over binchotan charcoal grill",
+   "expect": [
+    "eel",
+    "unagi"
+   ]
+  },
+  {
+   "id": "B_unagi_whole",
+   "n": 3,
+   "seed": 22030,
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, several live Japanese freshwater eels, long slender dark olive bodies, swimming in a shallow wooden tub of clear water, top view",
+   "expect": [
+    "eel"
+   ]
+  },
+  {
+   "id": "B_otoro",
+   "n": 3,
+   "seed": 22040,
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, otoro sashimi, several slices of fatty bluefin tuna belly, pale pink with white marbled fat lines, on a hinoki board with wasabi",
+   "expect": [
+    "tuna",
+    "sashimi",
+    "otoro",
+    "toro"
+   ]
+  },
+  {
+   "id": "B_katsuo",
+   "n": 3,
+   "seed": 22050,
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural light, shallow depth of field, appetizing, one whole fresh skipjack tuna bonito fish lying on its side on crushed ice, silver belly with dark horizontal stripes, side view, single fish, one visible eye",
+   "expect": [
+    "bonito",
+    "skipjack",
+    "tuna",
+    "katsuo"
+   ]
+  }
+ ]
+}

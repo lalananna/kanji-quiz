@@ -59,4 +59,34 @@ if JOB.get("depth", True):
         d = dp(im)["depth"].resize(im.size)
         d.save(f"/kaggle/working/out/{e['file'][:-4]}_depth.png")
         print("depth", e["file"], flush=True)
+if JOB.get("blind_check", True):
+    # 目かくしテスト：説明なしで「何が写っているか」を別のAI（Qwen2-VL-2B, Apache-2.0）に答えさせる。
+    # 視聴者と同じ条件で、その食べ物・物だと分かるかを確かめるため。item の expect（英単語のリスト）のどれかが答えに入れば合格。
+    try:
+        import gc
+        for _n in ("pipe", "dp"):
+            if _n in globals():
+                del globals()[_n]
+        gc.collect(); torch.cuda.empty_cache()
+        from transformers import Qwen2VLForConditionalGeneration, AutoProcessor
+        from PIL import Image
+        vid = "Qwen/Qwen2-VL-2B-Instruct"
+        vlm = Qwen2VLForConditionalGeneration.from_pretrained(vid, torch_dtype=torch.float16, device_map="cuda")
+        proc = AutoProcessor.from_pretrained(vid, min_pixels=256 * 28 * 28, max_pixels=640 * 28 * 28)
+        Q = ("Look at this image with no other context. In at most 8 words, name the main food or object shown, "
+             "as specifically as you can (for example 'grilled eel kabayaki on skewers' or 'raw tuna sashimi').")
+        exp = {it["id"]: [w.lower() for w in it.get("expect", [])] for it in JOB["items"]}
+        for e in log:
+            im = Image.open(f"/kaggle/working/out/{e['file']}").convert("RGB")
+            msgs = [{"role": "user", "content": [{"type": "image"}, {"type": "text", "text": Q}]}]
+            text = proc.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+            inp = proc(text=[text], images=[im], return_tensors="pt").to("cuda")
+            out = vlm.generate(**inp, max_new_tokens=24, do_sample=False)
+            ans = proc.batch_decode(out[:, inp["input_ids"].shape[1]:], skip_special_tokens=True)[0].strip()
+            e["blind"] = ans
+            if exp.get(e["id"]):
+                e["blind_pass"] = any(w in ans.lower() for w in exp[e["id"]])
+            print("blind", e["file"], "→", ans, e.get("blind_pass", ""), flush=True)
+    except Exception as ex:
+        print("目かくしテストは失敗（絵はそのまま）:", ex, flush=True)
 json.dump({"model": model, "items": log, "sec": time.time() - t0}, open("/kaggle/working/out/log.json", "w"), ensure_ascii=False, indent=1)
