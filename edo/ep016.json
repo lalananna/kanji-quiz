@@ -60,6 +60,10 @@
   "krspj": {
    "name": "心染プロジェクト「食文化と落語 豆腐編」",
    "url": "https://krspj.net/food_culture/46/"
+  },
+  "art": {
+   "name": "本の写真：『豆腐百珍』国立国会図書館所蔵（Wikimedia Commons・パブリックドメイン）",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL2536494_%E8%B1%86%E8%85%90%E7%99%BE%E7%8F%8D.(%E6%AD%A3%E7%B7%A8).pdf"
   }
  },
  "lines": [
@@ -159,7 +163,8 @@
    "sources": [
     "serai_h",
     "zexy",
-    "ndl2"
+    "ndl2",
+    "art"
    ]
   },
   {
@@ -225,7 +230,12 @@
   "words": [
    "豆腐が",
    "デカい!?"
-  ]
+  ],
+  "focus": [
+   0.3,
+   0.9
+  ],
+  "zoom": 1.2
  },
  "pick": {}
 }
