@@ -42,6 +42,6 @@ def cut(f, box, w2, x, y, lab, n, con=True, col=1.3, bri=1.05):
     k = np.zeros_like(m); k[t+(10 if t else 0):t+im.height-(10 if b else 0), l+(10 if l else 0):l+w2-(10 if r else 0)] = 1
     k = (cv2.GaussianBlur(k, (0, 0), 4) * m)[..., None]; full = big.copy(); full[t:t+im.height, l:l+w2] = a
     o = (full*k + big*(1-k)).astype(np.uint8); ox, oy = max(0, -x), max(0, -y)
-    save(label(Image.fromarray(o[oy:oy+H, ox:ox+W]), lab), n)
-cut("037.jpg", (.115, .435, .765, .965), W, 0, -55, "絵：歌川豊国（1801年ごろ）", "fish_0")
+    save(label(Image.fromarray(o[oy:oy+H, ox:ox+W]), lab, 690 if n == "fish_0" else 224), n)
+cut("037.jpg", (.01, .02, .95, .975), W, 0, -385, "絵：歌川豊国（1801年ごろ）", "fish_0")
 cut("051.jpg", (.045, .10, .955, .93), 680, 76, 5, "絵：鈴木春信「水売り」", "vendor2_0", False, 1.0, 1.06)
