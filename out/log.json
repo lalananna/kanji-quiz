@@ -1,0 +1,593 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "girl_surprised_0.jpg",
+   "id": "girl_surprised",
+   "seed": 16080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese kitchen, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Pot of soup"
+  },
+  {
+   "file": "girl_surprised_1.jpg",
+   "id": "girl_surprised",
+   "seed": 16081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese kitchen, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Udon noodles"
+  },
+  {
+   "file": "girl_surprised_2.jpg",
+   "id": "girl_surprised",
+   "seed": 16082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese kitchen, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "girl_surprised_3.jpg",
+   "id": "girl_surprised",
+   "seed": 16083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese kitchen, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "girl_surprised_4.jpg",
+   "id": "girl_surprised",
+   "seed": 16084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese kitchen, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi"
+  },
+  {
+   "file": "girl_happy_0.jpg",
+   "id": "girl_happy",
+   "seed": 16090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy, closed eyes, ^ ^, big smile, hand on own cheek, delicious, blush, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dango and rice balls"
+  },
+  {
+   "file": "girl_happy_1.jpg",
+   "id": "girl_happy",
+   "seed": 16091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy, closed eyes, ^ ^, big smile, hand on own cheek, delicious, blush, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "girl_happy_2.jpg",
+   "id": "girl_happy",
+   "seed": 16092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy, closed eyes, ^ ^, big smile, hand on own cheek, delicious, blush, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white kimono"
+  },
+  {
+   "file": "girl_happy_3.jpg",
+   "id": "girl_happy",
+   "seed": 16093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy, closed eyes, ^ ^, big smile, hand on own cheek, delicious, blush, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dango (sweet rice balls)"
+  },
+  {
+   "file": "girl_happy_4.jpg",
+   "id": "girl_happy",
+   "seed": 16094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy, closed eyes, ^ ^, big smile, hand on own cheek, delicious, blush, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Ice cream"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 16100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, cherry blossoms, japanese garden, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono with white and purple accents"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 16101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, cherry blossoms, japanese garden, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue kimono with flowers"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 16102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, cherry blossoms, japanese garden, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, white kimono, blue and purple pattern"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 16103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, cherry blossoms, japanese garden, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White kimono with purple flowers"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 16104,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, cherry blossoms, japanese garden, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom petals"
+  },
+  {
+   "file": "official_0.jpg",
+   "id": "official",
+   "seed": 16110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, middle-aged japanese samurai official man, chonmage topknot hairstyle, shaved forehead, formal black kimono with grey kamishimo vest, sitting on tatami, dignified, holding a folding fan, japanese room, golden folding screen, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese man in traditional attire"
+  },
+  {
+   "file": "official_1.jpg",
+   "id": "official",
+   "seed": 16111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, middle-aged japanese samurai official man, chonmage topknot hairstyle, shaved forehead, formal black kimono with grey kamishimo vest, sitting on tatami, dignified, holding a folding fan, japanese room, golden folding screen, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Fan"
+  },
+  {
+   "file": "official_2.jpg",
+   "id": "official",
+   "seed": 16112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, middle-aged japanese samurai official man, chonmage topknot hairstyle, shaved forehead, formal black kimono with grey kamishimo vest, sitting on tatami, dignified, holding a folding fan, japanese room, golden folding screen, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese man in kimono with bamboo fan"
+  },
+  {
+   "file": "official_3.jpg",
+   "id": "official",
+   "seed": 16113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, middle-aged japanese samurai official man, chonmage topknot hairstyle, shaved forehead, formal black kimono with grey kamishimo vest, sitting on tatami, dignified, holding a folding fan, japanese room, golden folding screen, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese man in kimono with sword"
+  },
+  {
+   "file": "official_4.jpg",
+   "id": "official",
+   "seed": 16114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, middle-aged japanese samurai official man, chonmage topknot hairstyle, shaved forehead, formal black kimono with grey kamishimo vest, sitting on tatami, dignified, holding a folding fan, japanese room, golden folding screen, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden fan"
+  },
+  {
+   "file": "seller_0.jpg",
+   "id": "seller",
+   "seed": 16120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, tofu seller, big smile, carrying a long wooden shoulder pole across one shoulder with a big round wooden bucket hanging by ropes from each end, blue short kimono, headband, narrow alley of wooden row houses, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "seller_1.jpg",
+   "id": "seller",
+   "seed": 16121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, tofu seller, big smile, carrying a long wooden shoulder pole across one shoulder with a big round wooden bucket hanging by ropes from each end, blue short kimono, headband, narrow alley of wooden row houses, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden barrel"
+  },
+  {
+   "file": "seller_2.jpg",
+   "id": "seller",
+   "seed": 16122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, tofu seller, big smile, carrying a long wooden shoulder pole across one shoulder with a big round wooden bucket hanging by ropes from each end, blue short kimono, headband, narrow alley of wooden row houses, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi"
+  },
+  {
+   "file": "seller_3.jpg",
+   "id": "seller",
+   "seed": 16123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, tofu seller, big smile, carrying a long wooden shoulder pole across one shoulder with a big round wooden bucket hanging by ropes from each end, blue short kimono, headband, narrow alley of wooden row houses, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi roll"
+  },
+  {
+   "file": "seller_4.jpg",
+   "id": "seller",
+   "seed": 16124,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, tofu seller, big smile, carrying a long wooden shoulder pole across one shoulder with a big round wooden bucket hanging by ropes from each end, blue short kimono, headband, narrow alley of wooden row houses, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bucket of water"
+  },
+  {
+   "file": "book_0.jpg",
+   "id": "book",
+   "seed": 16130,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, surprised happy face, sparkling eyes, open mouth, reading an open japanese book held with both hands, blue kimono, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "books"
+  },
+  {
+   "file": "book_1.jpg",
+   "id": "book",
+   "seed": 16131,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, surprised happy face, sparkling eyes, open mouth, reading an open japanese book held with both hands, blue kimono, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi"
+  },
+  {
+   "file": "book_2.jpg",
+   "id": "book",
+   "seed": 16132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, surprised happy face, sparkling eyes, open mouth, reading an open japanese book held with both hands, blue kimono, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A book"
+  },
+  {
+   "file": "book_3.jpg",
+   "id": "book",
+   "seed": 16133,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, surprised happy face, sparkling eyes, open mouth, reading an open japanese book held with both hands, blue kimono, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue kimono"
+  },
+  {
+   "file": "book_4.jpg",
+   "id": "book",
+   "seed": 16134,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, surprised happy face, sparkling eyes, open mouth, reading an open japanese book held with both hands, blue kimono, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler with sushi roll"
+  },
+  {
+   "file": "eat_man_0.jpg",
+   "id": "eat_man",
+   "seed": 16140,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, eating white tofu with chopsticks from a bowl, happy, closed eyes, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice and chopsticks"
+  },
+  {
+   "file": "eat_man_1.jpg",
+   "id": "eat_man",
+   "seed": 16141,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, eating white tofu with chopsticks from a bowl, happy, closed eyes, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice bowl"
+  },
+  {
+   "file": "eat_man_2.jpg",
+   "id": "eat_man",
+   "seed": 16142,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, eating white tofu with chopsticks from a bowl, happy, closed eyes, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice"
+  },
+  {
+   "file": "eat_man_3.jpg",
+   "id": "eat_man",
+   "seed": 16143,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, eating white tofu with chopsticks from a bowl, happy, closed eyes, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice"
+  },
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 16010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, extreme close-up of one gigantic thick rectangular block of fresh white momen tofu on a wooden board, glistening, water dripping and splashing, smooth white surface with cloth texture, hero shot",
+   "blind": "Tofu cube",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 16011,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, extreme close-up of one gigantic thick rectangular block of fresh white momen tofu on a wooden board, glistening, water dripping and splashing, smooth white surface with cloth texture, hero shot",
+   "blind": "Tofu cubes on wooden board",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 16012,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, extreme close-up of one gigantic thick rectangular block of fresh white momen tofu on a wooden board, glistening, water dripping and splashing, smooth white surface with cloth texture, hero shot",
+   "blind": "White cube of tofu",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 16013,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, extreme close-up of one gigantic thick rectangular block of fresh white momen tofu on a wooden board, glistening, water dripping and splashing, smooth white surface with cloth texture, hero shot",
+   "blind": "White block of tofu",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 16014,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, extreme close-up of one gigantic thick rectangular block of fresh white momen tofu on a wooden board, glistening, water dripping and splashing, smooth white surface with cloth texture, hero shot",
+   "blind": "Tofu cubes",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 16015,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, extreme close-up of one gigantic thick rectangular block of fresh white momen tofu on a wooden board, glistening, water dripping and splashing, smooth white surface with cloth texture, hero shot",
+   "blind": "White cube tofu",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 16020,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, huge block of white tofu on a wooden board, steam rising, topped with grated ginger and chopped green onion, soy sauce pouring over the top, dripping, extreme close-up",
+   "blind": "Tofu with green onions",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 16021,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, huge block of white tofu on a wooden board, steam rising, topped with grated ginger and chopped green onion, soy sauce pouring over the top, dripping, extreme close-up",
+   "blind": "Tofu cubes with green onions and soy sauce",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 16022,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, huge block of white tofu on a wooden board, steam rising, topped with grated ginger and chopped green onion, soy sauce pouring over the top, dripping, extreme close-up",
+   "blind": "Tofu cube with green onions",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 16023,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, huge block of white tofu on a wooden board, steam rising, topped with grated ginger and chopped green onion, soy sauce pouring over the top, dripping, extreme close-up",
+   "blind": "Tofu with green peas and soy sauce",
+   "blind_pass": true
+  },
+  {
+   "file": "tofu_big_0.jpg",
+   "id": "tofu_big",
+   "seed": 16030,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, one very large thick rectangular block of fresh firm white tofu in a wooden tub filled with clear water, tofu shop, high angle view",
+   "blind": "Tofu cubes in ice",
+   "blind_pass": true
+  },
+  {
+   "file": "tofu_big_1.jpg",
+   "id": "tofu_big",
+   "seed": 16031,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, one very large thick rectangular block of fresh firm white tofu in a wooden tub filled with clear water, tofu shop, high angle view",
+   "blind": "Tofu cubes in ice",
+   "blind_pass": true
+  },
+  {
+   "file": "tofu_big_2.jpg",
+   "id": "tofu_big",
+   "seed": 16032,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, one very large thick rectangular block of fresh firm white tofu in a wooden tub filled with clear water, tofu shop, high angle view",
+   "blind": "Marble tofu cubes",
+   "blind_pass": true
+  },
+  {
+   "file": "tofu_big_3.jpg",
+   "id": "tofu_big",
+   "seed": 16033,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, one very large thick rectangular block of fresh firm white tofu in a wooden tub filled with clear water, tofu shop, high angle view",
+   "blind": "Marshmallows",
+   "blind_pass": false
+  },
+  {
+   "file": "tofu_big_4.jpg",
+   "id": "tofu_big",
+   "seed": 16034,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, one very large thick rectangular block of fresh firm white tofu in a wooden tub filled with clear water, tofu shop, high angle view",
+   "blind": "Tofu cubes in wooden tray",
+   "blind_pass": true
+  },
+  {
+   "file": "tofu_cut_0.jpg",
+   "id": "tofu_cut",
+   "seed": 16040,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, large block of fresh white tofu cut into four equal square pieces on a wooden cutting board, japanese kitchen knife beside it, top view",
+   "blind": "Tofu cubes on cutting board",
+   "blind_pass": true
+  },
+  {
+   "file": "tofu_cut_1.jpg",
+   "id": "tofu_cut",
+   "seed": 16041,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, large block of fresh white tofu cut into four equal square pieces on a wooden cutting board, japanese kitchen knife beside it, top view",
+   "blind": "Tofu cubes on cutting board",
+   "blind_pass": true
+  },
+  {
+   "file": "tofu_cut_2.jpg",
+   "id": "tofu_cut",
+   "seed": 16042,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, large block of fresh white tofu cut into four equal square pieces on a wooden cutting board, japanese kitchen knife beside it, top view",
+   "blind": "Tofu cubes on cutting board",
+   "blind_pass": true
+  },
+  {
+   "file": "tofu_cut_3.jpg",
+   "id": "tofu_cut",
+   "seed": 16043,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, large block of fresh white tofu cut into four equal square pieces on a wooden cutting board, japanese kitchen knife beside it, top view",
+   "blind": "Tofu cubes on cutting board",
+   "blind_pass": true
+  },
+  {
+   "file": "tofu_cut_4.jpg",
+   "id": "tofu_cut",
+   "seed": 16044,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, large block of fresh white tofu cut into four equal square pieces on a wooden cutting board, japanese kitchen knife beside it, top view",
+   "blind": "Tofu cubes",
+   "blind_pass": true
+  },
+  {
+   "file": "dishes_0.jpg",
+   "id": "dishes",
+   "seed": 16050,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, assortment of many different japanese tofu dishes in small ceramic bowls, cold tofu hiyayakko with green onion and ginger, fried agedashi tofu, simmered tofu, grilled tofu, wooden table, top view",
+   "blind": "Tofu cubes in various dishes",
+   "blind_pass": true
+  },
+  {
+   "file": "dishes_1.jpg",
+   "id": "dishes",
+   "seed": 16051,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, assortment of many different japanese tofu dishes in small ceramic bowls, cold tofu hiyayakko with green onion and ginger, fried agedashi tofu, simmered tofu, grilled tofu, wooden table, top view",
+   "blind": "Tofu in miso soup",
+   "blind_pass": true
+  },
+  {
+   "file": "dishes_2.jpg",
+   "id": "dishes",
+   "seed": 16052,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, assortment of many different japanese tofu dishes in small ceramic bowls, cold tofu hiyayakko with green onion and ginger, fried agedashi tofu, simmered tofu, grilled tofu, wooden table, top view",
+   "blind": "Tofu in miso soup",
+   "blind_pass": true
+  },
+  {
+   "file": "dishes_3.jpg",
+   "id": "dishes",
+   "seed": 16053,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, assortment of many different japanese tofu dishes in small ceramic bowls, cold tofu hiyayakko with green onion and ginger, fried agedashi tofu, simmered tofu, grilled tofu, wooden table, top view",
+   "blind": "Tofu Miso Soup",
+   "blind_pass": true
+  },
+  {
+   "file": "dishes_4.jpg",
+   "id": "dishes",
+   "seed": 16054,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, assortment of many different japanese tofu dishes in small ceramic bowls, cold tofu hiyayakko with green onion and ginger, fried agedashi tofu, simmered tofu, grilled tofu, wooden table, top view",
+   "blind": "Baked Tofu in Soy Sauce",
+   "blind_pass": true
+  },
+  {
+   "file": "dengaku_0.jpg",
+   "id": "dengaku",
+   "seed": 16060,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tofu dengaku, rectangular grilled tofu on flat bamboo skewers coated with glossy brown miso glaze, charred edges, sprinkled with green sansho leaves, over a charcoal grill, smoke",
+   "blind": "Tofu skewers with soy sauce",
+   "blind_pass": true
+  },
+  {
+   "file": "dengaku_1.jpg",
+   "id": "dengaku",
+   "seed": 16061,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tofu dengaku, rectangular grilled tofu on flat bamboo skewers coated with glossy brown miso glaze, charred edges, sprinkled with green sansho leaves, over a charcoal grill, smoke",
+   "blind": "Grilled Tofu Skewers",
+   "blind_pass": true
+  },
+  {
+   "file": "dengaku_2.jpg",
+   "id": "dengaku",
+   "seed": 16062,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tofu dengaku, rectangular grilled tofu on flat bamboo skewers coated with glossy brown miso glaze, charred edges, sprinkled with green sansho leaves, over a charcoal grill, smoke",
+   "blind": "Tofu skewers with sauce",
+   "blind_pass": true
+  },
+  {
+   "file": "dengaku_3.jpg",
+   "id": "dengaku",
+   "seed": 16063,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tofu dengaku, rectangular grilled tofu on flat bamboo skewers coated with glossy brown miso glaze, charred edges, sprinkled with green sansho leaves, over a charcoal grill, smoke",
+   "blind": "Tofu skewers with sauce",
+   "blind_pass": true
+  },
+  {
+   "file": "dengaku_4.jpg",
+   "id": "dengaku",
+   "seed": 16064,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tofu dengaku, rectangular grilled tofu on flat bamboo skewers coated with glossy brown miso glaze, charred edges, sprinkled with green sansho leaves, over a charcoal grill, smoke",
+   "blind": "Skewered Tofu with Soy Sauce",
+   "blind_pass": true
+  },
+  {
+   "file": "hachihai_0.jpg",
+   "id": "hachihai",
+   "seed": 16070,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, simmered tofu strips in clear light brown soy dashi broth in a black lacquer bowl, topped with grated white daikon radish, steam rising, close-up",
+   "blind": "Tofu in miso soup",
+   "blind_pass": true
+  },
+  {
+   "file": "hachihai_1.jpg",
+   "id": "hachihai",
+   "seed": 16071,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, simmered tofu strips in clear light brown soy dashi broth in a black lacquer bowl, topped with grated white daikon radish, steam rising, close-up",
+   "blind": "Tofu in miso soup",
+   "blind_pass": true
+  },
+  {
+   "file": "hachihai_2.jpg",
+   "id": "hachihai",
+   "seed": 16072,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, simmered tofu strips in clear light brown soy dashi broth in a black lacquer bowl, topped with grated white daikon radish, steam rising, close-up",
+   "blind": "Tofu and bamboo shoots in miso soup",
+   "blind_pass": true
+  },
+  {
+   "file": "hachihai_3.jpg",
+   "id": "hachihai",
+   "seed": 16073,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, simmered tofu strips in clear light brown soy dashi broth in a black lacquer bowl, topped with grated white daikon radish, steam rising, close-up",
+   "blind": "Tofu in miso soup",
+   "blind_pass": true
+  },
+  {
+   "file": "hachihai_4.jpg",
+   "id": "hachihai",
+   "seed": 16074,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, simmered tofu strips in clear light brown soy dashi broth in a black lacquer bowl, topped with grated white daikon radish, steam rising, close-up",
+   "blind": "Tofu in miso soup",
+   "blind_pass": true
+  }
+ ],
+ "sec": 2088.939862728119
+}
