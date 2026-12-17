@@ -15,5 +15,5 @@ b = ImageEnhance.Brightness(ImageEnhance.Contrast(b).enhance(1.15)).enhance(1.35
 x, y = (W-b.width)//2, 205
 sh = Image.new("L", (W, H), 0); sh.paste(b.split()[3].point(lambda v: v//2), (x+12, y+14)); bg.paste((90, 60, 20), (0, 0), sh.filter(ImageFilter.GaussianBlur(10)))
 bg.paste(b, (x, y), b)
-ImageDraw.Draw(bg).text((118, 224), "国立国会図書館 所蔵", font=ImageFont.truetype(FONT, 22), fill=(30, 20, 15), stroke_width=4, stroke_fill=(255, 255, 255))
+ImageDraw.Draw(bg).text((290, 716), "国立国会図書館 所蔵", font=ImageFont.truetype(FONT, 22), fill=(30, 20, 15), stroke_width=4, stroke_fill=(255, 255, 255))
 bg.save(sys.argv[2], quality=94); Image.new("L", (W, H), 110).save(sys.argv[2][:-4]+"_depth.png")

@@ -8,7 +8,7 @@ FONT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 W, H = 832, 1216
 def label(im, s, y=224):
     d = ImageDraw.Draw(im); f = ImageFont.truetype(FONT, 22)
-    d.text((118, y), s, font=f, fill=(30, 20, 15), stroke_width=4, stroke_fill=(255, 255, 255)); return im
+    d.text((150, y), s, font=f, fill=(30, 20, 15), stroke_width=4, stroke_fill=(255, 255, 255)); return im
 def save(im, n):
     im.save(f"{out}/{n}.jpg", quality=94); Image.new("L", (W, H), 110).save(f"{out}/{n}_depth.png")
 # 初鰹売り（守貞漫稿）：線画を明るい放射の背景にのせる
