@@ -1,0 +1,157 @@
+{
+ "slug": "edo-ep016",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+ "delete_before": [],
+ "items": [
+  {
+   "id": "cover",
+   "n": 6,
+   "seed": 16010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "cheese, cake, feta, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, extreme close-up of one gigantic thick rectangular block of fresh white momen tofu on a wooden board, glistening, water dripping and splashing, smooth white surface with cloth texture, hero shot",
+   "expect": [
+    "tofu"
+   ]
+  },
+  {
+   "id": "cover_b",
+   "n": 4,
+   "seed": 16020,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "cheese, cake, feta, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, huge block of white tofu on a wooden board, steam rising, topped with grated ginger and chopped green onion, soy sauce pouring over the top, dripping, extreme close-up",
+   "expect": [
+    "tofu"
+   ]
+  },
+  {
+   "id": "tofu_big",
+   "n": 5,
+   "seed": 16030,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "cheese, cake, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, one very large thick rectangular block of fresh firm white tofu in a wooden tub filled with clear water, tofu shop, high angle view",
+   "expect": [
+    "tofu"
+   ]
+  },
+  {
+   "id": "tofu_cut",
+   "n": 5,
+   "seed": 16040,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "cheese, cake, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, large block of fresh white tofu cut into four equal square pieces on a wooden cutting board, japanese kitchen knife beside it, top view",
+   "expect": [
+    "tofu"
+   ]
+  },
+  {
+   "id": "dishes",
+   "n": 5,
+   "seed": 16050,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, assortment of many different japanese tofu dishes in small ceramic bowls, cold tofu hiyayakko with green onion and ginger, fried agedashi tofu, simmered tofu, grilled tofu, wooden table, top view",
+   "expect": [
+    "tofu"
+   ]
+  },
+  {
+   "id": "dengaku",
+   "n": 5,
+   "seed": 16060,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tofu dengaku, rectangular grilled tofu on flat bamboo skewers coated with glossy brown miso glaze, charred edges, sprinkled with green sansho leaves, over a charcoal grill, smoke",
+   "expect": [
+    "tofu",
+    "dengaku"
+   ]
+  },
+  {
+   "id": "hachihai",
+   "n": 5,
+   "seed": 16070,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "noodles, dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, simmered tofu strips in clear light brown soy dashi broth in a black lacquer bowl, topped with grated white daikon radish, steam rising, close-up",
+   "expect": [
+    "tofu"
+   ]
+  },
+  {
+   "id": "girl_surprised",
+   "n": 5,
+   "seed": 16080,
+   "prompt": "1girl, surprised, wide-eyed, open mouth, hands on own cheeks, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese kitchen, wooden shelves, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "girl_happy",
+   "n": 5,
+   "seed": 16090,
+   "prompt": "1girl, happy, closed eyes, ^ ^, big smile, hand on own cheek, delicious, blush, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "girl_wave",
+   "n": 5,
+   "seed": 16100,
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, cute, round face, big sparkling eyes, long black hair in low ponytail tied with white ribbon, calm violet eyes, mole under eye, navy blue kimono with white wave pattern, light blue obi, cherry blossoms, japanese garden, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "official",
+   "n": 5,
+   "seed": 16110,
+   "prompt": "1boy, solo, middle-aged japanese samurai official man, chonmage topknot hairstyle, shaved forehead, formal black kimono with grey kamishimo vest, sitting on tatami, dignified, holding a folding fan, japanese room, golden folding screen, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "1girl, female, woman, angry, frown, lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella"
+  },
+  {
+   "id": "seller",
+   "n": 5,
+   "seed": 16120,
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, tofu seller, big smile, carrying a long wooden shoulder pole across one shoulder with a big round wooden bucket hanging by ropes from each end, blue short kimono, headband, narrow alley of wooden row houses, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "1girl, female, woman, angry, frown, lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella"
+  },
+  {
+   "id": "book",
+   "n": 5,
+   "seed": 16130,
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, surprised happy face, sparkling eyes, open mouth, reading an open japanese book held with both hands, blue kimono, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "1girl, female, woman, angry, frown, lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella"
+  },
+  {
+   "id": "eat_man",
+   "n": 4,
+   "seed": 16140,
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, eating white tofu with chopsticks from a bowl, happy, closed eyes, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "1girl, female, woman, angry, frown, lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella"
+  }
+ ]
+}

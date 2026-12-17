@@ -1,0 +1,215 @@
+{
+ "no": 15,
+ "title": "江戸の買い物、お店が歩いてきた",
+ "style": "manga",
+ "punch": [
+  "お店が",
+  "歩く!?"
+ ],
+ "topline": "江戸の買い物がラクすぎる",
+ "next": "江戸の巨大な豆腐",
+ "sources": {
+  "nippon": {
+   "name": "nippon.com「庶民の手軽な商い棒手振：『守貞漫稿』（その5）」",
+   "url": "https://www.nippon.com/ja/japan-topics/g01009/"
+  },
+  "pedia": {
+   "name": "pedia「振売」",
+   "url": "https://pedia.3rd-in.co.jp/wiki/%E6%8C%AF%E5%A3%B2"
+  },
+  "eonet": {
+   "name": "日本食文化の醤油を知る「江戸庶民の食事と行商人」",
+   "url": "https://www.eonet.ne.jp/~shoyu/mametisiki/reference-15b.html"
+  },
+  "kotoba": {
+   "name": "小学館ことばのまど「江戸の売り声」",
+   "url": "https://kotobanomado.jp/column/1147/"
+  },
+  "hakkutsu": {
+   "name": "発掘くつくつ「棒手振りの職業事情」",
+   "url": "https://hakkutsu-kutsukutsu.blog.jp/archives/5141522.html"
+  },
+  "hiariya": {
+   "name": "hiariya「棒手振り」",
+   "url": "https://hiariya.com/edo-0004"
+  },
+  "ndl": {
+   "name": "国立国会図書館 NDLイメージバンク「江戸の夏」",
+   "url": "https://www.ndl.go.jp/imagebank/column/natsuedo"
+  },
+  "waraku": {
+   "name": "和樂web「冷や水売り」",
+   "url": "https://intojapanwaraku.com/rock/gourmet-rock/111600/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸では、お店のほうから歩いてきました！",
+   "voice": "江戸では、お店のほうから歩いてきました！",
+   "caption": "お店が歩いてくる!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "nippon",
+    "eonet"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "お店が歩くって、いったいどういうこと？",
+   "voice": "お店が歩くって、いったいどういうこと？",
+   "caption": "どういうこと？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "その正体は「棒手振り」。かついで売る商人です。",
+   "voice": "その正体は、ぼてふり。かついで売る商人です。",
+   "caption": "その名も「棒手振り」",
+   "shots": [
+    "vendor"
+   ],
+   "sources": [
+    "nippon",
+    "pedia",
+    "hiariya"
+   ]
+  },
+  {
+   "say": "朝は納豆やしじみが、長屋の奥までやってきて、",
+   "voice": "朝は納豆やしじみが、長屋の奥までやってきて、",
+   "caption": "朝は納豆としじみ",
+   "shots": [
+    "natto",
+    "shijimi"
+   ],
+   "sources": [
+    "eonet",
+    "kotoba"
+   ]
+  },
+  {
+   "say": "その日に食べる分だけ、買えたんです。",
+   "voice": "その日に食べる分だけ、買えたんです。",
+   "caption": "買い置きいらず",
+   "shots": [
+    "buy"
+   ],
+   "sources": [
+    "eonet",
+    "hakkutsu"
+   ]
+  },
+  {
+   "say": "魚屋さんは、注文どおりに魚をさばいてくれました。",
+   "voice": "魚屋さんは、注文どおりに魚をさばいてくれました。",
+   "caption": "魚もさばいてくれる",
+   "shots": [
+    "fish"
+   ],
+   "sources": [
+    "eonet",
+    "hakkutsu"
+   ]
+  },
+  {
+   "say": "夏になると金魚に、冷たい水まで売りに来る！",
+   "voice": "夏になると金魚に、冷たい水まで売りに来る！",
+   "caption": "夏は金魚と冷や水",
+   "shots": [
+    "goldfish",
+    "water"
+   ],
+   "sources": [
+    "nippon",
+    "ndl"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "水には砂糖や白玉が入って、まるでスイーツ！",
+   "voice": "水には砂糖や白玉が入って、まるでスイーツ！",
+   "caption": "砂糖と白玉入り!?",
+   "shots": [
+    "shiratama"
+   ],
+   "sources": [
+    "waraku",
+    "hakkutsu"
+   ]
+  },
+  {
+   "say": "なんと、ホタルや鈴虫まで売っていたんです。",
+   "voice": "なんと、ホタルや鈴虫まで売っていたんです。",
+   "caption": "虫まで売ってた!?",
+   "shots": [
+    "girl_surprised"
+   ],
+   "sources": [
+    "nippon",
+    "hakkutsu"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "お店がなくても、体ひとつで始められて、",
+   "voice": "お店がなくても、体ひとつで始められて、",
+   "caption": "お店がなくてもOK",
+   "shots": [
+    "vendor2"
+   ],
+   "sources": [
+    "hiariya",
+    "hakkutsu"
+   ]
+  },
+  {
+   "say": "仕入れのお金も道具も、親方が貸してくれました。",
+   "voice": "仕入れのお金も道具も、親方が貸してくれました。",
+   "caption": "お金も道具も借りる",
+   "shots": [
+    "oyakata"
+   ],
+   "sources": [
+    "nippon",
+    "hakkutsu"
+   ]
+  },
+  {
+   "say": "家まで届くなんて、今のネットスーパーみたい！",
+   "voice": "家まで届くなんて、今のネットスーパーみたい！",
+   "caption": "江戸のネットスーパー",
+   "shots": [
+    "street"
+   ],
+   "fact": false
+  },
+  {
+   "say": "次回は、江戸の巨大な豆腐。フォローしてね！",
+   "voice": "次回は、江戸の巨大な豆腐。フォローしてね！",
+   "caption": "次回：巨大な豆腐",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の買い物がラクすぎる",
+  "words": [
+   "お店が",
+   "歩く!?"
+  ],
+  "focus": [
+   0.5,
+   1.0
+  ],
+  "zoom": 1.22
+ },
+ "pick": {}
+}

@@ -1,0 +1,231 @@
+{
+ "no": 16,
+ "title": "江戸の豆腐、1丁が今の5倍もあった",
+ "style": "manga",
+ "punch": [
+  "豆腐が",
+  "デカい!?"
+ ],
+ "topline": "江戸の豆腐がデカすぎる",
+ "next": "一人で旅をした犬「おかげ犬」",
+ "sources": {
+  "eonet": {
+   "name": "日本食文化の醤油を知る「江戸庶民の食事と行商人」",
+   "url": "https://www.eonet.ne.jp/~shoyu/mametisiki/reference-15b.html"
+  },
+  "kikko": {
+   "name": "キッコーマン FOOD CULTURE（江原絢子）「江戸庶民の暮らしと食生活の知恵」",
+   "url": "https://www.kikkoman.com/jp/kiifc/publication/foodculture/no1920_yasai3.html"
+  },
+  "cook": {
+   "name": "クックパッドニュース「こおり豆腐」（出典：江原絢子「江戸の豆腐」）",
+   "url": "https://news.cookpad.com/articles/41791"
+  },
+  "uno": {
+   "name": "小学館ことばのまど「卯の花と豆腐」",
+   "url": "https://kotobanomado.jp/column/1118/"
+  },
+  "benri": {
+   "name": "みんなの知識 ちょっと便利帳『守貞謾稿』に見る江戸の商い",
+   "url": "https://www.benricho.org/Unchiku/morisada_zuhan/monouri.html"
+  },
+  "serai_k": {
+   "name": "サライ.jp 豆腐と『豆腐百珍』",
+   "url": "https://serai.jp/gourmet/119889"
+  },
+  "serai_h": {
+   "name": "サライ.jp『豆腐百珍』のベストセラー",
+   "url": "https://serai.jp/gourmet/86124"
+  },
+  "serai_8": {
+   "name": "サライ.jp 八杯豆腐と棒手振り",
+   "url": "https://serai.jp/health/1078920"
+  },
+  "oval": {
+   "name": "ビジネス歳時記 武士のおもてなし「豆腐」",
+   "url": "https://note.com/oval_design/n/nfc2c6d54cb0a"
+  },
+  "ndl2": {
+   "name": "国立国会図書館 本の万華鏡「食文化にみる大豆こばなし」",
+   "url": "https://www.ndl.go.jp/kaleido/entry/21/2.html"
+  },
+  "shin": {
+   "name": "新潮社 とんぼの本『豆腐百珍』",
+   "url": "https://www.shinchosha.co.jp/book/602167/"
+  },
+  "zexy": {
+   "name": "ゼクシィキッチン「江戸の大ベストセラー『豆腐百珍』」",
+   "url": "https://zexy-kitchen.net/columns/297"
+  },
+  "krspj": {
+   "name": "心染プロジェクト「食文化と落語 豆腐編」",
+   "url": "https://krspj.net/food_culture/46/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の豆腐、1丁が今の5倍くらいありました！",
+   "voice": "江戸の豆腐、いっちょうが今のごばいくらいありました！",
+   "caption": "豆腐が今の5倍!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "kikko",
+    "cook"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "えっ、そんなに大きいの？食べきれないよ！",
+   "voice": "えっ、そんなに大きいの？食べきれないよ！",
+   "caption": "食べきれる？",
+   "shots": [
+    "girl_surprised"
+   ],
+   "fact": false
+  },
+  {
+   "say": "縦21センチ、横18センチ、厚さは6センチ！",
+   "voice": "縦21センチ、横18センチ、厚さは6センチ！",
+   "caption": "21×18×6cm!?",
+   "shots": [
+    "tofu_big"
+   ],
+   "sources": [
+    "kikko",
+    "cook",
+    "uno"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "値段は50文あまりで、そば3杯分くらい。",
+   "voice": "値段はごじゅうもんあまりで、そばさんばいぶんくらい。",
+   "caption": "1丁＝そば3杯分",
+   "shots": [
+    "soba"
+   ],
+   "sources": [
+    "kikko",
+    "benri"
+   ]
+  },
+  {
+   "say": "さすがに多いので、4分の1でも買えました。",
+   "voice": "さすがに多いので、よんぶんのいちでも買えました。",
+   "caption": "4分の1でもOK",
+   "shots": [
+    "tofu_cut"
+   ],
+   "sources": [
+    "kikko",
+    "uno"
+   ]
+  },
+  {
+   "say": "この大きさ、なんと町奉行所が決めていたんです！",
+   "voice": "この大きさ、なんとまちぶぎょうしょが決めていたんです！",
+   "caption": "大きさはお上が決定",
+   "shots": [
+    "official"
+   ],
+   "sources": [
+    "serai_k",
+    "oval",
+    "kikko"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "豆腐売りは、長屋の奥まで来てくれました。",
+   "voice": "とうふうりは、長屋の奥まで来てくれました。",
+   "caption": "家の前まで来る",
+   "shots": [
+    "seller"
+   ],
+   "sources": [
+    "serai_8",
+    "eonet"
+   ]
+  },
+  {
+   "say": "そして1782年、豆腐料理の本が大ヒット！",
+   "voice": "そして1782年、豆腐料理の本が大ヒット！",
+   "caption": "豆腐の本が大ヒット",
+   "shots": [
+    "book"
+   ],
+   "sources": [
+    "serai_h",
+    "zexy",
+    "ndl2"
+   ]
+  },
+  {
+   "say": "その名も「豆腐百珍」。レシピは100種類！",
+   "voice": "その名も、とうふひゃくちん。レシピはひゃくしゅるい！",
+   "caption": "レシピ100種類!?",
+   "shots": [
+    "dishes"
+   ],
+   "sources": [
+    "serai_h",
+    "ndl2",
+    "shin"
+   ]
+  },
+  {
+   "say": "みそを塗って、こんがり焼いた田楽に、",
+   "voice": "みそを塗って、こんがり焼いたでんがくに、",
+   "caption": "みそ香る「田楽」",
+   "shots": [
+    "dengaku"
+   ],
+   "sources": [
+    "shin",
+    "krspj"
+   ]
+  },
+  {
+   "say": "だしと醤油とお酒で煮る「八杯豆腐」も！",
+   "voice": "だしとしょうゆとお酒で煮る、はちはいどうふも！",
+   "caption": "煮込む「八杯豆腐」",
+   "shots": [
+    "hachihai"
+   ],
+   "sources": [
+    "serai_8",
+    "ndl2"
+   ]
+  },
+  {
+   "say": "江戸っ子も、豆腐が大好きだったんですね。",
+   "voice": "えどっこも、豆腐が大好きだったんですね。",
+   "caption": "みんな豆腐が大好き",
+   "shots": [
+    "girl_happy"
+   ],
+   "fact": false
+  },
+  {
+   "say": "次回は、一人で旅をした犬。フォローしてね！",
+   "voice": "次回は、一人で旅をした犬。フォローしてね！",
+   "caption": "次回：旅をする犬!?",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の豆腐がデカすぎる",
+  "words": [
+   "豆腐が",
+   "デカい!?"
+  ]
+ },
+ "pick": {}
+}
