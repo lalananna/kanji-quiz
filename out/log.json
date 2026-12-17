@@ -1,0 +1,162 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "oyakata_0.jpg",
+   "id": "oyakata",
+   "seed": 15940,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, white collar, neat collar, covered chest, arms crossed, hands hidden in sleeves, japanese room, shouji, tatami, bright sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "oyakata_1.jpg",
+   "id": "oyakata",
+   "seed": 15941,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, white collar, neat collar, covered chest, arms crossed, hands hidden in sleeves, japanese room, shouji, tatami, bright sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "oyakata_2.jpg",
+   "id": "oyakata",
+   "seed": 15942,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, white collar, neat collar, covered chest, arms crossed, hands hidden in sleeves, japanese room, shouji, tatami, bright sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "oyakata_3.jpg",
+   "id": "oyakata",
+   "seed": 15943,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, white collar, neat collar, covered chest, arms crossed, hands hidden in sleeves, japanese room, shouji, tatami, bright sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "oyakata_4.jpg",
+   "id": "oyakata",
+   "seed": 15944,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, white collar, neat collar, covered chest, arms crossed, hands hidden in sleeves, japanese room, shouji, tatami, bright sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "oyakata_5.jpg",
+   "id": "oyakata",
+   "seed": 15945,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, handsome, bishounen, masculine, gentle smile, closed mouth, looking at viewer, black hair tied in a low ponytail, violet eyes, mole under eye, pale lavender kimono with dark purple haori, white collar, neat collar, covered chest, arms crossed, hands hidden in sleeves, japanese room, shouji, tatami, bright sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple Robe"
+  },
+  {
+   "file": "shira_a_0.jpg",
+   "id": "shira_a",
+   "seed": 15910,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tangyuan, glossy wet white glutinous rice balls floating in clear sweet syrup soup, in a small blue and white japanese porcelain bowl, wooden spoon lifting one rice ball, close-up",
+   "blind": "White dumplings in a bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_a_1.jpg",
+   "id": "shira_a",
+   "seed": 15911,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tangyuan, glossy wet white glutinous rice balls floating in clear sweet syrup soup, in a small blue and white japanese porcelain bowl, wooden spoon lifting one rice ball, close-up",
+   "blind": "White dumplings in bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_a_2.jpg",
+   "id": "shira_a",
+   "seed": 15912,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tangyuan, glossy wet white glutinous rice balls floating in clear sweet syrup soup, in a small blue and white japanese porcelain bowl, wooden spoon lifting one rice ball, close-up",
+   "blind": "Lychee balls in sweet syrup",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_a_3.jpg",
+   "id": "shira_a",
+   "seed": 15913,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, tangyuan, glossy wet white glutinous rice balls floating in clear sweet syrup soup, in a small blue and white japanese porcelain bowl, wooden spoon lifting one rice ball, close-up",
+   "blind": "White dumplings in bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_b_0.jpg",
+   "id": "shira_b",
+   "seed": 15920,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, shiratama dango dessert, shiny wet soft white flattened mochi dumplings with a small dent in the center, in clear sugar water, in a blue and white ceramic bowl, summer, refreshing, close-up",
+   "blind": "Blue and white dumplings",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_b_1.jpg",
+   "id": "shira_b",
+   "seed": 15921,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, shiratama dango dessert, shiny wet soft white flattened mochi dumplings with a small dent in the center, in clear sugar water, in a blue and white ceramic bowl, summer, refreshing, close-up",
+   "blind": "White dumplings in blue bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_b_2.jpg",
+   "id": "shira_b",
+   "seed": 15922,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, shiratama dango dessert, shiny wet soft white flattened mochi dumplings with a small dent in the center, in clear sugar water, in a blue and white ceramic bowl, summer, refreshing, close-up",
+   "blind": "Blue dumplings in a bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_b_3.jpg",
+   "id": "shira_b",
+   "seed": 15923,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, shiratama dango dessert, shiny wet soft white flattened mochi dumplings with a small dent in the center, in clear sugar water, in a blue and white ceramic bowl, summer, refreshing, close-up",
+   "blind": "White dumplings in bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_c_0.jpg",
+   "id": "shira_c",
+   "seed": 15930,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, japanese shiratama dango, soft glossy white and pink mochi balls in a bowl of cold clear syrup, water drops, bamboo leaf, close-up",
+   "blind": "Pink dumplings in bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_c_1.jpg",
+   "id": "shira_c",
+   "seed": 15931,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, japanese shiratama dango, soft glossy white and pink mochi balls in a bowl of cold clear syrup, water drops, bamboo leaf, close-up",
+   "blind": "Pink dumplings in bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_c_2.jpg",
+   "id": "shira_c",
+   "seed": 15932,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, japanese shiratama dango, soft glossy white and pink mochi balls in a bowl of cold clear syrup, water drops, bamboo leaf, close-up",
+   "blind": "Dango (Japanese rice balls)",
+   "blind_pass": true
+  },
+  {
+   "file": "shira_c_3.jpg",
+   "id": "shira_c",
+   "seed": 15933,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, japanese shiratama dango, soft glossy white and pink mochi balls in a bowl of cold clear syrup, water drops, bamboo leaf, close-up",
+   "blind": "Pink dumplings in bowl",
+   "blind_pass": true
+  }
+ ],
+ "sec": 641.0427384376526
+}
