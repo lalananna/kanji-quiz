@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:55+09:00",
+ "updated": "2026-12-17T13:16+09:00",
  "channels": [
   {
    "name": "lalan.anna2匹目",
@@ -2881,6 +2881,39 @@
    "metrics_at": "2026-12-16T10:30:04.266Z",
    "title": "江戸の歯ブラシ、木の枝だった【江戸の常識 #8】",
    "id": "edo_ep008v2",
+   "series": "江戸の常識",
+   "gags": []
+  },
+  {
+   "post_id": "6b203e839db49fb932eaa3e6",
+   "service": "instagram",
+   "due": "2026-12-17T03:00:00.000Z",
+   "sent": "2026-12-17T03:03:32.913Z",
+   "status": "sent",
+   "error": null,
+   "metrics": {},
+   "metrics_at": "2026-12-14T19:07:47.718Z",
+   "title": "江戸のウナギ、屋台の安メシだった【江戸の常識 #9】",
+   "id": "edo_ep009v2",
+   "series": "江戸の常識",
+   "gags": []
+  },
+  {
+   "post_id": "6b203e83076ac237e8f87f89",
+   "service": "youtube",
+   "due": "2026-12-17T03:00:00.000Z",
+   "sent": null,
+   "status": "error",
+   "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_at": "2026-12-14T19:07:47.111Z",
+   "title": "江戸のウナギ、屋台の安メシだった【江戸の常識 #9】",
+   "id": "edo_ep009v2",
    "series": "江戸の常識",
    "gags": []
   }
