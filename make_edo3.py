@@ -164,6 +164,22 @@ def stroke_text(d, xy, s, f, fill, sw=12, sf=(0, 0, 0)):
     d.text(xy, s, font=f, fill=fill, stroke_width=sw, stroke_fill=sf)
 
 
+def balance(d, s, f, maxw):
+    """字幕を1〜2行に。2行のときは「た！」だけ残るような折り返しを避け、読点や助詞のあとで半分くらいに分ける"""
+    if d.textlength(s, font=f) <= maxw:
+        return [s]
+    best, bi = None, 0
+    for i in range(2, len(s) - 2):
+        a, b = d.textlength(s[:i], font=f), d.textlength(s[i:], font=f)
+        if max(a, b) > maxw or s[i] in "、。！？!?」ーっゃゅょぁぃぅぇぉッャュョんン":
+            continue
+        c = abs(a - b) / maxw
+        c -= 0.45 if s[i - 1] in "、。！？」" else (0.2 if s[i - 1] in "をはがにもで" else -0.3)
+        if best is None or c < best:
+            best, bi = c, i
+    return [s[:bi], s[bi:]] if bi else wrap(d, s, f, maxw)[:2]
+
+
 def draw_text_layer(ep, line, tt, t_line0, sub, first):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
@@ -199,7 +215,7 @@ def draw_text_layer(ep, line, tt, t_line0, sub, first):
     # ナレーション字幕
     if sub:
         sf = F(MARU_K, 56)
-        for i, ln in enumerate(wrap(d, sub, sf, 1000)[:2]):
+        for i, ln in enumerate(balance(d, sub, sf, 1000)):
             w = d.textlength(ln, font=sf)
             stroke_text(d, ((W - w) / 2, 1440 + i * 74), ln, sf, (255, 255, 255), sw=9)
     d.text((40, 1640), "※映像はAIによる再現イメージです", font=F(MARU_B, 26), fill=(255, 255, 255, 200),

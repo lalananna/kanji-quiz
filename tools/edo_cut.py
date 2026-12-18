@@ -19,5 +19,5 @@ m[t + (14 if t else 0):t + im.height - (14 if b else 0), l + (14 if l else 0):l 
 k = cv2.GaussianBlur(m, (0, 0), 5)[..., None]; big = (full * k + big * (1 - k)).astype(np.uint8)
 ox, oy = max(0, -x), max(0, -y)
 o = Image.fromarray(big[oy:oy + H, ox:ox + W]); d = ImageDraw.Draw(o)
-d.text((130, 190), lab, font=ImageFont.truetype(FONT, 22), fill=(30, 20, 15), stroke_width=4, stroke_fill=(255, 255, 255))
+d.text((130, 226), lab, font=ImageFont.truetype(FONT, 22), fill=(30, 20, 15), stroke_width=4, stroke_fill=(255, 255, 255))
 o.save(out, quality=94); Image.new("L", (W, H), 110).save(out[:-4] + "_depth.png")
