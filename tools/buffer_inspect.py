@@ -16,3 +16,27 @@ if what == "post":
     for pid in sys.argv[2:]:
         r = R.gql("""query P($id: PostId!) { post(input: {id: $id}) { id dueAt status assets { ... on VideoAsset { source thumbnail } } } }""", {"id": pid})
         print(json.dumps(r, ensure_ascii=False))
+if what == "ythistory":
+    # YouTube の全投稿（送れた・失敗・予約中）を時刻順に。上限の原因調べ用
+    orgs = R.gql("query { account { organizations { id name } } }")["account"]["organizations"]
+    for o in orgs:
+        chs = R.gql("""query Ch($org: OrganizationId!) { channels(input: {organizationId: $org}) { id name service } }""", {"org": o["id"]})["channels"]
+        yt = [c["id"] for c in chs if c["service"] == "youtube"]
+        if not yt:
+            continue
+        for st in ("sent", "error", "scheduled", "draft"):
+            after = None
+            while True:
+                try:
+                    r = R.gql("""query P($org: OrganizationId!, $ch: [ChannelId!], $after: String, $st: [PostStatus!]) {
+                      posts(first: 50, after: $after, input: {organizationId: $org, filter: {status: $st, channelIds: $ch}}) {
+                        edges { node { id status dueAt sentAt createdAt updatedAt text error { message } } }
+                        pageInfo { hasNextPage endCursor } } }""", {"org": o["id"], "ch": yt, "after": after, "st": [st]})
+                except Exception as ex:
+                    print(st, "ERR", ex); break
+                for e in r["posts"]["edges"]:
+                    n = e["node"]
+                    print(st, "|due", n.get("dueAt"), "|sent", n.get("sentAt"), "|created", n.get("createdAt"), "|", (n.get("text") or "")[:30].replace("\n", " "), "|", (n.get("error") or {}).get("message", "")[:70] if n.get("error") else "")
+                if not r["posts"]["pageInfo"]["hasNextPage"]:
+                    break
+                after = r["posts"]["pageInfo"]["endCursor"]
