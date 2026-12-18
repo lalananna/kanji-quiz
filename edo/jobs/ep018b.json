@@ -1,0 +1,61 @@
+{
+ "slug": "edo-ep018b",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "delete_before": [],
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+ "items": [
+  {
+   "id": "cover2",
+   "n": 10,
+   "seed": 18510,
+   "prompt": "1boy thrown high in midair, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, plump, blue striped kimono, white tabi, straw sandals, arms and legs spread, laughing, wide open mouth, crowd of cheering japanese townsmen with topknots below looking up, raised hands, from below, blue sky, japanese wooden houses, speed lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, angry, frown, crying, stadium, arena, shorts, shoes, boots, sneakers, modern building, european town, 1girl, female"
+  },
+  {
+   "id": "cover3",
+   "n": 8,
+   "seed": 18520,
+   "prompt": "cute young woman thrown high in midair, 1girl, round face, big sparkling eyes, surprised, open mouth, chestnut brown hair in side bun, green eyes, bright orange kimono, green obi, white tabi, arms spread, crowd of cheering japanese townsmen with topknots below raising hands, from below, blue sky, japanese wooden houses, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, angry, frown, crying, stadium, arena, shorts, shoes, boots, sneakers, modern building, european town, panties, upskirt, bare legs, thighs"
+  },
+  {
+   "id": "doage2",
+   "n": 10,
+   "seed": 18530,
+   "prompt": "plump old japanese merchant man lying on his back in midair, tossed up by group of men, laughing, gray chonmage topknot, dark brown kimono and haori, group of smiling japanese men in blue kimono below with both arms raised up, inside wooden merchant shop, noren, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, angry, frown, crying, stadium, arena, shorts, shoes, boots, sneakers, modern building, european town, 1girl, female"
+  },
+  {
+   "id": "bamboo2",
+   "n": 8,
+   "seed": 18540,
+   "prompt": "holding bamboo, tanabata style tall bamboo branch with many green bamboo leaves, leafy bamboo, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue kimono, white head scarf, smile, looking up at leaves, blue sky, japanese wooden house, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, angry, frown, crying, stadium, arena, shorts, shoes, boots, sneakers, modern building, european town, 1girl, female, tanzaku, paper strips, hakama"
+  },
+  {
+   "id": "bamboo3",
+   "n": 5,
+   "seed": 18550,
+   "prompt": "no humans, close-up of fresh bamboo branch with many long green leaves, bamboo pole leaning on a japanese wooden house wall, sunlight, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, angry, frown, crying, stadium, arena, shorts, shoes, boots, sneakers, modern building, european town"
+  },
+  {
+   "id": "soot2",
+   "n": 8,
+   "seed": 18560,
+   "prompt": "holding long leafy bamboo branch overhead, cleaning ceiling, dust cloud, falling soot, coughing, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, white head scarf, blue kimono, tasuki, japanese room, wooden ceiling, shouji, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, angry, frown, crying, stadium, arena, shorts, shoes, boots, sneakers, modern building, european town, 1girl, female, hakama, fighting stance, action"
+  },
+  {
+   "id": "soot3",
+   "n": 6,
+   "seed": 18570,
+   "prompt": "2girls, cleaning room, white tenugui head scarf, tasuki, pink kimono, blue kimono, holding bamboo broom raised up toward the ceiling, looking up, dust particles, cough, smile, japanese room, wooden ceiling, shouji, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, angry, frown, crying, stadium, arena, shorts, shoes, boots, sneakers, modern building, european town"
+  }
+ ]
+}
