@@ -1,0 +1,214 @@
+{
+ "no": 18,
+ "title": "江戸の大掃除、最後は胴上げだった",
+ "style": "manga",
+ "punch": [
+  "大掃除で",
+  "胴上げ!?"
+ ],
+ "topline": "江戸の大掃除が楽しすぎる",
+ "next": "江戸の大晦日の借金取り「掛取り」",
+ "sources": {
+  "nippon": {
+   "name": "nippon.com「師走（12月）：煤払い・歳の市・餅つき」（小林明）",
+   "url": "https://www.nippon.com/ja/japan-topics/c11812/"
+  },
+  "waraku": {
+   "name": "和樂web「終われば胴上げ！乾杯！」",
+   "url": "https://intojapanwaraku.com/rock/culture-rock/54037/"
+  },
+  "otaku": {
+   "name": "おたくま経済新聞「大掃除の最後に胴上げ」",
+   "url": "https://www.excite.co.jp/news/article/Otakuma_1770883/"
+  },
+  "gendai": {
+   "name": "現代ビジネス「江戸時代の忘年会」（神楽坂淳）",
+   "url": "https://gendai.media/articles/-/77886"
+  },
+  "clean": {
+   "name": "クリナップ「江戸散策」第32回",
+   "url": "https://cleanup.jp/life/edo/32.shtml"
+  },
+  "enishi": {
+   "name": "縁「江戸の大掃除は、胴上げで終わることもあった」",
+   "url": "https://note.com/enishi_japan/n/nc81fab3d19f4"
+  },
+  "uma": {
+   "name": "うまずたゆまず「煤払いの最後は、胴上げで締める」",
+   "url": "https://www.linderabell.com/entry/YearEnd/Shougatukotohajime/Susuharai/TorsoLift"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の大掃除、最後はなんと胴上げでした！",
+   "voice": "江戸のおおそうじ、最後はなんとどうあげでした！",
+   "caption": "大掃除で胴上げ!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "nippon",
+    "waraku",
+    "otaku"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "掃除したあとに胴上げ？いったいどうして？",
+   "voice": "掃除したあとにどうあげ？いったいどうして？",
+   "caption": "なんで胴上げ？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "江戸の大掃除は12月13日。「煤払い」です。",
+   "voice": "江戸のおおそうじは12月13日。すすはらいです。",
+   "caption": "12月13日は煤払い",
+   "shots": [
+    "sweep"
+   ],
+   "sources": [
+    "nippon",
+    "waraku",
+    "clean"
+   ]
+  },
+  {
+   "say": "江戸城の掃除の日に、町の人もならって、",
+   "voice": "江戸城の掃除の日に、町の人もならって、",
+   "caption": "始まりは江戸城",
+   "shots": [
+    "castle"
+   ],
+   "sources": [
+    "nippon",
+    "waraku",
+    "clean"
+   ]
+  },
+  {
+   "say": "お店も長屋も、町じゅうで同じ日に大掃除！",
+   "voice": "お店も長屋も、まちじゅうで同じ日におおそうじ！",
+   "caption": "町じゅう同じ日!?",
+   "shots": [
+    "town"
+   ],
+   "sources": [
+    "waraku",
+    "clean"
+   ]
+  },
+  {
+   "say": "使うのは、先に葉っぱを残した長い竹ざお。",
+   "voice": "使うのは、さきに葉っぱを残した長いたけざお。",
+   "caption": "葉っぱつきの竹ざお",
+   "shots": [
+    "bamboo"
+   ],
+   "sources": [
+    "waraku",
+    "clean",
+    "enishi"
+   ]
+  },
+  {
+   "say": "これで天井のすすを、ばさばさ払い落とす！",
+   "voice": "これで天井のすすを、ばさばさはらいおとす！",
+   "caption": "天井のすすを払う",
+   "shots": [
+    "soot"
+   ],
+   "sources": [
+    "enishi",
+    "waraku"
+   ]
+  },
+  {
+   "say": "終わったら、お店の主人までワッショイ！",
+   "voice": "終わったら、お店の主人までワッショイ！",
+   "caption": "お店の主人が宙に!?",
+   "shots": [
+    "doage"
+   ],
+   "sources": [
+    "waraku",
+    "otaku"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "大奥でも、奥女中が胴上げをしたといいます。",
+   "voice": "おおおくでも、おくじょちゅうがどうあげをしたといいます。",
+   "caption": "大奥でもワッショイ",
+   "shots": [
+    "ooku"
+   ],
+   "sources": [
+    "clean",
+    "uma"
+   ]
+  },
+  {
+   "say": "つかまるまいと、逃げまわる人もいたとか！",
+   "voice": "つかまるまいと、逃げまわる人もいたとか！",
+   "caption": "逃げまわる人も!?",
+   "shots": [
+    "girl_run"
+   ],
+   "sources": [
+    "waraku",
+    "uma"
+   ]
+  },
+  {
+   "say": "そのあとは、お餅とお酒でお祝いです。",
+   "voice": "そのあとは、おもちとお酒でお祝いです。",
+   "caption": "お餅とお酒でお祝い",
+   "shots": [
+    "mochi"
+   ],
+   "sources": [
+    "nippon",
+    "enishi"
+   ]
+  },
+  {
+   "say": "胴上げは、がんばった人へのお祝いだったとか。",
+   "voice": "どうあげは、がんばった人へのお祝いだったとか。",
+   "caption": "がんばった人へお祝い",
+   "shots": [
+    "cheer"
+   ],
+   "sources": [
+    "gendai",
+    "waraku"
+   ]
+  },
+  {
+   "say": "次回は、大晦日の借金取り。フォローしてね！",
+   "voice": "次回は、おおみそかの借金取り。フォローしてね！",
+   "caption": "次回：大晦日の借金取り",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の大掃除が楽しすぎる",
+  "words": [
+   "大掃除で",
+   "胴上げ!?"
+  ],
+  "focus": [
+   0.5,
+   1.0
+  ],
+  "zoom": 1.2
+ },
+ "pick": {}
+}

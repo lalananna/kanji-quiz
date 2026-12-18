@@ -1,0 +1,216 @@
+{
+ "no": 17,
+ "title": "江戸の犬、一匹で旅をして帰ってきた",
+ "style": "manga",
+ "punch": [
+  "犬が",
+  "一人旅!?"
+ ],
+ "topline": "江戸の犬がかしこすぎる",
+ "next": "大掃除のあとの胴上げ「煤払い」",
+ "sources": {
+  "bunshun": {
+   "name": "文春オンライン「おかげ犬」（牧野知弘）",
+   "url": "https://bunshun.jp/articles/-/53484"
+  },
+  "tabi": {
+   "name": "TABIZINE「おかげ犬って知ってる？」",
+   "url": "https://www.excite.co.jp/news/article/Tabizine_221216/"
+  },
+  "cher": {
+   "name": "CHERIEE「江戸時代は犬がお伊勢参りをしていた？」",
+   "url": "https://cheriee.jp/articles/53250/"
+  },
+  "kusa": {
+   "name": "草の実堂「おかげ犬」",
+   "url": "https://kusanomido.com/study/history/japan/edo/93616/"
+  },
+  "busho": {
+   "name": "武将ジャパン「犬のお伊勢参り」",
+   "url": "https://bushoojapan.com/jphistory/edo/2025/01/03/108631"
+  },
+  "ps": {
+   "name": "PECO「おかげ犬って何？」",
+   "url": "https://psnews.jp/dog/p/29874/"
+  },
+  "mapple": {
+   "name": "ツーリングマップル「犬も目指した？伊勢神宮」",
+   "url": "https://www.touring.mapple.net/article/249/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸には、一匹で旅をする犬がいました！",
+   "voice": "江戸には、いっぴきで旅をする犬がいました！",
+   "caption": "犬が一人旅!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "bunshun",
+    "tabi",
+    "kusa"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "犬だけで？ごはんは？道はわかるの？",
+   "voice": "犬だけで？ごはんは？道はわかるの？",
+   "caption": "犬だけで平気？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "行き先はお伊勢さん。飼い主の代わりです。",
+   "voice": "行き先はおいせさん。飼い主の代わりです。",
+   "caption": "飼い主の代わりに旅",
+   "shots": [
+    "depart"
+   ],
+   "sources": [
+    "bunshun",
+    "tabi",
+    "kusa"
+   ]
+  },
+  {
+   "say": "首には、旅のお金と木の札をつけて出発！",
+   "voice": "首には、旅のお金と木のふだをつけて出発！",
+   "caption": "首にお金と木の札",
+   "shots": [
+    "neck"
+   ],
+   "sources": [
+    "bunshun",
+    "cher",
+    "busho"
+   ]
+  },
+  {
+   "say": "道で会った人が、ごはんも寝床も用意して、",
+   "voice": "道で会った人が、ごはんもねどこも用意して、",
+   "caption": "ごはんも寝床も!?",
+   "shots": [
+    "feed"
+   ],
+   "sources": [
+    "bunshun",
+    "tabi"
+   ]
+  },
+  {
+   "say": "町から町へ、リレーで送ってくれたんです！",
+   "voice": "町から町へ、リレーで送ってくれたんです！",
+   "caption": "町の人がリレー",
+   "shots": [
+    "relay"
+   ],
+   "sources": [
+    "tabi",
+    "cher"
+   ]
+  },
+  {
+   "say": "しかも、お金を足してくれる人までいて、",
+   "voice": "しかも、お金を足してくれる人までいて、",
+   "caption": "お金が増えていく",
+   "shots": [
+    "give"
+   ],
+   "sources": [
+    "bunshun",
+    "busho"
+   ]
+  },
+  {
+   "say": "小銭が重くなり、銀に替えてもらった犬も！",
+   "voice": "小銭がおもくなり、銀に替えてもらった犬も！",
+   "caption": "重くて両替!?",
+   "shots": [
+    "coins"
+   ],
+   "sources": [
+    "kusa",
+    "cher",
+    "mapple"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "お金を盗む人は、いなかったといいます。",
+   "voice": "お金を盗む人は、いなかったといいます。",
+   "caption": "盗む人はいなかった",
+   "shots": [
+    "girl_hug"
+   ],
+   "sources": [
+    "bunshun",
+    "tabi"
+   ]
+  },
+  {
+   "say": "お伊勢さんでお札をもらって、帰り道へ。",
+   "voice": "おいせさんでおふだをもらって、帰り道へ。",
+   "caption": "お札をもらって帰る",
+   "shots": [
+    "torii"
+   ],
+   "sources": [
+    "kusa",
+    "tabi",
+    "bunshun"
+   ]
+  },
+  {
+   "say": "福島の犬シロは、2か月ほどで帰ってきました！",
+   "voice": "福島の犬シロは、にかげつほどで帰ってきました！",
+   "caption": "約2か月の大冒険",
+   "shots": [
+    "home"
+   ],
+   "sources": [
+    "ps",
+    "mapple",
+    "kusa"
+   ]
+  },
+  {
+   "say": "浮世絵の広重も、旅する犬を描いています。",
+   "voice": "浮世絵のひろしげも、旅する犬を描いています。",
+   "caption": "広重も描いた",
+   "shots": [
+    "hiroshige"
+   ],
+   "sources": [
+    "bunshun",
+    "kusa"
+   ]
+  },
+  {
+   "say": "次回は、大掃除で胴上げ!?フォローしてね！",
+   "voice": "次回は、大掃除でどうあげ？フォローしてね！",
+   "caption": "次回：掃除で胴上げ",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の犬がかしこすぎる",
+  "words": [
+   "犬が",
+   "一人旅!?"
+  ],
+  "focus": [
+   0.5,
+   1.0
+  ],
+  "zoom": 1.2
+ },
+ "pick": {}
+}
