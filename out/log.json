@@ -1,0 +1,670 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 17010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, running toward viewer, open mouth, happy, big sparkling eyes, close-up, dynamic angle, dust cloud, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with blue eyes",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 17011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, running toward viewer, open mouth, happy, big sparkling eyes, close-up, dynamic angle, dust cloud, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with blue collar",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 17012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, running toward viewer, open mouth, happy, big sparkling eyes, close-up, dynamic angle, dust cloud, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with blue scarf",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 17013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, running toward viewer, open mouth, happy, big sparkling eyes, close-up, dynamic angle, dust cloud, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with blue eyes and a bow",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 17014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, running toward viewer, open mouth, happy, big sparkling eyes, close-up, dynamic angle, dust cloud, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog running",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 17015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, running toward viewer, open mouth, happy, big sparkling eyes, close-up, dynamic angle, dust cloud, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with blue eyes",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 17016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, running toward viewer, open mouth, happy, big sparkling eyes, close-up, dynamic angle, dust cloud, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with rope around neck",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 17017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, running toward viewer, open mouth, happy, big sparkling eyes, close-up, dynamic angle, dust cloud, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dog with a red bag",
+   "blind_pass": true
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 17020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, hand on own chin, raised eyebrow, question mark, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Lotus flower kimono"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 17021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, hand on own chin, raised eyebrow, question mark, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green-eyed girl in kimono"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 17022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, hand on own chin, raised eyebrow, question mark, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green eyes, yellow kimono"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 17023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, hand on own chin, raised eyebrow, question mark, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green eyes, green leaves"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 17024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, hand on own chin, raised eyebrow, question mark, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green chrysanthemum"
+  },
+  {
+   "file": "depart_0.jpg",
+   "id": "depart",
+   "seed": 17030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, walking on a road, full body, side view, happy, wide scenery, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog on path",
+   "blind_pass": true
+  },
+  {
+   "file": "depart_1.jpg",
+   "id": "depart",
+   "seed": 17031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, walking on a road, full body, side view, happy, wide scenery, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dog with a bone",
+   "blind_pass": true
+  },
+  {
+   "file": "depart_2.jpg",
+   "id": "depart",
+   "seed": 17032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, walking on a road, full body, side view, happy, wide scenery, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dog with stick",
+   "blind_pass": true
+  },
+  {
+   "file": "depart_3.jpg",
+   "id": "depart",
+   "seed": 17033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, walking on a road, full body, side view, happy, wide scenery, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog on path with mountain",
+   "blind_pass": true
+  },
+  {
+   "file": "depart_4.jpg",
+   "id": "depart",
+   "seed": 17034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, walking on a road, full body, side view, happy, wide scenery, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog on path",
+   "blind_pass": true
+  },
+  {
+   "file": "neck_0.jpg",
+   "id": "neck",
+   "seed": 17040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, portrait of white shiba inu dog, sitting, looking at viewer, thick twisted straw rope around neck, small wooden plaque and red cloth pouch hanging from neck, happy face, blue sky, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with red collar",
+   "blind_pass": true
+  },
+  {
+   "file": "neck_1.jpg",
+   "id": "neck",
+   "seed": 17041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, portrait of white shiba inu dog, sitting, looking at viewer, thick twisted straw rope around neck, small wooden plaque and red cloth pouch hanging from neck, happy face, blue sky, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with red scarf",
+   "blind_pass": true
+  },
+  {
+   "file": "neck_2.jpg",
+   "id": "neck",
+   "seed": 17042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, portrait of white shiba inu dog, sitting, looking at viewer, thick twisted straw rope around neck, small wooden plaque and red cloth pouch hanging from neck, happy face, blue sky, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with red collar",
+   "blind_pass": true
+  },
+  {
+   "file": "neck_3.jpg",
+   "id": "neck",
+   "seed": 17043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, portrait of white shiba inu dog, sitting, looking at viewer, thick twisted straw rope around neck, small wooden plaque and red cloth pouch hanging from neck, happy face, blue sky, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with red rope",
+   "blind_pass": true
+  },
+  {
+   "file": "neck_4.jpg",
+   "id": "neck",
+   "seed": 17044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, portrait of white shiba inu dog, sitting, looking at viewer, thick twisted straw rope around neck, small wooden plaque and red cloth pouch hanging from neck, happy face, blue sky, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with red collar",
+   "blind_pass": true
+  },
+  {
+   "file": "neck_5.jpg",
+   "id": "neck",
+   "seed": 17045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, portrait of white shiba inu dog, sitting, looking at viewer, thick twisted straw rope around neck, small wooden plaque and red cloth pouch hanging from neck, happy face, blue sky, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with leash",
+   "blind_pass": true
+  },
+  {
+   "file": "feed_0.jpg",
+   "id": "feed",
+   "seed": 17050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog eating rice from a wooden bowl, 1girl, old woman with gray hair bun, brown kimono, crouching beside dog, gentle smile, wooden tea house, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice",
+   "blind_pass": false
+  },
+  {
+   "file": "feed_1.jpg",
+   "id": "feed",
+   "seed": 17051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog eating rice from a wooden bowl, 1girl, old woman with gray hair bun, brown kimono, crouching beside dog, gentle smile, wooden tea house, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog",
+   "blind_pass": true
+  },
+  {
+   "file": "feed_2.jpg",
+   "id": "feed",
+   "seed": 17052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog eating rice from a wooden bowl, 1girl, old woman with gray hair bun, brown kimono, crouching beside dog, gentle smile, wooden tea house, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White rice and white dog",
+   "blind_pass": true
+  },
+  {
+   "file": "feed_3.jpg",
+   "id": "feed",
+   "seed": 17053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog eating rice from a wooden bowl, 1girl, old woman with gray hair bun, brown kimono, crouching beside dog, gentle smile, wooden tea house, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice dog",
+   "blind_pass": true
+  },
+  {
+   "file": "feed_4.jpg",
+   "id": "feed",
+   "seed": 17054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog eating rice from a wooden bowl, 1girl, old woman with gray hair bun, brown kimono, crouching beside dog, gentle smile, wooden tea house, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog and rice",
+   "blind_pass": true
+  },
+  {
+   "file": "feed_5.jpg",
+   "id": "feed",
+   "seed": 17055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog eating rice from a wooden bowl, 1girl, old woman with gray hair bun, brown kimono, crouching beside dog, gentle smile, wooden tea house, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dogs and a bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "relay_0.jpg",
+   "id": "relay",
+   "seed": 17060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog walking with a traveler, 1boy, cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, straw hat on back, blue striped kimono, walking staff, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji, white dog",
+   "blind_pass": true
+  },
+  {
+   "file": "relay_1.jpg",
+   "id": "relay",
+   "seed": 17061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog walking with a traveler, 1boy, cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, straw hat on back, blue striped kimono, walking staff, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles",
+   "blind_pass": false
+  },
+  {
+   "file": "relay_2.jpg",
+   "id": "relay",
+   "seed": 17062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog walking with a traveler, 1boy, cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, straw hat on back, blue striped kimono, walking staff, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog and man walking",
+   "blind_pass": true
+  },
+  {
+   "file": "relay_3.jpg",
+   "id": "relay",
+   "seed": 17063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog walking with a traveler, 1boy, cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, straw hat on back, blue striped kimono, walking staff, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji",
+   "blind_pass": false
+  },
+  {
+   "file": "relay_4.jpg",
+   "id": "relay",
+   "seed": 17064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog walking with a traveler, 1boy, cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, straw hat on back, blue striped kimono, walking staff, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog and blue kimono",
+   "blind_pass": true
+  },
+  {
+   "file": "relay_5.jpg",
+   "id": "relay",
+   "seed": 17065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog walking with a traveler, 1boy, cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, straw hat on back, blue striped kimono, walking staff, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dog, man, woman, stick, path, trees, flowers, mountain",
+   "blind_pass": true
+  },
+  {
+   "file": "give_0.jpg",
+   "id": "give",
+   "seed": 17070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog sitting, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, crouching, petting dog, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog",
+   "blind_pass": true
+  },
+  {
+   "file": "give_1.jpg",
+   "id": "give",
+   "seed": 17071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog sitting, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, crouching, petting dog, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog and green robe",
+   "blind_pass": true
+  },
+  {
+   "file": "give_2.jpg",
+   "id": "give",
+   "seed": 17072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog sitting, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, crouching, petting dog, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dogs and green robe",
+   "blind_pass": true
+  },
+  {
+   "file": "give_3.jpg",
+   "id": "give",
+   "seed": 17073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog sitting, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, crouching, petting dog, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog and green robe",
+   "blind_pass": true
+  },
+  {
+   "file": "give_4.jpg",
+   "id": "give",
+   "seed": 17074,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog sitting, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, crouching, petting dog, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog",
+   "blind_pass": true
+  },
+  {
+   "file": "give_5.jpg",
+   "id": "give",
+   "seed": 17075,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog sitting, 1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, crouching, petting dog, smile, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Shiba Inu dog",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_0.jpg",
+   "id": "coins",
+   "seed": 17080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, thick twisted straw rope around neck, huge bulging heavy cloth sack hanging from neck, tired, sweatdrop, flying sweatdrops, gold and bronze coins spilling on the ground, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with poop",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_1.jpg",
+   "id": "coins",
+   "seed": 17081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, thick twisted straw rope around neck, huge bulging heavy cloth sack hanging from neck, tired, sweatdrop, flying sweatdrops, gold and bronze coins spilling on the ground, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with rope",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_2.jpg",
+   "id": "coins",
+   "seed": 17082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, thick twisted straw rope around neck, huge bulging heavy cloth sack hanging from neck, tired, sweatdrop, flying sweatdrops, gold and bronze coins spilling on the ground, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with money bag",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_3.jpg",
+   "id": "coins",
+   "seed": 17083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, thick twisted straw rope around neck, huge bulging heavy cloth sack hanging from neck, tired, sweatdrop, flying sweatdrops, gold and bronze coins spilling on the ground, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "gold coins and dog",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_4.jpg",
+   "id": "coins",
+   "seed": 17084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, thick twisted straw rope around neck, huge bulging heavy cloth sack hanging from neck, tired, sweatdrop, flying sweatdrops, gold and bronze coins spilling on the ground, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins",
+   "blind_pass": false
+  },
+  {
+   "file": "coins_5.jpg",
+   "id": "coins",
+   "seed": 17085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, one dog, white shiba inu dog, thick twisted straw rope around neck, huge bulging heavy cloth sack hanging from neck, tired, sweatdrop, flying sweatdrops, gold and bronze coins spilling on the ground, dirt road, pine trees, green fields, mount fuji, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins and plastic bag",
+   "blind_pass": false
+  },
+  {
+   "file": "girl_hug_0.jpg",
+   "id": "girl_hug",
+   "seed": 17100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hugging a white shiba inu dog, closed eyes, happy smile, cheek to cheek, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog",
+   "blind_pass": true
+  },
+  {
+   "file": "girl_hug_1.jpg",
+   "id": "girl_hug",
+   "seed": 17101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hugging a white shiba inu dog, closed eyes, happy smile, cheek to cheek, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Shiba Inu dog",
+   "blind_pass": true
+  },
+  {
+   "file": "girl_hug_2.jpg",
+   "id": "girl_hug",
+   "seed": 17102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hugging a white shiba inu dog, closed eyes, happy smile, cheek to cheek, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog",
+   "blind_pass": true
+  },
+  {
+   "file": "girl_hug_3.jpg",
+   "id": "girl_hug",
+   "seed": 17103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hugging a white shiba inu dog, closed eyes, happy smile, cheek to cheek, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White fox",
+   "blind_pass": false
+  },
+  {
+   "file": "girl_hug_4.jpg",
+   "id": "girl_hug",
+   "seed": 17104,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hugging a white shiba inu dog, closed eyes, happy smile, cheek to cheek, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Shiba Inu dog",
+   "blind_pass": true
+  },
+  {
+   "file": "girl_hug_5.jpg",
+   "id": "girl_hug",
+   "seed": 17105,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hugging a white shiba inu dog, closed eyes, happy smile, cheek to cheek, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog",
+   "blind_pass": true
+  },
+  {
+   "file": "torii_0.jpg",
+   "id": "torii",
+   "seed": 17110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, sitting in front of a large plain wooden torii gate, wooden bridge, cedar trees, sunlight, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog on bridge",
+   "blind_pass": true
+  },
+  {
+   "file": "torii_1.jpg",
+   "id": "torii",
+   "seed": 17111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, sitting in front of a large plain wooden torii gate, wooden bridge, cedar trees, sunlight, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog with blue collar",
+   "blind_pass": true
+  },
+  {
+   "file": "torii_2.jpg",
+   "id": "torii",
+   "seed": 17112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, sitting in front of a large plain wooden torii gate, wooden bridge, cedar trees, sunlight, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog on bridge",
+   "blind_pass": true
+  },
+  {
+   "file": "torii_3.jpg",
+   "id": "torii",
+   "seed": 17113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, sitting in front of a large plain wooden torii gate, wooden bridge, cedar trees, sunlight, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog on bridge",
+   "blind_pass": true
+  },
+  {
+   "file": "torii_4.jpg",
+   "id": "torii",
+   "seed": 17114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one dog, white shiba inu dog, fluffy, thick twisted straw rope collar around neck, small cloth pouch on neck, sitting in front of a large plain wooden torii gate, wooden bridge, cedar trees, sunlight, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Torii gate and dogs",
+   "blind_pass": true
+  },
+  {
+   "file": "home_0.jpg",
+   "id": "home",
+   "seed": 17120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog jumping into arms, 1boy, old man with gray topknot hair, brown kimono, joyful, tears of joy, open mouth smile, thatched roof farmhouse, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Grilled eel kabayaki on skewers",
+   "blind_pass": false
+  },
+  {
+   "file": "home_1.jpg",
+   "id": "home",
+   "seed": 17121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog jumping into arms, 1boy, old man with gray topknot hair, brown kimono, joyful, tears of joy, open mouth smile, thatched roof farmhouse, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Grilled eel kabayaki on skewers",
+   "blind_pass": false
+  },
+  {
+   "file": "home_2.jpg",
+   "id": "home",
+   "seed": 17122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog jumping into arms, 1boy, old man with gray topknot hair, brown kimono, joyful, tears of joy, open mouth smile, thatched roof farmhouse, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Thatched roof",
+   "blind_pass": false
+  },
+  {
+   "file": "home_3.jpg",
+   "id": "home",
+   "seed": 17123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog jumping into arms, 1boy, old man with gray topknot hair, brown kimono, joyful, tears of joy, open mouth smile, thatched roof farmhouse, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White cat",
+   "blind_pass": false
+  },
+  {
+   "file": "home_4.jpg",
+   "id": "home",
+   "seed": 17124,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog jumping into arms, 1boy, old man with gray topknot hair, brown kimono, joyful, tears of joy, open mouth smile, thatched roof farmhouse, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Jumping boy in traditional clothing",
+   "blind_pass": false
+  },
+  {
+   "file": "home_5.jpg",
+   "id": "home",
+   "seed": 17125,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "white shiba inu dog jumping into arms, 1boy, old man with gray topknot hair, brown kimono, joyful, tears of joy, open mouth smile, thatched roof farmhouse, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White dog and red balloon",
+   "blind_pass": true
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 17130,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Chrysanthemum flower"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 17131,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "yellow kimono"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 17132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Yellow kimono"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 17133,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Yellow kimono"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 17134,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 17135,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green eyes, yellow kimono"
+  },
+  {
+   "file": "coins_real_0.jpg",
+   "id": "coins_real",
+   "seed": 17090,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, sharp, macro photo of a big heap of old japanese bronze coins with square holes in the center, kan'ei tsuho, spilling out of an indigo cloth pouch on a wooden table",
+   "blind": "Buttons in blue bag",
+   "blind_pass": false
+  },
+  {
+   "file": "coins_real_1.jpg",
+   "id": "coins_real",
+   "seed": 17091,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, sharp, macro photo of a big heap of old japanese bronze coins with square holes in the center, kan'ei tsuho, spilling out of an indigo cloth pouch on a wooden table",
+   "blind": "Buttons",
+   "blind_pass": false
+  },
+  {
+   "file": "coins_real_2.jpg",
+   "id": "coins_real",
+   "seed": 17092,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, sharp, macro photo of a big heap of old japanese bronze coins with square holes in the center, kan'ei tsuho, spilling out of an indigo cloth pouch on a wooden table",
+   "blind": "Chinese coins in a bag",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_real_3.jpg",
+   "id": "coins_real",
+   "seed": 17093,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, sharp, macro photo of a big heap of old japanese bronze coins with square holes in the center, kan'ei tsuho, spilling out of an indigo cloth pouch on a wooden table",
+   "blind": "Buttons",
+   "blind_pass": false
+  }
+ ],
+ "sec": 2221.8429341316223
+}
