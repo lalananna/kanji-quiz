@@ -3,7 +3,7 @@
 - 事実を言う行（"fact": false 以外）は出典が2つ以上。出典は sources に名前と URL がある。
 - 絵は edo/ai/epNNN/ にあり、奥行き（_depth.png）もある。
 - 大テロップは14文字以内、ナレーション1文は32文字以内（テンポのため）。
-- 動画の長さは 25〜60 秒（動画の .json があれば）。
+- 動画の長さは 25〜60 秒（動画の .json があれば）。#19 以降は 25〜37 秒・11文まで（2026-12-19 の改善）。
 """
 import json, os, sys
 
@@ -17,6 +17,9 @@ for k, v in ep["sources"].items():
 for key in ("punch", "topline", "title", "next", "lines"):
     if not ep.get(key):
         errs.append(f"{key} がない")
+SHORT = ep["no"] >= 19   # 2026-12-19 の改善：短くする。戻すときはここを False に
+if SHORT and len(ep.get("lines", [])) > 11:
+    errs.append(f"文が多い（{len(ep['lines'])}文）。10〜11文に絞る")
 for i, ln in enumerate(ep.get("lines", []), 1):
     if ln.get("fact", True):
         srcs = set(ln.get("sources", []))
@@ -40,8 +43,9 @@ for i, ln in enumerate(ep.get("lines", []), 1):
                 errs.append(f"{i}行目: 絵 {p} がない")
 if len(sys.argv) > 2 and os.path.exists(sys.argv[2]):
     d = json.load(open(sys.argv[2], encoding="utf-8"))["duration"]
-    if not 25 <= d <= 60:
-        errs.append(f"動画が {d:.1f} 秒（25〜60秒に）")
+    hi = 37 if SHORT else 60
+    if not 25 <= d <= hi:
+        errs.append(f"動画が {d:.1f} 秒（25〜{hi}秒に）")
 for e in errs:
     print("NG", e)
 print("OK" if not errs else f"{len(errs)} 件の問題")
