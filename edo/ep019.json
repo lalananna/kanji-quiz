@@ -1,0 +1,183 @@
+{
+ "no": 19,
+ "title": "江戸の大晦日、借金取りから朝までトイレに隠れた",
+ "style": "manga",
+ "punch": [
+  "トイレで",
+  "年越し!?"
+ ],
+ "topline": "江戸の大晦日が必死すぎる",
+ "next": "元日は全員がいっせいに年をとる日",
+ "sources": {
+  "edog": {
+   "name": "江戸ガイド「大晦日といえば借金取り立て！」",
+   "url": "https://edo-g.com/blog/2016/12/new_year_holiday_season"
+  },
+  "haneda": {
+   "name": "羽田会の部屋「大晦日の借金攻防事情」",
+   "url": "https://ashitanojyo.cocolog-nifty.com/blog/2009/12/post-fd38.html"
+  },
+  "waraku": {
+   "name": "和樂web「大晦日とは？歴史や由来を3分で解説！」",
+   "url": "https://intojapanwaraku.com/culture/180351/"
+  },
+  "waraku2": {
+   "name": "和樂web「武士はバタバタ、商人はぐうぐう、江戸時代の元日」（森有貴子）",
+   "url": "https://intojapanwaraku.com/rock/culture-rock/62429/"
+  },
+  "gendai": {
+   "name": "現代ビジネス「江戸時代の忘年会」（神楽坂淳）",
+   "url": "https://gendai.media/articles/-/77886"
+  },
+  "saikaku": {
+   "name": "ゴールドオンライン「おおつごもり」（神永曉）",
+   "url": "https://gentosha-go.com/articles/-/11301"
+  },
+  "kake": {
+   "name": "ゴールドオンライン「借金には時効がある」（落語『掛取万歳』の紹介・森章太）",
+   "url": "https://gentosha-go.com/articles/-/35016"
+  },
+  "pedia": {
+   "name": "サードペディア百科事典「掛取万歳」",
+   "url": "https://pedia.3rd-in.co.jp/wiki/%E6%8E%9B%E5%8F%96%E4%B8%87%E6%AD%B3"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の大晦日、朝までトイレに隠れる人がいた！",
+   "voice": "江戸のおおみそか、朝までトイレに隠れる人がいた！",
+   "caption": "トイレで年越し!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "edog",
+    "haneda"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "なんでトイレ？実は、借金取りから逃げるため！",
+   "voice": "なんでトイレ？実は、しゃっきんとりから逃げるため！",
+   "caption": "借金取りから逃げろ",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "sources": [
+    "edog",
+    "haneda"
+   ]
+  },
+  {
+   "say": "しかも、朝日がのぼれば逃げきり成功で、",
+   "voice": "しかも、朝日がのぼれば逃げきり成功で、",
+   "caption": "朝日がのぼれば勝ち!?",
+   "shots": [
+    "sunrise"
+   ],
+   "sources": [
+    "edog",
+    "haneda"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "支払いは、半年も先にのびたんです！",
+   "voice": "支払いは、はんとしも先にのびたんです！",
+   "caption": "支払いは半年先!?",
+   "shots": [
+    "banzai"
+   ],
+   "sources": [
+    "haneda",
+    "waraku"
+   ]
+  },
+  {
+   "say": "江戸の買い物は「ツケ」。払うのは年に2回だけ。",
+   "voice": "江戸の買い物はツケ。払うのは年ににかいだけ。",
+   "caption": "払うのは年2回だけ",
+   "shots": [
+    "tsuke"
+   ],
+   "sources": [
+    "edog",
+    "haneda",
+    "waraku"
+   ]
+  },
+  {
+   "say": "だから大晦日は、お店の人が町じゅうを走る！",
+   "voice": "だからおおみそかは、お店の人がまちじゅうを走る！",
+   "caption": "お店の人も必死",
+   "shots": [
+    "run"
+   ],
+   "sources": [
+    "waraku",
+    "edog"
+   ]
+  },
+  {
+   "say": "客のほうは、仮病を使ったり居留守を使ったり。",
+   "voice": "客のほうは、けびょうを使ったり、いるすを使ったり。",
+   "caption": "仮病に居留守!?",
+   "shots": [
+    "sick",
+    "irusu"
+   ],
+   "sources": [
+    "edog",
+    "saikaku"
+   ]
+  },
+  {
+   "say": "落語には、死んだふりをする男まで出てきます！",
+   "voice": "らくごには、死んだふりをする男まで出てきます！",
+   "caption": "落語では死んだふり",
+   "shots": [
+    "rakugo"
+   ],
+   "sources": [
+    "kake",
+    "pedia"
+   ]
+  },
+  {
+   "say": "朝まで走ったお店の人は、元日はぐっすり寝正月。",
+   "voice": "朝まで走ったお店の人は、がんじつはぐっすり寝正月。",
+   "caption": "元日はぐっすり",
+   "shots": [
+    "sleep"
+   ],
+   "sources": [
+    "waraku2",
+    "gendai"
+   ]
+  },
+  {
+   "say": "次回は、元日に全員が年をとる話。フォローしてね！",
+   "voice": "次回は、がんじつに全員が年をとる話。フォローしてね！",
+   "caption": "次回：全員が年をとる日",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の大晦日が必死すぎる",
+  "words": [
+   "トイレで",
+   "年越し!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}

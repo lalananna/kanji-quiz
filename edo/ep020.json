@@ -1,0 +1,184 @@
+{
+ "no": 20,
+ "title": "江戸の赤ちゃん、生まれた次の日に2歳になった",
+ "style": "manga",
+ "punch": [
+  "次の日に",
+  "もう2歳!?"
+ ],
+ "topline": "江戸の年の数え方がすごい",
+ "next": "いい初夢を見るための「宝船の絵」",
+ "sources": {
+  "gendai": {
+   "name": "ブルーバックス「1月1日 満年齢を採用（1950年）」",
+   "url": "https://gendai.media/articles/-/69279"
+  },
+  "post": {
+   "name": "NEWSポストセブン「数え年と満年齢の本当の違い」（呉智英）",
+   "url": "https://www.news-postseven.com/archives/20200101_1514398.html"
+  },
+  "nao": {
+   "name": "国立天文台 暦Wiki「年齢」",
+   "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/CDD7C1C72F1C7AFA4C8A4CFA1A92FC7AFCEF0.html"
+  },
+  "nippon": {
+   "name": "nippon.com「Kazoedoshi」",
+   "url": "https://www.nippon.com/en/guide-to-japan/cs00087/"
+  },
+  "oggi": {
+   "name": "Oggi.jp「数え年とは？」",
+   "url": "https://oggi.jp/6570164"
+  },
+  "allabout": {
+   "name": "All About「お年玉とは？由来・意味」（三浦康子）",
+   "url": "https://allabout.co.jp/gm/gc/404101/"
+  },
+  "ndl": {
+   "name": "レファレンス協同データベース「江戸時代のお正月・お年玉」（近畿大学中央図書館）",
+   "url": "https://crd.ndl.go.jp/reference/entry/index.php?page=ref_view&id=1000283416"
+  },
+  "bday": {
+   "name": "BIRTHDAY.GIFT「誕生日祝いはいつから？」",
+   "url": "https://www.birthday.gift/birthday-japanese-history/"
+  },
+  "mee": {
+   "name": "meechoo「誕生日ってどうして祝うの？」",
+   "url": "https://meechoo.jp/article/863"
+  }
+ },
+ "lines": [
+  {
+   "say": "大晦日に生まれた赤ちゃんは、次の日もう2歳！",
+   "voice": "おおみそかに生まれた赤ちゃんは、次の日もう、にさい！",
+   "caption": "次の日にもう2歳!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "gendai",
+    "post"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "生まれてたった1日で？どういうこと？",
+   "voice": "生まれてたったいちにちで？どういうこと？",
+   "caption": "たった1日で？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "実は江戸では、元日に全員が年をとったんです！",
+   "voice": "実は江戸では、がんじつに全員が年をとったんです！",
+   "caption": "元日に全員が年をとる",
+   "shots": [
+    "crowd"
+   ],
+   "sources": [
+    "nao",
+    "nippon",
+    "oggi"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "おじいちゃんも子どもも、みんないっしょに1つ。",
+   "voice": "おじいちゃんも子どもも、みんないっしょにひとつ。",
+   "caption": "みんないっしょに＋1",
+   "shots": [
+    "family"
+   ],
+   "sources": [
+    "nao",
+    "nippon"
+   ]
+  },
+  {
+   "say": "しかも生まれたときは、0歳じゃなくて1歳。",
+   "voice": "しかも生まれたときは、ゼロさいじゃなくて、いっさい。",
+   "caption": "生まれたら1歳",
+   "shots": [
+    "baby"
+   ],
+   "sources": [
+    "nao",
+    "nippon",
+    "gendai"
+   ]
+  },
+  {
+   "say": "だから大晦日の赤ちゃんは、一晩で2歳！",
+   "voice": "だからおおみそかの赤ちゃんは、ひとばんで、にさい！",
+   "caption": "1＋1で2歳!?",
+   "shots": [
+    "girl_surprised"
+   ],
+   "sources": [
+    "gendai",
+    "post"
+   ]
+  },
+  {
+   "say": "年を運んでくるのは、お正月の神様で、",
+   "voice": "年を運んでくるのは、お正月の神様で、",
+   "caption": "年をくれる神様",
+   "shots": [
+    "kami"
+   ],
+   "sources": [
+    "oggi",
+    "post"
+   ]
+  },
+  {
+   "say": "神様のお餅を分けたのが、お年玉の始まりだとか。",
+   "voice": "神様のおもちを分けたのが、おとしだまの始まりだとか。",
+   "caption": "お年玉は餅だった!?",
+   "shots": [
+    "mochi"
+   ],
+   "sources": [
+    "allabout",
+    "ndl"
+   ]
+  },
+  {
+   "say": "誕生日を祝う習慣は、ほとんどなかったそうです。",
+   "voice": "誕生日を祝う習慣は、ほとんどなかったそうです。",
+   "caption": "誕生日は祝わない!?",
+   "shots": [
+    "girl_sad"
+   ],
+   "sources": [
+    "bday",
+    "mee"
+   ]
+  },
+  {
+   "say": "次回は、いい初夢を見るおまじない。フォローしてね！",
+   "voice": "次回は、いいはつゆめを見るおまじない。フォローしてね！",
+   "caption": "次回：初夢のおまじない",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の年の数え方がすごい",
+  "words": [
+   "次の日に",
+   "もう2歳!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}
