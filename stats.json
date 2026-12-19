@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:31+09:00",
+ "updated": "2026-12-19T09:53+09:00",
  "channels": [
   {
    "name": "lalan.anna2匹目",
@@ -24,7 +24,7 @@
     "engagementRate": 0.71,
     "views": 1134
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】生き物の難読漢字、全部読める？",
    "id": "001",
    "series": "漢字クイズ",
@@ -106,7 +106,7 @@
     "engagementRate": 0.19,
     "views": 1034
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】魚の難読漢字、全部読める？",
    "id": "002",
    "series": "漢字クイズ",
@@ -241,7 +241,7 @@
     "engagementRate": 0,
     "views": 410
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】鳥の難読漢字、全部読める？",
    "id": "004",
    "series": "漢字クイズ",
@@ -323,7 +323,7 @@
     "engagementRate": 0.56,
     "views": 533
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】食べ物の意外な正体、全問わかる？",
    "id": "z003",
    "series": "雑学クイズ",
@@ -458,7 +458,7 @@
     "engagementRate": 0.84,
     "views": 832
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】言葉の語源クイズ、全問わかる？",
    "id": "z005",
    "series": "雑学クイズ",
@@ -569,7 +569,7 @@
     "engagementRate": 0.92,
     "views": 544
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】「海」がつく動物の漢字、全部読める？",
    "id": "007",
    "series": "漢字クイズ",
@@ -593,7 +593,7 @@
     "engagementRate": 1.85,
     "views": 108
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】歴史の意外な雑学、全問わかる？",
    "id": "z007",
    "series": "雑学クイズ",
@@ -733,7 +733,7 @@
     "engagementRate": 0.59,
     "views": 1180
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】身近な道具の難読漢字、全部読める？",
    "id": "009",
    "series": "漢字クイズ",
@@ -786,7 +786,7 @@
     "engagementRate": 0.21,
     "views": 482
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】動物の体のふしぎ、全問わかる？",
    "id": "z009",
    "series": "雑学クイズ",
@@ -897,7 +897,7 @@
     "engagementRate": 0.16,
     "views": 1274
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】野菜と果物の難読漢字、全部読める？",
    "id": "011",
    "series": "漢字クイズ",
@@ -921,7 +921,7 @@
     "engagementRate": 0.54,
     "views": 1119
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】日本の地理クイズ、全問わかる？",
    "id": "z011",
    "series": "雑学クイズ",
@@ -1032,7 +1032,7 @@
     "engagementRate": 0.26,
     "views": 1154
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "宇宙人ポラ #1「目覚まし」",
    "id": "anime_s1_ep01",
    "series": "宇宙人ポラ",
@@ -1373,7 +1373,7 @@
     "engagementRate": 0.34,
     "views": 875
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】宇宙のふしぎ、全問わかる？",
    "id": "z013",
    "series": "雑学クイズ",
@@ -1482,9 +1482,9 @@
     "reactions": 6,
     "comments": 0,
     "engagementRate": 0.58,
-    "views": 1029
+    "views": 1030
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】虫へんの難読漢字、全部読める？",
    "id": "015",
    "series": "漢字クイズ",
@@ -1537,7 +1537,7 @@
     "engagementRate": 0.17,
     "views": 1165
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】身近なものの「なんで？」、全問わかる？",
    "id": "z015",
    "series": "雑学クイズ",
@@ -1648,7 +1648,7 @@
     "engagementRate": 0.86,
     "views": 811
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】花の難読漢字 その2、全部読める？",
    "id": "017",
    "series": "漢字クイズ",
@@ -1701,7 +1701,7 @@
     "engagementRate": 0.5,
     "views": 1207
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】食べ物のびっくり雑学、全問わかる？",
    "id": "z017",
    "series": "雑学クイズ",
@@ -1812,7 +1812,7 @@
     "engagementRate": 0.64,
     "views": 936
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】薬味の難読漢字、全部読める？",
    "id": "019",
    "series": "漢字クイズ",
@@ -1865,7 +1865,7 @@
     "engagementRate": 0.37,
     "views": 806
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】ポルトガル語から来た言葉、全問わかる？",
    "id": "z019",
    "series": "雑学クイズ",
@@ -1973,10 +1973,10 @@
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 0.26,
-    "views": 784
+    "engagementRate": 0.25,
+    "views": 785
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】体の部分の難読漢字、全部読める？",
    "id": "021",
    "series": "漢字クイズ",
@@ -2000,7 +2000,7 @@
     "engagementRate": 0.85,
     "views": 1060
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】冬の雑学、全問わかる？",
    "id": "z021",
    "series": "雑学クイズ",
@@ -2140,7 +2140,7 @@
     "engagementRate": 0.29,
     "views": 1019
    },
-   "metrics_at": "2026-12-17T13:25:06.335Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【漢字クイズ】小さな動物の難読漢字、全部読める？",
    "id": "023",
    "series": "漢字クイズ",
@@ -2164,7 +2164,7 @@
     "engagementRate": 0,
     "views": 398
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "宇宙人ポラ #2「じゅうでん」",
    "id": "anime_s1_ep02",
    "series": "宇宙人ポラ",
@@ -2209,10 +2209,10 @@
    "metrics": {
     "reactions": 8,
     "comments": 2,
-    "engagementRate": 1.22,
-    "views": 821
+    "engagementRate": 1.21,
+    "views": 824
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】鳥のふしぎ雑学、全問わかる？",
    "id": "z023",
    "series": "雑学クイズ",
@@ -2393,9 +2393,9 @@
     "reactions": 1,
     "comments": 0,
     "engagementRate": 0.13,
-    "views": 769
+    "views": 772
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.826Z",
    "title": "【雑学クイズ】海の生き物の雑学、全問わかる？",
    "id": "z025",
    "series": "雑学クイズ",
@@ -2477,7 +2477,7 @@
     "engagementRate": 0,
     "views": 4
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.825Z",
    "title": "【雑学クイズ】知ってたら自慢できる30問！何問わかる？【総集編 #1】",
    "id": "long_zatsugaku_20261212",
    "series": "総集編",
@@ -2599,10 +2599,10 @@
    "metrics": {
     "reactions": 9,
     "comments": 0,
-    "engagementRate": 0.62,
-    "views": 1463
+    "engagementRate": 0.61,
+    "views": 1467
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.825Z",
    "title": "大トロ、江戸ではゴミだった【江戸の常識 #1】",
    "id": "edo_ep001",
    "series": "江戸の常識",
@@ -2643,9 +2643,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 20
+    "views": 24
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.825Z",
    "title": "江戸の寿司、屋台の立ち食いだった【江戸の常識 #2】",
    "id": "edo_ep002",
    "series": "江戸の常識",
@@ -2661,10 +2661,10 @@
    "metrics": {
     "reactions": 17,
     "comments": 0,
-    "engagementRate": 1.38,
-    "views": 1232
+    "engagementRate": 1.37,
+    "views": 1238
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.825Z",
    "title": "江戸の銭湯、男女いっしょだった【江戸の常識 #3】",
    "id": "edo_ep003",
    "series": "江戸の常識",
@@ -2728,10 +2728,10 @@
    "metrics": {
     "reactions": 10,
     "comments": 1,
-    "engagementRate": 1.06,
-    "views": 1041
+    "engagementRate": 1.05,
+    "views": 1045
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.825Z",
    "title": "江戸の1時間、季節で長さが変わった【江戸の常識 #4】",
    "id": "edo_ep004",
    "series": "江戸の常識",
@@ -2747,10 +2747,10 @@
    "metrics": {
     "reactions": 14,
     "comments": 0,
-    "engagementRate": 1.35,
-    "views": 1038
+    "engagementRate": 1.34,
+    "views": 1042
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.825Z",
    "title": "江戸では、かまどの灰が売れた"
   },
   {
@@ -2875,10 +2875,10 @@
    "metrics": {
     "reactions": 8,
     "comments": 0,
-    "engagementRate": 0.83,
-    "views": 969
+    "engagementRate": 0.82,
+    "views": 973
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.825Z",
    "title": "江戸の歯ブラシ、木の枝だった【江戸の常識 #8】",
    "id": "edo_ep008v2",
    "series": "江戸の常識",
@@ -2959,12 +2959,12 @@
    "status": "sent",
    "error": null,
    "metrics": {
-    "reactions": 2,
+    "reactions": 5,
     "comments": 0,
-    "engagementRate": 0.56,
-    "views": 354
+    "engagementRate": 0.51,
+    "views": 978
    },
-   "metrics_at": "2026-12-17T13:25:06.334Z",
+   "metrics_at": "2026-12-18T16:30:05.825Z",
    "title": "江戸のゆで卵、そばより高かった【江戸の常識 #10】",
    "id": "edo_ep010v2",
    "series": "江戸の常識",
