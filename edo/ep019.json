@@ -111,7 +111,8 @@
    "voice": "だからおおみそかは、お店の人がまちじゅうを走る！",
    "caption": "お店の人も必死",
    "shots": [
-    "run"
+    "run",
+    "run_w"
    ],
    "sources": [
     "waraku",
@@ -136,7 +137,8 @@
    "voice": "らくごには、死んだふりをする男まで出てきます！",
    "caption": "落語では死んだふり",
    "shots": [
-    "rakugo"
+    "rakugo",
+    "playdead"
    ],
    "sources": [
     "kake",
