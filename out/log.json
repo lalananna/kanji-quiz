@@ -1,0 +1,742 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 19010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching inside a small wooden outhouse, hugging own knees, scared, sweating, flying sweatdrops, wide eyes, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, wooden plank walls, sunlight through gaps, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden door"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 19011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching inside a small wooden outhouse, hugging own knees, scared, sweating, flying sweatdrops, wide eyes, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, wooden plank walls, sunlight through gaps, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in a striped robe"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 19012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching inside a small wooden outhouse, hugging own knees, scared, sweating, flying sweatdrops, wide eyes, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, wooden plank walls, sunlight through gaps, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden door"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 19013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching inside a small wooden outhouse, hugging own knees, scared, sweating, flying sweatdrops, wide eyes, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, wooden plank walls, sunlight through gaps, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dried fish"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 19014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching inside a small wooden outhouse, hugging own knees, scared, sweating, flying sweatdrops, wide eyes, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, wooden plank walls, sunlight through gaps, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden wall"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 19015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching inside a small wooden outhouse, hugging own knees, scared, sweating, flying sweatdrops, wide eyes, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, wooden plank walls, sunlight through gaps, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Tofu"
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 19016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching inside a small wooden outhouse, hugging own knees, scared, sweating, flying sweatdrops, wide eyes, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, wooden plank walls, sunlight through gaps, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A boy with blue eyes and a ponytail."
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 19017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching inside a small wooden outhouse, hugging own knees, scared, sweating, flying sweatdrops, wide eyes, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, wooden plank walls, sunlight through gaps, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden door"
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 19020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "peeking out from behind a wooden plank door, scared face, sweating, nervous, wide eyes, hiding, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, small wooden shed, sunlight, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man with a ponytail and a green robe."
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 19021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "peeking out from behind a wooden plank door, scared face, sweating, nervous, wide eyes, hiding, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, small wooden shed, sunlight, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden door"
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 19022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "peeking out from behind a wooden plank door, scared face, sweating, nervous, wide eyes, hiding, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, small wooden shed, sunlight, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden door"
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 19023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "peeking out from behind a wooden plank door, scared face, sweating, nervous, wide eyes, hiding, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, small wooden shed, sunlight, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A boy in a kimono"
+  },
+  {
+   "file": "cover_b_4.jpg",
+   "id": "cover_b",
+   "seed": 19024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "peeking out from behind a wooden plank door, scared face, sweating, nervous, wide eyes, hiding, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, small wooden shed, sunlight, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green robe"
+  },
+  {
+   "file": "cover_b_5.jpg",
+   "id": "cover_b",
+   "seed": 19025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "peeking out from behind a wooden plank door, scared face, sweating, nervous, wide eyes, hiding, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, small wooden shed, sunlight, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "tree"
+  },
+  {
+   "file": "cover_b_6.jpg",
+   "id": "cover_b",
+   "seed": 19026,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "peeking out from behind a wooden plank door, scared face, sweating, nervous, wide eyes, hiding, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, small wooden shed, sunlight, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden pole"
+  },
+  {
+   "file": "cover_b_7.jpg",
+   "id": "cover_b",
+   "seed": 19027,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "peeking out from behind a wooden plank door, scared face, sweating, nervous, wide eyes, hiding, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, green kimono, small wooden shed, sunlight, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden door"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 19030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, raised eyebrow, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with yellow flowers"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 19031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, raised eyebrow, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green eyes, yellow kimono"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 19032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, raised eyebrow, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Yellow kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 19033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, raised eyebrow, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green tea"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 19034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, raised eyebrow, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green eyes, yellow kimono"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 19035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, raised eyebrow, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green eyes, yellow kimono"
+  },
+  {
+   "file": "sunrise_0.jpg",
+   "id": "sunrise",
+   "seed": 19040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, sunrise, huge bright golden morning sun rising, sun rays, orange and light blue sky, rows of japanese tiled roofs, mount fuji, bright morning, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji"
+  },
+  {
+   "file": "sunrise_1.jpg",
+   "id": "sunrise",
+   "seed": 19041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, sunrise, huge bright golden morning sun rising, sun rays, orange and light blue sky, rows of japanese tiled roofs, mount fuji, bright morning, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji"
+  },
+  {
+   "file": "sunrise_2.jpg",
+   "id": "sunrise",
+   "seed": 19042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, sunrise, huge bright golden morning sun rising, sun rays, orange and light blue sky, rows of japanese tiled roofs, mount fuji, bright morning, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji"
+  },
+  {
+   "file": "sunrise_3.jpg",
+   "id": "sunrise",
+   "seed": 19043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, sunrise, huge bright golden morning sun rising, sun rays, orange and light blue sky, rows of japanese tiled roofs, mount fuji, bright morning, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji"
+  },
+  {
+   "file": "sunrise_4.jpg",
+   "id": "sunrise",
+   "seed": 19044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, sunrise, huge bright golden morning sun rising, sun rays, orange and light blue sky, rows of japanese tiled roofs, mount fuji, bright morning, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji"
+  },
+  {
+   "file": "banzai_0.jpg",
+   "id": "banzai",
+   "seed": 19050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, both arms raised, cheering, tears of joy, wide open mouth smile, morning sun behind, sun rays, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "banzai_1.jpg",
+   "id": "banzai",
+   "seed": 19051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, both arms raised, cheering, tears of joy, wide open mouth smile, morning sun behind, sun rays, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "banzai_2.jpg",
+   "id": "banzai",
+   "seed": 19052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, both arms raised, cheering, tears of joy, wide open mouth smile, morning sun behind, sun rays, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Grilled eel kabayaki on skewers"
+  },
+  {
+   "file": "banzai_3.jpg",
+   "id": "banzai",
+   "seed": 19053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, both arms raised, cheering, tears of joy, wide open mouth smile, morning sun behind, sun rays, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestlers"
+  },
+  {
+   "file": "banzai_4.jpg",
+   "id": "banzai",
+   "seed": 19054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, both arms raised, cheering, tears of joy, wide open mouth smile, morning sun behind, sun rays, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "banzai_5.jpg",
+   "id": "banzai",
+   "seed": 19055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue striped kimono, both arms raised, cheering, tears of joy, wide open mouth smile, morning sun behind, sun rays, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "tsuke_0.jpg",
+   "id": "tsuke",
+   "seed": 19060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, japanese merchant shop, shopkeeper man with chonmage topknot writing with a brush in a paper ledger book, customer man with chonmage topknot carrying a sake barrel, smile, wooden shelves, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "tsuke_1.jpg",
+   "id": "tsuke",
+   "seed": 19061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, japanese merchant shop, shopkeeper man with chonmage topknot writing with a brush in a paper ledger book, customer man with chonmage topknot carrying a sake barrel, smile, wooden shelves, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Barrel of sake"
+  },
+  {
+   "file": "tsuke_2.jpg",
+   "id": "tsuke",
+   "seed": 19062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, japanese merchant shop, shopkeeper man with chonmage topknot writing with a brush in a paper ledger book, customer man with chonmage topknot carrying a sake barrel, smile, wooden shelves, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese sake barrels"
+  },
+  {
+   "file": "tsuke_3.jpg",
+   "id": "tsuke",
+   "seed": 19063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, japanese merchant shop, shopkeeper man with chonmage topknot writing with a brush in a paper ledger book, customer man with chonmage topknot carrying a sake barrel, smile, wooden shelves, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue pottery"
+  },
+  {
+   "file": "tsuke_4.jpg",
+   "id": "tsuke",
+   "seed": 19064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, japanese merchant shop, shopkeeper man with chonmage topknot writing with a brush in a paper ledger book, customer man with chonmage topknot carrying a sake barrel, smile, wooden shelves, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "tsuke_5.jpg",
+   "id": "tsuke",
+   "seed": 19065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, japanese merchant shop, shopkeeper man with chonmage topknot writing with a brush in a paper ledger book, customer man with chonmage topknot carrying a sake barrel, smile, wooden shelves, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese sake in wooden barrels"
+  },
+  {
+   "file": "run_0.jpg",
+   "id": "run",
+   "seed": 19070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, running toward viewer, hurrying, desperate, sweating, open mouth, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, dark blue apron, brown kimono, speed lines, dust cloud, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, dynamic angle, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in a robe, possibly a samurai, is depicted in a dynamic pose."
+  },
+  {
+   "file": "run_1.jpg",
+   "id": "run",
+   "seed": 19071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, running toward viewer, hurrying, desperate, sweating, open mouth, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, dark blue apron, brown kimono, speed lines, dust cloud, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, dynamic angle, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in traditional clothing, possibly a samurai."
+  },
+  {
+   "file": "run_2.jpg",
+   "id": "run",
+   "seed": 19072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, running toward viewer, hurrying, desperate, sweating, open mouth, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, dark blue apron, brown kimono, speed lines, dust cloud, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, dynamic angle, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in traditional clothing with a red headband and a red and blue robe."
+  },
+  {
+   "file": "run_3.jpg",
+   "id": "run",
+   "seed": 19073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, running toward viewer, hurrying, desperate, sweating, open mouth, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, dark blue apron, brown kimono, speed lines, dust cloud, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, dynamic angle, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A samurai and a ninja running"
+  },
+  {
+   "file": "run_4.jpg",
+   "id": "run",
+   "seed": 19074,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, running toward viewer, hurrying, desperate, sweating, open mouth, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, dark blue apron, brown kimono, speed lines, dust cloud, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, dynamic angle, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in traditional clothing, likely a samurai."
+  },
+  {
+   "file": "run_5.jpg",
+   "id": "run",
+   "seed": 19075,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, running toward viewer, hurrying, desperate, sweating, open mouth, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, dark blue apron, brown kimono, speed lines, dust cloud, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, dynamic angle, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in traditional clothing running"
+  },
+  {
+   "file": "run_w_0.jpg",
+   "id": "run_w",
+   "seed": 19080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, running, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, serious determined expression, sweatdrop, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "run_w_1.jpg",
+   "id": "run_w",
+   "seed": 19081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, running, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, serious determined expression, sweatdrop, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple Robe Man"
+  },
+  {
+   "file": "run_w_2.jpg",
+   "id": "run_w",
+   "seed": 19082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, running, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, serious determined expression, sweatdrop, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple-haired man in kimono"
+  },
+  {
+   "file": "run_w_3.jpg",
+   "id": "run_w",
+   "seed": 19083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, running, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, serious determined expression, sweatdrop, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple Robe and Belt"
+  },
+  {
+   "file": "run_w_4.jpg",
+   "id": "run_w",
+   "seed": 19084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, running, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, serious determined expression, sweatdrop, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple robe"
+  },
+  {
+   "file": "run_w_5.jpg",
+   "id": "run_w",
+   "seed": 19085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, running, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, serious determined expression, sweatdrop, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple Robe Man"
+  },
+  {
+   "file": "sick_0.jpg",
+   "id": "sick",
+   "seed": 19090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying in futon, pretending to be sick, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, wet cloth on forehead, blanket up to chin, awkward smile, sweatdrop, looking away, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "sick_1.jpg",
+   "id": "sick",
+   "seed": 19091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying in futon, pretending to be sick, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, wet cloth on forehead, blanket up to chin, awkward smile, sweatdrop, looking away, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue-haired man with purple scarf"
+  },
+  {
+   "file": "sick_2.jpg",
+   "id": "sick",
+   "seed": 19092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying in futon, pretending to be sick, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, wet cloth on forehead, blanket up to chin, awkward smile, sweatdrop, looking away, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese man in traditional clothing"
+  },
+  {
+   "file": "sick_3.jpg",
+   "id": "sick",
+   "seed": 19093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying in futon, pretending to be sick, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, wet cloth on forehead, blanket up to chin, awkward smile, sweatdrop, looking away, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man lying on a tatami mat"
+  },
+  {
+   "file": "sick_4.jpg",
+   "id": "sick",
+   "seed": 19094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying in futon, pretending to be sick, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, wet cloth on forehead, blanket up to chin, awkward smile, sweatdrop, looking away, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "sick_5.jpg",
+   "id": "sick",
+   "seed": 19095,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying in futon, pretending to be sick, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, wet cloth on forehead, blanket up to chin, awkward smile, sweatdrop, looking away, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese man in traditional clothing"
+  },
+  {
+   "file": "irusu_0.jpg",
+   "id": "irusu",
+   "seed": 19100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching low behind a folding screen, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, holding breath, sweating, cheeks puffed, hand over own mouth, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "irusu_1.jpg",
+   "id": "irusu",
+   "seed": 19101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching low behind a folding screen, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, holding breath, sweating, cheeks puffed, hand over own mouth, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese man in traditional clothing"
+  },
+  {
+   "file": "irusu_2.jpg",
+   "id": "irusu",
+   "seed": 19102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching low behind a folding screen, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, holding breath, sweating, cheeks puffed, hand over own mouth, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "irusu_3.jpg",
+   "id": "irusu",
+   "seed": 19103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching low behind a folding screen, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, holding breath, sweating, cheeks puffed, hand over own mouth, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "irusu_4.jpg",
+   "id": "irusu",
+   "seed": 19104,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching low behind a folding screen, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, holding breath, sweating, cheeks puffed, hand over own mouth, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "irusu_5.jpg",
+   "id": "irusu",
+   "seed": 19105,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "hiding, crouching low behind a folding screen, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, holding breath, sweating, cheeks puffed, hand over own mouth, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese man in traditional clothing"
+  },
+  {
+   "file": "irusu_w_0.jpg",
+   "id": "irusu_w",
+   "seed": 19110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, arms crossed, annoyed, frown, standing in front of closed wooden sliding door, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple flowers"
+  },
+  {
+   "file": "irusu_w_1.jpg",
+   "id": "irusu_w",
+   "seed": 19111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, arms crossed, annoyed, frown, standing in front of closed wooden sliding door, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple robe"
+  },
+  {
+   "file": "irusu_w_2.jpg",
+   "id": "irusu_w",
+   "seed": 19112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, arms crossed, annoyed, frown, standing in front of closed wooden sliding door, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple Robe"
+  },
+  {
+   "file": "irusu_w_3.jpg",
+   "id": "irusu_w",
+   "seed": 19113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, arms crossed, annoyed, frown, standing in front of closed wooden sliding door, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple Robe"
+  },
+  {
+   "file": "irusu_w_4.jpg",
+   "id": "irusu_w",
+   "seed": 19114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, broad shoulders, closed kimono, neat collar, black hair tied in a low ponytail at the back, violet eyes, mole under eye, pale lavender kimono with dark purple haori, arms crossed, annoyed, frown, standing in front of closed wooden sliding door, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "rakugo_0.jpg",
+   "id": "rakugo",
+   "seed": 19120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, rakugo storyteller, japanese man sitting seiza on a purple cushion on stage, black kimono and haori, comical exaggerated face, open mouth, holding closed folding fan, gold folding screen behind, bright stage, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Book"
+  },
+  {
+   "file": "rakugo_1.jpg",
+   "id": "rakugo",
+   "seed": 19121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, rakugo storyteller, japanese man sitting seiza on a purple cushion on stage, black kimono and haori, comical exaggerated face, open mouth, holding closed folding fan, gold folding screen behind, bright stage, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple pillow"
+  },
+  {
+   "file": "rakugo_2.jpg",
+   "id": "rakugo",
+   "seed": 19122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, rakugo storyteller, japanese man sitting seiza on a purple cushion on stage, black kimono and haori, comical exaggerated face, open mouth, holding closed folding fan, gold folding screen behind, bright stage, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba"
+  },
+  {
+   "file": "rakugo_3.jpg",
+   "id": "rakugo",
+   "seed": 19123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, rakugo storyteller, japanese man sitting seiza on a purple cushion on stage, black kimono and haori, comical exaggerated face, open mouth, holding closed folding fan, gold folding screen behind, bright stage, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple pillow"
+  },
+  {
+   "file": "rakugo_4.jpg",
+   "id": "rakugo",
+   "seed": 19124,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, rakugo storyteller, japanese man sitting seiza on a purple cushion on stage, black kimono and haori, comical exaggerated face, open mouth, holding closed folding fan, gold folding screen behind, bright stage, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi roll"
+  },
+  {
+   "file": "rakugo_5.jpg",
+   "id": "rakugo",
+   "seed": 19125,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, rakugo storyteller, japanese man sitting seiza on a purple cushion on stage, black kimono and haori, comical exaggerated face, open mouth, holding closed folding fan, gold folding screen behind, bright stage, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sitting man in kimono with chopsticks"
+  },
+  {
+   "file": "rakugo_b_0.jpg",
+   "id": "rakugo_b",
+   "seed": 19130,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying on back on tatami, playing dead, white cloth covering forehead, one eye open, sweating, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue kimono, comical, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue robe, white belt"
+  },
+  {
+   "file": "rakugo_b_1.jpg",
+   "id": "rakugo_b",
+   "seed": 19131,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying on back on tatami, playing dead, white cloth covering forehead, one eye open, sweating, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue kimono, comical, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White ball"
+  },
+  {
+   "file": "rakugo_b_2.jpg",
+   "id": "rakugo_b",
+   "seed": 19132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying on back on tatami, playing dead, white cloth covering forehead, one eye open, sweating, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue kimono, comical, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Tofu and rice"
+  },
+  {
+   "file": "rakugo_b_3.jpg",
+   "id": "rakugo_b",
+   "seed": 19133,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying on back on tatami, playing dead, white cloth covering forehead, one eye open, sweating, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue kimono, comical, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "mask and lantern"
+  },
+  {
+   "file": "rakugo_b_4.jpg",
+   "id": "rakugo_b",
+   "seed": 19134,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying on back on tatami, playing dead, white cloth covering forehead, one eye open, sweating, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue kimono, comical, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue Robe and Children"
+  },
+  {
+   "file": "rakugo_b_5.jpg",
+   "id": "rakugo_b",
+   "seed": 19135,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "lying on back on tatami, playing dead, white cloth covering forehead, one eye open, sweating, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, blue kimono, comical, japanese room, shouji, tatami, sunlight, from above, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Tofu"
+  },
+  {
+   "file": "sleep_0.jpg",
+   "id": "sleep",
+   "seed": 19140,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "sleeping happily in futon, closed eyes, drooling, snot bubble, smile, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, striped blanket, japanese room, shouji, tatami, sunlight, morning light, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mouth with food"
+  },
+  {
+   "file": "sleep_1.jpg",
+   "id": "sleep",
+   "seed": 19141,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "sleeping happily in futon, closed eyes, drooling, snot bubble, smile, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, striped blanket, japanese room, shouji, tatami, sunlight, morning light, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "sleep_2.jpg",
+   "id": "sleep",
+   "seed": 19142,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "sleeping happily in futon, closed eyes, drooling, snot bubble, smile, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, striped blanket, japanese room, shouji, tatami, sunlight, morning light, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "sleep_3.jpg",
+   "id": "sleep",
+   "seed": 19143,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "sleeping happily in futon, closed eyes, drooling, snot bubble, smile, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, striped blanket, japanese room, shouji, tatami, sunlight, morning light, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pillow"
+  },
+  {
+   "file": "sleep_4.jpg",
+   "id": "sleep",
+   "seed": 19144,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "sleeping happily in futon, closed eyes, drooling, snot bubble, smile, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, striped blanket, japanese room, shouji, tatami, sunlight, morning light, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pillow"
+  },
+  {
+   "file": "sleep_5.jpg",
+   "id": "sleep",
+   "seed": 19145,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "sleeping happily in futon, closed eyes, drooling, snot bubble, smile, 1boy, cheerful middle-aged japanese townsman man with chonmage topknot hairstyle, shaved forehead, striped blanket, japanese room, shouji, tatami, sunlight, morning light, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 19150,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Yellow kimono"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 19151,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Yellow kimono"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 19152,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green chrysanthemum kimono"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 19153,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green-eyed girl in kimono"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 19154,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Yellow kimono"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 19155,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, big smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, chestnut brown hair in side bun, green eyes, bright orange kimono with chrysanthemum pattern, green obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green-eyed girl in kimono"
+  }
+ ],
+ "sec": 2599.3292310237885
+}
