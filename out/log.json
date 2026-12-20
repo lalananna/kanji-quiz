@@ -1,0 +1,892 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 22010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, smug proud face, big sparkling eyes, red collar with gold bell, sitting on pile of gold koban coins, golden sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Maneki Neko with coins"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 22011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, smug proud face, big sparkling eyes, red collar with gold bell, sitting on pile of gold koban coins, golden sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 22012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, smug proud face, big sparkling eyes, red collar with gold bell, sitting on pile of gold koban coins, golden sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins and cat"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 22013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, smug proud face, big sparkling eyes, red collar with gold bell, sitting on pile of gold koban coins, golden sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins and cat"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 22014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, smug proud face, big sparkling eyes, red collar with gold bell, sitting on pile of gold koban coins, golden sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 22015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, smug proud face, big sparkling eyes, red collar with gold bell, sitting on pile of gold koban coins, golden sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Maneki Neko with coins"
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 22016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, smug proud face, big sparkling eyes, red collar with gold bell, sitting on pile of gold koban coins, golden sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins and cat"
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 22017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, smug proud face, big sparkling eyes, red collar with gold bell, sitting on pile of gold koban coins, golden sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins and cat"
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 22021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, huge surprised eyes, open mouth, red collar with gold bell, face close-up, gold coins flying, golden sparkles, bright yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins and a cat"
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 22022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, huge surprised eyes, open mouth, red collar with gold bell, face close-up, gold coins flying, golden sparkles, bright yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins falling"
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 22023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, huge surprised eyes, open mouth, red collar with gold bell, face close-up, gold coins flying, golden sparkles, bright yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins"
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 22024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, huge surprised eyes, open mouth, red collar with gold bell, face close-up, gold coins flying, golden sparkles, bright yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cats and cheese balls"
+  },
+  {
+   "file": "cover_b_4.jpg",
+   "id": "cover_b",
+   "seed": 22025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, huge surprised eyes, open mouth, red collar with gold bell, face close-up, gold coins flying, golden sparkles, bright yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins and bell"
+  },
+  {
+   "file": "cover_b_5.jpg",
+   "id": "cover_b",
+   "seed": 22026,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, huge surprised eyes, open mouth, red collar with gold bell, face close-up, gold coins flying, golden sparkles, bright yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins falling on cat"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 22032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, finger on chin, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 22033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, finger on chin, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with black accents"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 22034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, finger on chin, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 22035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, finger on chin, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with black hair"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 22036,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, finger on chin, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 22037,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, finger on chin, question mark, open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with flowers"
+  },
+  {
+   "file": "hunt_0.jpg",
+   "id": "hunt",
+   "seed": 22043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, pouncing, leaping, dynamic pose, determined eyes, small gray mouse running away, speed lines, japanese room, tatami, shouji, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat"
+  },
+  {
+   "file": "hunt_1.jpg",
+   "id": "hunt",
+   "seed": 22044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, pouncing, leaping, dynamic pose, determined eyes, small gray mouse running away, speed lines, japanese room, tatami, shouji, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Jumping cat"
+  },
+  {
+   "file": "hunt_2.jpg",
+   "id": "hunt",
+   "seed": 22045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, pouncing, leaping, dynamic pose, determined eyes, small gray mouse running away, speed lines, japanese room, tatami, shouji, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cat with tail up"
+  },
+  {
+   "file": "hunt_3.jpg",
+   "id": "hunt",
+   "seed": 22046,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, pouncing, leaping, dynamic pose, determined eyes, small gray mouse running away, speed lines, japanese room, tatami, shouji, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat"
+  },
+  {
+   "file": "hunt_4.jpg",
+   "id": "hunt",
+   "seed": 22047,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, pouncing, leaping, dynamic pose, determined eyes, small gray mouse running away, speed lines, japanese room, tatami, shouji, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat jumping"
+  },
+  {
+   "file": "hunt_5.jpg",
+   "id": "hunt",
+   "seed": 22048,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, pouncing, leaping, dynamic pose, determined eyes, small gray mouse running away, speed lines, japanese room, tatami, shouji, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat stretching on tatami mat"
+  },
+  {
+   "file": "hunt_6.jpg",
+   "id": "hunt",
+   "seed": 22049,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, pouncing, leaping, dynamic pose, determined eyes, small gray mouse running away, speed lines, japanese room, tatami, shouji, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat stretching on tatami mat"
+  },
+  {
+   "file": "hunt_7.jpg",
+   "id": "hunt",
+   "seed": 22050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, pouncing, leaping, dynamic pose, determined eyes, small gray mouse running away, speed lines, japanese room, tatami, shouji, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat"
+  },
+  {
+   "file": "horse_0.jpg",
+   "id": "horse",
+   "seed": 22054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, brown horse, standing, side view, full body, surprised funny face, rope halter, japanese farmhouse, thatched roof, green field, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Horse"
+  },
+  {
+   "file": "horse_1.jpg",
+   "id": "horse",
+   "seed": 22055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, brown horse, standing, side view, full body, surprised funny face, rope halter, japanese farmhouse, thatched roof, green field, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "horse"
+  },
+  {
+   "file": "horse_2.jpg",
+   "id": "horse",
+   "seed": 22056,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, brown horse, standing, side view, full body, surprised funny face, rope halter, japanese farmhouse, thatched roof, green field, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Horse"
+  },
+  {
+   "file": "horse_3.jpg",
+   "id": "horse",
+   "seed": 22057,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, brown horse, standing, side view, full body, surprised funny face, rope halter, japanese farmhouse, thatched roof, green field, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Brown horse tied to stable"
+  },
+  {
+   "file": "horse_4.jpg",
+   "id": "horse",
+   "seed": 22058,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, brown horse, standing, side view, full body, surprised funny face, rope halter, japanese farmhouse, thatched roof, green field, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Horse"
+  },
+  {
+   "file": "horse_5.jpg",
+   "id": "horse",
+   "seed": 22059,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, brown horse, standing, side view, full body, surprised funny face, rope halter, japanese farmhouse, thatched roof, green field, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "horse"
+  },
+  {
+   "file": "mouse_0.jpg",
+   "id": "mouse",
+   "seed": 22065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cute gray mouse, holding a white oval silk cocoon, mischievous smile, big eyes, bamboo basket of white cocoons, wooden room, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "chinchilla"
+  },
+  {
+   "file": "mouse_1.jpg",
+   "id": "mouse",
+   "seed": 22066,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cute gray mouse, holding a white oval silk cocoon, mischievous smile, big eyes, bamboo basket of white cocoons, wooden room, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mouse with yarn ball"
+  },
+  {
+   "file": "mouse_2.jpg",
+   "id": "mouse",
+   "seed": 22067,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cute gray mouse, holding a white oval silk cocoon, mischievous smile, big eyes, bamboo basket of white cocoons, wooden room, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "basket of rice"
+  },
+  {
+   "file": "mouse_3.jpg",
+   "id": "mouse",
+   "seed": 22068,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cute gray mouse, holding a white oval silk cocoon, mischievous smile, big eyes, bamboo basket of white cocoons, wooden room, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mouse in yarn ball"
+  },
+  {
+   "file": "mouse_4.jpg",
+   "id": "mouse",
+   "seed": 22069,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cute gray mouse, holding a white oval silk cocoon, mischievous smile, big eyes, bamboo basket of white cocoons, wooden room, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mouse wrapped in a cocoon"
+  },
+  {
+   "file": "mouse_5.jpg",
+   "id": "mouse",
+   "seed": 22070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cute gray mouse, holding a white oval silk cocoon, mischievous smile, big eyes, bamboo basket of white cocoons, wooden room, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Baked rice balls"
+  },
+  {
+   "file": "mouse_6.jpg",
+   "id": "mouse",
+   "seed": 22071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cute gray mouse, holding a white oval silk cocoon, mischievous smile, big eyes, bamboo basket of white cocoons, wooden room, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Egg"
+  },
+  {
+   "file": "mouse_7.jpg",
+   "id": "mouse",
+   "seed": 22072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cute gray mouse, holding a white oval silk cocoon, mischievous smile, big eyes, bamboo basket of white cocoons, wooden room, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Pumpkin"
+  },
+  {
+   "file": "guard_0.jpg",
+   "id": "guard",
+   "seed": 22087,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, sitting proudly, chest out, confident face, red collar with gold bell, beside bamboo baskets full of white cocoons, japanese wooden farmhouse interior, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Baked rice balls"
+  },
+  {
+   "file": "guard_1.jpg",
+   "id": "guard",
+   "seed": 22088,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, sitting proudly, chest out, confident face, red collar with gold bell, beside bamboo baskets full of white cocoons, japanese wooden farmhouse interior, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Eggs"
+  },
+  {
+   "file": "guard_2.jpg",
+   "id": "guard",
+   "seed": 22089,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, sitting proudly, chest out, confident face, red collar with gold bell, beside bamboo baskets full of white cocoons, japanese wooden farmhouse interior, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "basket of eggs"
+  },
+  {
+   "file": "guard_3.jpg",
+   "id": "guard",
+   "seed": 22090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, sitting proudly, chest out, confident face, red collar with gold bell, beside bamboo baskets full of white cocoons, japanese wooden farmhouse interior, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Baked buns"
+  },
+  {
+   "file": "guard_4.jpg",
+   "id": "guard",
+   "seed": 22091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, sitting proudly, chest out, confident face, red collar with gold bell, beside bamboo baskets full of white cocoons, japanese wooden farmhouse interior, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Baked eggs"
+  },
+  {
+   "file": "guard_5.jpg",
+   "id": "guard",
+   "seed": 22092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, sitting proudly, chest out, confident face, red collar with gold bell, beside bamboo baskets full of white cocoons, japanese wooden farmhouse interior, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Basket of eggs"
+  },
+  {
+   "file": "guard_6.jpg",
+   "id": "guard",
+   "seed": 22093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, sitting proudly, chest out, confident face, red collar with gold bell, beside bamboo baskets full of white cocoons, japanese wooden farmhouse interior, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat with red collar and bell"
+  },
+  {
+   "file": "guard_7.jpg",
+   "id": "guard",
+   "seed": 22094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, sitting proudly, chest out, confident face, red collar with gold bell, beside bamboo baskets full of white cocoons, japanese wooden farmhouse interior, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat with red collar and bell"
+  },
+  {
+   "file": "silk_0.jpg",
+   "id": "silk",
+   "seed": 22098,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, adult woman, young japanese woman, black hair in japanese bun hairstyle, happy smile, admiring colorful silk fabric rolls, red and gold silk cloth, kimono shop, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "silk_1.jpg",
+   "id": "silk",
+   "seed": 22099,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, adult woman, young japanese woman, black hair in japanese bun hairstyle, happy smile, admiring colorful silk fabric rolls, red and gold silk cloth, kimono shop, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "silk_2.jpg",
+   "id": "silk",
+   "seed": 22100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, adult woman, young japanese woman, black hair in japanese bun hairstyle, happy smile, admiring colorful silk fabric rolls, red and gold silk cloth, kimono shop, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "silk_3.jpg",
+   "id": "silk",
+   "seed": 22101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, adult woman, young japanese woman, black hair in japanese bun hairstyle, happy smile, admiring colorful silk fabric rolls, red and gold silk cloth, kimono shop, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "silk_4.jpg",
+   "id": "silk",
+   "seed": 22102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, adult woman, young japanese woman, black hair in japanese bun hairstyle, happy smile, admiring colorful silk fabric rolls, red and gold silk cloth, kimono shop, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "silk_5.jpg",
+   "id": "silk",
+   "seed": 22103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, adult woman, young japanese woman, black hair in japanese bun hairstyle, happy smile, admiring colorful silk fabric rolls, red and gold silk cloth, kimono shop, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rainbow fabric"
+  },
+  {
+   "file": "lord_0.jpg",
+   "id": "lord",
+   "seed": 22109,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair, black shirt, white robe"
+  },
+  {
+   "file": "lord_1.jpg",
+   "id": "lord",
+   "seed": 22110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired man in white robe"
+  },
+  {
+   "file": "lord_2.jpg",
+   "id": "lord",
+   "seed": 22111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair man in kimono"
+  },
+  {
+   "file": "lord_3.jpg",
+   "id": "lord",
+   "seed": 22112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired man in white jacket"
+  },
+  {
+   "file": "lord_4.jpg",
+   "id": "lord",
+   "seed": 22113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired man in kimono"
+  },
+  {
+   "file": "lord_5.jpg",
+   "id": "lord",
+   "seed": 22114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired man in kimono"
+  },
+  {
+   "file": "lord_6.jpg",
+   "id": "lord",
+   "seed": 22115,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired man in white robe"
+  },
+  {
+   "file": "lord_7.jpg",
+   "id": "lord",
+   "seed": 22116,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair, blue eyes, white kimono"
+  },
+  {
+   "file": "lord_8.jpg",
+   "id": "lord",
+   "seed": 22117,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gray-haired man with ponytail"
+  },
+  {
+   "file": "lord_9.jpg",
+   "id": "lord",
+   "seed": 22118,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, gentle confident smile, white kimono and dark navy hakama, sitting at low desk, holding calligraphy brush, ink painting of a cat on white paper, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gray-haired man with blue eyes"
+  },
+  {
+   "file": "beg_0.jpg",
+   "id": "beg",
+   "seed": 22120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of happy japanese farmers and townspeople, men with chonmage topknot, women in kimono, begging excitedly, hands together, sparkling eyes, big smiles, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "beg_1.jpg",
+   "id": "beg",
+   "seed": 22121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of happy japanese farmers and townspeople, men with chonmage topknot, women in kimono, begging excitedly, hands together, sparkling eyes, big smiles, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sakura flower pattern on kimono"
+  },
+  {
+   "file": "beg_2.jpg",
+   "id": "beg",
+   "seed": 22122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of happy japanese farmers and townspeople, men with chonmage topknot, women in kimono, begging excitedly, hands together, sparkling eyes, big smiles, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono"
+  },
+  {
+   "file": "beg_3.jpg",
+   "id": "beg",
+   "seed": 22123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of happy japanese farmers and townspeople, men with chonmage topknot, women in kimono, begging excitedly, hands together, sparkling eyes, big smiles, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food, kabayaki"
+  },
+  {
+   "file": "beg_4.jpg",
+   "id": "beg",
+   "seed": 22124,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of happy japanese farmers and townspeople, men with chonmage topknot, women in kimono, begging excitedly, hands together, sparkling eyes, big smiles, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "beg_5.jpg",
+   "id": "beg",
+   "seed": 22125,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of happy japanese farmers and townspeople, men with chonmage topknot, women in kimono, begging excitedly, hands together, sparkling eyes, big smiles, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Kaiseki"
+  },
+  {
+   "file": "leash_0.jpg",
+   "id": "leash",
+   "seed": 22131,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, red rope tied to collar, leash tied to wooden pillar, pouting, bored, sitting on veranda, engawa, japanese garden, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat on a leash"
+  },
+  {
+   "file": "leash_1.jpg",
+   "id": "leash",
+   "seed": 22132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, red rope tied to collar, leash tied to wooden pillar, pouting, bored, sitting on veranda, engawa, japanese garden, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red leash and collar"
+  },
+  {
+   "file": "leash_2.jpg",
+   "id": "leash",
+   "seed": 22133,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, red rope tied to collar, leash tied to wooden pillar, pouting, bored, sitting on veranda, engawa, japanese garden, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat with red collar"
+  },
+  {
+   "file": "leash_3.jpg",
+   "id": "leash",
+   "seed": 22134,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, red rope tied to collar, leash tied to wooden pillar, pouting, bored, sitting on veranda, engawa, japanese garden, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red rope tied around cat's neck"
+  },
+  {
+   "file": "leash_4.jpg",
+   "id": "leash",
+   "seed": 22135,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, red rope tied to collar, leash tied to wooden pillar, pouting, bored, sitting on veranda, engawa, japanese garden, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat on bridge"
+  },
+  {
+   "file": "leash_5.jpg",
+   "id": "leash",
+   "seed": 22136,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, red rope tied to collar, leash tied to wooden pillar, pouting, bored, sitting on veranda, engawa, japanese garden, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat on porch"
+  },
+  {
+   "file": "leash_6.jpg",
+   "id": "leash",
+   "seed": 22137,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, red rope tied to collar, leash tied to wooden pillar, pouting, bored, sitting on veranda, engawa, japanese garden, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red leash cat"
+  },
+  {
+   "file": "leash_7.jpg",
+   "id": "leash",
+   "seed": 22138,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, cat, japanese bobtail, calico cat, red rope tied to collar, leash tied to wooden pillar, pouting, bored, sitting on veranda, engawa, japanese garden, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat with red collar"
+  },
+  {
+   "file": "free_0.jpg",
+   "id": "free",
+   "seed": 22142,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, many cute cats running happily on street, calico cat, white cat, orange tabby cat, jumping, open mouth smile, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Jumping cats"
+  },
+  {
+   "file": "free_1.jpg",
+   "id": "free",
+   "seed": 22143,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, many cute cats running happily on street, calico cat, white cat, orange tabby cat, jumping, open mouth smile, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cats in a village"
+  },
+  {
+   "file": "free_2.jpg",
+   "id": "free",
+   "seed": 22144,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, many cute cats running happily on street, calico cat, white cat, orange tabby cat, jumping, open mouth smile, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cats jumping in the air"
+  },
+  {
+   "file": "free_3.jpg",
+   "id": "free",
+   "seed": 22145,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, many cute cats running happily on street, calico cat, white cat, orange tabby cat, jumping, open mouth smile, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cats running on street"
+  },
+  {
+   "file": "free_4.jpg",
+   "id": "free",
+   "seed": 22146,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, many cute cats running happily on street, calico cat, white cat, orange tabby cat, jumping, open mouth smile, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cats running on a street"
+  },
+  {
+   "file": "free_5.jpg",
+   "id": "free",
+   "seed": 22147,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, many cute cats running happily on street, calico cat, white cat, orange tabby cat, jumping, open mouth smile, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Jumping Cats"
+  },
+  {
+   "file": "free_6.jpg",
+   "id": "free",
+   "seed": 22148,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, many cute cats running happily on street, calico cat, white cat, orange tabby cat, jumping, open mouth smile, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Jumping cats"
+  },
+  {
+   "file": "free_7.jpg",
+   "id": "free",
+   "seed": 22149,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, animal focus, many cute cats running happily on street, calico cat, white cat, orange tabby cat, jumping, open mouth smile, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Jumping cats"
+  },
+  {
+   "file": "girl_cat_0.jpg",
+   "id": "girl_cat",
+   "seed": 22153,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy smile, hugging a calico cat, cat in arms, cheek to cheek, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat and red kimono"
+  },
+  {
+   "file": "girl_cat_1.jpg",
+   "id": "girl_cat",
+   "seed": 22154,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy smile, hugging a calico cat, cat in arms, cheek to cheek, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat and kimono"
+  },
+  {
+   "file": "girl_cat_2.jpg",
+   "id": "girl_cat",
+   "seed": 22155,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy smile, hugging a calico cat, cat in arms, cheek to cheek, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat and red kimono"
+  },
+  {
+   "file": "girl_cat_3.jpg",
+   "id": "girl_cat",
+   "seed": 22156,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy smile, hugging a calico cat, cat in arms, cheek to cheek, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat and red kimono"
+  },
+  {
+   "file": "girl_cat_4.jpg",
+   "id": "girl_cat",
+   "seed": 22157,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy smile, hugging a calico cat, cat in arms, cheek to cheek, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat and red dress"
+  },
+  {
+   "file": "girl_cat_5.jpg",
+   "id": "girl_cat",
+   "seed": 22158,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy smile, hugging a calico cat, cat in arms, cheek to cheek, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat and red dress"
+  },
+  {
+   "file": "girl_cat_6.jpg",
+   "id": "girl_cat",
+   "seed": 22159,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy smile, hugging a calico cat, cat in arms, cheek to cheek, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat and red dress"
+  },
+  {
+   "file": "girl_cat_7.jpg",
+   "id": "girl_cat",
+   "seed": 22160,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, happy smile, hugging a calico cat, cat in arms, cheek to cheek, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat and kimono"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 22164,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 22165,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red and black kimono"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 22166,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 22167,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 22168,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden board"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 22169,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with gold trim"
+  },
+  {
+   "file": "girl_wave_6.jpg",
+   "id": "girl_wave",
+   "seed": 22170,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_wave_7.jpg",
+   "id": "girl_wave",
+   "seed": 22171,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, glossy black hair in elegant shimada hairstyle with gold comb, sharp red eyeshadow, black and crimson kimono, gold obi, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "cocoon_0.jpg",
+   "id": "cocoon",
+   "seed": 22076,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of white silk cocoons piled in a round bamboo basket, smooth oval white silkworm cocoons, soft natural daylight, high-key, wooden table, sharp",
+   "blind": "White beans in bamboo basket",
+   "blind_pass": false
+  },
+  {
+   "file": "cocoon_1.jpg",
+   "id": "cocoon",
+   "seed": 22077,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of white silk cocoons piled in a round bamboo basket, smooth oval white silkworm cocoons, soft natural daylight, high-key, wooden table, sharp",
+   "blind": "Bamboo steamed buns",
+   "blind_pass": false
+  },
+  {
+   "file": "cocoon_2.jpg",
+   "id": "cocoon",
+   "seed": 22078,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of white silk cocoons piled in a round bamboo basket, smooth oval white silkworm cocoons, soft natural daylight, high-key, wooden table, sharp",
+   "blind": "White bean curd",
+   "blind_pass": false
+  },
+  {
+   "file": "cocoon_3.jpg",
+   "id": "cocoon",
+   "seed": 22079,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of white silk cocoons piled in a round bamboo basket, smooth oval white silkworm cocoons, soft natural daylight, high-key, wooden table, sharp",
+   "blind": "White beans in a basket",
+   "blind_pass": false
+  },
+  {
+   "file": "cocoon_4.jpg",
+   "id": "cocoon",
+   "seed": 22080,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of white silk cocoons piled in a round bamboo basket, smooth oval white silkworm cocoons, soft natural daylight, high-key, wooden table, sharp",
+   "blind": "White onions in a basket",
+   "blind_pass": false
+  },
+  {
+   "file": "cocoon_5.jpg",
+   "id": "cocoon",
+   "seed": 22081,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of white silk cocoons piled in a round bamboo basket, smooth oval white silkworm cocoons, soft natural daylight, high-key, wooden table, sharp",
+   "blind": "White rice cakes",
+   "blind_pass": false
+  }
+ ],
+ "sec": 3078.0073664188385
+}
