@@ -22,5 +22,5 @@ if __name__ == "__main__":
     x, y = (W-b.width)//2, 190
     sh = Image.new("L", (W, H), 0); sh.paste(b.split()[3].point(lambda v: v//2), (x+12, y+14)); bg.paste((90, 60, 20), (0, 0), sh.filter(ImageFilter.GaussianBlur(10)))
     bg.paste(b, (x, y), b)
-    ImageDraw.Draw(bg).text((W//2, 725), sys.argv[3], anchor="mm", font=ImageFont.truetype(FONT, 24), fill=(30, 20, 15), stroke_width=5, stroke_fill=(255, 255, 255))
+    ImageDraw.Draw(bg).text((W//2, 688), sys.argv[3], anchor="mm", font=ImageFont.truetype(FONT, 24), fill=(30, 20, 15), stroke_width=5, stroke_fill=(255, 255, 255))
     bg.save(sys.argv[4], quality=94); Image.new("L", (W, H), 110).save(sys.argv[4][:-4]+"_depth.png")
