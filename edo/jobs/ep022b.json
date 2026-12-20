@@ -1,0 +1,40 @@
+{
+ "slug": "edo-ep022b",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 6600,
+ "delete_before": [],
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+ "items": [
+  {
+   "id": "lord",
+   "n": 8,
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, confident smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, holding calligraphy brush, looking at viewer, japanese room, shouji, tatami, sunlight, folding screen, gold background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, cat ears, expressionless, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, female, feminine, woman, breasts, makeup lipstick, western clothes, necktie, coat with buttons, glass window, open kimono, bare chest, pectorals, abs, open clothes, cleavage, collarbone, sleeveless, muscular, gray hair",
+   "seed": 22500
+  },
+  {
+   "id": "lord_b",
+   "n": 8,
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, gentle smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, upper body, calico cat sitting on his shoulder, gold folding screen, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, cat ears, expressionless, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, female, feminine, woman, breasts, makeup lipstick, western clothes, necktie, coat with buttons, glass window, open kimono, bare chest, pectorals, abs, open clothes, cleavage, collarbone, sleeveless, muscular, gray hair",
+   "seed": 22513
+  },
+  {
+   "id": "hunt",
+   "n": 8,
+   "prompt": "no humans, calico cat chasing one small brown mouse, cat leaping with paws forward, mouse running in front, speed lines, dynamic angle, tatami floor, shouji, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, 1boy, human, person, people, humanoid, animal ears, kemonomimi, extra tails, extra legs, two cats, kitten",
+   "seed": 22526
+  },
+  {
+   "id": "mouse",
+   "n": 6,
+   "prompt": "no humans, one cute gray mouse hugging one white egg-shaped silkworm cocoon, biting, mischievous eyes, close-up, bamboo tray with white cocoons, wooden room, bright sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, 1boy, human, person, people, humanoid, animal ears, kemonomimi, extra tails, yarn, ball of yarn, insects, worms",
+   "seed": 22539
+  }
+ ]
+}
