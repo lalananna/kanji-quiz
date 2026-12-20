@@ -5,7 +5,7 @@ import os, sys
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 FONT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts", "ZenMaruGothic-Black.ttf")
-W, H = 832, 1216
+W, H = 832, 1216; LX, LY = map(int, os.environ.get("LABEL", "130,226").split(","))
 src, box, w2, x, y, lab, out = sys.argv[1:8]
 w2, x, y = int(w2), int(x), int(y)
 im = Image.open(src).convert("RGB").crop(tuple(int(v) for v in box.split(",")))
@@ -19,5 +19,5 @@ m[t + (14 if t else 0):t + im.height - (14 if b else 0), l + (14 if l else 0):l 
 k = cv2.GaussianBlur(m, (0, 0), 5)[..., None]; big = (full * k + big * (1 - k)).astype(np.uint8)
 ox, oy = max(0, -x), max(0, -y)
 o = Image.fromarray(big[oy:oy + H, ox:ox + W]); d = ImageDraw.Draw(o)
-d.text((130, 226), lab, font=ImageFont.truetype(FONT, 22), fill=(30, 20, 15), stroke_width=4, stroke_fill=(255, 255, 255))
+d.text((LX, LY), lab, font=ImageFont.truetype(FONT, 22), fill=(30, 20, 15), stroke_width=4, stroke_fill=(255, 255, 255))
 o.save(out, quality=94); Image.new("L", (W, H), 110).save(out[:-4] + "_depth.png")
