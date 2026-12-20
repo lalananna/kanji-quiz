@@ -1,0 +1,246 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "lord_0.jpg",
+   "id": "lord",
+   "seed": 22500,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, confident smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, holding calligraphy brush, looking at viewer, japanese room, shouji, tatami, sunlight, folding screen, gold background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white robe"
+  },
+  {
+   "file": "lord_1.jpg",
+   "id": "lord",
+   "seed": 22501,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, confident smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, holding calligraphy brush, looking at viewer, japanese room, shouji, tatami, sunlight, folding screen, gold background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue-eyed man in traditional clothing"
+  },
+  {
+   "file": "lord_2.jpg",
+   "id": "lord",
+   "seed": 22502,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, confident smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, holding calligraphy brush, looking at viewer, japanese room, shouji, tatami, sunlight, folding screen, gold background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue robe, wooden staff"
+  },
+  {
+   "file": "lord_3.jpg",
+   "id": "lord",
+   "seed": 22503,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, confident smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, holding calligraphy brush, looking at viewer, japanese room, shouji, tatami, sunlight, folding screen, gold background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue robe with golden accents"
+  },
+  {
+   "file": "lord_4.jpg",
+   "id": "lord",
+   "seed": 22504,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, confident smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, holding calligraphy brush, looking at viewer, japanese room, shouji, tatami, sunlight, folding screen, gold background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white robe"
+  },
+  {
+   "file": "lord_5.jpg",
+   "id": "lord",
+   "seed": 22505,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, confident smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, holding calligraphy brush, looking at viewer, japanese room, shouji, tatami, sunlight, folding screen, gold background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white robe"
+  },
+  {
+   "file": "lord_6.jpg",
+   "id": "lord",
+   "seed": 22506,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, confident smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, holding calligraphy brush, looking at viewer, japanese room, shouji, tatami, sunlight, folding screen, gold background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Chinese robe and staff"
+  },
+  {
+   "file": "lord_7.jpg",
+   "id": "lord",
+   "seed": 22507,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, confident smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, holding calligraphy brush, looking at viewer, japanese room, shouji, tatami, sunlight, folding screen, gold background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white robe"
+  },
+  {
+   "file": "lord_b_0.jpg",
+   "id": "lord_b",
+   "seed": 22513,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, gentle smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, upper body, calico cat sitting on his shoulder, gold folding screen, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue robe with white collar"
+  },
+  {
+   "file": "lord_b_1.jpg",
+   "id": "lord_b",
+   "seed": 22514,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, gentle smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, upper body, calico cat sitting on his shoulder, gold folding screen, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white kimono"
+  },
+  {
+   "file": "lord_b_2.jpg",
+   "id": "lord_b",
+   "seed": 22515,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, gentle smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, upper body, calico cat sitting on his shoulder, gold folding screen, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue-eyed man in traditional attire"
+  },
+  {
+   "file": "lord_b_3.jpg",
+   "id": "lord_b",
+   "seed": 22516,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, gentle smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, upper body, calico cat sitting on his shoulder, gold folding screen, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue-eyed man in traditional attire"
+  },
+  {
+   "file": "lord_b_4.jpg",
+   "id": "lord_b",
+   "seed": 22517,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, gentle smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, upper body, calico cat sitting on his shoulder, gold folding screen, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue-eyed man in traditional attire"
+  },
+  {
+   "file": "lord_b_5.jpg",
+   "id": "lord_b",
+   "seed": 22518,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, gentle smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, upper body, calico cat sitting on his shoulder, gold folding screen, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white robe"
+  },
+  {
+   "file": "lord_b_6.jpg",
+   "id": "lord_b",
+   "seed": 22519,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, gentle smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, upper body, calico cat sitting on his shoulder, gold folding screen, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white robe"
+  },
+  {
+   "file": "lord_b_7.jpg",
+   "id": "lord_b",
+   "seed": 22520,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, sharp jawline, black hair tied in high topknot ponytail, sharp blue eyes, gentle smile, navy blue haori jacket with white family crests over closed white kimono, high neat collar, covered chest, fully clothed, young feudal lord, upper body, calico cat sitting on his shoulder, gold folding screen, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and white robe"
+  },
+  {
+   "file": "hunt_0.jpg",
+   "id": "hunt",
+   "seed": 22526,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, calico cat chasing one small brown mouse, cat leaping with paws forward, mouse running in front, speed lines, dynamic angle, tatami floor, shouji, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cat chasing mice"
+  },
+  {
+   "file": "hunt_1.jpg",
+   "id": "hunt",
+   "seed": 22527,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, calico cat chasing one small brown mouse, cat leaping with paws forward, mouse running in front, speed lines, dynamic angle, tatami floor, shouji, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat in Japanese garden"
+  },
+  {
+   "file": "hunt_2.jpg",
+   "id": "hunt",
+   "seed": 22528,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, calico cat chasing one small brown mouse, cat leaping with paws forward, mouse running in front, speed lines, dynamic angle, tatami floor, shouji, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cat and mice on floor"
+  },
+  {
+   "file": "hunt_3.jpg",
+   "id": "hunt",
+   "seed": 22529,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, calico cat chasing one small brown mouse, cat leaping with paws forward, mouse running in front, speed lines, dynamic angle, tatami floor, shouji, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cat jumping"
+  },
+  {
+   "file": "hunt_4.jpg",
+   "id": "hunt",
+   "seed": 22530,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, calico cat chasing one small brown mouse, cat leaping with paws forward, mouse running in front, speed lines, dynamic angle, tatami floor, shouji, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mouse and cat"
+  },
+  {
+   "file": "hunt_5.jpg",
+   "id": "hunt",
+   "seed": 22531,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, calico cat chasing one small brown mouse, cat leaping with paws forward, mouse running in front, speed lines, dynamic angle, tatami floor, shouji, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cat and mouse"
+  },
+  {
+   "file": "hunt_6.jpg",
+   "id": "hunt",
+   "seed": 22532,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, calico cat chasing one small brown mouse, cat leaping with paws forward, mouse running in front, speed lines, dynamic angle, tatami floor, shouji, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mouse and cat"
+  },
+  {
+   "file": "hunt_7.jpg",
+   "id": "hunt",
+   "seed": 22533,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, calico cat chasing one small brown mouse, cat leaping with paws forward, mouse running in front, speed lines, dynamic angle, tatami floor, shouji, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cat and mouse"
+  },
+  {
+   "file": "mouse_0.jpg",
+   "id": "mouse",
+   "seed": 22539,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one cute gray mouse hugging one white egg-shaped silkworm cocoon, biting, mischievous eyes, close-up, bamboo tray with white cocoons, wooden room, bright sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bun in bamboo room"
+  },
+  {
+   "file": "mouse_1.jpg",
+   "id": "mouse",
+   "seed": 22540,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one cute gray mouse hugging one white egg-shaped silkworm cocoon, biting, mischievous eyes, close-up, bamboo tray with white cocoons, wooden room, bright sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo shoot and rice cake"
+  },
+  {
+   "file": "mouse_2.jpg",
+   "id": "mouse",
+   "seed": 22541,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one cute gray mouse hugging one white egg-shaped silkworm cocoon, biting, mischievous eyes, close-up, bamboo tray with white cocoons, wooden room, bright sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Caterpillar"
+  },
+  {
+   "file": "mouse_3.jpg",
+   "id": "mouse",
+   "seed": 22542,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one cute gray mouse hugging one white egg-shaped silkworm cocoon, biting, mischievous eyes, close-up, bamboo tray with white cocoons, wooden room, bright sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dumplings"
+  },
+  {
+   "file": "mouse_4.jpg",
+   "id": "mouse",
+   "seed": 22543,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one cute gray mouse hugging one white egg-shaped silkworm cocoon, biting, mischievous eyes, close-up, bamboo tray with white cocoons, wooden room, bright sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Peach"
+  },
+  {
+   "file": "mouse_5.jpg",
+   "id": "mouse",
+   "seed": 22544,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, one cute gray mouse hugging one white egg-shaped silkworm cocoon, biting, mischievous eyes, close-up, bamboo tray with white cocoons, wooden room, bright sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White rabbit in basket"
+  }
+ ],
+ "sec": 871.7788078784943
+}
