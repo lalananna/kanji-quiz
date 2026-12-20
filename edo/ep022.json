@@ -95,7 +95,8 @@
    "voice": "ねこは、きぬづくりを守る大事な番人だったんです。",
    "caption": "猫は絹の番人",
    "shots": [
-    "guard"
+    "guard",
+    "girl_cat"
    ],
    "sources": [
     "jiten",
@@ -134,7 +135,8 @@
    "voice": "旅に出れば次々にたのまれて、いっかげつで、きゅうじゅうろくまい！",
    "caption": "1か月で96枚!?",
    "shots": [
-    "beg"
+    "beg",
+    "cards"
    ],
    "sources": [
     "jiten",
