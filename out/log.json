@@ -1,0 +1,134 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "lord_0.jpg",
+   "id": "lord",
+   "seed": 22700,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, proud cheerful japanese feudal lord, tonosama, chonmage topknot hairstyle, shaved forehead, smug happy smile, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, holding a calligraphy brush, golden folding screen, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Chinese robe and brush"
+  },
+  {
+   "file": "lord_1.jpg",
+   "id": "lord",
+   "seed": 22701,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, proud cheerful japanese feudal lord, tonosama, chonmage topknot hairstyle, shaved forehead, smug happy smile, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, holding a calligraphy brush, golden folding screen, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "brush"
+  },
+  {
+   "file": "lord_2.jpg",
+   "id": "lord",
+   "seed": 22702,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, proud cheerful japanese feudal lord, tonosama, chonmage topknot hairstyle, shaved forehead, smug happy smile, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, holding a calligraphy brush, golden folding screen, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono with brush"
+  },
+  {
+   "file": "lord_3.jpg",
+   "id": "lord",
+   "seed": 22703,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, proud cheerful japanese feudal lord, tonosama, chonmage topknot hairstyle, shaved forehead, smug happy smile, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, holding a calligraphy brush, golden folding screen, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Chinese calligraphy"
+  },
+  {
+   "file": "lord_4.jpg",
+   "id": "lord",
+   "seed": 22704,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, proud cheerful japanese feudal lord, tonosama, chonmage topknot hairstyle, shaved forehead, smug happy smile, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, holding a calligraphy brush, golden folding screen, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "lord_5.jpg",
+   "id": "lord",
+   "seed": 22705,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, proud cheerful japanese feudal lord, tonosama, chonmage topknot hairstyle, shaved forehead, smug happy smile, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, holding a calligraphy brush, golden folding screen, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi roll"
+  },
+  {
+   "file": "lord_6.jpg",
+   "id": "lord",
+   "seed": 22706,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, proud cheerful japanese feudal lord, tonosama, chonmage topknot hairstyle, shaved forehead, smug happy smile, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, holding a calligraphy brush, golden folding screen, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Chinese Scholar"
+  },
+  {
+   "file": "lord_7.jpg",
+   "id": "lord",
+   "seed": 22707,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, proud cheerful japanese feudal lord, tonosama, chonmage topknot hairstyle, shaved forehead, smug happy smile, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, holding a calligraphy brush, golden folding screen, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Chinese Scholar"
+  },
+  {
+   "file": "lord_b_0.jpg",
+   "id": "lord_b",
+   "seed": 22713,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, handsome young japanese lord, adult man, 20s, bishounen, black hair in topknot ponytail, sparkling eyes, confident smile, plain navy blue kimono, v-neck kimono collar closed, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, golden folding screen, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kamado ryokucha"
+  },
+  {
+   "file": "lord_b_1.jpg",
+   "id": "lord_b",
+   "seed": 22714,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, handsome young japanese lord, adult man, 20s, bishounen, black hair in topknot ponytail, sparkling eyes, confident smile, plain navy blue kimono, v-neck kimono collar closed, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, golden folding screen, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "lord_b_2.jpg",
+   "id": "lord_b",
+   "seed": 22715,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, handsome young japanese lord, adult man, 20s, bishounen, black hair in topknot ponytail, sparkling eyes, confident smile, plain navy blue kimono, v-neck kimono collar closed, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, golden folding screen, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Chinese Hanfu"
+  },
+  {
+   "file": "lord_b_3.jpg",
+   "id": "lord_b",
+   "seed": 22716,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, handsome young japanese lord, adult man, 20s, bishounen, black hair in topknot ponytail, sparkling eyes, confident smile, plain navy blue kimono, v-neck kimono collar closed, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, golden folding screen, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Man in traditional clothing"
+  },
+  {
+   "file": "lord_b_4.jpg",
+   "id": "lord_b",
+   "seed": 22717,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, handsome young japanese lord, adult man, 20s, bishounen, black hair in topknot ponytail, sparkling eyes, confident smile, plain navy blue kimono, v-neck kimono collar closed, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, golden folding screen, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Man in traditional clothing"
+  },
+  {
+   "file": "lord_b_5.jpg",
+   "id": "lord_b",
+   "seed": 22718,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, handsome young japanese lord, adult man, 20s, bishounen, black hair in topknot ponytail, sparkling eyes, confident smile, plain navy blue kimono, v-neck kimono collar closed, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, golden folding screen, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Man in kimono"
+  },
+  {
+   "file": "lord_b_6.jpg",
+   "id": "lord_b",
+   "seed": 22719,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, handsome young japanese lord, adult man, 20s, bishounen, black hair in topknot ponytail, sparkling eyes, confident smile, plain navy blue kimono, v-neck kimono collar closed, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, golden folding screen, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Man in traditional clothing"
+  },
+  {
+   "file": "lord_b_7.jpg",
+   "id": "lord_b",
+   "seed": 22720,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, handsome young japanese lord, adult man, 20s, bishounen, black hair in topknot ponytail, sparkling eyes, confident smile, plain navy blue kimono, v-neck kimono collar closed, wearing japanese kamishimo, kataginu with wide stiff shoulders, navy blue formal samurai clothes over white kimono, golden folding screen, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Man in traditional clothing"
+  }
+ ],
+ "sec": 507.6695396900177
+}
