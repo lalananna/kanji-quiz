@@ -1,0 +1,180 @@
+{
+ "no": 21,
+ "title": "江戸の初夢、いい夢を見る絵が売られていた",
+ "style": "manga",
+ "punch": [
+  "いい夢は",
+  "買える!?"
+ ],
+ "topline": "江戸の初夢の見かたがすごい",
+ "next": "馬より高かった「江戸の猫」",
+ "sources": {
+  "imidas": {
+   "name": "イミダス「初夢」（谷村鯛夢）",
+   "url": "https://imidas.jp/rekigyoji/detail/L-55-069-07-12-G222.html"
+  },
+  "nippon": {
+   "name": "nippon.com「『守貞漫稿』その15」（小林明）",
+   "url": "https://www.nippon.com/ja/japan-topics/g02003/"
+  },
+  "cleanup": {
+   "name": "クリナップ「江戸散策 第106回 一富士・二鷹・三茄子」（高橋達郎）",
+   "url": "https://cleanup.jp/life/edo/106.shtml"
+  },
+  "izumo": {
+   "name": "島根県立古代出雲歴史博物館「初夢でめでたい！」",
+   "url": "https://www.izm.ed.jp/cms/cms.php?mode=v&id=296"
+  },
+  "kiku": {
+   "name": "菊正宗「初夢に一喜一憂するのも、いとをかし。」",
+   "url": "https://www.kikumasamune.shop/blog/?p=675"
+  },
+  "saiji": {
+   "name": "歳事暦「初夢」",
+   "url": "https://saijigoyomi.com/hatsuyume/"
+  },
+  "jaanus": {
+   "name": "JAANUS「takarabune 宝船」",
+   "url": "https://projects.mcah.columbia.edu/jaanus/node/814"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸っ子は、いい初夢をお金で買っていた！",
+   "voice": "えどっこは、いいはつゆめをお金で買っていた！",
+   "caption": "いい夢は買える!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "nippon",
+    "cleanup",
+    "jaanus"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "夢を買う？いったいどういうこと？",
+   "voice": "夢を買う？いったいどういうこと？",
+   "caption": "夢って買えるの？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "その正体は1枚の絵。枕の下に敷いて寝るだけ！",
+   "voice": "その正体は、いちまいの絵。まくらの下にしいて寝るだけ！",
+   "caption": "枕の下に敷くだけ!?",
+   "shots": [
+    "sleep"
+   ],
+   "sources": [
+    "imidas",
+    "nippon",
+    "cleanup"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "描いてあるのは、宝物を山ほど積んだ宝船。",
+   "voice": "かいてあるのは、宝物を山ほど積んだ、たからぶね。",
+   "caption": "宝物いっぱいの宝船",
+   "shots": [
+    "ship"
+   ],
+   "sources": [
+    "imidas",
+    "jaanus"
+   ]
+  },
+  {
+   "say": "お正月が近づくと、「お宝、お宝！」と売りに来る。",
+   "voice": "お正月になると、おたから、おたから！と売りに来る。",
+   "caption": "「お宝、お宝！」",
+   "shots": [
+    "seller"
+   ],
+   "sources": [
+    "imidas",
+    "cleanup"
+   ]
+  },
+  {
+   "say": "しかも絵の歌は、逆から読んでもまったく同じ！",
+   "voice": "しかも絵の歌は、ぎゃくから読んでもまったく同じ！",
+   "caption": "逆から読んでも同じ!?",
+   "shots": [
+    "poem"
+   ],
+   "sources": [
+    "nippon",
+    "cleanup",
+    "izumo"
+   ]
+  },
+  {
+   "say": "3回となえて寝れば、いい夢が見られるとか。",
+   "voice": "さんかいとなえて寝れば、いい夢が見られるとか。",
+   "caption": "3回となえて寝る",
+   "shots": [
+    "girl_pray"
+   ],
+   "sources": [
+    "imidas",
+    "izumo",
+    "kiku"
+   ]
+  },
+  {
+   "say": "悪い夢を見ても、絵を川に流せば大丈夫！",
+   "voice": "悪い夢を見ても、絵を川に流せば大丈夫！",
+   "caption": "悪い夢は川に流す!?",
+   "shots": [
+    "scared",
+    "river"
+   ],
+   "sources": [
+    "imidas",
+    "cleanup",
+    "saiji"
+   ]
+  },
+  {
+   "say": "悪い夢を食べる「ばく」の絵に頼る人もいました。",
+   "voice": "悪い夢を食べる、ばくの絵にたよる人もいました。",
+   "caption": "ばくが夢を食べる!?",
+   "shots": [
+    "baku"
+   ],
+   "sources": [
+    "kiku",
+    "saiji"
+   ]
+  },
+  {
+   "say": "次回は、馬より高い猫の話。フォローしてね！",
+   "voice": "次回は、うまより高い、ねこの話。フォローしてね！",
+   "caption": "次回：馬より高い猫!?",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の初夢の見かたがすごい",
+  "words": [
+   "いい夢は",
+   "買える!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}

@@ -1,0 +1,183 @@
+{
+ "no": 22,
+ "title": "江戸の猫、馬の5倍の値段で売られていた",
+ "style": "manga",
+ "punch": [
+  "猫1匹が",
+  "馬5頭分!?"
+ ],
+ "topline": "江戸の猫の値段がおかしい",
+ "next": "江戸にもあった「福袋」",
+ "sources": {
+  "post": {
+   "name": "NEWSポストセブン「ねずみ取り上手な猫は50万円で売られていた、馬の5倍」",
+   "url": "https://www.news-postseven.com/archives/20190604_1382863.html?DETAIL"
+  },
+  "jiten": {
+   "name": "猫事典「猫絵でネズミを防ぐ？」（松浦静山『甲子夜話』ほか）",
+   "url": "https://nekojiten.com/wp/nekonoedenezumiwofusegu/"
+  },
+  "cari": {
+   "name": "カリカリーナ「日本が近代化できたのは、猫のおかげだった!?」（阿部真麩美）",
+   "url": "https://www.caricarina.com/blogs/blog/20211116-mfm-27"
+  },
+  "hon": {
+   "name": "猫の本棚「落合延孝『猫絵の殿様』」",
+   "url": "https://nekohon.info/ochiainobutaka-nekoe/"
+  },
+  "min": {
+   "name": "板橋春夫「新田猫の生成と展開」『日本民俗学』314（要旨）",
+   "url": "https://www.jstage.jst.go.jp/article/nihonminzokugaku/314/0/314_37/_article/-char/ja/"
+  },
+  "days": {
+   "name": "コミックDAYS「江戸時代は猫時代のはじまり」（桐野作人）",
+   "url": "https://comic-days.com/blog/entry/2020/11/27/133000"
+  },
+  "nippon": {
+   "name": "nippon.com「和猫学事始め」（岩﨑永治）",
+   "url": "https://www.nippon.com/ja/japan-topics/g01054/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸時代、馬の5倍も高い猫がいた！",
+   "voice": "江戸時代、うまのごばいも高いねこがいた！",
+   "caption": "猫が馬の5倍!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "post",
+    "jiten",
+    "cari"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "かわいいから？いえ、ちゃんと理由があるんです。",
+   "voice": "かわいいから？いえ、ちゃんと理由があるんです。",
+   "caption": "なんで猫が高いの？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "ネズミ捕りの名人なら5両。馬はたった1両！",
+   "voice": "ネズミとりの名人なら、ごりょう。うまはたった、いちりょう！",
+   "caption": "猫5両・馬1両!?",
+   "shots": [
+    "hunt",
+    "horse"
+   ],
+   "sources": [
+    "post",
+    "jiten",
+    "cari"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "実はネズミは、絹をつくる蚕を食べてしまうので、",
+   "voice": "実はネズミは、きぬをつくる、かいこを食べてしまうので、",
+   "caption": "ネズミは絹の敵",
+   "shots": [
+    "mouse"
+   ],
+   "sources": [
+    "jiten",
+    "cari",
+    "min"
+   ]
+  },
+  {
+   "say": "猫は、絹づくりを守る大事な番人だったんです。",
+   "voice": "ねこは、きぬづくりを守る大事な番人だったんです。",
+   "caption": "猫は絹の番人",
+   "shots": [
+    "guard"
+   ],
+   "sources": [
+    "jiten",
+    "cari",
+    "post"
+   ]
+  },
+  {
+   "say": "さらに、猫の絵を貼るだけのネズミよけまで登場！",
+   "voice": "さらに、ねこの絵をはるだけの、ネズミよけまで登場！",
+   "caption": "猫の絵でネズミよけ",
+   "shots": [
+    "print"
+   ],
+   "sources": [
+    "jiten",
+    "hon",
+    "min"
+   ]
+  },
+  {
+   "say": "しかも描いていたのは、なんと本物のお殿様！",
+   "voice": "しかもかいていたのは、なんと本物の、おとのさま！",
+   "caption": "描いたのはお殿様!?",
+   "shots": [
+    "lord"
+   ],
+   "sources": [
+    "jiten",
+    "hon",
+    "min"
+   ]
+  },
+  {
+   "say": "旅に出れば次々に頼まれて、1か月で96枚！",
+   "voice": "旅に出れば次々にたのまれて、いっかげつで、きゅうじゅうろくまい！",
+   "caption": "1か月で96枚!?",
+   "shots": [
+    "beg"
+   ],
+   "sources": [
+    "jiten",
+    "hon"
+   ]
+  },
+  {
+   "say": "昔はひもでつながれた猫に、放し飼いのおふれも。",
+   "voice": "昔はひもでつながれたねこに、はなしがいのおふれも出ました。",
+   "caption": "放し飼いのおふれ!?",
+   "shots": [
+    "leash",
+    "free"
+   ],
+   "sources": [
+    "post",
+    "nippon",
+    "days"
+   ]
+  },
+  {
+   "say": "次回は、江戸にもあった福袋。フォローしてね！",
+   "voice": "次回は、江戸にもあった、ふくぶくろ。フォローしてね！",
+   "caption": "次回：江戸の福袋",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の猫の値段がおかしい",
+  "words": [
+   "猫1匹が",
+   "馬5頭分!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}
