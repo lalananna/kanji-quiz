@@ -62,3 +62,28 @@ for y, yr, tx, col in ((235, "1842年", "全面禁止", (60, 60, 70)), (570, "19
 d.polygon(P((376, 400), (456, 400), (456, 480), (520, 480), (416, 558), (312, 480), (376, 480)), fill=(255, 200, 0), outline=INK, width=5 * Z)
 d.text((580 * Z, 470 * Z), "約100年", anchor="mm", font=F(52), fill=INK, stroke_width=6 * Z, stroke_fill="white")
 save(im, "ep024/century")
+
+# 富札（紙のくじ）3枚
+im = bg((222, 245, 214), (190, 230, 176))
+for ang, cx, no, col in ((14, 262, "三百二十番", (255, 250, 232)), (-14, 570, "三百二十二番", (255, 250, 232)), (0, 416, "三百二十一番", (255, 253, 242))):
+    c = Image.new("RGBA", (230 * Z, 470 * Z), (0, 0, 0, 0)); t = ImageDraw.Draw(c)
+    t.rectangle([3 * Z, 3 * Z, 227 * Z, 467 * Z], fill=col, outline=INK, width=5 * Z)
+    t.rectangle([16 * Z, 16 * Z, 214 * Z, 454 * Z], outline=INK, width=2 * Z)
+    t.text((115 * Z, 72 * Z), "富札", anchor="mm", font=F(68), fill=(200, 30, 30))
+    n = len(no); s = min(52, 310 // n)
+    for i, ch in enumerate(no): t.text((115 * Z, (142 + i * s + s // 2) * Z), ch, anchor="mm", font=F(s - 2), fill=INK)
+    c = c.rotate(ang, expand=True, resample=Image.BICUBIC)
+    x, y = cx * Z - c.width // 2, 480 * Z - c.height // 2
+    sh = Image.new("L", im.size, 0); sh.paste(c.split()[3], (x + 8 * Z, y + 10 * Z)); im.paste((60, 80, 40), (0, 0), sh.filter(ImageFilter.GaussianBlur(10)).point(lambda v: v // 2))
+    im.paste(c, (x, y), c)
+st = Image.new("RGBA", (330 * Z, 120 * Z), (0, 0, 0, 0)); t = ImageDraw.Draw(st)
+t.rounded_rectangle([5 * Z, 5 * Z, 325 * Z, 115 * Z], 20 * Z, fill=(235, 45, 45), outline="white", width=7 * Z); t.text((165 * Z, 60 * Z), "次回の分", anchor="mm", font=F(66), fill="white")
+st = st.rotate(8, expand=True, resample=Image.BICUBIC); im.paste(st, (W * Z // 2 - st.width // 2, 600 * Z), st)
+save(im, "ep024/buy")
+
+# #23 のサムネ：驚く顔を文字の下に置く
+src = os.environ.get("COVER23")
+if src:
+    g = Image.open(src).convert("RGB"); im = rays((255, 240, 120), (255, 214, 60)); m = Image.new("L", g.size, 255); d = ImageDraw.Draw(m)
+    for y in range(60): d.line([(0, y), (W, y)], fill=int(255 * y / 60))
+    im.paste(g, (0, 545), m); im.save(f"{R}/edo/ai/ep023/face_0.jpg", quality=94); Image.new("L", (W, H), 110).save(f"{R}/edo/ai/ep023/face_0_depth.png")

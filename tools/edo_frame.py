@@ -17,7 +17,7 @@ if __name__ == "__main__":
     bg = rays((255, 236, 170), (255, 214, 110)); im = Image.open(sys.argv[1]).convert("RGB"); w, h = im.size
     b = im.crop([int(v*s) for v, s in zip(map(float, sys.argv[2].split(",")), (w, h, w, h))]); hh = 640
     b = b.resize((int(b.width*hh/b.height), hh), Image.LANCZOS)
-    b = ImageEnhance.Brightness(ImageEnhance.Color(b).enhance(1.25)).enhance(1.3)
+    b = ImageEnhance.Brightness(ImageEnhance.Color(b).enhance(1.25)).enhance(float(os.environ.get("BRIGHT", "1.3")))
     b = ImageOps.expand(b, 12, (255, 255, 250)).convert("RGBA").rotate(-3, expand=True, resample=Image.BICUBIC)
     x, y = (W-b.width)//2, 190
     sh = Image.new("L", (W, H), 0); sh.paste(b.split()[3].point(lambda v: v//2), (x+12, y+14)); bg.paste((90, 60, 20), (0, 0), sh.filter(ImageFilter.GaussianBlur(10)))
