@@ -73,12 +73,12 @@ for ang, cx, no, col in ((14, 262, "三百二十番", (255, 250, 232)), (-14, 57
     n = len(no); s = min(52, 310 // n)
     for i, ch in enumerate(no): t.text((115 * Z, (142 + i * s + s // 2) * Z), ch, anchor="mm", font=F(s - 2), fill=INK)
     c = c.rotate(ang, expand=True, resample=Image.BICUBIC)
-    x, y = cx * Z - c.width // 2, 480 * Z - c.height // 2
+    x, y = cx * Z - c.width // 2, 452 * Z - c.height // 2
     sh = Image.new("L", im.size, 0); sh.paste(c.split()[3], (x + 8 * Z, y + 10 * Z)); im.paste((60, 80, 40), (0, 0), sh.filter(ImageFilter.GaussianBlur(10)).point(lambda v: v // 2))
     im.paste(c, (x, y), c)
 st = Image.new("RGBA", (330 * Z, 120 * Z), (0, 0, 0, 0)); t = ImageDraw.Draw(st)
 t.rounded_rectangle([5 * Z, 5 * Z, 325 * Z, 115 * Z], 20 * Z, fill=(235, 45, 45), outline="white", width=7 * Z); t.text((165 * Z, 60 * Z), "次回の分", anchor="mm", font=F(66), fill="white")
-st = st.rotate(8, expand=True, resample=Image.BICUBIC); im.paste(st, (W * Z // 2 - st.width // 2, 600 * Z), st)
+st = st.rotate(8, expand=True, resample=Image.BICUBIC); im.paste(st, (W * Z // 2 - st.width // 2, 535 * Z), st)
 save(im, "ep024/buy")
 
 # #23 のサムネ：驚く顔を文字の下に置く
