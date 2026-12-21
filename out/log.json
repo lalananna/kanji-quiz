@@ -1,0 +1,646 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 24010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, gold koban coins flying away, coins with wings, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins falling from above"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 24011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, gold koban coins flying away, coins with wings, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 24012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, gold koban coins flying away, coins with wings, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man with a yellow headband"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 24013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, gold koban coins flying away, coins with wings, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 24014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, gold koban coins flying away, coins with wings, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 24015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, gold koban coins flying away, coins with wings, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Duck Tongue"
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 24016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, gold koban coins flying away, coins with wings, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Egg"
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 24017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, gold koban coins flying away, coins with wings, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Money flying out of a man's head"
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 24021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, crying comically, streaming tears, open mouth, reaching out, pile of gold koban coins, gold coins flying, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 24022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, crying comically, streaming tears, open mouth, reaching out, pile of gold koban coins, gold coins flying, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 24023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, crying comically, streaming tears, open mouth, reaching out, pile of gold koban coins, gold coins flying, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden bun"
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 24024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, crying comically, streaming tears, open mouth, reaching out, pile of gold koban coins, gold coins flying, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "cover_b_4.jpg",
+   "id": "cover_b",
+   "seed": 24025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, crying comically, streaming tears, open mouth, reaching out, pile of gold koban coins, gold coins flying, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "cover_b_5.jpg",
+   "id": "cover_b",
+   "seed": 24026,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, crying comically, streaming tears, open mouth, reaching out, pile of gold koban coins, gold coins flying, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 24032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired girl in kimono"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 24033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink flower headband"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 24034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired girl with cherry blossom hair accessory."
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 24035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair, pink eyes, fur coat"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 24036,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Fluffy pink kimono"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 24037,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired girl in kimono"
+  },
+  {
+   "file": "monk_0.jpg",
+   "id": "monk",
+   "seed": 24043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, buddhist monk, shaved head, bald, cheerful old man, big smile, black and yellow monk robe, sitting behind pile of gold koban coins, japanese temple interior, wooden pillars, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "monk_1.jpg",
+   "id": "monk",
+   "seed": 24044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, buddhist monk, shaved head, bald, cheerful old man, big smile, black and yellow monk robe, sitting behind pile of gold koban coins, japanese temple interior, wooden pillars, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "monk_2.jpg",
+   "id": "monk",
+   "seed": 24045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, buddhist monk, shaved head, bald, cheerful old man, big smile, black and yellow monk robe, sitting behind pile of gold koban coins, japanese temple interior, wooden pillars, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins"
+  },
+  {
+   "file": "monk_3.jpg",
+   "id": "monk",
+   "seed": 24046,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, buddhist monk, shaved head, bald, cheerful old man, big smile, black and yellow monk robe, sitting behind pile of gold koban coins, japanese temple interior, wooden pillars, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "monk_4.jpg",
+   "id": "monk",
+   "seed": 24047,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, buddhist monk, shaved head, bald, cheerful old man, big smile, black and yellow monk robe, sitting behind pile of gold koban coins, japanese temple interior, wooden pillars, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden coins"
+  },
+  {
+   "file": "monk_5.jpg",
+   "id": "monk",
+   "seed": 24048,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, buddhist monk, shaved head, bald, cheerful old man, big smile, black and yellow monk robe, sitting behind pile of gold koban coins, japanese temple interior, wooden pillars, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "monk_6.jpg",
+   "id": "monk",
+   "seed": 24049,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, buddhist monk, shaved head, bald, cheerful old man, big smile, black and yellow monk robe, sitting behind pile of gold koban coins, japanese temple interior, wooden pillars, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "monk_7.jpg",
+   "id": "monk",
+   "seed": 24050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, buddhist monk, shaved head, bald, cheerful old man, big smile, black and yellow monk robe, sitting behind pile of gold koban coins, japanese temple interior, wooden pillars, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "buy_0.jpg",
+   "id": "buy",
+   "seed": 24054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, troubled bitter smile, sweat drop, holding a fan of small white paper slips, looking at viewer, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Fan"
+  },
+  {
+   "file": "buy_1.jpg",
+   "id": "buy",
+   "seed": 24055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, troubled bitter smile, sweat drop, holding a fan of small white paper slips, looking at viewer, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Fan and blue robe"
+  },
+  {
+   "file": "buy_2.jpg",
+   "id": "buy",
+   "seed": 24056,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, troubled bitter smile, sweat drop, holding a fan of small white paper slips, looking at viewer, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Fan"
+  },
+  {
+   "file": "buy_3.jpg",
+   "id": "buy",
+   "seed": 24057,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, troubled bitter smile, sweat drop, holding a fan of small white paper slips, looking at viewer, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Fan"
+  },
+  {
+   "file": "buy_4.jpg",
+   "id": "buy",
+   "seed": 24058,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, troubled bitter smile, sweat drop, holding a fan of small white paper slips, looking at viewer, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "brush"
+  },
+  {
+   "file": "buy_5.jpg",
+   "id": "buy",
+   "seed": 24059,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, troubled bitter smile, sweat drop, holding a fan of small white paper slips, looking at viewer, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler with fan"
+  },
+  {
+   "file": "buy_6.jpg",
+   "id": "buy",
+   "seed": 24060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, troubled bitter smile, sweat drop, holding a fan of small white paper slips, looking at viewer, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese fan and fan belt"
+  },
+  {
+   "file": "buy_7.jpg",
+   "id": "buy",
+   "seed": 24061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, troubled bitter smile, sweat drop, holding a fan of small white paper slips, looking at viewer, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler with fan"
+  },
+  {
+   "file": "repair_0.jpg",
+   "id": "repair",
+   "seed": 24065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese carpenters repairing the roof of a big wooden buddhist temple, wooden scaffolding, tiled roof, men with chonmage, happi, blue sky, cherry blossoms, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom house"
+  },
+  {
+   "file": "repair_1.jpg",
+   "id": "repair",
+   "seed": 24066,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese carpenters repairing the roof of a big wooden buddhist temple, wooden scaffolding, tiled roof, men with chonmage, happi, blue sky, cherry blossoms, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom temple"
+  },
+  {
+   "file": "repair_2.jpg",
+   "id": "repair",
+   "seed": 24067,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese carpenters repairing the roof of a big wooden buddhist temple, wooden scaffolding, tiled roof, men with chonmage, happi, blue sky, cherry blossoms, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese pagoda"
+  },
+  {
+   "file": "repair_3.jpg",
+   "id": "repair",
+   "seed": 24068,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese carpenters repairing the roof of a big wooden buddhist temple, wooden scaffolding, tiled roof, men with chonmage, happi, blue sky, cherry blossoms, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom tree"
+  },
+  {
+   "file": "repair_4.jpg",
+   "id": "repair",
+   "seed": 24069,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese carpenters repairing the roof of a big wooden buddhist temple, wooden scaffolding, tiled roof, men with chonmage, happi, blue sky, cherry blossoms, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom tree"
+  },
+  {
+   "file": "repair_5.jpg",
+   "id": "repair",
+   "seed": 24070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese carpenters repairing the roof of a big wooden buddhist temple, wooden scaffolding, tiled roof, men with chonmage, happi, blue sky, cherry blossoms, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom pagoda"
+  },
+  {
+   "file": "repair_6.jpg",
+   "id": "repair",
+   "seed": 24071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese carpenters repairing the roof of a big wooden buddhist temple, wooden scaffolding, tiled roof, men with chonmage, happi, blue sky, cherry blossoms, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom tree"
+  },
+  {
+   "file": "repair_7.jpg",
+   "id": "repair",
+   "seed": 24072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese carpenters repairing the roof of a big wooden buddhist temple, wooden scaffolding, tiled roof, men with chonmage, happi, blue sky, cherry blossoms, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese house with cherry blossoms"
+  },
+  {
+   "file": "friends_0.jpg",
+   "id": "friends",
+   "seed": 24076,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four happy japanese townsmen with chonmage topknot, huddled together, looking down together at one white paper slip, excited, sparkling eyes, big smiles, colorful kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "friends_1.jpg",
+   "id": "friends",
+   "seed": 24077,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four happy japanese townsmen with chonmage topknot, huddled together, looking down together at one white paper slip, excited, sparkling eyes, big smiles, colorful kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "friends_2.jpg",
+   "id": "friends",
+   "seed": 24078,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four happy japanese townsmen with chonmage topknot, huddled together, looking down together at one white paper slip, excited, sparkling eyes, big smiles, colorful kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "friends_3.jpg",
+   "id": "friends",
+   "seed": 24079,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four happy japanese townsmen with chonmage topknot, huddled together, looking down together at one white paper slip, excited, sparkling eyes, big smiles, colorful kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "friends_4.jpg",
+   "id": "friends",
+   "seed": 24080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four happy japanese townsmen with chonmage topknot, huddled together, looking down together at one white paper slip, excited, sparkling eyes, big smiles, colorful kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "friends_5.jpg",
+   "id": "friends",
+   "seed": 24081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four happy japanese townsmen with chonmage topknot, huddled together, looking down together at one white paper slip, excited, sparkling eyes, big smiles, colorful kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "friends_6.jpg",
+   "id": "friends",
+   "seed": 24082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four happy japanese townsmen with chonmage topknot, huddled together, looking down together at one white paper slip, excited, sparkling eyes, big smiles, colorful kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "friends_7.jpg",
+   "id": "friends",
+   "seed": 24083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four happy japanese townsmen with chonmage topknot, huddled together, looking down together at one white paper slip, excited, sparkling eyes, big smiles, colorful kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono with flowers"
+  },
+  {
+   "file": "crowd_0.jpg",
+   "id": "crowd",
+   "seed": 24087,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of excited japanese townspeople cheering, arms raised, men with chonmage topknot, women in colorful kimono, in front of a big japanese buddhist temple, tiled roof, red pillars, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Hakata Miso Ramen"
+  },
+  {
+   "file": "crowd_1.jpg",
+   "id": "crowd",
+   "seed": 24088,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of excited japanese townspeople cheering, arms raised, men with chonmage topknot, women in colorful kimono, in front of a big japanese buddhist temple, tiled roof, red pillars, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Crowd of people in colorful robes"
+  },
+  {
+   "file": "crowd_2.jpg",
+   "id": "crowd",
+   "seed": 24089,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of excited japanese townspeople cheering, arms raised, men with chonmage topknot, women in colorful kimono, in front of a big japanese buddhist temple, tiled roof, red pillars, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rainbow kimono"
+  },
+  {
+   "file": "crowd_3.jpg",
+   "id": "crowd",
+   "seed": 24090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of excited japanese townspeople cheering, arms raised, men with chonmage topknot, women in colorful kimono, in front of a big japanese buddhist temple, tiled roof, red pillars, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese temple"
+  },
+  {
+   "file": "crowd_4.jpg",
+   "id": "crowd",
+   "seed": 24091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of excited japanese townspeople cheering, arms raised, men with chonmage topknot, women in colorful kimono, in front of a big japanese buddhist temple, tiled roof, red pillars, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Temple"
+  },
+  {
+   "file": "crowd_5.jpg",
+   "id": "crowd",
+   "seed": 24092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of excited japanese townspeople cheering, arms raised, men with chonmage topknot, women in colorful kimono, in front of a big japanese buddhist temple, tiled roof, red pillars, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese temple"
+  },
+  {
+   "file": "crowd_6.jpg",
+   "id": "crowd",
+   "seed": 24093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of excited japanese townspeople cheering, arms raised, men with chonmage topknot, women in colorful kimono, in front of a big japanese buddhist temple, tiled roof, red pillars, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese temple"
+  },
+  {
+   "file": "crowd_7.jpg",
+   "id": "crowd",
+   "seed": 24094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "crowd of excited japanese townspeople cheering, arms raised, men with chonmage topknot, women in colorful kimono, in front of a big japanese buddhist temple, tiled roof, red pillars, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese temple"
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 24098,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair with flowers"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 24099,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower headband"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 24100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair, cherry blossoms"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 24101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flowers in hair"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 24102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cherry blossoms"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 24103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cherry blossoms"
+  },
+  {
+   "file": "temple_0.jpg",
+   "id": "temple",
+   "seed": 24109,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, quiet empty japanese buddhist temple, big tiled roof, stone path, cherry blossom petals, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom pagoda"
+  },
+  {
+   "file": "temple_1.jpg",
+   "id": "temple",
+   "seed": 24110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, quiet empty japanese buddhist temple, big tiled roof, stone path, cherry blossom petals, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese temple"
+  },
+  {
+   "file": "temple_2.jpg",
+   "id": "temple",
+   "seed": 24111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, quiet empty japanese buddhist temple, big tiled roof, stone path, cherry blossom petals, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom temple"
+  },
+  {
+   "file": "temple_3.jpg",
+   "id": "temple",
+   "seed": 24112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, quiet empty japanese buddhist temple, big tiled roof, stone path, cherry blossom petals, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom pagoda"
+  },
+  {
+   "file": "temple_4.jpg",
+   "id": "temple",
+   "seed": 24113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, quiet empty japanese buddhist temple, big tiled roof, stone path, cherry blossom petals, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cherry blossom tree"
+  },
+  {
+   "file": "temple_5.jpg",
+   "id": "temple",
+   "seed": 24114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, quiet empty japanese buddhist temple, big tiled roof, stone path, cherry blossom petals, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom tree"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 24120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink kimono with flowers"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 24121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower headband"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 24122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired girl in kimono"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 24123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 24124,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White kimono with cherry blossoms"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 24125,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired girl in kimono with cherry blossoms"
+  },
+  {
+   "file": "girl_wave_6.jpg",
+   "id": "girl_wave",
+   "seed": 24126,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower headband"
+  },
+  {
+   "file": "girl_wave_7.jpg",
+   "id": "girl_wave",
+   "seed": 24127,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink flower on white hair"
+  }
+ ],
+ "sec": 2359.4351053237915
+}
