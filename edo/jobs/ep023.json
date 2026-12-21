@@ -1,0 +1,110 @@
+{
+ "slug": "edo-ep023",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 6600,
+ "delete_before": [],
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+ "items": [
+  {
+   "id": "cover",
+   "n": 8,
+   "prompt": "no humans, big red cloth drawstring bag bursting open, colorful japanese kimono fabric pieces flying out, golden light, sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "seed": 23010,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, 1boy, human, person, people, humanoid, backpack, handbag, gift box, christmas"
+  },
+  {
+   "id": "cover_b",
+   "n": 8,
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, comical, holding open a big red cloth sack, colorful fabric pieces popping out, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "seed": 23021,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, female, woman, angry"
+  },
+  {
+   "id": "girl_puzzled",
+   "n": 6,
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "seed": 23032
+  },
+  {
+   "id": "obi",
+   "n": 6,
+   "prompt": "bright close-up photo of a folded gold brocade japanese obi sash, shiny golden silk fabric with woven crane and flower pattern, neatly folded, on tatami, soft natural daylight, high-key, sharp",
+   "seed": 23043,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, plastic, glass bottle, modern kitchen, modern clothing, electric wire, light bulb, text, letters, watermark, logo, blurry, deformed hands, extra fingers, cartoon, anime, illustration, painting, lowres, many holes, trypophobia, people, hands, shoes, western clothes",
+   "expect": [
+    "obi",
+    "brocade",
+    "fabric",
+    "silk",
+    "cloth",
+    "sash",
+    "textile",
+    "kimono"
+   ]
+  },
+  {
+   "id": "win",
+   "n": 8,
+   "prompt": "1girl, young japanese townswoman, black hair in japanese bun hairstyle, overjoyed, sparkling eyes, big smile, open mouth, holding up shiny gold brocade cloth, golden light, sparkles, blue kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "seed": 23054
+  },
+  {
+   "id": "scraps",
+   "n": 6,
+   "prompt": "bright photo of many small folded pieces of colorful japanese kimono fabric, chirimen silk scraps with flower patterns, red, pink, blue, yellow, piled in a bamboo basket, soft natural daylight, high-key, sharp",
+   "seed": 23065,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, plastic, glass bottle, modern kitchen, modern clothing, electric wire, light bulb, text, letters, watermark, logo, blurry, deformed hands, extra fingers, cartoon, anime, illustration, painting, lowres, many holes, trypophobia, people, hands, shoes, western clothes",
+   "expect": [
+    "cloth",
+    "fabric",
+    "textile",
+    "silk",
+    "kimono",
+    "quilt"
+   ]
+  },
+  {
+   "id": "clerk",
+   "n": 10,
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "seed": 23076,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, female, woman, angry, beard, red hat"
+  },
+  {
+   "id": "girl_surprised",
+   "n": 6,
+   "prompt": "1girl, surprised, wide eyes, open mouth, shocked, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "seed": 23087
+  },
+  {
+   "id": "daikoku",
+   "n": 8,
+   "prompt": "1boy, daikokuten, japanese lucky god, plump smiling old man with big earlobes, black flat round cap, carrying a huge white sack over shoulder, golden mallet, sitting on rice bales, golden clouds, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "seed": 23098,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, female, woman, angry, red hat, long beard, muscular"
+  },
+  {
+   "id": "queue",
+   "n": 8,
+   "prompt": "long line of happy japanese townspeople waiting in front of a big shop, men in kimono, women in colorful kimono, excited smiles, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "seed": 23109
+  },
+  {
+   "id": "girl_wave",
+   "n": 8,
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "seed": 23120
+  }
+ ]
+}

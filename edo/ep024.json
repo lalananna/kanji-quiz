@@ -1,0 +1,210 @@
+{
+ "no": 24,
+ "title": "江戸の宝くじ、千両当たっても3割消えた",
+ "style": "manga",
+ "punch": [
+  "千両当選",
+  "3割消えた"
+ ],
+ "topline": "江戸の宝くじがきびしい",
+ "next": "甘酒は夏の飲み物だった",
+ "sources": {
+  "arch": {
+   "name": "東京都公文書館 古文書解読講座「富くじの明治維新」",
+   "url": "https://www.soumu.metro.tokyo.lg.jp/01soumu/archives/0703kaidoku15.pdf"
+  },
+  "meguro": {
+   "name": "目黒区「歴史を訪ねて 富くじ」",
+   "url": "https://www.city.meguro.tokyo.jp/shougaigakushuu/bunkasports/rekishibunkazai/tomikuji.html"
+  },
+  "chuo": {
+   "name": "中央区「椙森神社の富札・富塚の碑」",
+   "url": "https://www.city.chuo.lg.jp/a0052/bunkakankou/rekishi/bunkazai/kuminbunkazai/suginomorijinjyanotomihuda.html"
+  },
+  "boj": {
+   "name": "日本銀行貨幣博物館「江戸の宝くじ『富』」",
+   "url": "https://www.imes.boj.or.jp/cm/exhibition/2018/tokusetsu_tomi.html"
+  },
+  "seng": {
+   "name": "戦国ヒストリー「お江戸の富くじ」",
+   "url": "https://sengoku-his.com/2147"
+  },
+  "kusa": {
+   "name": "草の実堂「江戸時代のドリームジャンボ『富くじ』とは」",
+   "url": "https://kusanomido.com/study/history/japan/edo/79880/"
+  },
+  "tuki": {
+   "name": "江戸・東京ときどきロンドン「江戸の富くじと陰富」",
+   "url": "https://tukitodora.exblog.jp/24516673/"
+  },
+  "pedia": {
+   "name": "サードペディア「富籤」",
+   "url": "https://pedia.3rd-in.co.jp/wiki/%E5%AF%8C%E7%B1%A4"
+  },
+  "tabi": {
+   "name": "旅の手帖「江戸時代に大流行の宝くじ（富くじ）」",
+   "url": "https://tabi-mag.jp/unknownjp52/"
+  },
+  "mm": {
+   "name": "mmpoloの日記（渡辺信一郎『江戸の知られざる風俗』）",
+   "url": "https://mmpolo.hatenadiary.com/entry/20110907/1315344360"
+  },
+  "wheat": {
+   "name": "気ままに江戸♪「守貞謾稿『富』」",
+   "url": "https://wheatbaku.exblog.jp/24514136/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の宝くじ、千両当たっても3割消えた！",
+   "voice": "江戸のたからくじ、せんりょう当たっても、さんわり消えた！",
+   "caption": "手取りは7割!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "seng",
+    "pedia",
+    "kusa",
+    "tuki"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "税金？いえ、お金の行き先が意外なんです。",
+   "voice": "税金？いえ、お金の行き先が意外なんです。",
+   "caption": "どこに消えたの？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "1割はお寺へ。1割は、次のくじを買わされる！",
+   "voice": "いちわりはお寺へ。いちわりは、次のくじを買わされる！",
+   "caption": "次のくじを強制!?",
+   "shots": [
+    "monk",
+    "buy"
+   ],
+   "sources": [
+    "tuki",
+    "kusa"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "実はこれ、お寺や神社の修理代を集めるくじ。",
+   "voice": "実はこれ、お寺や神社の、修理代を集めるくじ。",
+   "caption": "お寺の修理代だった",
+   "shots": [
+    "repair"
+   ],
+   "sources": [
+    "arch",
+    "meguro",
+    "chuo"
+   ]
+  },
+  {
+   "say": "しかも1枚で、かけそば60杯分くらい！",
+   "voice": "しかもいちまいで、かけそば、ろくじゅっぱい分くらい！",
+   "caption": "1枚＝そば60杯",
+   "shots": [
+    "soba"
+   ],
+   "sources": [
+    "mm",
+    "wheat",
+    "kusa"
+   ]
+  },
+  {
+   "say": "高いので、みんなで1枚を買う「割札」も流行。",
+   "voice": "高いので、みんなでいちまいを買う、わりふだも流行。",
+   "caption": "みんなで1枚を買う",
+   "shots": [
+    "friends"
+   ],
+   "sources": [
+    "tuki",
+    "pedia"
+   ]
+  },
+  {
+   "say": "抽せんは、箱の中の木札をキリで突くだけ！",
+   "voice": "ちゅうせんは、箱の中のきふだを、キリで突くだけ！",
+   "caption": "キリで突いて抽せん",
+   "shots": [
+    "draw"
+   ],
+   "sources": [
+    "meguro",
+    "chuo",
+    "boj"
+   ]
+  },
+  {
+   "say": "最盛期は、2〜3日に1度はどこかで抽せん！",
+   "voice": "さいせいきは、にさんにちに一度は、どこかでちゅうせん！",
+   "caption": "2〜3日に1度!?",
+   "shots": [
+    "crowd"
+   ],
+   "sources": [
+    "arch",
+    "tabi",
+    "seng"
+   ]
+  },
+  {
+   "say": "ところが天保の改革で、1842年に全面禁止！",
+   "voice": "ところがてんぽうのかいかくで、せんはっぴゃくよんじゅうにねんに、全面禁止！",
+   "caption": "1842年 全面禁止",
+   "shots": [
+    "girl_shocked"
+   ],
+   "sources": [
+    "arch",
+    "chuo",
+    "tabi"
+   ]
+  },
+  {
+   "say": "公認のくじが復活したのは、約100年後でした。",
+   "voice": "公認のくじが復活したのは、やくひゃくねんごでした。",
+   "caption": "復活は約100年後",
+   "shots": [
+    "century"
+   ],
+   "sources": [
+    "chuo",
+    "tabi"
+   ]
+  },
+  {
+   "say": "次回は、夏に飲む甘酒の話。フォローしてね！",
+   "voice": "次回は、夏に飲むあまざけの話。フォローしてね！",
+   "caption": "次回：夏の甘酒",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の宝くじがきびしい",
+  "words": [
+   "千両当選",
+   "3割消えた"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}

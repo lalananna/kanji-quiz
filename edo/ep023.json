@@ -1,0 +1,201 @@
+{
+ "no": 23,
+ "title": "江戸の福袋、中身は布の切れはしだった",
+ "style": "manga",
+ "punch": [
+  "福袋の中身",
+  "布きれ!?"
+ ],
+ "topline": "江戸の福袋がおもしろい",
+ "next": "江戸の宝くじ「富くじ」",
+ "sources": {
+  "waraku": {
+   "name": "和樂web「福袋の起源」",
+   "url": "https://intojapanwaraku.com/rock/travel-rock/64066/"
+  },
+  "precious": {
+   "name": "Precious.jp「福袋の起源と初売り」",
+   "url": "https://precious.jp/articles/-/52149"
+  },
+  "fin": {
+   "name": "F.I.N.（大丸松坂屋）「未来福袋超会議」",
+   "url": "https://fin.miraiteiban.jp/fukubukuro/"
+  },
+  "living": {
+   "name": "@Living「福袋の選び方」（大丸の社史にふれた記事）",
+   "url": "https://at-living.press/item/41950/"
+  },
+  "cha": {
+   "name": "宇治田原製茶場「お正月の福袋の歴史とは？」",
+   "url": "https://shop.chanoma.co.jp/special/detail/086"
+  },
+  "prime": {
+   "name": "週刊女性PRIME「福袋の起源」（村上瑞祥）",
+   "url": "https://www.jprime.jp/articles/-/26261"
+  },
+  "oggi": {
+   "name": "Oggi.jp「福袋の由来」",
+   "url": "https://oggi.jp/6381782"
+  },
+  "noppo": {
+   "name": "スクスクのっぽくん「福袋の由来は？」",
+   "url": "https://www.suku-noppo.jp/mama_column/kidsevent/fukubukuro/"
+  },
+  "naz": {
+   "name": "ナゾロジー「福袋」",
+   "url": "https://nazology.kusuguru.co.jp/archives/167691"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の福袋、中身は布の切れはしだった！",
+   "voice": "江戸のふくぶくろ、なかみは布のきれはしだった！",
+   "caption": "中身は布の切れはし",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "waraku",
+    "precious",
+    "fin",
+    "living"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "そんな袋が、なんで大人気になったの？",
+   "voice": "そんな袋が、なんで大人気になったの？",
+   "caption": "なんで大人気に？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "実は、金の帯が入っていたら大当たり！",
+   "voice": "実は、きんのおびが入っていたら、大当たり！",
+   "caption": "金の帯なら大当たり",
+   "shots": [
+    "obi",
+    "win"
+   ],
+   "sources": [
+    "fin",
+    "cha",
+    "oggi",
+    "living"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "江戸の大丸が、初売りで売っていたんです。",
+   "voice": "江戸のだいまるが、はつうりで売っていたんです。",
+   "caption": "大丸の初売り",
+   "shots": [
+    "daimaru"
+   ],
+   "sources": [
+    "waraku",
+    "fin",
+    "cha"
+   ]
+  },
+  {
+   "say": "あの越後屋も、一年分の余り布を袋につめて、",
+   "voice": "あのえちごやも、いちねんぶんのあまりぬのを袋につめて、",
+   "caption": "越後屋は余り布",
+   "shots": [
+    "scraps"
+   ],
+   "sources": [
+    "waraku",
+    "precious",
+    "cha"
+   ]
+  },
+  {
+   "say": "「えびす袋」と名づけて売り出しました。",
+   "voice": "えびすぶくろと名づけて売り出しました。",
+   "caption": "その名も えびす袋",
+   "shots": [
+    "clerk"
+   ],
+   "sources": [
+    "waraku",
+    "precious",
+    "prime",
+    "naz"
+   ]
+  },
+  {
+   "say": "お値段は1分。今の2万円以上ともいわれます！",
+   "voice": "おねだんはいちぶ。今のにまんえん以上ともいわれます！",
+   "caption": "1袋 2万円以上!?",
+   "shots": [
+    "coin"
+   ],
+   "sources": [
+    "prime",
+    "cha"
+   ]
+  },
+  {
+   "say": "切れはしで2万円!?でも、開けるまで中身は秘密。",
+   "voice": "きれはしで、にまんえん！？でも、開けるまでなかみは秘密。",
+   "caption": "開けるまで秘密",
+   "shots": [
+    "girl_surprised"
+   ],
+   "fact": false
+  },
+  {
+   "say": "福袋の名前は、大黒様がかつぐ袋からといわれます。",
+   "voice": "ふくぶくろの名前は、だいこくさまがかつぐ袋からといわれます。",
+   "caption": "由来は大黒様の袋",
+   "shots": [
+    "daikoku"
+   ],
+   "sources": [
+    "oggi",
+    "noppo",
+    "cha"
+   ]
+  },
+  {
+   "say": "明治には「たからばこ」も登場して、大行列！",
+   "voice": "明治には、たからばこも登場して、大行列！",
+   "caption": "明治には大行列",
+   "shots": [
+    "queue"
+   ],
+   "sources": [
+    "cha",
+    "noppo"
+   ]
+  },
+  {
+   "say": "次回は、江戸の宝くじ。フォローしてね！",
+   "voice": "次回は、江戸のたからくじ。フォローしてね！",
+   "caption": "次回：江戸の宝くじ",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の福袋がおもしろい",
+  "words": [
+   "福袋の中身",
+   "布きれ!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}
