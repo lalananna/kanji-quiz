@@ -1,6 +1,6 @@
 """Wikimedia Commons でパブリックドメインの絵を探して落とす（GitHub Actions で実行）。
   python3 tools/commons_find.py queries.txt outdir
-queries.txt：1行1検索語。各語の上位8件のうち、ライセンスが PD（パブリックドメイン）のものだけを
+queries.txt：1行1検索語（PDF|File:名前.pdf|最初の頁|最後の頁|横幅 と書くと本の頁を落とす）。各語の上位8件のうち、ライセンスが PD（パブリックドメイン）のものだけを
 outdir/<番号>.jpg（長辺1600px）に保存し、outdir/manifest.json に出典・作者・ライセンスを書く。
 """
 import json, os, sys, time, urllib.parse, urllib.request
@@ -25,6 +25,23 @@ def main():
     os.makedirs(out, exist_ok=True)
     man, seen, n = [], set(), 0
     for q in qs:
+        if q.startswith("PDF|"):   # PDF|File:本の名前.pdf|最初|最後|横幅 … 昔の本のページを画像で落とす
+            _, title, a, b, wd = q.split("|")
+            for pg in range(int(a), int(b) + 1):
+                try:
+                    r = get({"action": "query", "titles": title, "prop": "imageinfo", "iiprop": "url|extmetadata",
+                             "iiurlwidth": wd, "iiurlparam": f"page{pg}-{wd}px"})
+                    ii = list(r["query"]["pages"].values())[0]["imageinfo"][0]
+                    lic = ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "")
+                    if "public domain" not in lic.lower():
+                        print("ライセンス対象外", lic); break
+                    data = urllib.request.urlopen(urllib.request.Request(ii["thumburl"], headers=UA), timeout=120).read()
+                except Exception as e:
+                    print("skip", title, pg, e); continue
+                n += 1; fn = f"{n:03d}.jpg"; open(os.path.join(out, fn), "wb").write(data)
+                man.append({"file": fn, "title": title, "page_no": pg, "page": ii.get("descriptionurl"), "license": lic})
+                time.sleep(0.5)
+            continue
         r = get({"action": "query", "generator": "search", "gsrsearch": q, "gsrnamespace": 6, "gsrlimit": 8,
                  "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600})
         pages = sorted((r.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
