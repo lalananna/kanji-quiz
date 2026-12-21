@@ -1,0 +1,674 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 23010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, big red cloth drawstring bag bursting open, colorful japanese kimono fabric pieces flying out, golden light, sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sunburst"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 23011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, big red cloth drawstring bag bursting open, colorful japanese kimono fabric pieces flying out, golden light, sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Abstract colorful explosion"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 23012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, big red cloth drawstring bag bursting open, colorful japanese kimono fabric pieces flying out, golden light, sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Abstract colorful swirls"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 23013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, big red cloth drawstring bag bursting open, colorful japanese kimono fabric pieces flying out, golden light, sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Abstract colorful pattern"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 23014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, big red cloth drawstring bag bursting open, colorful japanese kimono fabric pieces flying out, golden light, sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Abstract colorful explosion"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 23015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, big red cloth drawstring bag bursting open, colorful japanese kimono fabric pieces flying out, golden light, sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "no specific object"
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 23016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, big red cloth drawstring bag bursting open, colorful japanese kimono fabric pieces flying out, golden light, sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Abstract colorful explosion"
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 23017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, big red cloth drawstring bag bursting open, colorful japanese kimono fabric pieces flying out, golden light, sparkles, close-up, emphasis lines, yellow background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red bag with ribbon"
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 23021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, comical, holding open a big red cloth sack, colorful fabric pieces popping out, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Holi colors"
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 23022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, comical, holding open a big red cloth sack, colorful fabric pieces popping out, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rainbow bubble tea"
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 23023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, comical, holding open a big red cloth sack, colorful fabric pieces popping out, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower kabayaki"
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 23024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, comical, holding open a big red cloth sack, colorful fabric pieces popping out, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mushroom"
+  },
+  {
+   "file": "cover_b_4.jpg",
+   "id": "cover_b",
+   "seed": 23025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, comical, holding open a big red cloth sack, colorful fabric pieces popping out, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "cover_b_5.jpg",
+   "id": "cover_b",
+   "seed": 23026,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, comical, holding open a big red cloth sack, colorful fabric pieces popping out, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sakurajima's egg"
+  },
+  {
+   "file": "cover_b_6.jpg",
+   "id": "cover_b",
+   "seed": 23027,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, comical, holding open a big red cloth sack, colorful fabric pieces popping out, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Piggy bank"
+  },
+  {
+   "file": "cover_b_7.jpg",
+   "id": "cover_b",
+   "seed": 23028,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, comical, holding open a big red cloth sack, colorful fabric pieces popping out, golden sparkles, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Candy"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 23032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink flowers"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 23033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired girl with cherry blossoms"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 23034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 23035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired girl with cherry blossom hair accessory."
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 23036,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired girl with flowers"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 23037,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair, pink eyes, floral kimono"
+  },
+  {
+   "file": "win_0.jpg",
+   "id": "win",
+   "seed": 23054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, young japanese townswoman, black hair in japanese bun hairstyle, overjoyed, sparkling eyes, big smile, open mouth, holding up shiny gold brocade cloth, golden light, sparkles, blue kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden kimono"
+  },
+  {
+   "file": "win_1.jpg",
+   "id": "win",
+   "seed": 23055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, young japanese townswoman, black hair in japanese bun hairstyle, overjoyed, sparkling eyes, big smile, open mouth, holding up shiny gold brocade cloth, golden light, sparkles, blue kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "win_2.jpg",
+   "id": "win",
+   "seed": 23056,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, young japanese townswoman, black hair in japanese bun hairstyle, overjoyed, sparkling eyes, big smile, open mouth, holding up shiny gold brocade cloth, golden light, sparkles, blue kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and gold robe"
+  },
+  {
+   "file": "win_3.jpg",
+   "id": "win",
+   "seed": 23057,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, young japanese townswoman, black hair in japanese bun hairstyle, overjoyed, sparkling eyes, big smile, open mouth, holding up shiny gold brocade cloth, golden light, sparkles, blue kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono with floral patterns"
+  },
+  {
+   "file": "win_4.jpg",
+   "id": "win",
+   "seed": 23058,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, young japanese townswoman, black hair in japanese bun hairstyle, overjoyed, sparkling eyes, big smile, open mouth, holding up shiny gold brocade cloth, golden light, sparkles, blue kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono"
+  },
+  {
+   "file": "win_5.jpg",
+   "id": "win",
+   "seed": 23059,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, young japanese townswoman, black hair in japanese bun hairstyle, overjoyed, sparkling eyes, big smile, open mouth, holding up shiny gold brocade cloth, golden light, sparkles, blue kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono and gold robe"
+  },
+  {
+   "file": "win_6.jpg",
+   "id": "win",
+   "seed": 23060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, young japanese townswoman, black hair in japanese bun hairstyle, overjoyed, sparkling eyes, big smile, open mouth, holding up shiny gold brocade cloth, golden light, sparkles, blue kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue and yellow kimono"
+  },
+  {
+   "file": "win_7.jpg",
+   "id": "win",
+   "seed": 23061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, young japanese townswoman, black hair in japanese bun hairstyle, overjoyed, sparkling eyes, big smile, open mouth, holding up shiny gold brocade cloth, golden light, sparkles, blue kimono, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue kimono with flowers"
+  },
+  {
+   "file": "clerk_0.jpg",
+   "id": "clerk",
+   "seed": 23076,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Colorful threads"
+  },
+  {
+   "file": "clerk_1.jpg",
+   "id": "clerk",
+   "seed": 23077,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese man with fabric rolls"
+  },
+  {
+   "file": "clerk_2.jpg",
+   "id": "clerk",
+   "seed": 23078,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sake bottle"
+  },
+  {
+   "file": "clerk_3.jpg",
+   "id": "clerk",
+   "seed": 23079,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "rolls of paper"
+  },
+  {
+   "file": "clerk_4.jpg",
+   "id": "clerk",
+   "seed": 23080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bun in wooden barrel"
+  },
+  {
+   "file": "clerk_5.jpg",
+   "id": "clerk",
+   "seed": 23081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese papermaking workshop"
+  },
+  {
+   "file": "clerk_6.jpg",
+   "id": "clerk",
+   "seed": 23082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese tea ceremony"
+  },
+  {
+   "file": "clerk_7.jpg",
+   "id": "clerk",
+   "seed": 23083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler with stacks of books"
+  },
+  {
+   "file": "clerk_8.jpg",
+   "id": "clerk",
+   "seed": 23084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler in traditional attire"
+  },
+  {
+   "file": "clerk_9.jpg",
+   "id": "clerk",
+   "seed": 23085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, merchant, big smile, holding a big round white cloth sack tied with red rope, dark blue kimono, apron, kimono shop interior, shelves of colorful fabric rolls, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "girl_surprised_0.jpg",
+   "id": "girl_surprised",
+   "seed": 23087,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, open mouth, shocked, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower hairpin"
+  },
+  {
+   "file": "girl_surprised_1.jpg",
+   "id": "girl_surprised",
+   "seed": 23088,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, open mouth, shocked, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower on head"
+  },
+  {
+   "file": "girl_surprised_2.jpg",
+   "id": "girl_surprised",
+   "seed": 23089,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, open mouth, shocked, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink flowers on head"
+  },
+  {
+   "file": "girl_surprised_3.jpg",
+   "id": "girl_surprised",
+   "seed": 23090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, open mouth, shocked, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower hairpin"
+  },
+  {
+   "file": "girl_surprised_4.jpg",
+   "id": "girl_surprised",
+   "seed": 23091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, open mouth, shocked, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flowers and kimono"
+  },
+  {
+   "file": "girl_surprised_5.jpg",
+   "id": "girl_surprised",
+   "seed": 23092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, open mouth, shocked, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom sakura"
+  },
+  {
+   "file": "daikoku_0.jpg",
+   "id": "daikoku",
+   "seed": 23098,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, daikokuten, japanese lucky god, plump smiling old man with big earlobes, black flat round cap, carrying a huge white sack over shoulder, golden mallet, sitting on rice bales, golden clouds, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mushroom"
+  },
+  {
+   "file": "daikoku_1.jpg",
+   "id": "daikoku",
+   "seed": 23099,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, daikokuten, japanese lucky god, plump smiling old man with big earlobes, black flat round cap, carrying a huge white sack over shoulder, golden mallet, sitting on rice bales, golden clouds, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Giant block and mallet"
+  },
+  {
+   "file": "daikoku_2.jpg",
+   "id": "daikoku",
+   "seed": 23100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, daikokuten, japanese lucky god, plump smiling old man with big earlobes, black flat round cap, carrying a huge white sack over shoulder, golden mallet, sitting on rice bales, golden clouds, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Maneki Neko with lucky bag"
+  },
+  {
+   "file": "daikoku_3.jpg",
+   "id": "daikoku",
+   "seed": 23101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, daikokuten, japanese lucky god, plump smiling old man with big earlobes, black flat round cap, carrying a huge white sack over shoulder, golden mallet, sitting on rice bales, golden clouds, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Goku's Cauldron"
+  },
+  {
+   "file": "daikoku_4.jpg",
+   "id": "daikoku",
+   "seed": 23102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, daikokuten, japanese lucky god, plump smiling old man with big earlobes, black flat round cap, carrying a huge white sack over shoulder, golden mallet, sitting on rice bales, golden clouds, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden block and hammer"
+  },
+  {
+   "file": "daikoku_5.jpg",
+   "id": "daikoku",
+   "seed": 23103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, daikokuten, japanese lucky god, plump smiling old man with big earlobes, black flat round cap, carrying a huge white sack over shoulder, golden mallet, sitting on rice bales, golden clouds, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Trombone and clouds"
+  },
+  {
+   "file": "daikoku_6.jpg",
+   "id": "daikoku",
+   "seed": 23104,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, daikokuten, japanese lucky god, plump smiling old man with big earlobes, black flat round cap, carrying a huge white sack over shoulder, golden mallet, sitting on rice bales, golden clouds, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Pasta with cheese and tomato sauce"
+  },
+  {
+   "file": "daikoku_7.jpg",
+   "id": "daikoku",
+   "seed": 23105,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, daikokuten, japanese lucky god, plump smiling old man with big earlobes, black flat round cap, carrying a huge white sack over shoulder, golden mallet, sitting on rice bales, golden clouds, sparkles, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Doughnut with a gold cup"
+  },
+  {
+   "file": "queue_0.jpg",
+   "id": "queue",
+   "seed": 23109,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "long line of happy japanese townspeople waiting in front of a big shop, men in kimono, women in colorful kimono, excited smiles, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese street food"
+  },
+  {
+   "file": "queue_1.jpg",
+   "id": "queue",
+   "seed": 23110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "long line of happy japanese townspeople waiting in front of a big shop, men in kimono, women in colorful kimono, excited smiles, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese street food"
+  },
+  {
+   "file": "queue_2.jpg",
+   "id": "queue",
+   "seed": 23111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "long line of happy japanese townspeople waiting in front of a big shop, men in kimono, women in colorful kimono, excited smiles, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cucumber sushi rolls"
+  },
+  {
+   "file": "queue_3.jpg",
+   "id": "queue",
+   "seed": 23112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "long line of happy japanese townspeople waiting in front of a big shop, men in kimono, women in colorful kimono, excited smiles, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cantaloupe"
+  },
+  {
+   "file": "queue_4.jpg",
+   "id": "queue",
+   "seed": 23113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "long line of happy japanese townspeople waiting in front of a big shop, men in kimono, women in colorful kimono, excited smiles, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food stand"
+  },
+  {
+   "file": "queue_5.jpg",
+   "id": "queue",
+   "seed": 23114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "long line of happy japanese townspeople waiting in front of a big shop, men in kimono, women in colorful kimono, excited smiles, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "queue_6.jpg",
+   "id": "queue",
+   "seed": 23115,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "long line of happy japanese townspeople waiting in front of a big shop, men in kimono, women in colorful kimono, excited smiles, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cactus"
+  },
+  {
+   "file": "queue_7.jpg",
+   "id": "queue",
+   "seed": 23116,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "long line of happy japanese townspeople waiting in front of a big shop, men in kimono, women in colorful kimono, excited smiles, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 23120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower headband"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 23121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White kimono with cherry blossoms"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 23122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink kimono with flowers"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 23123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White kimono with cherry blossom hair accessory"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 23124,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower hair accessory"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 23125,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair, pink eyes, cherry blossoms"
+  },
+  {
+   "file": "girl_wave_6.jpg",
+   "id": "girl_wave",
+   "seed": 23126,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White kimono with cherry blossoms"
+  },
+  {
+   "file": "girl_wave_7.jpg",
+   "id": "girl_wave",
+   "seed": 23127,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White kimono with cherry blossoms"
+  },
+  {
+   "file": "obi_0.jpg",
+   "id": "obi",
+   "seed": 23043,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a folded gold brocade japanese obi sash, shiny golden silk fabric with woven crane and flower pattern, neatly folded, on tatami, soft natural daylight, high-key, sharp",
+   "blind": "Golden crane brooch on yellow fabric",
+   "blind_pass": true
+  },
+  {
+   "file": "obi_1.jpg",
+   "id": "obi",
+   "seed": 23044,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a folded gold brocade japanese obi sash, shiny golden silk fabric with woven crane and flower pattern, neatly folded, on tatami, soft natural daylight, high-key, sharp",
+   "blind": "Golden bird on gold fabric",
+   "blind_pass": true
+  },
+  {
+   "file": "obi_2.jpg",
+   "id": "obi",
+   "seed": 23045,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a folded gold brocade japanese obi sash, shiny golden silk fabric with woven crane and flower pattern, neatly folded, on tatami, soft natural daylight, high-key, sharp",
+   "blind": "Yellow floral brocade",
+   "blind_pass": true
+  },
+  {
+   "file": "obi_3.jpg",
+   "id": "obi",
+   "seed": 23046,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a folded gold brocade japanese obi sash, shiny golden silk fabric with woven crane and flower pattern, neatly folded, on tatami, soft natural daylight, high-key, sharp",
+   "blind": "Yellow floral brocade",
+   "blind_pass": true
+  },
+  {
+   "file": "obi_4.jpg",
+   "id": "obi",
+   "seed": 23047,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a folded gold brocade japanese obi sash, shiny golden silk fabric with woven crane and flower pattern, neatly folded, on tatami, soft natural daylight, high-key, sharp",
+   "blind": "Yellow floral table runner",
+   "blind_pass": false
+  },
+  {
+   "file": "obi_5.jpg",
+   "id": "obi",
+   "seed": 23048,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a folded gold brocade japanese obi sash, shiny golden silk fabric with woven crane and flower pattern, neatly folded, on tatami, soft natural daylight, high-key, sharp",
+   "blind": "Golden crane on yellow fabric",
+   "blind_pass": true
+  },
+  {
+   "file": "scraps_0.jpg",
+   "id": "scraps",
+   "seed": 23065,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright photo of many small folded pieces of colorful japanese kimono fabric, chirimen silk scraps with flower patterns, red, pink, blue, yellow, piled in a bamboo basket, soft natural daylight, high-key, sharp",
+   "blind": "Floral fabric",
+   "blind_pass": true
+  },
+  {
+   "file": "scraps_1.jpg",
+   "id": "scraps",
+   "seed": 23066,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright photo of many small folded pieces of colorful japanese kimono fabric, chirimen silk scraps with flower patterns, red, pink, blue, yellow, piled in a bamboo basket, soft natural daylight, high-key, sharp",
+   "blind": "Rolls of colorful fabric",
+   "blind_pass": true
+  },
+  {
+   "file": "scraps_2.jpg",
+   "id": "scraps",
+   "seed": 23067,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright photo of many small folded pieces of colorful japanese kimono fabric, chirimen silk scraps with flower patterns, red, pink, blue, yellow, piled in a bamboo basket, soft natural daylight, high-key, sharp",
+   "blind": "Japanese fabric squares",
+   "blind_pass": true
+  },
+  {
+   "file": "scraps_3.jpg",
+   "id": "scraps",
+   "seed": 23068,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright photo of many small folded pieces of colorful japanese kimono fabric, chirimen silk scraps with flower patterns, red, pink, blue, yellow, piled in a bamboo basket, soft natural daylight, high-key, sharp",
+   "blind": "Floral fabric squares",
+   "blind_pass": true
+  },
+  {
+   "file": "scraps_4.jpg",
+   "id": "scraps",
+   "seed": 23069,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright photo of many small folded pieces of colorful japanese kimono fabric, chirimen silk scraps with flower patterns, red, pink, blue, yellow, piled in a bamboo basket, soft natural daylight, high-key, sharp",
+   "blind": "Basket of colorful fabric flowers",
+   "blind_pass": true
+  },
+  {
+   "file": "scraps_5.jpg",
+   "id": "scraps",
+   "seed": 23070,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright photo of many small folded pieces of colorful japanese kimono fabric, chirimen silk scraps with flower patterns, red, pink, blue, yellow, piled in a bamboo basket, soft natural daylight, high-key, sharp",
+   "blind": "Floral fabric in basket",
+   "blind_pass": true
+  }
+ ],
+ "sec": 2680.144456386566
+}
