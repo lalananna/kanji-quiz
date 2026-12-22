@@ -1,0 +1,134 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_c_0.jpg",
+   "id": "cover_c",
+   "seed": 26110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, laughing, eyes closed, big smile, arms crossed inside sleeves, face close-up, beside many small white paper medicine packets tied with red and white string, new year, kadomatsu, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Makoto Shinkai's 'Gintama'"
+  },
+  {
+   "file": "cover_c_1.jpg",
+   "id": "cover_c",
+   "seed": 26111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, laughing, eyes closed, big smile, arms crossed inside sleeves, face close-up, beside many small white paper medicine packets tied with red and white string, new year, kadomatsu, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo shoots"
+  },
+  {
+   "file": "cover_c_2.jpg",
+   "id": "cover_c",
+   "seed": 26112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, laughing, eyes closed, big smile, arms crossed inside sleeves, face close-up, beside many small white paper medicine packets tied with red and white string, new year, kadomatsu, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kagami no tsukimi (Kagami's feast)"
+  },
+  {
+   "file": "cover_c_3.jpg",
+   "id": "cover_c",
+   "seed": 26113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, laughing, eyes closed, big smile, arms crossed inside sleeves, face close-up, beside many small white paper medicine packets tied with red and white string, new year, kadomatsu, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "\"Sensoji Temple's Elders\""
+  },
+  {
+   "file": "cover_c_4.jpg",
+   "id": "cover_c",
+   "seed": 26114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, laughing, eyes closed, big smile, arms crossed inside sleeves, face close-up, beside many small white paper medicine packets tied with red and white string, new year, kadomatsu, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Buncho (Japanese food)"
+  },
+  {
+   "file": "cover_c_5.jpg",
+   "id": "cover_c",
+   "seed": 26115,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, laughing, eyes closed, big smile, arms crossed inside sleeves, face close-up, beside many small white paper medicine packets tied with red and white string, new year, kadomatsu, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cucumber sushi rolls"
+  },
+  {
+   "file": "cover_c_6.jpg",
+   "id": "cover_c",
+   "seed": 26116,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, laughing, eyes closed, big smile, arms crossed inside sleeves, face close-up, beside many small white paper medicine packets tied with red and white string, new year, kadomatsu, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Ichiyo's food"
+  },
+  {
+   "file": "cover_c_7.jpg",
+   "id": "cover_c",
+   "seed": 26117,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, laughing, eyes closed, big smile, arms crossed inside sleeves, face close-up, beside many small white paper medicine packets tied with red and white string, new year, kadomatsu, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo shoots and rice cakes"
+  },
+  {
+   "file": "cover_d_0.jpg",
+   "id": "cover_d",
+   "seed": 26120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, many small folded white paper medicine packets tied with red and white mizuhiki cord, stacked on a black lacquer tray, small round brown pills spilling, new year, pine branch, golden sparkles, emphasis lines, yellow background, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Paintbrushes"
+  },
+  {
+   "file": "cover_d_1.jpg",
+   "id": "cover_d",
+   "seed": 26121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, many small folded white paper medicine packets tied with red and white mizuhiki cord, stacked on a black lacquer tray, small round brown pills spilling, new year, pine branch, golden sparkles, emphasis lines, yellow background, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Stack of books"
+  },
+  {
+   "file": "cover_d_2.jpg",
+   "id": "cover_d",
+   "seed": 26122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, many small folded white paper medicine packets tied with red and white mizuhiki cord, stacked on a black lacquer tray, small round brown pills spilling, new year, pine branch, golden sparkles, emphasis lines, yellow background, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden eggs"
+  },
+  {
+   "file": "cover_d_3.jpg",
+   "id": "cover_d",
+   "seed": 26123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, many small folded white paper medicine packets tied with red and white mizuhiki cord, stacked on a black lacquer tray, small round brown pills spilling, new year, pine branch, golden sparkles, emphasis lines, yellow background, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Pencils and books"
+  },
+  {
+   "file": "cover_d_4.jpg",
+   "id": "cover_d",
+   "seed": 26124,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, many small folded white paper medicine packets tied with red and white mizuhiki cord, stacked on a black lacquer tray, small round brown pills spilling, new year, pine branch, golden sparkles, emphasis lines, yellow background, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden bowls"
+  },
+  {
+   "file": "cover_d_5.jpg",
+   "id": "cover_d",
+   "seed": 26125,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, many small folded white paper medicine packets tied with red and white mizuhiki cord, stacked on a black lacquer tray, small round brown pills spilling, new year, pine branch, golden sparkles, emphasis lines, yellow background, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden rice cake"
+  },
+  {
+   "file": "cover_d_6.jpg",
+   "id": "cover_d",
+   "seed": 26126,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, many small folded white paper medicine packets tied with red and white mizuhiki cord, stacked on a black lacquer tray, small round brown pills spilling, new year, pine branch, golden sparkles, emphasis lines, yellow background, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold ingots and gold ornaments"
+  },
+  {
+   "file": "cover_d_7.jpg",
+   "id": "cover_d",
+   "seed": 26127,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, many small folded white paper medicine packets tied with red and white mizuhiki cord, stacked on a black lacquer tray, small round brown pills spilling, new year, pine branch, golden sparkles, emphasis lines, yellow background, close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Goldfish bowl"
+  }
+ ],
+ "sec": 591.7596139907837
+}
