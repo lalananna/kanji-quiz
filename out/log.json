@@ -1,0 +1,442 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 26010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, big smile, holding out a small folded white paper medicine packet, new year, kadomatsu, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Card game"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 26011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, big smile, holding out a small folded white paper medicine packet, new year, kadomatsu, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "old man with newspaper"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 26012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, big smile, holding out a small folded white paper medicine packet, new year, kadomatsu, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo shoots"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 26013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, big smile, holding out a small folded white paper medicine packet, new year, kadomatsu, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Makunouchi rice cake"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 26014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, big smile, holding out a small folded white paper medicine packet, new year, kadomatsu, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Makka Makkatsu"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 26015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, big smile, holding out a small folded white paper medicine packet, new year, kadomatsu, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Makoto Shinkai's character holding a box of \"Kakegawa\""
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 26016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, big smile, holding out a small folded white paper medicine packet, new year, kadomatsu, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo shoot"
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 26017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, cheerful bald old man, japanese town doctor, white beard, big smile, holding out a small folded white paper medicine packet, new year, kadomatsu, emphasis lines, yellow background, close-up, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice cake"
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 26020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, a katana in black lacquer scabbard on a wooden sword stand in front of him, red and white paper ribbon, new year, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice cake"
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 26021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, a katana in black lacquer scabbard on a wooden sword stand in front of him, red and white paper ribbon, new year, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Eating a fish sandwich"
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 26022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, a katana in black lacquer scabbard on a wooden sword stand in front of him, red and white paper ribbon, new year, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sword and swordstick"
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 26023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, a katana in black lacquer scabbard on a wooden sword stand in front of him, red and white paper ribbon, new year, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler with sword"
+  },
+  {
+   "file": "cover_b_4.jpg",
+   "id": "cover_b",
+   "seed": 26024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, a katana in black lacquer scabbard on a wooden sword stand in front of him, red and white paper ribbon, new year, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A sword"
+  },
+  {
+   "file": "cover_b_5.jpg",
+   "id": "cover_b",
+   "seed": 26025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, a katana in black lacquer scabbard on a wooden sword stand in front of him, red and white paper ribbon, new year, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Eating a fish cake"
+  },
+  {
+   "file": "cover_b_6.jpg",
+   "id": "cover_b",
+   "seed": 26026,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, a katana in black lacquer scabbard on a wooden sword stand in front of him, red and white paper ribbon, new year, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sword"
+  },
+  {
+   "file": "cover_b_7.jpg",
+   "id": "cover_b",
+   "seed": 26027,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shocked, wide eyes, open mouth, sweat, comical, a katana in black lacquer scabbard on a wooden sword stand in front of him, red and white paper ribbon, new year, emphasis lines, yellow background, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler with sword"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 26030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 26031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white kimono"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 26032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sakura mochi"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 26033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red flower"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 26034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red lanterns"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 26035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese bamboo and flowers"
+  },
+  {
+   "file": "share_0.jpg",
+   "id": "share",
+   "seed": 26050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "middle-aged japanese man with chonmage topknot, master of the house, kind smile, giving round white rice cakes from a wooden tray to his wife and young adult servants, all smiling, kneeling, new year, kagami mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi"
+  },
+  {
+   "file": "share_1.jpg",
+   "id": "share",
+   "seed": 26051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "middle-aged japanese man with chonmage topknot, master of the house, kind smile, giving round white rice cakes from a wooden tray to his wife and young adult servants, all smiling, kneeling, new year, kagami mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tamales"
+  },
+  {
+   "file": "share_2.jpg",
+   "id": "share",
+   "seed": 26052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "middle-aged japanese man with chonmage topknot, master of the house, kind smile, giving round white rice cakes from a wooden tray to his wife and young adult servants, all smiling, kneeling, new year, kagami mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kagayaki on skewers"
+  },
+  {
+   "file": "share_3.jpg",
+   "id": "share",
+   "seed": 26053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "middle-aged japanese man with chonmage topknot, master of the house, kind smile, giving round white rice cakes from a wooden tray to his wife and young adult servants, all smiling, kneeling, new year, kagami mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dessert on trays"
+  },
+  {
+   "file": "share_4.jpg",
+   "id": "share",
+   "seed": 26054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "middle-aged japanese man with chonmage topknot, master of the house, kind smile, giving round white rice cakes from a wooden tray to his wife and young adult servants, all smiling, kneeling, new year, kagami mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi"
+  },
+  {
+   "file": "share_5.jpg",
+   "id": "share",
+   "seed": 26055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "middle-aged japanese man with chonmage topknot, master of the house, kind smile, giving round white rice cakes from a wooden tray to his wife and young adult servants, all smiling, kneeling, new year, kagami mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese rice cake"
+  },
+  {
+   "file": "share_6.jpg",
+   "id": "share",
+   "seed": 26056,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "middle-aged japanese man with chonmage topknot, master of the house, kind smile, giving round white rice cakes from a wooden tray to his wife and young adult servants, all smiling, kneeling, new year, kagami mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi on plates"
+  },
+  {
+   "file": "share_7.jpg",
+   "id": "share",
+   "seed": 26057,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "middle-aged japanese man with chonmage topknot, master of the house, kind smile, giving round white rice cakes from a wooden tray to his wife and young adult servants, all smiling, kneeling, new year, kagami mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dango (Japanese rice cake)"
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 26060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red eyes, red hair, red kimono"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 26061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dango"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 26062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white eyes"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 26063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 26064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 26065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with dandelion patterns"
+  },
+  {
+   "file": "servants_0.jpg",
+   "id": "servants",
+   "seed": 26070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy young adult japanese shop clerks with chonmage topknot, bowing happily, receiving gifts, plain blue and brown kimono, new year, shop interior, noren, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese gift box"
+  },
+  {
+   "file": "servants_1.jpg",
+   "id": "servants",
+   "seed": 26071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy young adult japanese shop clerks with chonmage topknot, bowing happily, receiving gifts, plain blue and brown kimono, new year, shop interior, noren, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red box"
+  },
+  {
+   "file": "servants_2.jpg",
+   "id": "servants",
+   "seed": 26072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy young adult japanese shop clerks with chonmage topknot, bowing happily, receiving gifts, plain blue and brown kimono, new year, shop interior, noren, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "servants_3.jpg",
+   "id": "servants",
+   "seed": 26073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy young adult japanese shop clerks with chonmage topknot, bowing happily, receiving gifts, plain blue and brown kimono, new year, shop interior, noren, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue curtain"
+  },
+  {
+   "file": "servants_4.jpg",
+   "id": "servants",
+   "seed": 26074,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy young adult japanese shop clerks with chonmage topknot, bowing happily, receiving gifts, plain blue and brown kimono, new year, shop interior, noren, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red box"
+  },
+  {
+   "file": "servants_5.jpg",
+   "id": "servants",
+   "seed": 26075,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy young adult japanese shop clerks with chonmage topknot, bowing happily, receiving gifts, plain blue and brown kimono, new year, shop interior, noren, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese gift box"
+  },
+  {
+   "file": "servants_6.jpg",
+   "id": "servants",
+   "seed": 26076,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy young adult japanese shop clerks with chonmage topknot, bowing happily, receiving gifts, plain blue and brown kimono, new year, shop interior, noren, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese gift box"
+  },
+  {
+   "file": "servants_7.jpg",
+   "id": "servants",
+   "seed": 26077,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy young adult japanese shop clerks with chonmage topknot, bowing happily, receiving gifts, plain blue and brown kimono, new year, shop interior, noren, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gift box"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 26080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with flowers"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 26081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white kimono"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 26082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with flowers"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 26083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo shoots"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 26084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red bamboo"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 26085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with flowers"
+  },
+  {
+   "file": "fan_0.jpg",
+   "id": "fan",
+   "seed": 26040,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of an open japanese folding fan, sensu, red and gold paper with pine and crane pattern, bamboo ribs, on tatami mat, pine branch, new year, soft natural daylight, high-key, sharp",
+   "blind": "Red paper fan with dragon design",
+   "blind_pass": true
+  },
+  {
+   "file": "fan_1.jpg",
+   "id": "fan",
+   "seed": 26041,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of an open japanese folding fan, sensu, red and gold paper with pine and crane pattern, bamboo ribs, on tatami mat, pine branch, new year, soft natural daylight, high-key, sharp",
+   "blind": "Red fan with gold birds",
+   "blind_pass": true
+  },
+  {
+   "file": "fan_2.jpg",
+   "id": "fan",
+   "seed": 26042,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of an open japanese folding fan, sensu, red and gold paper with pine and crane pattern, bamboo ribs, on tatami mat, pine branch, new year, soft natural daylight, high-key, sharp",
+   "blind": "Red and gold fan",
+   "blind_pass": true
+  },
+  {
+   "file": "fan_3.jpg",
+   "id": "fan",
+   "seed": 26043,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of an open japanese folding fan, sensu, red and gold paper with pine and crane pattern, bamboo ribs, on tatami mat, pine branch, new year, soft natural daylight, high-key, sharp",
+   "blind": "Red bamboo fan",
+   "blind_pass": true
+  }
+ ],
+ "sec": 1745.2451379299164
+}
