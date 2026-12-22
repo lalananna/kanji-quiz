@@ -1,0 +1,147 @@
+{
+ "slug": "edo-ep025",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 6600,
+ "delete_before": [],
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+ "items": [
+  {
+   "id": "cover",
+   "n": 6,
+   "seed": 25010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, people, hands",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, poured from a wooden ladle into a small ceramic cup, splashing, close-up, dynamic, wooden table, green maple leaves, summer",
+   "expect": [
+    "amazake",
+    "rice",
+    "porridge",
+    "rice drink",
+    "sake",
+    "rice pudding"
+   ]
+  },
+  {
+   "id": "cover_b",
+   "n": 4,
+   "seed": 25020,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, people, hands",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, in a small ceramic yunomi cup filled to the brim, extreme close-up from above, summer, green bamboo leaves, wooden tray",
+   "expect": [
+    "amazake",
+    "rice",
+    "porridge",
+    "rice drink",
+    "sake",
+    "rice pudding"
+   ]
+  },
+  {
+   "id": "girl_puzzled",
+   "n": 6,
+   "seed": 25030,
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, shinto shrine, red torii gate, new year, snow on roof, sunny, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "cup",
+   "n": 4,
+   "seed": 25040,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, people, hands",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, chilled, in a blue and white ceramic cup on a wooden tray, summer, morning glory flowers, green leaves, sunlight",
+   "expect": [
+    "amazake",
+    "rice",
+    "porridge",
+    "rice drink",
+    "sake",
+    "rice pudding"
+   ]
+  },
+  {
+   "id": "cup_b",
+   "n": 4,
+   "seed": 25050,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, people, hands",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, served in a rustic brown ceramic cup on a wooden table, close-up, side view",
+   "expect": [
+    "amazake",
+    "rice",
+    "porridge",
+    "rice drink",
+    "sake",
+    "rice pudding"
+   ]
+  },
+  {
+   "id": "vendor",
+   "n": 8,
+   "seed": 25060,
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, smiling, street vendor selling amazake, standing beside a wooden stall with a big round brass pot and small white cups, blue happi, headband, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "vendor_call",
+   "n": 8,
+   "seed": 25070,
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shouting happily, hand beside mouth, street vendor, blue happi, headband, upper body, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "girl_shocked",
+   "n": 6,
+   "seed": 25080,
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "rice",
+   "n": 4,
+   "seed": 25090,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, people, hands",
+   "prompt": "photorealistic food photography, bright natural daylight, high-key, sharp, a wooden bowl of white rice koji grains with fluffy white mold, next to a wooden bowl of steamed white rice, wooden table, close-up",
+   "expect": [
+    "rice",
+    "koji",
+    "grain"
+   ]
+  },
+  {
+   "id": "samurai",
+   "n": 8,
+   "seed": 25100,
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, gentle smile, sitting on a red cloth bench outside a thatched roof teahouse, holding a small white cup, steam, mountain stone path, tall cedar trees, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, cat ears, expressionless, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, female, feminine, woman, breasts, makeup lipstick, western clothes, necktie, coat with buttons, glass window, open kimono, bare chest, pectorals, abs, open clothes"
+  },
+  {
+   "id": "teahouse",
+   "n": 6,
+   "seed": 25110,
+   "prompt": "no humans, scenery, old japanese teahouse with thick thatched roof, red cloth benches in front, mountain stone path, tall cedar trees, green moss, blue sky, sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "girl_wave",
+   "n": 6,
+   "seed": 25120,
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  }
+ ]
+}

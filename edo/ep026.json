@@ -1,0 +1,163 @@
+{
+ "no": 26,
+ "title": "江戸のお年玉、医者は薬を配っていた",
+ "style": "manga",
+ "punch": [
+  "侍は刀",
+  "医者は薬!?"
+ ],
+ "topline": "江戸のお年玉が意外すぎる",
+ "next": "凧あげの意外な呼び名",
+ "sources": {
+  "allabout": {
+   "name": "All About「お年玉の由来」",
+   "url": "https://allabout.co.jp/gm/gc/404101/"
+  },
+  "zatsu": {
+   "name": "雑学ネタ帳「お年玉の名前の由来」",
+   "url": "https://zatsuneta.com/archives/006090.html"
+  },
+  "hugkum": {
+   "name": "HugKum「お年玉の由来」",
+   "url": "https://hugkum.sho.jp/168534"
+  },
+  "waraku": {
+   "name": "和樂web「江戸時代のお年玉」",
+   "url": "https://intojapanwaraku.com/rock/culture-rock/137500/"
+  },
+  "oggi": {
+   "name": "Oggi「お年玉の由来」",
+   "url": "https://oggi.jp/6631686"
+  },
+  "mynavi": {
+   "name": "マイナビニュース「お年玉の由来」",
+   "url": "https://news.mynavi.jp/article/20211226-2227800/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸のお年玉、医者は薬、侍は刀を配った！",
+   "voice": "江戸のおとしだま、いしゃはくすり、さむらいは刀を配った！",
+   "caption": "お金じゃない!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "waraku",
+    "hugkum"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "子どもが喜ぶお金…じゃないんです。",
+   "voice": "子どもが喜ぶお金…じゃないんです。",
+   "caption": "お金じゃないの？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "商人なら扇子。仕事に合った品を配りました。",
+   "voice": "商人ならせんす。仕事に合った品を配りました。",
+   "caption": "商人は扇子",
+   "shots": [
+    "fan"
+   ],
+   "sources": [
+    "waraku",
+    "mynavi"
+   ],
+   "fx": "focus"
+  },
+  {
+   "say": "もとは、家の主が家族や奉公人に配る物。",
+   "voice": "もとは、家のあるじが家族やほうこうにんに配る物。",
+   "caption": "主人から家族へ",
+   "shots": [
+    "share"
+   ],
+   "sources": [
+    "allabout",
+    "oggi",
+    "mynavi"
+   ]
+  },
+  {
+   "say": "中身は、神様にそなえた丸い餅でした。",
+   "voice": "中身は、神様にそなえた丸いもちでした。",
+   "caption": "中身は丸い餅",
+   "shots": [
+    "mochi"
+   ],
+   "sources": [
+    "allabout",
+    "oggi",
+    "mynavi"
+   ]
+  },
+  {
+   "say": "神様の魂が宿るので「年魂」なんです。",
+   "voice": "神様のたましいが宿るので、としだまなんです。",
+   "caption": "年魂＝としだま",
+   "shots": [
+    "kami"
+   ],
+   "sources": [
+    "allabout",
+    "zatsu",
+    "mynavi"
+   ]
+  },
+  {
+   "say": "子どもにお金を配るのが広まったのは昭和！",
+   "voice": "子どもにお金を配るのが広まったのは、しょうわ！",
+   "caption": "お金は昭和から",
+   "shots": [
+    "girl_shocked"
+   ],
+   "sources": [
+    "allabout",
+    "hugkum",
+    "zatsu",
+    "oggi"
+   ]
+  },
+  {
+   "say": "それまでは大人も、目上からもらう物でした。",
+   "voice": "それまでは大人も、目上からもらう物でした。",
+   "caption": "大人ももらえた",
+   "shots": [
+    "servants"
+   ],
+   "sources": [
+    "allabout",
+    "hugkum"
+   ]
+  },
+  {
+   "say": "次回は、凧あげの意外な呼び名。フォローしてね！",
+   "voice": "次回は、たこあげの意外な呼び名。フォローしてね！",
+   "caption": "次回：凧あげの呼び名",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸のお年玉が意外すぎる",
+  "words": [
+   "侍は刀",
+   "医者は薬!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}

@@ -1,0 +1,36 @@
+{
+ "no": 25,
+ "title": "江戸の甘酒、実は夏の飲み物だった",
+ "style": "manga",
+ "punch": ["甘酒は", "夏の飲み物"],
+ "topline": "江戸の甘酒が意外すぎる",
+ "next": "お年玉の意外な正体",
+ "sources": {
+  "eat": {"name": "eat-treat「甘酒は夏の季語」", "url": "https://eat-treat.jp/columns/93"},
+  "kaka": {"name": "価格.comマガジン「甘酒」", "url": "https://kakakumag.com/food/?id=6610"},
+  "pixiv": {"name": "ピクシブ百科事典「甘酒」", "url": "https://dic.pixiv.net/a/甘酒"},
+  "waraku": {"name": "和樂web「甘酒は夏の季語」", "url": "https://intojapanwaraku.com/rock/culture-rock/166721/"},
+  "ndl": {"name": "国立国会図書館「江戸の夏」", "url": "https://www.ndl.go.jp/imagebank/column/natsuedo"},
+  "amano": {"name": "旅の手帖「天野屋の麹甘酒」", "url": "https://tabi-mag.jp/amanoya/"},
+  "gendai": {"name": "現代ビジネス「夏の甘酒が定着したワケ」", "url": "https://gendai.media/articles/-/85055"},
+  "yamakei": {"name": "山と溪谷「甘酒茶屋」", "url": "https://www.yamakei-online.com/yama-ya/detail.php?id=1050"},
+  "cotrip": {"name": "ことりっぷ「甘酒茶屋」", "url": "https://co-trip.jp/article/697153"},
+  "hnavi": {"name": "箱根ナビ「甘酒茶屋」", "url": "https://www.hakonenavi.jp/spot/1252"},
+  "tabihk": {"name": "旅の手帖「箱根 甘酒茶屋」", "url": "https://tabi-mag.jp/kn0292/"}
+ },
+ "lines": [
+  {"say": "江戸の甘酒、実は夏の飲み物だった！", "voice": "江戸のあまざけ、実は夏の飲み物だった！", "caption": "冬じゃないの!?", "shots": ["cover"], "sources": ["eat", "kaka", "pixiv", "waraku"], "style": "shout"},
+  {"say": "初詣で飲む、冬のイメージですよね？", "voice": "はつもうでで飲む、冬のイメージですよね？", "caption": "冬のイメージ…", "shots": ["girl_puzzled"], "fact": false},
+  {"say": "ところが俳句では、甘酒は今も夏の言葉！", "voice": "ところがはいくでは、あまざけは今も夏の言葉！", "caption": "甘酒＝夏の季語", "shots": ["cup"], "sources": ["eat", "kaka", "pixiv", "waraku"], "fx": "focus"},
+  {"say": "江戸の夏は、甘酒売りが町を歩いていました。", "voice": "江戸の夏は、あまざけ売りが町を歩いていました。", "caption": "夏の町に甘酒売り", "shots": ["vendor"], "sources": ["ndl", "amano", "eat"]},
+  {"say": "売り声は「あまーい、あまーい」！", "voice": "売り声は、あまーいあまーい！", "caption": "あまーい、あまーい", "shots": ["vendor_call"], "sources": ["pixiv", "kaka"]},
+  {"say": "しかも甘酒、名前は酒でもお酒じゃない！", "voice": "しかもあまざけ、名前は酒でもお酒じゃない！", "caption": "お酒じゃない!?", "shots": ["girl_shocked"], "sources": ["pixiv", "gendai", "eat"]},
+  {"say": "米と米こうじで作る、甘い飲み物なんです。", "voice": "米と米こうじで作る、甘い飲み物なんです。", "caption": "米＋米こうじ", "shots": ["rice"], "sources": ["pixiv", "gendai", "waraku"]},
+  {"say": "箱根の峠では、旅人が甘酒で一休み。", "voice": "はこねの峠では、旅人があまざけでひとやすみ。", "caption": "旅人の一休み", "shots": ["samurai"], "sources": ["hnavi", "yamakei", "cotrip"]},
+  {"say": "その茶屋は、江戸の初めから今も続くお店！", "voice": "その茶屋は、江戸の初めから今も続くお店！", "caption": "創業は江戸初期", "shots": ["teahouse"], "sources": ["yamakei", "cotrip", "hnavi", "tabihk"]},
+  {"say": "砂糖なしで、米こうじの甘さだけなんです。", "voice": "さとうなしで、米こうじの甘さだけなんです。", "caption": "砂糖ゼロの甘さ", "shots": ["cup_b"], "sources": ["yamakei", "cotrip"]},
+  {"say": "次回は、お年玉の意外な正体。フォローしてね！", "voice": "次回は、おとしだまの意外な正体。フォローしてね！", "caption": "次回：お年玉の正体", "shots": ["girl_wave"], "fact": false, "end": true}
+ ],
+ "thumb": {"shot": "cover", "question": "江戸の甘酒が意外すぎる", "words": ["甘酒は", "夏の飲み物!?"], "focus": [0.5, 0.5], "zoom": 1.0},
+ "pick": {}
+}
