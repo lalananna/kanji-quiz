@@ -1,0 +1,117 @@
+"""YouTube Data API で直接投稿する（Buffer の YouTube 上限を避けるため）。
+  python3 tools/yt_api.py auth                      … 端末コード方式で認可（ログに出るコードを google.com/device に入れる）
+  python3 tools/yt_api.py upload <mp4> <YYYY-MM-DDTHH:MM>   … 予約投稿（日本時間）。サムネも付ける
+必要な Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, ANIME_KEY（更新トークンの暗号化に使う）
+更新トークンは secrets_enc/yt_refresh.enc に暗号化して置く（鍵がないと読めない）。"""
+import datetime as dt, json, os, sys, time, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from cryptography.fernet import Fernet
+
+CID, CSEC = os.environ.get("YT_CLIENT_ID", ""), os.environ.get("YT_CLIENT_SECRET", "")
+F = Fernet(os.environ["ANIME_KEY"].encode())
+TOK = "secrets_enc/yt_refresh.enc"
+JST = dt.timezone(dt.timedelta(hours=9))
+SCOPE = "https://www.googleapis.com/auth/youtube"
+
+
+def post(url, data):
+    req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode())
+    try:
+        return json.loads(urllib.request.urlopen(req, timeout=60).read())
+    except urllib.error.HTTPError as e:
+        return json.loads(e.read() or b"{}")
+
+
+def auth():
+    r = post("https://oauth2.googleapis.com/device/code", {"client_id": CID, "scope": SCOPE})
+    if "user_code" not in r:
+        sys.exit(f"コードを出せませんでした: {r}")
+    print("=" * 50, flush=True)
+    print(f"コード: {r['user_code']}   →   {r['verification_url']} を開いて入れてください", flush=True)
+    print("=" * 50, flush=True)
+    end = time.time() + r.get("expires_in", 1800)
+    while time.time() < end:
+        time.sleep(r.get("interval", 5))
+        t = post("https://oauth2.googleapis.com/token", {"client_id": CID, "client_secret": CSEC, "device_code": r["device_code"],
+                                                         "grant_type": "urn:ietf:params:oauth:grant-type:device_code"})
+        if "refresh_token" in t:
+            os.makedirs("secrets_enc", exist_ok=True)
+            open(TOK, "wb").write(F.encrypt(t["refresh_token"].encode()))
+            ch = api("GET", "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", token=t["access_token"])
+            print("認可できました。チャンネル:", [c["snippet"]["title"] for c in ch.get("items", [])], flush=True)
+            return
+        if t.get("error") not in ("authorization_pending", "slow_down"):
+            sys.exit(f"認可できませんでした: {t}")
+    sys.exit("時間切れ（コードが入力されませんでした）")
+
+
+def access_token():
+    rt = F.decrypt(open(TOK, "rb").read()).decode()
+    t = post("https://oauth2.googleapis.com/token", {"client_id": CID, "client_secret": CSEC, "refresh_token": rt, "grant_type": "refresh_token"})
+    if "access_token" not in t:
+        sys.exit(f"トークンを更新できません（認可のやり直しが必要かも）: {t}")
+    return t["access_token"]
+
+
+def api(method, url, body=None, token=None, ctype="application/json", raw=None, headers=None):
+    h = {"Authorization": f"Bearer {token}"}
+    if headers:
+        h.update(headers)
+    data = raw if raw is not None else (json.dumps(body).encode() if body is not None else None)
+    if data is not None:
+        h["Content-Type"] = ctype
+    req = urllib.request.Request(url, data=data, method=method, headers=h)
+    try:
+        resp = urllib.request.urlopen(req, timeout=600)
+        txt = resp.read()
+        return {"_headers": dict(resp.headers), **(json.loads(txt) if txt else {})}
+    except urllib.error.HTTPError as e:
+        return {"_error": e.code, "_body": e.read().decode(errors="replace")[:800]}
+
+
+def upload(mp4, when_s):
+    meta = json.load(open(mp4[:-4] + ".json", encoding="utf-8"))
+    tok = access_token()
+    when = dt.datetime.fromisoformat(when_s).replace(tzinfo=JST)
+    status = {"selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True}
+    if when > dt.datetime.now(JST) + dt.timedelta(minutes=10):
+        status.update(privacyStatus="private", publishAt=when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    else:
+        status["privacyStatus"] = "public"
+    body = {"snippet": {"title": meta["title"][:100], "description": meta.get("description", "")[:4900],
+                        "categoryId": "27", "defaultLanguage": "ja", "defaultAudioLanguage": "ja",
+                        "tags": ["江戸時代", "雑学", "歴史", "江戸の常識"]}, "status": status}
+    size = os.path.getsize(mp4)
+    init = api("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+               body=body, token=tok, headers={"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
+    loc = init.get("_headers", {}).get("Location") or init.get("_headers", {}).get("location")
+    if not loc:
+        sys.exit(f"アップロードを始められません: {init}")
+    res = api("PUT", loc, token=tok, raw=open(mp4, "rb").read(), ctype="video/mp4")
+    vid = res.get("id")
+    if not vid:
+        sys.exit(f"アップロード失敗: {res}")
+    print("YouTube OK", vid, status.get("publishAt", "public now"), flush=True)
+    # サムネ（ショートも 2026-11 から可）
+    cover = mp4[:-4] + "_cover.jpg"
+    if not os.path.exists(cover):
+        try:
+            import make_thumb
+            ep_json = meta.get("source") or f"edo/{os.path.basename(mp4)[4:].split('v2')[0].replace('.mp4','')}.json"
+            ep = json.load(open(ep_json, encoding="utf-8"))
+            make_thumb.cover_short(ep, cover)
+        except Exception as ex:
+            print("サムネを作れませんでした:", ex)
+            cover = None
+    if cover and os.path.exists(cover):
+        t = api("POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", token=tok,
+                raw=open(cover, "rb").read(), ctype="image/jpeg")
+        print("サムネ:", "OK" if "items" in t else t, flush=True)
+    log = json.load(open("postlog.json", encoding="utf-8"))
+    log.append({"id": os.path.basename(mp4)[:-4], "service": "youtube", "via": "youtube_api", "video_id": vid,
+                "due": when.isoformat(), "series": "江戸の常識", "title": meta["title"], "status": "scheduled" if "publishAt" in status else "sent"})
+    json.dump(log, open("postlog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    {"auth": lambda: auth(), "upload": lambda: upload(sys.argv[2], sys.argv[3])}[sys.argv[1]]()
