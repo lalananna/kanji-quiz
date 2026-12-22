@@ -1,0 +1,588 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 25030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, shinto shrine, red torii gate, new year, snow on roof, sunny, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cherry blossoms"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 25031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, shinto shrine, red torii gate, new year, snow on roof, sunny, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink flower hair accessory"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 25032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, shinto shrine, red torii gate, new year, snow on roof, sunny, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flowers and kimono"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 25033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, shinto shrine, red torii gate, new year, snow on roof, sunny, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flowers and kimono"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 25034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, shinto shrine, red torii gate, new year, snow on roof, sunny, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom hair"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 25035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, shinto shrine, red torii gate, new year, snow on roof, sunny, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower headband"
+  },
+  {
+   "file": "vendor_0.jpg",
+   "id": "vendor",
+   "seed": 25060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, smiling, street vendor selling amazake, standing beside a wooden stall with a big round brass pot and small white cups, blue happi, headband, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sake cup"
+  },
+  {
+   "file": "vendor_1.jpg",
+   "id": "vendor",
+   "seed": 25061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, smiling, street vendor selling amazake, standing beside a wooden stall with a big round brass pot and small white cups, blue happi, headband, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler"
+  },
+  {
+   "file": "vendor_2.jpg",
+   "id": "vendor",
+   "seed": 25062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, smiling, street vendor selling amazake, standing beside a wooden stall with a big round brass pot and small white cups, blue happi, headband, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold pot"
+  },
+  {
+   "file": "vendor_3.jpg",
+   "id": "vendor",
+   "seed": 25063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, smiling, street vendor selling amazake, standing beside a wooden stall with a big round brass pot and small white cups, blue happi, headband, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "vendor_4.jpg",
+   "id": "vendor",
+   "seed": 25064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, smiling, street vendor selling amazake, standing beside a wooden stall with a big round brass pot and small white cups, blue happi, headband, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sake barrel and cup"
+  },
+  {
+   "file": "vendor_5.jpg",
+   "id": "vendor",
+   "seed": 25065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, smiling, street vendor selling amazake, standing beside a wooden stall with a big round brass pot and small white cups, blue happi, headband, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "vendor_6.jpg",
+   "id": "vendor",
+   "seed": 25066,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, smiling, street vendor selling amazake, standing beside a wooden stall with a big round brass pot and small white cups, blue happi, headband, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice paddle"
+  },
+  {
+   "file": "vendor_7.jpg",
+   "id": "vendor",
+   "seed": 25067,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, smiling, street vendor selling amazake, standing beside a wooden stall with a big round brass pot and small white cups, blue happi, headband, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Snowball"
+  },
+  {
+   "file": "vendor_call_0.jpg",
+   "id": "vendor_call",
+   "seed": 25070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shouting happily, hand beside mouth, street vendor, blue happi, headband, upper body, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi roll"
+  },
+  {
+   "file": "vendor_call_1.jpg",
+   "id": "vendor_call",
+   "seed": 25071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shouting happily, hand beside mouth, street vendor, blue happi, headband, upper body, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler"
+  },
+  {
+   "file": "vendor_call_2.jpg",
+   "id": "vendor_call",
+   "seed": 25072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shouting happily, hand beside mouth, street vendor, blue happi, headband, upper body, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi roll"
+  },
+  {
+   "file": "vendor_call_3.jpg",
+   "id": "vendor_call",
+   "seed": 25073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shouting happily, hand beside mouth, street vendor, blue happi, headband, upper body, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tuna sashimi"
+  },
+  {
+   "file": "vendor_call_4.jpg",
+   "id": "vendor_call",
+   "seed": 25074,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shouting happily, hand beside mouth, street vendor, blue happi, headband, upper body, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler in traditional attire"
+  },
+  {
+   "file": "vendor_call_5.jpg",
+   "id": "vendor_call",
+   "seed": 25075,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shouting happily, hand beside mouth, street vendor, blue happi, headband, upper body, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "7-Eleven convenience store"
+  },
+  {
+   "file": "vendor_call_6.jpg",
+   "id": "vendor_call",
+   "seed": 25076,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shouting happily, hand beside mouth, street vendor, blue happi, headband, upper body, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "vendor_call_7.jpg",
+   "id": "vendor_call",
+   "seed": 25077,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, shouting happily, hand beside mouth, street vendor, blue happi, headband, upper body, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 25080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cherry blossom flower"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 25081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower headband"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 25082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower crown and kimono"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 25083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower headband"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 25084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower and kimono"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 25085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired girl with cherry blossoms"
+  },
+  {
+   "file": "samurai_0.jpg",
+   "id": "samurai",
+   "seed": 25100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, gentle smile, sitting on a red cloth bench outside a thatched roof teahouse, holding a small white cup, steam, mountain stone path, tall cedar trees, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword"
+  },
+  {
+   "file": "samurai_1.jpg",
+   "id": "samurai",
+   "seed": 25101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, gentle smile, sitting on a red cloth bench outside a thatched roof teahouse, holding a small white cup, steam, mountain stone path, tall cedar trees, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and robe"
+  },
+  {
+   "file": "samurai_2.jpg",
+   "id": "samurai",
+   "seed": 25102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, gentle smile, sitting on a red cloth bench outside a thatched roof teahouse, holding a small white cup, steam, mountain stone path, tall cedar trees, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and white robe"
+  },
+  {
+   "file": "samurai_3.jpg",
+   "id": "samurai",
+   "seed": 25103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, gentle smile, sitting on a red cloth bench outside a thatched roof teahouse, holding a small white cup, steam, mountain stone path, tall cedar trees, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and kimono"
+  },
+  {
+   "file": "samurai_4.jpg",
+   "id": "samurai",
+   "seed": 25104,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, gentle smile, sitting on a red cloth bench outside a thatched roof teahouse, holding a small white cup, steam, mountain stone path, tall cedar trees, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword"
+  },
+  {
+   "file": "samurai_5.jpg",
+   "id": "samurai",
+   "seed": 25105,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, gentle smile, sitting on a red cloth bench outside a thatched roof teahouse, holding a small white cup, steam, mountain stone path, tall cedar trees, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sword and kimono"
+  },
+  {
+   "file": "samurai_6.jpg",
+   "id": "samurai",
+   "seed": 25106,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, gentle smile, sitting on a red cloth bench outside a thatched roof teahouse, holding a small white cup, steam, mountain stone path, tall cedar trees, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White-haired man with sword"
+  },
+  {
+   "file": "samurai_7.jpg",
+   "id": "samurai",
+   "seed": 25107,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, gentle smile, sitting on a red cloth bench outside a thatched roof teahouse, holding a small white cup, steam, mountain stone path, tall cedar trees, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and robe"
+  },
+  {
+   "file": "teahouse_0.jpg",
+   "id": "teahouse",
+   "seed": 25110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, old japanese teahouse with thick thatched roof, red cloth benches in front, mountain stone path, tall cedar trees, green moss, blue sky, sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red robe, mountain, trees"
+  },
+  {
+   "file": "teahouse_1.jpg",
+   "id": "teahouse",
+   "seed": 25111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, old japanese teahouse with thick thatched roof, red cloth benches in front, mountain stone path, tall cedar trees, green moss, blue sky, sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red torii gates"
+  },
+  {
+   "file": "teahouse_2.jpg",
+   "id": "teahouse",
+   "seed": 25112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, old japanese teahouse with thick thatched roof, red cloth benches in front, mountain stone path, tall cedar trees, green moss, blue sky, sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red jacket"
+  },
+  {
+   "file": "teahouse_3.jpg",
+   "id": "teahouse",
+   "seed": 25113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, old japanese teahouse with thick thatched roof, red cloth benches in front, mountain stone path, tall cedar trees, green moss, blue sky, sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden temple"
+  },
+  {
+   "file": "teahouse_4.jpg",
+   "id": "teahouse",
+   "seed": 25114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, old japanese teahouse with thick thatched roof, red cloth benches in front, mountain stone path, tall cedar trees, green moss, blue sky, sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tsunade's Temple"
+  },
+  {
+   "file": "teahouse_5.jpg",
+   "id": "teahouse",
+   "seed": 25115,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, old japanese teahouse with thick thatched roof, red cloth benches in front, mountain stone path, tall cedar trees, green moss, blue sky, sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tsunade's Hut"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 25120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower headband"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 25121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair, cherry blossoms, blue kimono"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 25122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "White hair, pink eyes, cherry blossoms"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 25123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cherry blossoms"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 25124,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink kimono with flowers"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 25125,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, long fluffy white hair with soft waves, pale pink eyes, white flower kanzashi, pastel pink and white kimono with sakura pattern, gentle sleepy smile, summer, east asian architecture, japanese wooden houses, sliding doors, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "pink flower hair accessory"
+  },
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 25010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, poured from a wooden ladle into a small ceramic cup, splashing, close-up, dynamic, wooden table, green maple leaves, summer",
+   "blind": "Rice porridge",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 25011,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, poured from a wooden ladle into a small ceramic cup, splashing, close-up, dynamic, wooden table, green maple leaves, summer",
+   "blind": "Cannabis milk with rice and leaves",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 25012,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, poured from a wooden ladle into a small ceramic cup, splashing, close-up, dynamic, wooden table, green maple leaves, summer",
+   "blind": "Cannabis rice",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 25013,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, poured from a wooden ladle into a small ceramic cup, splashing, close-up, dynamic, wooden table, green maple leaves, summer",
+   "blind": "Milk and rice balls",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 25014,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, poured from a wooden ladle into a small ceramic cup, splashing, close-up, dynamic, wooden table, green maple leaves, summer",
+   "blind": "Rice porridge",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 25015,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, poured from a wooden ladle into a small ceramic cup, splashing, close-up, dynamic, wooden table, green maple leaves, summer",
+   "blind": "White rice in wooden bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 25020,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, in a small ceramic yunomi cup filled to the brim, extreme close-up from above, summer, green bamboo leaves, wooden tray",
+   "blind": "Rice in bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 25021,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, in a small ceramic yunomi cup filled to the brim, extreme close-up from above, summer, green bamboo leaves, wooden tray",
+   "blind": "Rice in wooden bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 25022,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, in a small ceramic yunomi cup filled to the brim, extreme close-up from above, summer, green bamboo leaves, wooden tray",
+   "blind": "White rice in wooden bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 25023,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, in a small ceramic yunomi cup filled to the brim, extreme close-up from above, summer, green bamboo leaves, wooden tray",
+   "blind": "Cup of milk with bamboo leaves",
+   "blind_pass": false
+  },
+  {
+   "file": "cup_0.jpg",
+   "id": "cup",
+   "seed": 25040,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, chilled, in a blue and white ceramic cup on a wooden tray, summer, morning glory flowers, green leaves, sunlight",
+   "blind": "Rice and milk in a bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "cup_1.jpg",
+   "id": "cup",
+   "seed": 25041,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, chilled, in a blue and white ceramic cup on a wooden tray, summer, morning glory flowers, green leaves, sunlight",
+   "blind": "White rice in blue and white bowls",
+   "blind_pass": true
+  },
+  {
+   "file": "cup_2.jpg",
+   "id": "cup",
+   "seed": 25042,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, chilled, in a blue and white ceramic cup on a wooden tray, summer, morning glory flowers, green leaves, sunlight",
+   "blind": "Rice porridge",
+   "blind_pass": true
+  },
+  {
+   "file": "cup_3.jpg",
+   "id": "cup",
+   "seed": 25043,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, chilled, in a blue and white ceramic cup on a wooden tray, summer, morning glory flowers, green leaves, sunlight",
+   "blind": "Rice porridge",
+   "blind_pass": true
+  },
+  {
+   "file": "cup_b_0.jpg",
+   "id": "cup_b",
+   "seed": 25050,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, served in a rustic brown ceramic cup on a wooden table, close-up, side view",
+   "blind": "White rice",
+   "blind_pass": true
+  },
+  {
+   "file": "cup_b_1.jpg",
+   "id": "cup_b",
+   "seed": 25051,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, served in a rustic brown ceramic cup on a wooden table, close-up, side view",
+   "blind": "Rice porridge",
+   "blind_pass": true
+  },
+  {
+   "file": "cup_b_2.jpg",
+   "id": "cup_b",
+   "seed": 25052,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, served in a rustic brown ceramic cup on a wooden table, close-up, side view",
+   "blind": "Rice porridge",
+   "blind_pass": true
+  },
+  {
+   "file": "cup_b_3.jpg",
+   "id": "cup_b",
+   "seed": 25053,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, amazake, japanese sweet rice drink, creamy opaque white liquid with soft visible rice grains, served in a rustic brown ceramic cup on a wooden table, close-up, side view",
+   "blind": "White rice in bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "rice_0.jpg",
+   "id": "rice",
+   "seed": 25090,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, bright natural daylight, high-key, sharp, a wooden bowl of white rice koji grains with fluffy white mold, next to a wooden bowl of steamed white rice, wooden table, close-up",
+   "blind": "White rice in wooden bowls",
+   "blind_pass": true
+  },
+  {
+   "file": "rice_1.jpg",
+   "id": "rice",
+   "seed": 25091,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, bright natural daylight, high-key, sharp, a wooden bowl of white rice koji grains with fluffy white mold, next to a wooden bowl of steamed white rice, wooden table, close-up",
+   "blind": "White rice in wooden bowls",
+   "blind_pass": true
+  },
+  {
+   "file": "rice_2.jpg",
+   "id": "rice",
+   "seed": 25092,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, bright natural daylight, high-key, sharp, a wooden bowl of white rice koji grains with fluffy white mold, next to a wooden bowl of steamed white rice, wooden table, close-up",
+   "blind": "White rice in wooden bowls",
+   "blind_pass": true
+  },
+  {
+   "file": "rice_3.jpg",
+   "id": "rice",
+   "seed": 25093,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, bright natural daylight, high-key, sharp, a wooden bowl of white rice koji grains with fluffy white mold, next to a wooden bowl of steamed white rice, wooden table, close-up",
+   "blind": "White rice in wooden bowls",
+   "blind_pass": true
+  }
+ ],
+ "sec": 1826.8850195407867
+}
