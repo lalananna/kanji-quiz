@@ -1,0 +1,31 @@
+{
+ "no": 28,
+ "title": "江戸の商人、年越しそばを毎月食べていた",
+ "style": "manga",
+ "punch": ["年越しそば", "毎月!?"],
+ "topline": "江戸の年越しそばが意外すぎる",
+ "next": "羽根つきの意外な意味",
+ "sources": {
+  "allabout_news": {"name": "All About ニュース「年越しそばの由来」", "url": "https://news.allabout.co.jp/articles/o/73622/"},
+  "allabout": {"name": "All About「年越しそばの由来と食べ方」", "url": "https://allabout.co.jp/gm/gc/490278/"},
+  "waraku": {"name": "和樂web「年越しそば」", "url": "https://intojapanwaraku.com/lifestyle/292227/"},
+  "kaden": {"name": "家電Watch「年越しそばの由来」", "url": "https://kaden.watch.impress.co.jp/docs/column/lifestyle/1161358.html"},
+  "matcha": {"name": "MATCHA「日本のことば事典 年越しそば」", "url": "https://matcha-jp.com/jp/1335"},
+  "hugkum": {"name": "HugKum「年越しそばの由来」", "url": "https://hugkum.sho.jp/182065"},
+  "macaroni": {"name": "macaroni「年越しそばの由来」", "url": "https://macaro-ni.jp/65313"}
+ },
+ "lines": [
+  {"say": "江戸の商人は、年越しそばを毎月食べていた！", "voice": "江戸の商人は、としこしそばを毎月食べていた！", "caption": "毎月食べてた!?", "shots": ["cover"], "sources": ["allabout_news", "allabout", "waraku"], "style": "shout"},
+  {"say": "えっ、年越しなのに毎月なの？", "voice": "えっ、としこしなのに毎月なの？", "caption": "毎月なの？", "shots": ["girl_puzzled"], "fact": false},
+  {"say": "月末に食べる「晦日そば」があったんです。", "voice": "月末に食べる、みそかそばがあったんです。", "caption": "月末の「晦日そば」", "shots": ["zaru"], "sources": ["allabout_news", "allabout", "waraku", "macaroni"]},
+  {"say": "しかも、そば粉は金を集める道具だったんです！", "voice": "しかも、そばこは金を集める道具だったんです！", "caption": "そば粉で金集め!?", "shots": ["girl_shocked"], "sources": ["kaden", "matcha", "allabout_news", "hugkum"]},
+  {"say": "金細工師は、飛び散った金粉をそば粉の団子で集めました。", "voice": "きんざいくしは、飛び散ったきんぷんを、そばこの団子で集めました。", "caption": "金粉をそば粉で", "shots": ["craftsman"], "sources": ["kaden", "matcha", "allabout_news", "hugkum"]},
+  {"say": "だから「金が集まる」縁起物になったといわれます。", "voice": "だから、金が集まる縁起物になったといわれます。", "caption": "金が集まる縁起", "shots": ["gold"], "sources": ["kaden", "matcha", "hugkum"]},
+  {"say": "江戸のそばは切れやすく、一年の苦労を断ち切る意味も。", "voice": "江戸のそばは切れやすく、一年の苦労をたちきる意味も。", "caption": "苦労を断ち切る", "shots": ["lift"], "sources": ["kaden", "allabout_news", "allabout"]},
+  {"say": "細く長いので、長生きの願いもこめられました。", "voice": "細く長いので、長生きの願いもこめられました。", "caption": "細く長く", "shots": ["kake"], "sources": ["kaden", "matcha", "hugkum"]},
+  {"say": "やがて大晦日の分だけが残り、年越しそばになりました。", "voice": "やがておおみそかの分だけが残り、としこしそばになりました。", "caption": "大晦日だけ残った", "shots": ["eat"], "sources": ["allabout", "hugkum"]},
+  {"say": "次回は、羽根つきの意外な意味。フォローしてね！", "voice": "次回は、はねつきの意外な意味。フォローしてね！", "caption": "次回：羽根つきの意味", "shots": ["girl_wave"], "fact": false, "end": true}
+ ],
+ "thumb": {"shot": "cover", "question": "江戸の年越しそばが意外すぎる", "words": ["年越しそば", "毎月!?"], "focus": [0.5, 0.5], "zoom": 1.0},
+ "pick": {}
+}

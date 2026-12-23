@@ -1,0 +1,171 @@
+{
+ "no": 27,
+ "title": "江戸の凧あげ、昔は「イカあげ」だった",
+ "style": "manga",
+ "punch": [
+  "凧あげは",
+  "イカあげ!?"
+ ],
+ "topline": "江戸の凧あげが意外すぎる",
+ "next": "年越しそばを毎月食べた話",
+ "sources": {
+  "zatsu": {
+   "name": "雑学ネタ帳「凧あげの名前の由来」",
+   "url": "https://zatsuneta.com/archives/006084.html"
+  },
+  "tvtokyo": {
+   "name": "テレ東プラス「凧あげの由来」",
+   "url": "https://www.tv-tokyo.co.jp/plus/lifestyle/entry/2022/025292_2.html"
+  },
+  "precious": {
+   "name": "Precious.jp「凧あげの由来」",
+   "url": "https://precious.jp/articles/-/58495"
+  },
+  "kotobank": {
+   "name": "コトバンク「凧」（日本大百科全書・改訂新版 世界大百科事典ほか）",
+   "url": "https://kotobank.jp/word/%E5%87%A7-93148"
+  },
+  "koubo": {
+   "name": "公募ガイド「『凧揚げ』何と読む?」",
+   "url": "https://koubo.jp/article/24886"
+  }
+ },
+ "lines": [
+  {
+   "say": "凧あげ、昔は「いかのぼり」と呼んでいたんです！",
+   "voice": "たこあげ、昔はいかのぼりと呼んでいたんです！",
+   "caption": "凧＝イカ!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "tvtokyo",
+    "precious",
+    "zatsu"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "なんでタコじゃなくてイカなの？",
+   "voice": "なんでタコじゃなくてイカなの？",
+   "caption": "なぜイカ？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "長い足をひらひらさせる姿が、イカに見えたから。",
+   "voice": "長い足をひらひらさせる姿が、イカに見えたから。",
+   "caption": "足が長い＝イカ",
+   "shots": [
+    "kite_tail"
+   ],
+   "sources": [
+    "zatsu",
+    "precious"
+   ]
+  },
+  {
+   "say": "ところが、そのいかのぼりが禁止されてしまいます！",
+   "voice": "ところが、そのいかのぼりが禁止されてしまいます！",
+   "caption": "まさかの禁止令",
+   "shots": [
+    "girl_shocked"
+   ],
+   "sources": [
+    "zatsu",
+    "tvtokyo",
+    "precious",
+    "kotobank"
+   ]
+  },
+  {
+   "say": "空でぶつかって、大名行列に落ちる事故が続いたんです。",
+   "voice": "空でぶつかって、だいみょうぎょうれつに落ちる事故が続いたんです。",
+   "caption": "大名行列に落下",
+   "shots": [
+    "crash"
+   ],
+   "sources": [
+    "tvtokyo",
+    "zatsu"
+   ]
+  },
+  {
+   "say": "そこで江戸っ子は「これはイカじゃねえ、タコだ！」",
+   "voice": "そこで江戸っ子は、これはイカじゃねえタコだ！",
+   "caption": "イカじゃない、タコだ",
+   "shots": [
+    "edokko"
+   ],
+   "sources": [
+    "tvtokyo",
+    "precious",
+    "zatsu"
+   ]
+  },
+  {
+   "say": "と言いはって、あげ続けたといわれます。",
+   "voice": "と言いはって、あげ続けたといわれます。",
+   "caption": "言いはって続行",
+   "shots": [
+    "sky"
+   ],
+   "sources": [
+    "tvtokyo",
+    "precious",
+    "zatsu"
+   ]
+  },
+  {
+   "say": "「たこ」という呼び名は、江戸から広まりました。",
+   "voice": "たこという呼び名は、江戸から広まりました。",
+   "caption": "「たこ」は江戸から",
+   "shots": [
+    "kite_close"
+   ],
+   "sources": [
+    "kotobank",
+    "zatsu",
+    "koubo"
+   ]
+  },
+  {
+   "say": "お正月に凧をあげるのも、江戸の習わしなんです。",
+   "voice": "お正月にたこをあげるのも、江戸のならわしなんです。",
+   "caption": "正月の凧は江戸流",
+   "shots": [
+    "newyear"
+   ],
+   "sources": [
+    "kotobank",
+    "tvtokyo"
+   ]
+  },
+  {
+   "say": "次回は、年越しそばを毎月食べた話。フォローしてね！",
+   "voice": "次回は、としこしそばを毎月食べた話。フォローしてね！",
+   "caption": "次回：毎月の年越しそば",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の凧あげが意外すぎる",
+  "words": [
+   "凧あげは",
+   "イカあげ!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "edo-ep027",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 6600,
+ "delete_before": [],
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+ "items": [
+  {
+   "id": "cover",
+   "n": 8,
+   "seed": 27010,
+   "prompt": "no humans, a big traditional japanese rectangular paper kite with two very long fluttering paper tails flying high, kite string, dynamic angle, from below, bright blue sky, white clouds, sunburst, emphasis lines, vivid colors, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "expect": [
+    "kite"
+   ]
+  },
+  {
+   "id": "cover_b",
+   "n": 6,
+   "seed": 27020,
+   "prompt": "1girl, flying a kite, holding kite string, looking up, open mouth, excited, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, a big japanese paper kite with two long tails in the blue sky above, wind, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "girl_puzzled",
+   "n": 6,
+   "seed": 27030,
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "kite_tail",
+   "n": 6,
+   "seed": 27040,
+   "prompt": "no humans, close-up of a traditional japanese rectangular paper kite, washi and bamboo frame, painted bold red and blue design, two very long paper tails streaming and fluttering in the wind, waving tails like squid tentacles, bright blue sky, white clouds, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "expect": [
+    "kite"
+   ]
+  },
+  {
+   "id": "girl_shocked",
+   "n": 6,
+   "seed": 27040,
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "crash",
+   "n": 8,
+   "seed": 27060,
+   "prompt": "two japanese paper kites tangled together in midair, kite strings crossed, spinning and falling down toward a long daimyo procession on a road below, samurai retainers in kamishimo carrying a palanquin, surprised, comical, wide shot, from above, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "expect": [
+    "kite"
+   ]
+  },
+  {
+   "id": "edokko",
+   "n": 8,
+   "seed": 27070,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, glasses, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, 1girl, female, feminine, woman, breasts, makeup lipstick, western clothes, necktie, coat with buttons, glass window, open kimono, bare chest, pectorals, abs, open clothes",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, playful grin, arms crossed, a japanese paper kite with long tails flying in the blue sky behind him, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "sky",
+   "n": 6,
+   "seed": 27080,
+   "prompt": "no humans, scenery, many colorful japanese paper kites with long tails flying high in the bright blue sky above an edo town, wooden houses with tiled roofs, mount fuji in the distance, sunny, new year, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "expect": [
+    "kite"
+   ]
+  },
+  {
+   "id": "kite_close",
+   "n": 6,
+   "seed": 27090,
+   "prompt": "no humans, still life, a traditional edo-dako japanese paper kite displayed flat on a tatami floor, rectangular, bamboo frame, painted bold kabuki style face in red black and white, two long paper tails, new year, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "expect": [
+    "kite"
+   ]
+  },
+  {
+   "id": "newyear",
+   "n": 8,
+   "seed": 27100,
+   "prompt": "male focus, two cheerful adult japanese townsmen with chonmage topknot, plain blue and brown kimono, flying a big paper kite together, holding the string, laughing, new year, kadomatsu, pine decorations, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, kite high in the sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "girl_wave",
+   "n": 6,
+   "seed": 27050,
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  }
+ ]
+}
