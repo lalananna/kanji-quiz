@@ -1,0 +1,476 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 28030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 28031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with dandelion pattern"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 28032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with craspedia"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 28033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 28034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 28035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 28040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono, white hair, red eyes"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 28041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 28042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red flower"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 28043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 28044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 28045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with white hair and red eyes"
+  },
+  {
+   "file": "craftsman_0.jpg",
+   "id": "craftsman",
+   "seed": 28050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, old japanese craftsman with chonmage topknot, gold leaf artisan, focused smile, kneeling at a low wooden workbench, thin sheets of shiny gold leaf, sparkling gold dust in the air, workshop, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden rice"
+  },
+  {
+   "file": "craftsman_1.jpg",
+   "id": "craftsman",
+   "seed": 28051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, old japanese craftsman with chonmage topknot, gold leaf artisan, focused smile, kneeling at a low wooden workbench, thin sheets of shiny gold leaf, sparkling gold dust in the air, workshop, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi roll"
+  },
+  {
+   "file": "craftsman_2.jpg",
+   "id": "craftsman",
+   "seed": 28052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, old japanese craftsman with chonmage topknot, gold leaf artisan, focused smile, kneeling at a low wooden workbench, thin sheets of shiny gold leaf, sparkling gold dust in the air, workshop, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi roll"
+  },
+  {
+   "file": "craftsman_3.jpg",
+   "id": "craftsman",
+   "seed": 28053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, old japanese craftsman with chonmage topknot, gold leaf artisan, focused smile, kneeling at a low wooden workbench, thin sheets of shiny gold leaf, sparkling gold dust in the air, workshop, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden table"
+  },
+  {
+   "file": "craftsman_4.jpg",
+   "id": "craftsman",
+   "seed": 28054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, old japanese craftsman with chonmage topknot, gold leaf artisan, focused smile, kneeling at a low wooden workbench, thin sheets of shiny gold leaf, sparkling gold dust in the air, workshop, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Golden rice"
+  },
+  {
+   "file": "craftsman_5.jpg",
+   "id": "craftsman",
+   "seed": 28055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, old japanese craftsman with chonmage topknot, gold leaf artisan, focused smile, kneeling at a low wooden workbench, thin sheets of shiny gold leaf, sparkling gold dust in the air, workshop, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in a blue robe."
+  },
+  {
+   "file": "craftsman_6.jpg",
+   "id": "craftsman",
+   "seed": 28056,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, old japanese craftsman with chonmage topknot, gold leaf artisan, focused smile, kneeling at a low wooden workbench, thin sheets of shiny gold leaf, sparkling gold dust in the air, workshop, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Table with sparkles"
+  },
+  {
+   "file": "craftsman_7.jpg",
+   "id": "craftsman",
+   "seed": 28057,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, old japanese craftsman with chonmage topknot, gold leaf artisan, focused smile, kneeling at a low wooden workbench, thin sheets of shiny gold leaf, sparkling gold dust in the air, workshop, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden table"
+  },
+  {
+   "file": "eat_0.jpg",
+   "id": "eat",
+   "seed": 28090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a happy japanese family of adults eating soba noodles together with chopsticks, bowls of soba, man with chonmage topknot, woman with japanese bun hairstyle, plain kimono, sitting at a low table, laughing, year end, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soba noodles"
+  },
+  {
+   "file": "eat_1.jpg",
+   "id": "eat",
+   "seed": 28091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a happy japanese family of adults eating soba noodles together with chopsticks, bowls of soba, man with chonmage topknot, woman with japanese bun hairstyle, plain kimono, sitting at a low table, laughing, year end, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soba noodles"
+  },
+  {
+   "file": "eat_2.jpg",
+   "id": "eat",
+   "seed": 28092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a happy japanese family of adults eating soba noodles together with chopsticks, bowls of soba, man with chonmage topknot, woman with japanese bun hairstyle, plain kimono, sitting at a low table, laughing, year end, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Noodles"
+  },
+  {
+   "file": "eat_3.jpg",
+   "id": "eat",
+   "seed": 28093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a happy japanese family of adults eating soba noodles together with chopsticks, bowls of soba, man with chonmage topknot, woman with japanese bun hairstyle, plain kimono, sitting at a low table, laughing, year end, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soba noodles"
+  },
+  {
+   "file": "eat_4.jpg",
+   "id": "eat",
+   "seed": 28094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a happy japanese family of adults eating soba noodles together with chopsticks, bowls of soba, man with chonmage topknot, woman with japanese bun hairstyle, plain kimono, sitting at a low table, laughing, year end, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soba noodles"
+  },
+  {
+   "file": "eat_5.jpg",
+   "id": "eat",
+   "seed": 28095,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a happy japanese family of adults eating soba noodles together with chopsticks, bowls of soba, man with chonmage topknot, woman with japanese bun hairstyle, plain kimono, sitting at a low table, laughing, year end, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soba noodles"
+  },
+  {
+   "file": "eat_6.jpg",
+   "id": "eat",
+   "seed": 28096,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a happy japanese family of adults eating soba noodles together with chopsticks, bowls of soba, man with chonmage topknot, woman with japanese bun hairstyle, plain kimono, sitting at a low table, laughing, year end, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soba noodles"
+  },
+  {
+   "file": "eat_7.jpg",
+   "id": "eat",
+   "seed": 28097,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a happy japanese family of adults eating soba noodles together with chopsticks, bowls of soba, man with chonmage topknot, woman with japanese bun hairstyle, plain kimono, sitting at a low table, laughing, year end, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soba noodles"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 28050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red flower"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 28051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cantaloupe"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 28052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red bamboo shoots"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 28053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white kimono"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 28054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with chrysanthemums"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 28055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice cake"
+  },
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 28010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with two big shrimp tempura and chopped green onion, red lacquer bowl, lots of steam rising, close-up, wooden table",
+   "blind": "Soba noodles with shrimp",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 28011,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with two big shrimp tempura and chopped green onion, red lacquer bowl, lots of steam rising, close-up, wooden table",
+   "blind": "Shrimp noodle soup",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 28012,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with two big shrimp tempura and chopped green onion, red lacquer bowl, lots of steam rising, close-up, wooden table",
+   "blind": "Shrimp soba noodles",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 28013,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with two big shrimp tempura and chopped green onion, red lacquer bowl, lots of steam rising, close-up, wooden table",
+   "blind": "Soba noodles with shrimp",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 28014,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with two big shrimp tempura and chopped green onion, red lacquer bowl, lots of steam rising, close-up, wooden table",
+   "blind": "Shrimp soba noodle soup",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 28015,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with two big shrimp tempura and chopped green onion, red lacquer bowl, lots of steam rising, close-up, wooden table",
+   "blind": "Shrimp and noodles",
+   "blind_pass": true
+  },
+  {
+   "file": "zaru_0.jpg",
+   "id": "zaru",
+   "seed": 28020,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, zaru soba, cold toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles piled on a square bamboo zaru tray, small cup of dipping sauce, chopped green onion and wasabi on a small plate, top view, wooden table",
+   "blind": "Soba noodles with green sauce",
+   "blind_pass": true
+  },
+  {
+   "file": "zaru_1.jpg",
+   "id": "zaru",
+   "seed": 28021,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, zaru soba, cold toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles piled on a square bamboo zaru tray, small cup of dipping sauce, chopped green onion and wasabi on a small plate, top view, wooden table",
+   "blind": "Soba noodles with green onions and soy sauce",
+   "blind_pass": true
+  },
+  {
+   "file": "zaru_2.jpg",
+   "id": "zaru",
+   "seed": 28022,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, zaru soba, cold toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles piled on a square bamboo zaru tray, small cup of dipping sauce, chopped green onion and wasabi on a small plate, top view, wooden table",
+   "blind": "Soba noodles with green vegetables",
+   "blind_pass": true
+  },
+  {
+   "file": "zaru_3.jpg",
+   "id": "zaru",
+   "seed": 28023,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, zaru soba, cold toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles piled on a square bamboo zaru tray, small cup of dipping sauce, chopped green onion and wasabi on a small plate, top view, wooden table",
+   "blind": "Soba noodles with green onions",
+   "blind_pass": true
+  },
+  {
+   "file": "gold_0.jpg",
+   "id": "gold",
+   "seed": 28060,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a small round ball of grayish-beige buckwheat flour dough covered with shiny flakes of gold leaf, sparkling gold dust, on a dark wooden board, soft natural daylight, high-key, sharp, macro",
+   "blind": "Golden bread",
+   "blind_pass": true
+  },
+  {
+   "file": "gold_1.jpg",
+   "id": "gold",
+   "seed": 28061,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a small round ball of grayish-beige buckwheat flour dough covered with shiny flakes of gold leaf, sparkling gold dust, on a dark wooden board, soft natural daylight, high-key, sharp, macro",
+   "blind": "Golden bread",
+   "blind_pass": true
+  },
+  {
+   "file": "gold_2.jpg",
+   "id": "gold",
+   "seed": 28062,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a small round ball of grayish-beige buckwheat flour dough covered with shiny flakes of gold leaf, sparkling gold dust, on a dark wooden board, soft natural daylight, high-key, sharp, macro",
+   "blind": "Golden ball on wooden surface",
+   "blind_pass": true
+  },
+  {
+   "file": "gold_3.jpg",
+   "id": "gold",
+   "seed": 28063,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "bright close-up photo of a small round ball of grayish-beige buckwheat flour dough covered with shiny flakes of gold leaf, sparkling gold dust, on a dark wooden board, soft natural daylight, high-key, sharp, macro",
+   "blind": "Golden leaf ball",
+   "blind_pass": true
+  },
+  {
+   "file": "lift_0.jpg",
+   "id": "lift",
+   "seed": 28070,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, wooden chopsticks lifting long toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles high out of a bowl of hot dashi broth, steam, close-up, motion",
+   "blind": "Soba noodles with chopsticks",
+   "blind_pass": true
+  },
+  {
+   "file": "lift_1.jpg",
+   "id": "lift",
+   "seed": 28071,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, wooden chopsticks lifting long toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles high out of a bowl of hot dashi broth, steam, close-up, motion",
+   "blind": "Soba noodles with chopsticks",
+   "blind_pass": true
+  },
+  {
+   "file": "lift_2.jpg",
+   "id": "lift",
+   "seed": 28072,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, wooden chopsticks lifting long toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles high out of a bowl of hot dashi broth, steam, close-up, motion",
+   "blind": "Soba noodles with chopsticks",
+   "blind_pass": true
+  },
+  {
+   "file": "lift_3.jpg",
+   "id": "lift",
+   "seed": 28073,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, wooden chopsticks lifting long toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles high out of a bowl of hot dashi broth, steam, close-up, motion",
+   "blind": "Soba noodles with chopsticks",
+   "blind_pass": true
+  },
+  {
+   "file": "kake_0.jpg",
+   "id": "kake",
+   "seed": 28080,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, kake soba, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with chopped green onion and kamaboko fish cake slices, black lacquer bowl, steam, wooden table, 45 degree angle",
+   "blind": "Soba noodles with egg and pork",
+   "blind_pass": true
+  },
+  {
+   "file": "kake_1.jpg",
+   "id": "kake",
+   "seed": 28081,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, kake soba, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with chopped green onion and kamaboko fish cake slices, black lacquer bowl, steam, wooden table, 45 degree angle",
+   "blind": "Soba noodles with egg and green onions",
+   "blind_pass": true
+  },
+  {
+   "file": "kake_2.jpg",
+   "id": "kake",
+   "seed": 28082,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, kake soba, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with chopped green onion and kamaboko fish cake slices, black lacquer bowl, steam, wooden table, 45 degree angle",
+   "blind": "Soba noodles with pork belly",
+   "blind_pass": true
+  },
+  {
+   "file": "kake_3.jpg",
+   "id": "kake",
+   "seed": 28083,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic food photography, Japanese cuisine, bright natural daylight, high-key, appetizing, sharp, kake soba, hot toshikoshi soba, japanese buckwheat noodles, thin long grayish-brown soba noodles in clear dark dashi broth, topped with chopped green onion and kamaboko fish cake slices, black lacquer bowl, steam, wooden table, 45 degree angle",
+   "blind": "Soba noodles with fish and vegetables",
+   "blind_pass": true
+  }
+ ],
+ "sec": 1550.3241832256317
+}
