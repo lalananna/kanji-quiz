@@ -1,0 +1,632 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 27010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a big traditional japanese rectangular paper kite with two very long fluttering paper tails flying high, kite string, dynamic angle, from below, bright blue sky, white clouds, sunburst, emphasis lines, vivid colors, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "rainbow flags",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 27011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a big traditional japanese rectangular paper kite with two very long fluttering paper tails flying high, kite string, dynamic angle, from below, bright blue sky, white clouds, sunburst, emphasis lines, vivid colors, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sun rays",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 27012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a big traditional japanese rectangular paper kite with two very long fluttering paper tails flying high, kite string, dynamic angle, from below, bright blue sky, white clouds, sunburst, emphasis lines, vivid colors, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "rainbow-colored rays in sky",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 27013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a big traditional japanese rectangular paper kite with two very long fluttering paper tails flying high, kite string, dynamic angle, from below, bright blue sky, white clouds, sunburst, emphasis lines, vivid colors, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "rainbow windmill",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 27014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a big traditional japanese rectangular paper kite with two very long fluttering paper tails flying high, kite string, dynamic angle, from below, bright blue sky, white clouds, sunburst, emphasis lines, vivid colors, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sunburst",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 27015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a big traditional japanese rectangular paper kite with two very long fluttering paper tails flying high, kite string, dynamic angle, from below, bright blue sky, white clouds, sunburst, emphasis lines, vivid colors, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Ferris wheel",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 27016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a big traditional japanese rectangular paper kite with two very long fluttering paper tails flying high, kite string, dynamic angle, from below, bright blue sky, white clouds, sunburst, emphasis lines, vivid colors, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sunburst",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 27017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a big traditional japanese rectangular paper kite with two very long fluttering paper tails flying high, kite string, dynamic angle, from below, bright blue sky, white clouds, sunburst, emphasis lines, vivid colors, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 27020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, flying a kite, holding kite string, looking up, open mouth, excited, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, a big japanese paper kite with two long tails in the blue sky above, wind, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite and umbrella"
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 27021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, flying a kite, holding kite string, looking up, open mouth, excited, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, a big japanese paper kite with two long tails in the blue sky above, wind, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite and red dress"
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 27022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, flying a kite, holding kite string, looking up, open mouth, excited, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, a big japanese paper kite with two long tails in the blue sky above, wind, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite"
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 27023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, flying a kite, holding kite string, looking up, open mouth, excited, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, a big japanese paper kite with two long tails in the blue sky above, wind, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red ribbon and bow"
+  },
+  {
+   "file": "cover_b_4.jpg",
+   "id": "cover_b",
+   "seed": 27024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, flying a kite, holding kite string, looking up, open mouth, excited, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, a big japanese paper kite with two long tails in the blue sky above, wind, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with flowers"
+  },
+  {
+   "file": "cover_b_5.jpg",
+   "id": "cover_b",
+   "seed": 27025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, flying a kite, holding kite string, looking up, open mouth, excited, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, a big japanese paper kite with two long tails in the blue sky above, wind, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red Kite Balloon"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 27030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red bamboo shoots"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 27031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red lanterns"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 27032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red flower"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 27033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white kimono"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 27034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white kimono"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 27035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red Candles"
+  },
+  {
+   "file": "kite_tail_0.jpg",
+   "id": "kite_tail",
+   "seed": 27040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, close-up of a traditional japanese rectangular paper kite, washi and bamboo frame, painted bold red and blue design, two very long paper tails streaming and fluttering in the wind, waving tails like squid tentacles, bright blue sky, white clouds, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite on bamboo pole",
+   "blind_pass": true
+  },
+  {
+   "file": "kite_tail_1.jpg",
+   "id": "kite_tail",
+   "seed": 27041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, close-up of a traditional japanese rectangular paper kite, washi and bamboo frame, painted bold red and blue design, two very long paper tails streaming and fluttering in the wind, waving tails like squid tentacles, bright blue sky, white clouds, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite streamers",
+   "blind_pass": true
+  },
+  {
+   "file": "kite_tail_2.jpg",
+   "id": "kite_tail",
+   "seed": 27042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, close-up of a traditional japanese rectangular paper kite, washi and bamboo frame, painted bold red and blue design, two very long paper tails streaming and fluttering in the wind, waving tails like squid tentacles, bright blue sky, white clouds, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite in the sky",
+   "blind_pass": true
+  },
+  {
+   "file": "kite_tail_3.jpg",
+   "id": "kite_tail",
+   "seed": 27043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, close-up of a traditional japanese rectangular paper kite, washi and bamboo frame, painted bold red and blue design, two very long paper tails streaming and fluttering in the wind, waving tails like squid tentacles, bright blue sky, white clouds, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite in the sky",
+   "blind_pass": true
+  },
+  {
+   "file": "kite_tail_4.jpg",
+   "id": "kite_tail",
+   "seed": 27044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, close-up of a traditional japanese rectangular paper kite, washi and bamboo frame, painted bold red and blue design, two very long paper tails streaming and fluttering in the wind, waving tails like squid tentacles, bright blue sky, white clouds, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite",
+   "blind_pass": true
+  },
+  {
+   "file": "kite_tail_5.jpg",
+   "id": "kite_tail",
+   "seed": 27045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, close-up of a traditional japanese rectangular paper kite, washi and bamboo frame, painted bold red and blue design, two very long paper tails streaming and fluttering in the wind, waving tails like squid tentacles, bright blue sky, white clouds, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite string",
+   "blind_pass": true
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 27040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red kimono with red flowers"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 27041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red bow"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 27042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white kimono"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 27043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 27044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white kimono"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 27045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white hair, red eyes, red and white kimono"
+  },
+  {
+   "file": "crash_0.jpg",
+   "id": "crash",
+   "seed": 27060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two japanese paper kites tangled together in midair, kite strings crossed, spinning and falling down toward a long daimyo procession on a road below, samurai retainers in kamishimo carrying a palanquin, surprised, comical, wide shot, from above, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi",
+   "blind_pass": false
+  },
+  {
+   "file": "crash_1.jpg",
+   "id": "crash",
+   "seed": 27061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two japanese paper kites tangled together in midair, kite strings crossed, spinning and falling down toward a long daimyo procession on a road below, samurai retainers in kamishimo carrying a palanquin, surprised, comical, wide shot, from above, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden houses",
+   "blind_pass": false
+  },
+  {
+   "file": "crash_2.jpg",
+   "id": "crash",
+   "seed": 27062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two japanese paper kites tangled together in midair, kite strings crossed, spinning and falling down toward a long daimyo procession on a road below, samurai retainers in kamishimo carrying a palanquin, surprised, comical, wide shot, from above, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden houses",
+   "blind_pass": false
+  },
+  {
+   "file": "crash_3.jpg",
+   "id": "crash",
+   "seed": 27063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two japanese paper kites tangled together in midair, kite strings crossed, spinning and falling down toward a long daimyo procession on a road below, samurai retainers in kamishimo carrying a palanquin, surprised, comical, wide shot, from above, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese town",
+   "blind_pass": false
+  },
+  {
+   "file": "crash_4.jpg",
+   "id": "crash",
+   "seed": 27064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two japanese paper kites tangled together in midair, kite strings crossed, spinning and falling down toward a long daimyo procession on a road below, samurai retainers in kamishimo carrying a palanquin, surprised, comical, wide shot, from above, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese wooden houses",
+   "blind_pass": false
+  },
+  {
+   "file": "crash_5.jpg",
+   "id": "crash",
+   "seed": 27065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two japanese paper kites tangled together in midair, kite strings crossed, spinning and falling down toward a long daimyo procession on a road below, samurai retainers in kamishimo carrying a palanquin, surprised, comical, wide shot, from above, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "floating market",
+   "blind_pass": false
+  },
+  {
+   "file": "crash_6.jpg",
+   "id": "crash",
+   "seed": 27066,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two japanese paper kites tangled together in midair, kite strings crossed, spinning and falling down toward a long daimyo procession on a road below, samurai retainers in kamishimo carrying a palanquin, surprised, comical, wide shot, from above, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green roofs",
+   "blind_pass": false
+  },
+  {
+   "file": "crash_7.jpg",
+   "id": "crash",
+   "seed": 27067,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two japanese paper kites tangled together in midair, kite strings crossed, spinning and falling down toward a long daimyo procession on a road below, samurai retainers in kamishimo carrying a palanquin, surprised, comical, wide shot, from above, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese temple street",
+   "blind_pass": false
+  },
+  {
+   "file": "edokko_0.jpg",
+   "id": "edokko",
+   "seed": 27070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, playful grin, arms crossed, a japanese paper kite with long tails flying in the blue sky behind him, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "edokko_1.jpg",
+   "id": "edokko",
+   "seed": 27071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, playful grin, arms crossed, a japanese paper kite with long tails flying in the blue sky behind him, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple lavender"
+  },
+  {
+   "file": "edokko_2.jpg",
+   "id": "edokko",
+   "seed": 27072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, playful grin, arms crossed, a japanese paper kite with long tails flying in the blue sky behind him, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple flowers"
+  },
+  {
+   "file": "edokko_3.jpg",
+   "id": "edokko",
+   "seed": 27073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, playful grin, arms crossed, a japanese paper kite with long tails flying in the blue sky behind him, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple flowers"
+  },
+  {
+   "file": "edokko_4.jpg",
+   "id": "edokko",
+   "seed": 27074,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, playful grin, arms crossed, a japanese paper kite with long tails flying in the blue sky behind him, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple wisteria and purple robe"
+  },
+  {
+   "file": "edokko_5.jpg",
+   "id": "edokko",
+   "seed": 27075,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, playful grin, arms crossed, a japanese paper kite with long tails flying in the blue sky behind him, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "edokko_6.jpg",
+   "id": "edokko",
+   "seed": 27076,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, playful grin, arms crossed, a japanese paper kite with long tails flying in the blue sky behind him, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple-haired man with purple eyes"
+  },
+  {
+   "file": "edokko_7.jpg",
+   "id": "edokko",
+   "seed": 27077,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, playful grin, arms crossed, a japanese paper kite with long tails flying in the blue sky behind him, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple wisteria flowers"
+  },
+  {
+   "file": "sky_0.jpg",
+   "id": "sky",
+   "seed": 27080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, many colorful japanese paper kites with long tails flying high in the bright blue sky above an edo town, wooden houses with tiled roofs, mount fuji in the distance, sunny, new year, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji, Japanese houses",
+   "blind_pass": false
+  },
+  {
+   "file": "sky_1.jpg",
+   "id": "sky",
+   "seed": 27081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, many colorful japanese paper kites with long tails flying high in the bright blue sky above an edo town, wooden houses with tiled roofs, mount fuji in the distance, sunny, new year, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji",
+   "blind_pass": false
+  },
+  {
+   "file": "sky_2.jpg",
+   "id": "sky",
+   "seed": 27082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, many colorful japanese paper kites with long tails flying high in the bright blue sky above an edo town, wooden houses with tiled roofs, mount fuji in the distance, sunny, new year, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji and traditional Japanese houses",
+   "blind_pass": false
+  },
+  {
+   "file": "sky_3.jpg",
+   "id": "sky",
+   "seed": 27083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, many colorful japanese paper kites with long tails flying high in the bright blue sky above an edo town, wooden houses with tiled roofs, mount fuji in the distance, sunny, new year, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "mountain",
+   "blind_pass": false
+  },
+  {
+   "file": "sky_4.jpg",
+   "id": "sky",
+   "seed": 27084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, many colorful japanese paper kites with long tails flying high in the bright blue sky above an edo town, wooden houses with tiled roofs, mount fuji in the distance, sunny, new year, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Balloon in sky",
+   "blind_pass": false
+  },
+  {
+   "file": "sky_5.jpg",
+   "id": "sky",
+   "seed": 27085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, many colorful japanese paper kites with long tails flying high in the bright blue sky above an edo town, wooden houses with tiled roofs, mount fuji in the distance, sunny, new year, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mount Fuji and traditional Japanese houses",
+   "blind_pass": false
+  },
+  {
+   "file": "kite_close_0.jpg",
+   "id": "kite_close",
+   "seed": 27090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, a traditional edo-dako japanese paper kite displayed flat on a tatami floor, rectangular, bamboo frame, painted bold kabuki style face in red black and white, two long paper tails, new year, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese scroll",
+   "blind_pass": false
+  },
+  {
+   "file": "kite_close_1.jpg",
+   "id": "kite_close",
+   "seed": 27091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, a traditional edo-dako japanese paper kite displayed flat on a tatami floor, rectangular, bamboo frame, painted bold kabuki style face in red black and white, two long paper tails, new year, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite",
+   "blind_pass": true
+  },
+  {
+   "file": "kite_close_2.jpg",
+   "id": "kite_close",
+   "seed": 27092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, a traditional edo-dako japanese paper kite displayed flat on a tatami floor, rectangular, bamboo frame, painted bold kabuki style face in red black and white, two long paper tails, new year, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese flag on tatami mat",
+   "blind_pass": false
+  },
+  {
+   "file": "kite_close_3.jpg",
+   "id": "kite_close",
+   "seed": 27093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, a traditional edo-dako japanese paper kite displayed flat on a tatami floor, rectangular, bamboo frame, painted bold kabuki style face in red black and white, two long paper tails, new year, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tattered masks",
+   "blind_pass": false
+  },
+  {
+   "file": "kite_close_4.jpg",
+   "id": "kite_close",
+   "seed": 27094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, a traditional edo-dako japanese paper kite displayed flat on a tatami floor, rectangular, bamboo frame, painted bold kabuki style face in red black and white, two long paper tails, new year, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red flower on white cloth",
+   "blind_pass": false
+  },
+  {
+   "file": "kite_close_5.jpg",
+   "id": "kite_close",
+   "seed": 27095,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, still life, a traditional edo-dako japanese paper kite displayed flat on a tatami floor, rectangular, bamboo frame, painted bold kabuki style face in red black and white, two long paper tails, new year, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food - Noren curtain",
+   "blind_pass": false
+  },
+  {
+   "file": "newyear_0.jpg",
+   "id": "newyear",
+   "seed": 27100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, two cheerful adult japanese townsmen with chonmage topknot, plain blue and brown kimono, flying a big paper kite together, holding the string, laughing, new year, kadomatsu, pine decorations, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, kite high in the sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "newyear_1.jpg",
+   "id": "newyear",
+   "seed": 27101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, two cheerful adult japanese townsmen with chonmage topknot, plain blue and brown kimono, flying a big paper kite together, holding the string, laughing, new year, kadomatsu, pine decorations, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, kite high in the sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kabayaki on skewers"
+  },
+  {
+   "file": "newyear_2.jpg",
+   "id": "newyear",
+   "seed": 27102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, two cheerful adult japanese townsmen with chonmage topknot, plain blue and brown kimono, flying a big paper kite together, holding the string, laughing, new year, kadomatsu, pine decorations, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, kite high in the sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "newyear_3.jpg",
+   "id": "newyear",
+   "seed": 27103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, two cheerful adult japanese townsmen with chonmage topknot, plain blue and brown kimono, flying a big paper kite together, holding the string, laughing, new year, kadomatsu, pine decorations, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, kite high in the sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite, Kite, Kite"
+  },
+  {
+   "file": "newyear_4.jpg",
+   "id": "newyear",
+   "seed": 27104,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, two cheerful adult japanese townsmen with chonmage topknot, plain blue and brown kimono, flying a big paper kite together, holding the string, laughing, new year, kadomatsu, pine decorations, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, kite high in the sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kite and bamboo"
+  },
+  {
+   "file": "newyear_5.jpg",
+   "id": "newyear",
+   "seed": 27105,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, two cheerful adult japanese townsmen with chonmage topknot, plain blue and brown kimono, flying a big paper kite together, holding the string, laughing, new year, kadomatsu, pine decorations, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, kite high in the sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese New Year's food: Sushi"
+  },
+  {
+   "file": "newyear_6.jpg",
+   "id": "newyear",
+   "seed": 27106,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, two cheerful adult japanese townsmen with chonmage topknot, plain blue and brown kimono, flying a big paper kite together, holding the string, laughing, new year, kadomatsu, pine decorations, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, kite high in the sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "newyear_7.jpg",
+   "id": "newyear",
+   "seed": 27107,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, two cheerful adult japanese townsmen with chonmage topknot, plain blue and brown kimono, flying a big paper kite together, holding the string, laughing, new year, kadomatsu, pine decorations, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, kite high in the sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green leaf fan"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 27050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with flowers"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 27051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and green bamboo"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 27052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red flower kimono"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 27053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red and white kimono with flowers"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 27054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono with flowers"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 27055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, solo focus, adult woman, young adult, round face, big sparkling eyes, white hair in high ponytail with red ribbon, red eyes, smug smile, black and red kimono with spider lily pattern, new year, kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red bamboo"
+  }
+ ],
+ "sec": 2323.0886850357056
+}
