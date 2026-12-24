@@ -1,0 +1,123 @@
+{
+ "slug": "edo-ep029b",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 6600,
+ "delete_before": [],
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+ "items": [
+  {
+   "id": "dragonfly_real",
+   "n": 4,
+   "seed": 29110,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western food, pasta, spaghetti, ramen, egg yolk, people, hands, bird, butterfly",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single bright red dragonfly, akatombo, perched on the tip of a thin dry twig, wings spread flat, side view, clear blue autumn sky background, macro photo",
+   "expect": [
+    "dragonfly"
+   ]
+  },
+  {
+   "id": "hane_real",
+   "n": 6,
+   "seed": 29120,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western food, pasta, spaghetti, ramen, egg yolk, people, hands, bird, beak, wings, eyes, animal",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a traditional japanese hanetsuki shuttlecock lying on red felt cloth, one shiny jet black round seed ball the size of a marble at the bottom, with three short bright red yellow and green feathers stuck upright in its top, product photo, close-up, centered",
+   "expect": [
+    "shuttlecock",
+    "feather",
+    "badminton",
+    "birdie"
+   ]
+  },
+  {
+   "id": "hane_anime",
+   "n": 4,
+   "seed": 29130,
+   "prompt": "no humans, object focus, a japanese hanetsuki shuttlecock flying through the blue sky, a small shiny black round ball with three colorful feathers on top, motion lines, and a wooden hagoita paddle below, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, bird, beak, eyes, face, creature"
+  },
+  {
+   "id": "hagoita_real",
+   "n": 6,
+   "seed": 29140,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western food, pasta, spaghetti, ramen, egg yolk, people, hands, statue, figurine, many people, crowd",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single japanese hagoita battledore, a flat rectangular wooden paddle with a short handle, the front decorated with a raised padded silk oshie picture of a woman in colorful kimono, standing upright on a small stand, plain white background, product photo",
+   "expect": [
+    "paddle",
+    "hagoita",
+    "battledore",
+    "bat",
+    "racket",
+    "fan",
+    "doll",
+    "decoration",
+    "ornament"
+   ]
+  },
+  {
+   "id": "seeds_black",
+   "n": 4,
+   "seed": 29150,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western food, pasta, spaghetti, ramen, egg yolk, people, hands",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a dozen perfectly round shiny jet black seeds like black pearls, soapberry mukuroji seeds, each 1 cm, scattered on a light wooden board, bright",
+   "expect": [
+    "seed",
+    "bead",
+    "pearl",
+    "ball",
+    "berry",
+    "bean"
+   ]
+  },
+  {
+   "id": "kado_anime",
+   "n": 6,
+   "seed": 30110,
+   "prompt": "no humans, object focus, kadomatsu, japanese new year decoration standing at a shop entrance, three thick green bamboo stalks cut diagonally at the top, surrounded by green pine branches and red plum blossoms, round woven straw base tied with straw rope, close-up, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, calligraphy, kanji, new year card"
+  },
+  {
+   "id": "pine_pair",
+   "n": 4,
+   "seed": 30120,
+   "prompt": "no humans, a pair of small young green pine trees cut and stood upright on both sides of the entrance of an old japanese wooden shop, no bamboo, new year morning, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, bamboo, calligraphy, kanji"
+  },
+  {
+   "id": "kado_real",
+   "n": 4,
+   "seed": 30130,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western food, pasta, spaghetti, ramen, egg yolk, people, hands, vase, pot, basket",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, kadomatsu, traditional japanese new year decoration: three thick green bamboo poles of different heights with tops cut at a sharp diagonal angle, surrounded by pine branches, standing in a round straw-wrapped base, placed beside a wooden entrance, sunny day",
+   "expect": [
+    "kadomatsu",
+    "bamboo",
+    "decoration",
+    "pine",
+    "plant"
+   ]
+  }
+ ]
+}
