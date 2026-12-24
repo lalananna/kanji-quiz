@@ -1,0 +1,215 @@
+{
+ "no": 30,
+ "title": "江戸の門松、主役は竹じゃなく松だった",
+ "style": "manga",
+ "punch": [
+  "門松の主役",
+  "竹じゃない!?"
+ ],
+ "topline": "江戸の門松が意外すぎる",
+ "next": "大晦日の借金取りのルール",
+ "sources": {
+  "matcha": {
+   "name": "MATCHA「日本のことば事典 門松」",
+   "url": "https://matcha-jp.com/jp/1397"
+  },
+  "allabout": {
+   "name": "All About「正月飾りの意味と飾り方」",
+   "url": "https://allabout.co.jp/gm/gc/220732/"
+  },
+  "toyokeizai": {
+   "name": "東洋経済オンライン「お正月の常識」",
+   "url": "https://toyokeizai.net/articles/-/153264"
+  },
+  "imidas": {
+   "name": "imidas 歴史・行事「門松」",
+   "url": "https://imidas.jp/rekigyoji/detail/L-55-067-07-12-G222.html"
+  },
+  "gendai": {
+   "name": "現代ビジネス「門松の因縁」",
+   "url": "https://gendai.media/articles/-/92335"
+  },
+  "oggi": {
+   "name": "Oggi.jp「門松の飾り方」",
+   "url": "https://oggi.jp/7696605"
+  },
+  "bestcal": {
+   "name": "ベストカレンダー「松の内」",
+   "url": "https://bestcalendar.jp/koyomi/matsu-no-uchi"
+  },
+  "dime": {
+   "name": "@DIME「松の内はいつまで」",
+   "url": "https://dime.jp/genre/792394/"
+  },
+  "settsu": {
+   "name": "摂津市「門松づくり」",
+   "url": "https://www.city.settsu.osaka.jp/material/files/group/36/20231212jissen.pdf"
+  }
+ },
+ "lines": [
+  {
+   "say": "門松の主役は、竹じゃなかった！",
+   "voice": "かどまつの主役は、竹じゃなかった！",
+   "caption": "主役は竹じゃない!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "matcha",
+    "allabout",
+    "toyokeizai"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "えっ、あの太い竹が主役じゃないの？",
+   "voice": "えっ、あの太い竹が主役じゃないの？",
+   "caption": "竹じゃないの？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "昔の門松は、松だけを立てていたんです。",
+   "voice": "昔のかどまつは、松だけを立てていたんです。",
+   "caption": "昔は松だけ！",
+   "shots": [
+    "pine"
+   ],
+   "sources": [
+    "matcha",
+    "allabout"
+   ]
+  },
+  {
+   "say": "松は、年神様が来るための目印でした。",
+   "voice": "松は、としがみさまが来るための目印でした。",
+   "caption": "年神様の目印",
+   "shots": [
+    "kami"
+   ],
+   "sources": [
+    "imidas",
+    "toyokeizai",
+    "settsu"
+   ]
+  },
+  {
+   "say": "竹は、あとから縁起物として添えられたんです。",
+   "voice": "竹は、あとから縁起物として添えられたんです。",
+   "caption": "竹はあとから",
+   "shots": [
+    "bamboo"
+   ],
+   "sources": [
+    "matcha",
+    "allabout",
+    "toyokeizai",
+    "gendai"
+   ]
+  },
+  {
+   "say": "しかも29日に立てると「苦待つ」で縁起が悪い！",
+   "voice": "しかも、にじゅうくにちに立てると、くまつで縁起が悪い！",
+   "caption": "29日は「苦待つ」",
+   "shots": [
+    "girl_shocked"
+   ],
+   "sources": [
+    "imidas",
+    "toyokeizai",
+    "oggi",
+    "bestcal"
+   ]
+  },
+  {
+   "say": "31日は一夜飾りで、神様に失礼とされました。",
+   "voice": "さんじゅういちにちは、いちやかざりで、神様に失礼とされました。",
+   "caption": "31日は一夜飾り",
+   "shots": [
+    "kado_pair"
+   ],
+   "sources": [
+    "imidas",
+    "toyokeizai",
+    "oggi",
+    "bestcal"
+   ]
+  },
+  {
+   "say": "立てるなら28日ごろがよい、といわれます。",
+   "voice": "立てるなら、にじゅうはちにちごろがよい、といわれます。",
+   "caption": "28日ごろがよい",
+   "shots": [
+    "street"
+   ],
+   "sources": [
+    "toyokeizai",
+    "oggi",
+    "bestcal"
+   ]
+  },
+  {
+   "say": "江戸でも、初めは15日ごろまで飾っていました。",
+   "voice": "江戸でも、初めは十五日ごろまで飾っていました。",
+   "caption": "初めは15日まで",
+   "shots": [
+    "ukiyo"
+   ],
+   "sources": [
+    "bestcal",
+    "dime"
+   ]
+  },
+  {
+   "say": "それが途中から、7日までになったんです。",
+   "voice": "それが途中から、なのかまでになったんです。",
+   "caption": "7日までに短縮",
+   "shots": [
+    "kado4"
+   ],
+   "sources": [
+    "bestcal",
+    "dime"
+   ]
+  },
+  {
+   "say": "次回は、大晦日の借金取りのルール。フォローしてね！",
+   "voice": "次回は、おおみそかの借金取りのルール。フォローしてね！",
+   "caption": "次回：借金取りのルール",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "thumb",
+  "question": "江戸の門松が意外すぎる",
+  "words": [
+   "門松の主役",
+   "竹じゃない!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {},
+ "pick_from": {
+  "cover": "edo-ep029b kado_anime_5（切り出し）",
+  "girl_puzzled": "edo-ep030 girl_puzzled_2",
+  "pine": "edo-ep029b kado_anime_1（真ん中の松だけを切り出し）",
+  "kami": "edo/ai/ep020 kami_0 を使い回し",
+  "bamboo": "edo-ep030 bamboo_1",
+  "girl_shocked": "edo-ep030 girl_shocked_5",
+  "kado_pair": "edo-ep029b kado_anime_0（edo_fit）",
+  "street": "edo-ep030 street_1",
+  "ukiyo": "窪俊満「門松」1797年 MET（CC0, commons File:MET DP-14464-024.jpg）",
+  "kado4": "edo-ep029b kado_anime_4（edo_fit）",
+  "girl_wave": "edo-ep030 girl_wave_2（edo_fit 0.88）"
+ }
+}

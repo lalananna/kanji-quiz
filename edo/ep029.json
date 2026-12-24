@@ -1,0 +1,180 @@
+{
+ "no": 29,
+ "title": "江戸の羽根つき、羽根はトンボのつもりだった",
+ "style": "manga",
+ "punch": [
+  "羽根つき",
+  "トンボ!?"
+ ],
+ "topline": "江戸の羽根つきが意外すぎる",
+ "next": "門松の意外な主役",
+ "sources": {
+  "allabout": {
+   "name": "All About「お正月の遊び＆ゲーム10選」",
+   "url": "https://allabout.co.jp/gm/gc/220639/"
+  },
+  "jwiki": {
+   "name": "Japanese Wiki Corpus「羽根突き」",
+   "url": "https://www.japanesewiki.com/culture/Hanetsuki%20(Japanese%20badminton).html"
+  },
+  "govonline": {
+   "name": "政府広報オンライン Highlighting Japan「羽子板」",
+   "url": "https://www.gov-online.go.jp/hlj/ja/january_2025/january_2025-07.html"
+  },
+  "bepal": {
+   "name": "BE-PAL「ムクロジを知ってる？」",
+   "url": "https://www.bepal.net/archives/506826"
+  },
+  "oggi": {
+   "name": "Oggi.jp「無患子の読み方」",
+   "url": "https://oggi.jp/6124197"
+  }
+ },
+ "lines": [
+  {
+   "say": "羽根つきの羽根は、トンボのつもりだった！",
+   "voice": "はねつきの羽根は、トンボのつもりだった！",
+   "caption": "羽根＝トンボ!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "allabout",
+    "jwiki"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "えっ、ただのお正月の遊びじゃないの？",
+   "voice": "えっ、ただのお正月の遊びじゃないの？",
+   "caption": "ただの遊びじゃない？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "飛ぶ羽根を、蚊を食べるトンボに見立てたんです。",
+   "voice": "飛ぶ羽根を、蚊を食べるトンボに見立てたんです。",
+   "caption": "蚊を食べるトンボ",
+   "shots": [
+    "dragonfly"
+   ],
+   "sources": [
+    "allabout",
+    "jwiki"
+   ]
+  },
+  {
+   "say": "子どもが蚊に刺されないように、という願いでした。",
+   "voice": "子どもが蚊に刺されないように、という願いでした。",
+   "caption": "蚊よけのおまじない",
+   "shots": [
+    "play"
+   ],
+   "sources": [
+    "allabout",
+    "jwiki"
+   ]
+  },
+  {
+   "say": "羽根の黒い玉は、ムクロジという木の種です。",
+   "voice": "羽根の黒い玉は、ムクロジという木のたねです。",
+   "caption": "黒い玉＝ムクロジの種",
+   "shots": [
+    "hane"
+   ],
+   "sources": [
+    "govonline",
+    "bepal",
+    "oggi",
+    "allabout"
+   ]
+  },
+  {
+   "say": "漢字で書くと「無患子」。子が患わない、なんです！",
+   "voice": "漢字で書くとむくろじ。子がわずらわない、なんです！",
+   "caption": "無患子＝子が患わない",
+   "shots": [
+    "seeds"
+   ],
+   "sources": [
+    "allabout",
+    "jwiki",
+    "oggi"
+   ]
+  },
+  {
+   "say": "江戸では、女の子の誕生を羽子板で祝いました。",
+   "voice": "江戸では、女の子の誕生を、はごいたで祝いました。",
+   "caption": "女の子に羽子板",
+   "shots": [
+    "hagoita"
+   ],
+   "sources": [
+    "jwiki",
+    "allabout"
+   ]
+  },
+  {
+   "say": "打ちそこねたら顔に墨！これも魔よけなんです。",
+   "voice": "打ちそこねたら顔にすみ！これも魔よけなんです。",
+   "caption": "顔に墨も魔よけ",
+   "shots": [
+    "girl_ink"
+   ],
+   "sources": [
+    "allabout",
+    "jwiki"
+   ]
+  },
+  {
+   "say": "今も浅草では、年末に羽子板市が開かれます。",
+   "voice": "今も浅草では、年末に、はごいたいちが開かれます。",
+   "caption": "浅草の羽子板市",
+   "shots": [
+    "hagoita2"
+   ],
+   "sources": [
+    "govonline",
+    "allabout"
+   ]
+  },
+  {
+   "say": "次回は、門松の意外な主役。フォローしてね！",
+   "voice": "次回は、かどまつの意外な主役。フォローしてね！",
+   "caption": "次回：門松の主役",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "thumb",
+  "question": "江戸の羽根つきが意外すぎる",
+  "words": [
+   "羽根つき",
+   "トンボ!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {},
+ "pick_from": {
+  "cover": "edo-ep029b dragonfly_real_1",
+  "girl_puzzled": "edo-ep029 girl_puzzled_1",
+  "dragonfly": "edo-ep029b dragonfly_real_1（拡大）",
+  "play": "edo-ep029 play_5",
+  "hane": "edo-ep029b hane_real_0（下の棒を消した）",
+  "seeds": "edo-ep029b seeds_black_2",
+  "hagoita": "edo-ep029b hagoita_real_3",
+  "girl_ink": "edo-ep029 girl_ink_4",
+  "hagoita2": "edo-ep029b hagoita_real_3（拡大）",
+  "girl_wave": "edo-ep029 girl_wave_4（edo_fit 0.88）"
+ }
+}
