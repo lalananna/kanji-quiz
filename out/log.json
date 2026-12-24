@@ -1,0 +1,520 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_a_0.jpg",
+   "id": "cover_a",
+   "seed": 29015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hanetsuki, swinging a wooden hagoita paddle, hitting a shuttlecock with colorful feathers flying in the air, dynamic pose, happy open mouth smile, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sakura flower kabayaki skewers"
+  },
+  {
+   "file": "cover_a_1.jpg",
+   "id": "cover_a",
+   "seed": 29016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hanetsuki, swinging a wooden hagoita paddle, hitting a shuttlecock with colorful feathers flying in the air, dynamic pose, happy open mouth smile, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Spoon with feathers"
+  },
+  {
+   "file": "cover_a_2.jpg",
+   "id": "cover_a",
+   "seed": 29017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hanetsuki, swinging a wooden hagoita paddle, hitting a shuttlecock with colorful feathers flying in the air, dynamic pose, happy open mouth smile, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Baseball bat"
+  },
+  {
+   "file": "cover_a_3.jpg",
+   "id": "cover_a",
+   "seed": 29018,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hanetsuki, swinging a wooden hagoita paddle, hitting a shuttlecock with colorful feathers flying in the air, dynamic pose, happy open mouth smile, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bird's Nest"
+  },
+  {
+   "file": "cover_a_4.jpg",
+   "id": "cover_a",
+   "seed": 29019,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hanetsuki, swinging a wooden hagoita paddle, hitting a shuttlecock with colorful feathers flying in the air, dynamic pose, happy open mouth smile, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green bird and fan"
+  },
+  {
+   "file": "cover_a_5.jpg",
+   "id": "cover_a",
+   "seed": 29020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, hanetsuki, swinging a wooden hagoita paddle, hitting a shuttlecock with colorful feathers flying in the air, dynamic pose, happy open mouth smile, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, cowboy shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Paintbrush"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 29030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 29031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 29032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 29033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 29034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 29035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "dragonfly_0.jpg",
+   "id": "dragonfly",
+   "seed": 29040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a big red dragonfly flying in the clear blue sky, wings spread, a hanetsuki shuttlecock with colorful feathers flying nearby, japanese town roofs below, no humans, scenery, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Pikachu flying over buildings"
+  },
+  {
+   "file": "dragonfly_1.jpg",
+   "id": "dragonfly",
+   "seed": 29041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a big red dragonfly flying in the clear blue sky, wings spread, a hanetsuki shuttlecock with colorful feathers flying nearby, japanese town roofs below, no humans, scenery, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red bird with colorful wings"
+  },
+  {
+   "file": "dragonfly_2.jpg",
+   "id": "dragonfly",
+   "seed": 29042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a big red dragonfly flying in the clear blue sky, wings spread, a hanetsuki shuttlecock with colorful feathers flying nearby, japanese town roofs below, no humans, scenery, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red bird"
+  },
+  {
+   "file": "dragonfly_3.jpg",
+   "id": "dragonfly",
+   "seed": 29043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a big red dragonfly flying in the clear blue sky, wings spread, a hanetsuki shuttlecock with colorful feathers flying nearby, japanese town roofs below, no humans, scenery, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red roofed buildings"
+  },
+  {
+   "file": "dragonfly_4.jpg",
+   "id": "dragonfly",
+   "seed": 29044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a big red dragonfly flying in the clear blue sky, wings spread, a hanetsuki shuttlecock with colorful feathers flying nearby, japanese town roofs below, no humans, scenery, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Birds flying over colorful buildings"
+  },
+  {
+   "file": "dragonfly_5.jpg",
+   "id": "dragonfly",
+   "seed": 29045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a big red dragonfly flying in the clear blue sky, wings spread, a hanetsuki shuttlecock with colorful feathers flying nearby, japanese town roofs below, no humans, scenery, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red phoenix"
+  },
+  {
+   "file": "play_0.jpg",
+   "id": "play",
+   "seed": 29070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two young japanese women in bright kimono playing hanetsuki in the street, each holding one wooden hagoita paddle, shuttlecock in the air between them, laughing, full body, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "spoon and rice"
+  },
+  {
+   "file": "play_1.jpg",
+   "id": "play",
+   "seed": 29071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two young japanese women in bright kimono playing hanetsuki in the street, each holding one wooden hagoita paddle, shuttlecock in the air between them, laughing, full body, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower and signboard"
+  },
+  {
+   "file": "play_2.jpg",
+   "id": "play",
+   "seed": 29072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two young japanese women in bright kimono playing hanetsuki in the street, each holding one wooden hagoita paddle, shuttlecock in the air between them, laughing, full body, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Flower fans"
+  },
+  {
+   "file": "play_3.jpg",
+   "id": "play",
+   "seed": 29073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two young japanese women in bright kimono playing hanetsuki in the street, each holding one wooden hagoita paddle, shuttlecock in the air between them, laughing, full body, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Kappa (Kappa)"
+  },
+  {
+   "file": "play_4.jpg",
+   "id": "play",
+   "seed": 29074,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two young japanese women in bright kimono playing hanetsuki in the street, each holding one wooden hagoita paddle, shuttlecock in the air between them, laughing, full body, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "play_5.jpg",
+   "id": "play",
+   "seed": 29075,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two young japanese women in bright kimono playing hanetsuki in the street, each holding one wooden hagoita paddle, shuttlecock in the air between them, laughing, full body, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "play_6.jpg",
+   "id": "play",
+   "seed": 29076,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two young japanese women in bright kimono playing hanetsuki in the street, each holding one wooden hagoita paddle, shuttlecock in the air between them, laughing, full body, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "play_7.jpg",
+   "id": "play",
+   "seed": 29077,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "two young japanese women in bright kimono playing hanetsuki in the street, each holding one wooden hagoita paddle, shuttlecock in the air between them, laughing, full body, new year, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "girl_ink_0.jpg",
+   "id": "girl_ink",
+   "seed": 29080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, laughing, one eye closed, ink marks on cheeks, black x mark painted on cheek, playful, holding nothing, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "girl_ink_1.jpg",
+   "id": "girl_ink",
+   "seed": 29081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, laughing, one eye closed, ink marks on cheeks, black x mark painted on cheek, playful, holding nothing, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Black cat"
+  },
+  {
+   "file": "girl_ink_2.jpg",
+   "id": "girl_ink",
+   "seed": 29082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, laughing, one eye closed, ink marks on cheeks, black x mark painted on cheek, playful, holding nothing, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cotton candy"
+  },
+  {
+   "file": "girl_ink_3.jpg",
+   "id": "girl_ink",
+   "seed": 29083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, laughing, one eye closed, ink marks on cheeks, black x mark painted on cheek, playful, holding nothing, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "girl_ink_4.jpg",
+   "id": "girl_ink",
+   "seed": 29084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, laughing, one eye closed, ink marks on cheeks, black x mark painted on cheek, playful, holding nothing, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_ink_5.jpg",
+   "id": "girl_ink",
+   "seed": 29085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, laughing, one eye closed, ink marks on cheeks, black x mark painted on cheek, playful, holding nothing, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 29090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 29091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Glasses"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 29092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 29093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 29094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 29095,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 29100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "green kimono"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 29101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 29102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green yukata with white flowers"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 29103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 29104,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "green kimono with flowers"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 29105,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 29010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a japanese hanetsuki shuttlecock flying in midair, one shiny round black seed at the bottom with four bright colorful red yellow green feathers on top, motion blur, clear blue sky background",
+   "blind": "Red bird with yellow wings",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 29011,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a japanese hanetsuki shuttlecock flying in midair, one shiny round black seed at the bottom with four bright colorful red yellow green feathers on top, motion blur, clear blue sky background",
+   "blind": "Red feather against blue sky",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 29012,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a japanese hanetsuki shuttlecock flying in midair, one shiny round black seed at the bottom with four bright colorful red yellow green feathers on top, motion blur, clear blue sky background",
+   "blind": "feathered bird",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 29013,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a japanese hanetsuki shuttlecock flying in midair, one shiny round black seed at the bottom with four bright colorful red yellow green feathers on top, motion blur, clear blue sky background",
+   "blind": "Red bird with long tail feathers",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 29014,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a japanese hanetsuki shuttlecock flying in midair, one shiny round black seed at the bottom with four bright colorful red yellow green feathers on top, motion blur, clear blue sky background",
+   "blind": "Red bird with colorful feathers",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 29015,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a japanese hanetsuki shuttlecock flying in midair, one shiny round black seed at the bottom with four bright colorful red yellow green feathers on top, motion blur, clear blue sky background",
+   "blind": "Red feather against blue sky",
+   "blind_pass": true
+  },
+  {
+   "file": "seeds_0.jpg",
+   "id": "seeds",
+   "seed": 29050,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, macro photo of several shiny round black soapberry seeds, mukuroji seeds, and a few translucent golden-brown soapberry fruits, on a light wooden board",
+   "blind": "Brown peppercorns in wooden spoon",
+   "blind_pass": false
+  },
+  {
+   "file": "seeds_1.jpg",
+   "id": "seeds",
+   "seed": 29051,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, macro photo of several shiny round black soapberry seeds, mukuroji seeds, and a few translucent golden-brown soapberry fruits, on a light wooden board",
+   "blind": "Black pepper on wooden board",
+   "blind_pass": false
+  },
+  {
+   "file": "seeds_2.jpg",
+   "id": "seeds",
+   "seed": 29052,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, macro photo of several shiny round black soapberry seeds, mukuroji seeds, and a few translucent golden-brown soapberry fruits, on a light wooden board",
+   "blind": "Coffee beans",
+   "blind_pass": false
+  },
+  {
+   "file": "seeds_3.jpg",
+   "id": "seeds",
+   "seed": 29053,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, macro photo of several shiny round black soapberry seeds, mukuroji seeds, and a few translucent golden-brown soapberry fruits, on a light wooden board",
+   "blind": "Nutmeg seeds",
+   "blind_pass": true
+  },
+  {
+   "file": "seeds_4.jpg",
+   "id": "seeds",
+   "seed": 29054,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, macro photo of several shiny round black soapberry seeds, mukuroji seeds, and a few translucent golden-brown soapberry fruits, on a light wooden board",
+   "blind": "Nutmeg on cutting board",
+   "blind_pass": true
+  },
+  {
+   "file": "seeds_5.jpg",
+   "id": "seeds",
+   "seed": 29055,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, macro photo of several shiny round black soapberry seeds, mukuroji seeds, and a few translucent golden-brown soapberry fruits, on a light wooden board",
+   "blind": "Nutmeg seeds",
+   "blind_pass": true
+  },
+  {
+   "file": "hagoita_0.jpg",
+   "id": "hagoita",
+   "seed": 29060,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a row of ornate japanese hagoita battledores displayed on a stand at a year-end market stall, colorful raised cloth oshie pictures, gold and red decorations, bright",
+   "blind": "Red and gold wedding curtain",
+   "blind_pass": false
+  },
+  {
+   "file": "hagoita_1.jpg",
+   "id": "hagoita",
+   "seed": 29061,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a row of ornate japanese hagoita battledores displayed on a stand at a year-end market stall, colorful raised cloth oshie pictures, gold and red decorations, bright",
+   "blind": "Gold statues",
+   "blind_pass": false
+  },
+  {
+   "file": "hagoita_2.jpg",
+   "id": "hagoita",
+   "seed": 29062,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a row of ornate japanese hagoita battledores displayed on a stand at a year-end market stall, colorful raised cloth oshie pictures, gold and red decorations, bright",
+   "blind": "Statues of men in traditional Japanese attire",
+   "blind_pass": false
+  },
+  {
+   "file": "hagoita_3.jpg",
+   "id": "hagoita",
+   "seed": 29063,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a row of ornate japanese hagoita battledores displayed on a stand at a year-end market stall, colorful raised cloth oshie pictures, gold and red decorations, bright",
+   "blind": "Japanese kimono statues",
+   "blind_pass": false
+  },
+  {
+   "file": "hagoita_4.jpg",
+   "id": "hagoita",
+   "seed": 29064,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a row of ornate japanese hagoita battledores displayed on a stand at a year-end market stall, colorful raised cloth oshie pictures, gold and red decorations, bright",
+   "blind": "Red ceremonial guards",
+   "blind_pass": false
+  },
+  {
+   "file": "hagoita_5.jpg",
+   "id": "hagoita",
+   "seed": 29065,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a row of ornate japanese hagoita battledores displayed on a stand at a year-end market stall, colorful raised cloth oshie pictures, gold and red decorations, bright",
+   "blind": "Red and gold statues",
+   "blind_pass": false
+  }
+ ],
+ "sec": 2000.8030247688293
+}
