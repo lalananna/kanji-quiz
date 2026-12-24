@@ -1,0 +1,86 @@
+[
+ {
+  "file": "001.jpg",
+  "query": "kadomatsu Edo",
+  "title": "File:Kadomatsu saruwaka LCCN2008660865.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kadomatsu_saruwaka_LCCN2008660865.jpg",
+  "license": "Public domain",
+  "artist": "Torii, Kiyonaga, 1752-1815, artist",
+  "date": "1804",
+  "desc": "Title: Kadomatsu saruwaka\nAbstract/medium: 1 print : woodcut, color ; 18.6 x 52.7 cm.",
+  "w": 7596,
+  "h": 2820
+ },
+ {
+  "file": "002.jpg",
+  "query": "kadomatsu Edo",
+  "title": "File:Kadomatsu saruwaka LCCN2008660865.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Kadomatsu_saruwaka_LCCN2008660865.tif",
+  "license": "Public domain",
+  "artist": "Torii, Kiyonaga, 1752-1815, artist",
+  "date": "1804",
+  "desc": "Title: Kadomatsu saruwaka\nAbstract/medium: 1 print : woodcut, color ; 18.6 x 52.7 cm.",
+  "w": 7596,
+  "h": 2820
+ },
+ {
+  "file": "003.jpg",
+  "query": "kadomatsu Edo",
+  "title": "File:MET DP-14464-024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MET_DP-14464-024.jpg",
+  "license": "CC0",
+  "artist": "Kubo Shunman",
+  "date": "1797date QS:P571,+1797-00-00T00:00:00Z/9",
+  "desc": "Pair of Kadomatsu (pine decorations)",
+  "w": 4000,
+  "h": 3002
+ },
+ {
+  "file": "004.jpg",
+  "query": "kadomatsu Edo",
+  "title": "File:Utagawa Kunisada II - Kadomatsu - Actors Ichikawa Yaozô VI as the Daimyô, Nakamura Kanzaburô XIII as Tarô Kaja, and Nakamura Nakazô III, formerly Tsuruzô, as the Uncle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Utagawa_Kunisada_II_-_Kadomatsu_-_Actors_Ichikawa_Yaoz%C3%B4_VI_as_the_Daimy%C3%B4,_Nakamura_Kanzabur%C3%B4_XIII_as_Tar%C3%B4_Kaja,_and_Nakamura_Nakaz%C3%B4_III,_formerly_Tsuruz%C3%B4,_as_the_Uncle.jpg",
+  "license": "Public domain",
+  "artist": "Utagawa Kunisada II",
+  "date": "1865date QS:P571,+1865-00-00T00:00:00Z/9",
+  "desc": "from the series Auspicious Plays (Kotobuki kyôgen no uchi)",
+  "w": 1120,
+  "h": 1600
+ },
+ {
+  "file": "005.jpg",
+  "query": "kadomatsu Edo",
+  "title": "File:Nummer drie de lucht bij nieuwjaar met Chitose uit het Tsuruya San - Hatsusora no Tsuruya uchi Chitose (titel op object) De Nakanochô voor de Hisakataya dichtersvereniging (serietitel) Hisakataya Nakanochô (serietitel, RP-P-1958-410.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nummer_drie_de_lucht_bij_nieuwjaar_met_Chitose_uit_het_Tsuruya_San_-_Hatsusora_no_Tsuruya_uchi_Chitose_(titel_op_object)_De_Nakanoch%C3%B4_voor_de_Hisakataya_dichtersvereniging_(serietitel)_Hisakataya_Nakanoch%C3%B4_(serietitel,_RP-P-1958-410.jpg",
+  "license": "CC0",
+  "artist": "Rijksmuseum",
+  "date": "circa 1827date QS:P,+1827-00-00T00:00:00Z/9,P1480,Q5727902",
+  "desc": "IdentificatieTitel(s): Nummer drie: de lucht bij nieuwjaar met Chitose uit het Tsuruya. San - Hatsusora no Tsuruya uchi Chitose (titel op object). De Nakanochô voor de Hisakataya dichtersvereniging (s",
+  "w": 4430,
+  "h": 4904
+ },
+ {
+  "file": "006.jpg",
+  "query": "kadomatsu Edo",
+  "title": "File:Kadoide yoshi LCCN2009615098.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kadoide_yoshi_LCCN2009615098.jpg",
+  "license": "Public domain",
+  "artist": "Totoya, Hokkei, 1780-1850, artist",
+  "date": "1825",
+  "desc": "Title: Kadoide yoshi\nAbstract/medium: 1 print : woodcut, color ; 19.9 x 17.1 cm.",
+  "w": 4149,
+  "h": 4792
+ },
+ {
+  "file": "007.jpg",
+  "query": "kadomatsu Edo",
+  "title": "File:鈴木春信画 若水を汲む男女-Drawing the First Water of the New Year MET DP114903.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%88%B4%E6%9C%A8%E6%98%A5%E4%BF%A1%E7%94%BB_%E8%8B%A5%E6%B0%B4%E3%82%92%E6%B1%B2%E3%82%80%E7%94%B7%E5%A5%B3-Drawing_the_First_Water_of_the_New_Year_MET_DP114903.jpg",
+  "license": "CC0",
+  "artist": "Suzuki Harunobu",
+  "date": "circa 1769date QS:P571,+1769-00-00T00:00:00Z/9,P1480,Q572790",
+  "desc": "Japan; Print; Prints",
+  "w": 2896,
+  "h": 3998
+ }
+]
