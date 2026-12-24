@@ -1,0 +1,334 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "hane_anime_0.jpg",
+   "id": "hane_anime",
+   "seed": 29130,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, a japanese hanetsuki shuttlecock flying through the blue sky, a small shiny black round ball with three colorful feathers on top, motion lines, and a wooden hagoita paddle below, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dandelion seeds with feathers"
+  },
+  {
+   "file": "hane_anime_1.jpg",
+   "id": "hane_anime",
+   "seed": 29131,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, a japanese hanetsuki shuttlecock flying through the blue sky, a small shiny black round ball with three colorful feathers on top, motion lines, and a wooden hagoita paddle below, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Kendama"
+  },
+  {
+   "file": "hane_anime_2.jpg",
+   "id": "hane_anime",
+   "seed": 29132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, a japanese hanetsuki shuttlecock flying through the blue sky, a small shiny black round ball with three colorful feathers on top, motion lines, and a wooden hagoita paddle below, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rainbow sword"
+  },
+  {
+   "file": "hane_anime_3.jpg",
+   "id": "hane_anime",
+   "seed": 29133,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, a japanese hanetsuki shuttlecock flying through the blue sky, a small shiny black round ball with three colorful feathers on top, motion lines, and a wooden hagoita paddle below, simple background, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Matchstick balls with feathers"
+  },
+  {
+   "file": "kado_anime_0.jpg",
+   "id": "kado_anime",
+   "seed": 30110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, kadomatsu, japanese new year decoration standing at a shop entrance, three thick green bamboo stalks cut diagonally at the top, surrounded by green pine branches and red plum blossoms, round woven straw base tied with straw rope, close-up, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Ceremonial bamboo and flower arrangement"
+  },
+  {
+   "file": "kado_anime_1.jpg",
+   "id": "kado_anime",
+   "seed": 30111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, kadomatsu, japanese new year decoration standing at a shop entrance, three thick green bamboo stalks cut diagonally at the top, surrounded by green pine branches and red plum blossoms, round woven straw base tied with straw rope, close-up, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo and bamboo shoots"
+  },
+  {
+   "file": "kado_anime_2.jpg",
+   "id": "kado_anime",
+   "seed": 30112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, kadomatsu, japanese new year decoration standing at a shop entrance, three thick green bamboo stalks cut diagonally at the top, surrounded by green pine branches and red plum blossoms, round woven straw base tied with straw rope, close-up, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Candy cane house"
+  },
+  {
+   "file": "kado_anime_3.jpg",
+   "id": "kado_anime",
+   "seed": 30113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, kadomatsu, japanese new year decoration standing at a shop entrance, three thick green bamboo stalks cut diagonally at the top, surrounded by green pine branches and red plum blossoms, round woven straw base tied with straw rope, close-up, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cactus and bamboo"
+  },
+  {
+   "file": "kado_anime_4.jpg",
+   "id": "kado_anime",
+   "seed": 30114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, kadomatsu, japanese new year decoration standing at a shop entrance, three thick green bamboo stalks cut diagonally at the top, surrounded by green pine branches and red plum blossoms, round woven straw base tied with straw rope, close-up, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo and flowers"
+  },
+  {
+   "file": "kado_anime_5.jpg",
+   "id": "kado_anime",
+   "seed": 30115,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, object focus, kadomatsu, japanese new year decoration standing at a shop entrance, three thick green bamboo stalks cut diagonally at the top, surrounded by green pine branches and red plum blossoms, round woven straw base tied with straw rope, close-up, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo shoots in pots"
+  },
+  {
+   "file": "pine_pair_0.jpg",
+   "id": "pine_pair",
+   "seed": 30120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a pair of small young green pine trees cut and stood upright on both sides of the entrance of an old japanese wooden shop, no bamboo, new year morning, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese wooden houses"
+  },
+  {
+   "file": "pine_pair_1.jpg",
+   "id": "pine_pair",
+   "seed": 30121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a pair of small young green pine trees cut and stood upright on both sides of the entrance of an old japanese wooden shop, no bamboo, new year morning, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese restaurant"
+  },
+  {
+   "file": "pine_pair_2.jpg",
+   "id": "pine_pair",
+   "seed": 30122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a pair of small young green pine trees cut and stood upright on both sides of the entrance of an old japanese wooden shop, no bamboo, new year morning, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese traditional house"
+  },
+  {
+   "file": "pine_pair_3.jpg",
+   "id": "pine_pair",
+   "seed": 30123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, a pair of small young green pine trees cut and stood upright on both sides of the entrance of an old japanese wooden shop, no bamboo, new year morning, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese wooden house"
+  },
+  {
+   "file": "dragonfly_real_0.jpg",
+   "id": "dragonfly_real",
+   "seed": 29110,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single bright red dragonfly, akatombo, perched on the tip of a thin dry twig, wings spread flat, side view, clear blue autumn sky background, macro photo",
+   "blind": "Red dragonfly on branch",
+   "blind_pass": true
+  },
+  {
+   "file": "dragonfly_real_1.jpg",
+   "id": "dragonfly_real",
+   "seed": 29111,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single bright red dragonfly, akatombo, perched on the tip of a thin dry twig, wings spread flat, side view, clear blue autumn sky background, macro photo",
+   "blind": "Red dragonfly on branch",
+   "blind_pass": true
+  },
+  {
+   "file": "dragonfly_real_2.jpg",
+   "id": "dragonfly_real",
+   "seed": 29112,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single bright red dragonfly, akatombo, perched on the tip of a thin dry twig, wings spread flat, side view, clear blue autumn sky background, macro photo",
+   "blind": "Red dragonfly on stick",
+   "blind_pass": true
+  },
+  {
+   "file": "dragonfly_real_3.jpg",
+   "id": "dragonfly_real",
+   "seed": 29113,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single bright red dragonfly, akatombo, perched on the tip of a thin dry twig, wings spread flat, side view, clear blue autumn sky background, macro photo",
+   "blind": "Red dragonfly on twig",
+   "blind_pass": true
+  },
+  {
+   "file": "hane_real_0.jpg",
+   "id": "hane_real",
+   "seed": 29120,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a traditional japanese hanetsuki shuttlecock lying on red felt cloth, one shiny jet black round seed ball the size of a marble at the bottom, with three short bright red yellow and green feathers stuck upright in its top, product photo, close-up, centered",
+   "blind": "Billiard ball with feathers",
+   "blind_pass": true
+  },
+  {
+   "file": "hane_real_1.jpg",
+   "id": "hane_real",
+   "seed": 29121,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a traditional japanese hanetsuki shuttlecock lying on red felt cloth, one shiny jet black round seed ball the size of a marble at the bottom, with three short bright red yellow and green feathers stuck upright in its top, product photo, close-up, centered",
+   "blind": "Green ball with feather",
+   "blind_pass": true
+  },
+  {
+   "file": "hane_real_2.jpg",
+   "id": "hane_real",
+   "seed": 29122,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a traditional japanese hanetsuki shuttlecock lying on red felt cloth, one shiny jet black round seed ball the size of a marble at the bottom, with three short bright red yellow and green feathers stuck upright in its top, product photo, close-up, centered",
+   "blind": "Red feather pen on marble base",
+   "blind_pass": true
+  },
+  {
+   "file": "hane_real_3.jpg",
+   "id": "hane_real",
+   "seed": 29123,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a traditional japanese hanetsuki shuttlecock lying on red felt cloth, one shiny jet black round seed ball the size of a marble at the bottom, with three short bright red yellow and green feathers stuck upright in its top, product photo, close-up, centered",
+   "blind": "Feather pen",
+   "blind_pass": true
+  },
+  {
+   "file": "hane_real_4.jpg",
+   "id": "hane_real",
+   "seed": 29124,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a traditional japanese hanetsuki shuttlecock lying on red felt cloth, one shiny jet black round seed ball the size of a marble at the bottom, with three short bright red yellow and green feathers stuck upright in its top, product photo, close-up, centered",
+   "blind": "Black ball with feathers",
+   "blind_pass": true
+  },
+  {
+   "file": "hane_real_5.jpg",
+   "id": "hane_real",
+   "seed": 29125,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a traditional japanese hanetsuki shuttlecock lying on red felt cloth, one shiny jet black round seed ball the size of a marble at the bottom, with three short bright red yellow and green feathers stuck upright in its top, product photo, close-up, centered",
+   "blind": "rainbow feather",
+   "blind_pass": true
+  },
+  {
+   "file": "hagoita_real_0.jpg",
+   "id": "hagoita_real",
+   "seed": 29140,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single japanese hagoita battledore, a flat rectangular wooden paddle with a short handle, the front decorated with a raised padded silk oshie picture of a woman in colorful kimono, standing upright on a small stand, plain white background, product photo",
+   "blind": "Pink floral kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "hagoita_real_1.jpg",
+   "id": "hagoita_real",
+   "seed": 29141,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single japanese hagoita battledore, a flat rectangular wooden paddle with a short handle, the front decorated with a raised padded silk oshie picture of a woman in colorful kimono, standing upright on a small stand, plain white background, product photo",
+   "blind": "Pink kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "hagoita_real_2.jpg",
+   "id": "hagoita_real",
+   "seed": 29142,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single japanese hagoita battledore, a flat rectangular wooden paddle with a short handle, the front decorated with a raised padded silk oshie picture of a woman in colorful kimono, standing upright on a small stand, plain white background, product photo",
+   "blind": "Kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "hagoita_real_3.jpg",
+   "id": "hagoita_real",
+   "seed": 29143,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single japanese hagoita battledore, a flat rectangular wooden paddle with a short handle, the front decorated with a raised padded silk oshie picture of a woman in colorful kimono, standing upright on a small stand, plain white background, product photo",
+   "blind": "Japanese wooden fan with woman in kimono design",
+   "blind_pass": true
+  },
+  {
+   "file": "hagoita_real_4.jpg",
+   "id": "hagoita_real",
+   "seed": 29144,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single japanese hagoita battledore, a flat rectangular wooden paddle with a short handle, the front decorated with a raised padded silk oshie picture of a woman in colorful kimono, standing upright on a small stand, plain white background, product photo",
+   "blind": "Pink floral kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "hagoita_real_5.jpg",
+   "id": "hagoita_real",
+   "seed": 29145,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single japanese hagoita battledore, a flat rectangular wooden paddle with a short handle, the front decorated with a raised padded silk oshie picture of a woman in colorful kimono, standing upright on a small stand, plain white background, product photo",
+   "blind": "pink kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "seeds_black_0.jpg",
+   "id": "seeds_black",
+   "seed": 29150,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a dozen perfectly round shiny jet black seeds like black pearls, soapberry mukuroji seeds, each 1 cm, scattered on a light wooden board, bright",
+   "blind": "Black pearls on wood",
+   "blind_pass": true
+  },
+  {
+   "file": "seeds_black_1.jpg",
+   "id": "seeds_black",
+   "seed": 29151,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a dozen perfectly round shiny jet black seeds like black pearls, soapberry mukuroji seeds, each 1 cm, scattered on a light wooden board, bright",
+   "blind": "Black pearls on wooden surface",
+   "blind_pass": true
+  },
+  {
+   "file": "seeds_black_2.jpg",
+   "id": "seeds_black",
+   "seed": 29152,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a dozen perfectly round shiny jet black seeds like black pearls, soapberry mukuroji seeds, each 1 cm, scattered on a light wooden board, bright",
+   "blind": "Black pearls on a board",
+   "blind_pass": true
+  },
+  {
+   "file": "seeds_black_3.jpg",
+   "id": "seeds_black",
+   "seed": 29153,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of a dozen perfectly round shiny jet black seeds like black pearls, soapberry mukuroji seeds, each 1 cm, scattered on a light wooden board, bright",
+   "blind": "Black pearl beads on wooden board",
+   "blind_pass": true
+  },
+  {
+   "file": "kado_real_0.jpg",
+   "id": "kado_real",
+   "seed": 30130,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, kadomatsu, traditional japanese new year decoration: three thick green bamboo poles of different heights with tops cut at a sharp diagonal angle, surrounded by pine branches, standing in a round straw-wrapped base, placed beside a wooden entrance, sunny day",
+   "blind": "Bamboo plant in basket",
+   "blind_pass": true
+  },
+  {
+   "file": "kado_real_1.jpg",
+   "id": "kado_real",
+   "seed": 30131,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, kadomatsu, traditional japanese new year decoration: three thick green bamboo poles of different heights with tops cut at a sharp diagonal angle, surrounded by pine branches, standing in a round straw-wrapped base, placed beside a wooden entrance, sunny day",
+   "blind": "Bamboo sticks",
+   "blind_pass": true
+  },
+  {
+   "file": "kado_real_2.jpg",
+   "id": "kado_real",
+   "seed": 30132,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, kadomatsu, traditional japanese new year decoration: three thick green bamboo poles of different heights with tops cut at a sharp diagonal angle, surrounded by pine branches, standing in a round straw-wrapped base, placed beside a wooden entrance, sunny day",
+   "blind": "Bamboo",
+   "blind_pass": true
+  },
+  {
+   "file": "kado_real_3.jpg",
+   "id": "kado_real",
+   "seed": 30133,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, kadomatsu, traditional japanese new year decoration: three thick green bamboo poles of different heights with tops cut at a sharp diagonal angle, surrounded by pine branches, standing in a round straw-wrapped base, placed beside a wooden entrance, sunny day",
+   "blind": "Bamboo plant",
+   "blind_pass": true
+  }
+ ],
+ "sec": 1108.621673822403
+}
