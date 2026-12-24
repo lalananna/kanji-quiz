@@ -1,0 +1,26 @@
+[
+ {
+  "file": "001.jpg",
+  "query": "Hagoita ichi",
+  "title": "File:浅草寺年乃市.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B5%85%E8%8D%89%E5%AF%BA%E5%B9%B4%E4%B9%83%E5%B8%82.jpg",
+  "license": "Public domain",
+  "artist": "ja:小林清親(弘化4-大正4)",
+  "date": "明治14",
+  "desc": "ja:浮世絵　ja:浅草寺年乃市",
+  "w": 818,
+  "h": 550
+ },
+ {
+  "file": "002.jpg",
+  "query": "Hagoita ichi",
+  "title": "File:Kobayashi Kiyochika (1881) Year-end Market at Sensōji temple.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kobayashi_Kiyochika_(1881)_Year-end_Market_at_Sens%C5%8Dji_temple.jpg",
+  "license": "Public domain",
+  "artist": "Kobayashi Kiyochika",
+  "date": "1881",
+  "desc": "Full-colour print by Japanese artist Kobayashi Kiyochika",
+  "w": 2523,
+  "h": 1620
+ }
+]
