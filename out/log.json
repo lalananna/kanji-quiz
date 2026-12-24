@@ -1,0 +1,436 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 30020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 30021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 30022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with floral patterns"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 30023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 30024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 30025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, small open mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "pine_0.jpg",
+   "id": "pine",
+   "seed": 30030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a single small green pine tree branch tied upright beside an old wooden gate of a japanese house, simple, no bamboo, no humans, scenery, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "stone path"
+  },
+  {
+   "file": "pine_1.jpg",
+   "id": "pine",
+   "seed": 30031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a single small green pine tree branch tied upright beside an old wooden gate of a japanese house, simple, no bamboo, no humans, scenery, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese house"
+  },
+  {
+   "file": "pine_2.jpg",
+   "id": "pine",
+   "seed": 30032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a single small green pine tree branch tied upright beside an old wooden gate of a japanese house, simple, no bamboo, no humans, scenery, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese temple"
+  },
+  {
+   "file": "pine_3.jpg",
+   "id": "pine",
+   "seed": 30033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a single small green pine tree branch tied upright beside an old wooden gate of a japanese house, simple, no bamboo, no humans, scenery, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Pathway leading to houses"
+  },
+  {
+   "file": "pine_4.jpg",
+   "id": "pine",
+   "seed": 30034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a single small green pine tree branch tied upright beside an old wooden gate of a japanese house, simple, no bamboo, no humans, scenery, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "stone path"
+  },
+  {
+   "file": "pine_5.jpg",
+   "id": "pine",
+   "seed": 30035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a single small green pine tree branch tied upright beside an old wooden gate of a japanese house, simple, no bamboo, no humans, scenery, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese street with traditional houses"
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 30050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green dress with flowers"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 30051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Glasses"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 30052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 30053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 30054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Glasses and a green kimono"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 30055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "ikemen_0.jpg",
+   "id": "ikemen",
+   "seed": 30060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, smiling, standing in front of his shop with a big kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple flowers"
+  },
+  {
+   "file": "ikemen_1.jpg",
+   "id": "ikemen",
+   "seed": 30061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, smiling, standing in front of his shop with a big kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple-haired man in a bathrobe"
+  },
+  {
+   "file": "ikemen_2.jpg",
+   "id": "ikemen",
+   "seed": 30062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, smiling, standing in front of his shop with a big kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "ikemen_3.jpg",
+   "id": "ikemen",
+   "seed": 30063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, smiling, standing in front of his shop with a big kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, white hair, purple robe"
+  },
+  {
+   "file": "ikemen_4.jpg",
+   "id": "ikemen",
+   "seed": 30064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, smiling, standing in front of his shop with a big kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple flowers"
+  },
+  {
+   "file": "ikemen_5.jpg",
+   "id": "ikemen",
+   "seed": 30065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, smiling, standing in front of his shop with a big kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple wisteria"
+  },
+  {
+   "file": "ikemen_6.jpg",
+   "id": "ikemen",
+   "seed": 30066,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, smiling, standing in front of his shop with a big kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple flowers"
+  },
+  {
+   "file": "ikemen_7.jpg",
+   "id": "ikemen",
+   "seed": 30067,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, black hair tied in a low ponytail at the back, violet eyes, mole under eye, refined confident smile, pale lavender kimono with dark purple haori, rich young merchant, folding fan, smiling, standing in front of his shop with a big kadomatsu, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple flowers"
+  },
+  {
+   "file": "street_0.jpg",
+   "id": "street",
+   "seed": 30080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a lively edo street at new year, every shop has a pair of kadomatsu with bamboo and pine at the entrance, people in kimono walking, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "cherry blossom"
+  },
+  {
+   "file": "street_1.jpg",
+   "id": "street",
+   "seed": 30081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a lively edo street at new year, every shop has a pair of kadomatsu with bamboo and pine at the entrance, people in kimono walking, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cucumber skewers"
+  },
+  {
+   "file": "street_2.jpg",
+   "id": "street",
+   "seed": 30082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a lively edo street at new year, every shop has a pair of kadomatsu with bamboo and pine at the entrance, people in kimono walking, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "street_3.jpg",
+   "id": "street",
+   "seed": 30083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a lively edo street at new year, every shop has a pair of kadomatsu with bamboo and pine at the entrance, people in kimono walking, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese street food"
+  },
+  {
+   "file": "street_4.jpg",
+   "id": "street",
+   "seed": 30084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a lively edo street at new year, every shop has a pair of kadomatsu with bamboo and pine at the entrance, people in kimono walking, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cucumber"
+  },
+  {
+   "file": "street_5.jpg",
+   "id": "street",
+   "seed": 30085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "a lively edo street at new year, every shop has a pair of kadomatsu with bamboo and pine at the entrance, people in kimono walking, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bamboo shoot"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 30090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 30091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with daisy patterns"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 30092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 30093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with flowers"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 30094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 30095,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, open mouth, happy smile, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, black hair in loose fluffy braid over shoulder, warm brown eyes, round glasses, soft smile, light green kimono with small flower pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono with white flowers"
+  },
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 30010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a pair of traditional japanese kadomatsu new year decorations in front of a wooden gate, three thick green bamboo stalks cut diagonally, pine branches, plum branch, straw rope base, sunny blue sky",
+   "blind": "Bamboo and wooden doors",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 30011,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a pair of traditional japanese kadomatsu new year decorations in front of a wooden gate, three thick green bamboo stalks cut diagonally, pine branches, plum branch, straw rope base, sunny blue sky",
+   "blind": "Bamboo plants in pots",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 30012,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a pair of traditional japanese kadomatsu new year decorations in front of a wooden gate, three thick green bamboo stalks cut diagonally, pine branches, plum branch, straw rope base, sunny blue sky",
+   "blind": "Bamboo and bamboo shoots",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 30013,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a pair of traditional japanese kadomatsu new year decorations in front of a wooden gate, three thick green bamboo stalks cut diagonally, pine branches, plum branch, straw rope base, sunny blue sky",
+   "blind": "Bamboo plant",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 30014,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a pair of traditional japanese kadomatsu new year decorations in front of a wooden gate, three thick green bamboo stalks cut diagonally, pine branches, plum branch, straw rope base, sunny blue sky",
+   "blind": "Bamboo plants in vases",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 30015,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a pair of traditional japanese kadomatsu new year decorations in front of a wooden gate, three thick green bamboo stalks cut diagonally, pine branches, plum branch, straw rope base, sunny blue sky",
+   "blind": "Bamboo plants in baskets",
+   "blind_pass": true
+  },
+  {
+   "file": "pine_real_0.jpg",
+   "id": "pine_real",
+   "seed": 30035,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single fresh green japanese black pine branch standing upright, tied with straw rope beside a wooden gate post, simple new year decoration, no bamboo",
+   "blind": "pine branch tied to pole",
+   "blind_pass": true
+  },
+  {
+   "file": "pine_real_1.jpg",
+   "id": "pine_real",
+   "seed": 30036,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single fresh green japanese black pine branch standing upright, tied with straw rope beside a wooden gate post, simple new year decoration, no bamboo",
+   "blind": "Wooden gate with pine branch",
+   "blind_pass": true
+  },
+  {
+   "file": "pine_real_2.jpg",
+   "id": "pine_real",
+   "seed": 30037,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single fresh green japanese black pine branch standing upright, tied with straw rope beside a wooden gate post, simple new year decoration, no bamboo",
+   "blind": "Wooden pole with pine branches",
+   "blind_pass": true
+  },
+  {
+   "file": "pine_real_3.jpg",
+   "id": "pine_real",
+   "seed": 30038,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a single fresh green japanese black pine branch standing upright, tied with straw rope beside a wooden gate post, simple new year decoration, no bamboo",
+   "blind": "Artificial Pine Branch",
+   "blind_pass": true
+  },
+  {
+   "file": "bamboo_0.jpg",
+   "id": "bamboo",
+   "seed": 30040,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, three fresh green bamboo stalks with diagonally cut tops, close-up, bright, sunny, japanese garden background",
+   "blind": "Bamboo",
+   "blind_pass": true
+  },
+  {
+   "file": "bamboo_1.jpg",
+   "id": "bamboo",
+   "seed": 30041,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, three fresh green bamboo stalks with diagonally cut tops, close-up, bright, sunny, japanese garden background",
+   "blind": "Bamboo stalks",
+   "blind_pass": true
+  },
+  {
+   "file": "bamboo_2.jpg",
+   "id": "bamboo",
+   "seed": 30042,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, three fresh green bamboo stalks with diagonally cut tops, close-up, bright, sunny, japanese garden background",
+   "blind": "Bamboo",
+   "blind_pass": true
+  },
+  {
+   "file": "bamboo_3.jpg",
+   "id": "bamboo",
+   "seed": 30043,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, three fresh green bamboo stalks with diagonally cut tops, close-up, bright, sunny, japanese garden background",
+   "blind": "Bamboo stalks",
+   "blind_pass": true
+  }
+ ],
+ "sec": 1719.157160282135
+}
