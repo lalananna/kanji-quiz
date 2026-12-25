@@ -96,8 +96,7 @@
    "voice": "お客のほうも必死で、いるすにけんかじかけ！",
    "caption": "居留守にけんか！",
    "shots": [
-    "irusu",
-    "fight"
+    "irusu"
    ],
    "sources": [
     "saikaku",
@@ -147,7 +146,7 @@
    "voice": "いちねんの決算をするおおみそかは、勝負の一日だったんです。",
    "caption": "1年の総決算日",
    "shots": [
-    "money"
+    "ledger"
    ],
    "sources": [
     "jk",
@@ -179,5 +178,19 @@
   ],
   "zoom": 1.0
  },
- "pick": {}
+ "pick": {},
+ "pick_from": {
+  "cover": "edo-ep031 cover_4",
+  "girl_puzzled": "edo-ep031 girl_puzzled_3",
+  "sunrise": "edo-ep031 sunrise_2",
+  "banzai": "edo-ep031 banzai_5",
+  "run_w": "edo-ep031 run_w_3（若旦那）",
+  "irusu": "edo-ep031 irusu_4",
+  "act": "edo-ep031 act_1",
+  "kozo": "edo-ep031 kozo_2",
+  "girl_laugh": "edo-ep031 girl_laugh_4",
+  "book": "edo-ep031 book_0（blind: old book）",
+  "ledger": "edo-ep031 book_2（blind: old book）",
+  "girl_wave": "edo-ep031 girl_wave_4"
+ }
 }
