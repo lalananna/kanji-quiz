@@ -36,6 +36,10 @@
   "allabout": {
    "name": "All About「暮らしの歳時記 冬の行事」",
    "url": "https://allabout.co.jp/gm/gc/460433/"
+  },
+  "ukiyoe": {
+   "name": "豊国「十二月之内 師走餅つき」（国立国会図書館 / Wikimedia Commons）",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1310169_%E5%8D%81%E4%BA%8C%E6%9C%88%E4%B9%8B%E5%86%85_%E5%B8%AB%E8%B5%B0%E9%A4%85%E3%81%A4%E3%81%8D.pdf"
   }
  },
  "lines": [
@@ -79,8 +83,7 @@
    "voice": "かまどやせいろまで持ってきて、家の前でつきます。",
    "caption": "家の前でつく！",
    "shots": [
-    "seiro",
-    "cover_real"
+    "ukiyo"
    ],
    "sources": [
     "kabuki",
@@ -93,7 +96,7 @@
    "voice": "その名も、ひきずりもち。にぎやかで商家に大人気！",
    "caption": "その名も引きずり餅",
    "shots": [
-    "shop"
+    "pound"
    ],
    "sources": [
     "kabuki",
@@ -106,8 +109,7 @@
    "voice": "お店に頼むもちも予約制で、じゅうごにちを過ぎると断られたとか。",
    "caption": "予約は15日まで",
    "shots": [
-    "order",
-    "mochi"
+    "order"
    ],
    "sources": [
     "getnews",
@@ -119,7 +121,7 @@
    "voice": "年末の江戸は、朝から晩までもちつきの音が響きました。",
    "caption": "朝から晩まで響く",
    "shots": [
-    "town"
+    "street"
    ],
    "sources": [
     "kabuki",
@@ -145,7 +147,7 @@
    "voice": "おおみそかにつくのも、いちやもちで縁起が悪い！",
    "caption": "31日は「一夜餅」",
    "shots": [
-    "kagami"
+    "yaki"
    ],
    "sources": [
     "ndl",
@@ -176,5 +178,17 @@
   ],
   "zoom": 1.0
  },
- "pick": {}
+ "pick": {},
+ "pick_from": {
+  "cover": "豊国「十二月之内 師走餅つき」（国立国会図書館・commons File:NDL1310169 十二月之内 師走餅つき.pdf, PD）を edo_cut で切り出し",
+  "girl_puzzled": "edo-ep032 girl_puzzled_1",
+  "cart": "edo-ep032 cart_5",
+  "ukiyo": "同じ浮世絵を edo_frame",
+  "pound": "edo-ep032b cover2_6",
+  "order": "edo-ep032 order_1",
+  "street": "edo-ep032 shop_3",
+  "girl_shocked": "edo-ep032 girl_shocked_1",
+  "yaki": "edo/ai/ep012 mochi_food_0 を使い回し（焼き餅）",
+  "girl_wave": "edo-ep032 girl_wave_3"
+ }
 }
