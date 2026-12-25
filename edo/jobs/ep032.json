@@ -1,0 +1,146 @@
+{
+ "slug": "edo-ep032",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 6600,
+ "delete_before": [],
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+ "items": [
+  {
+   "id": "cover",
+   "n": 8,
+   "seed": 32010,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+   "prompt": "mochitsuki, 2boys, energetic japanese men pounding rice cake, one man swinging a big wooden mallet kine high overhead, another man kneeling beside a big wooden mortar usu, white mochi in the mortar, steam, dynamic, motion lines, happy shouting, headband, happi coat, in front of a shop, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "cover_real",
+   "n": 6,
+   "seed": 32015,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western food, pasta, spaghetti, ramen, egg yolk",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese mochitsuki, a big wooden mallet kine striking soft white sticky mochi rice cake in a large wooden mortar usu, steam rising, motion blur, outdoor, close-up",
+   "expect": [
+    "mochi",
+    "rice cake",
+    "dough",
+    "mortar",
+    "mallet"
+   ]
+  },
+  {
+   "id": "girl_puzzled",
+   "n": 6,
+   "seed": 32020,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, tongue, tongue out, open mouth wide, calligraphy, kanji, new year card, chibi",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "cart",
+   "n": 8,
+   "seed": 32030,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+   "prompt": "group of four cheerful japanese workmen with chonmage pulling a big wooden two-wheeled handcart loaded with a big wooden mortar usu and wooden mallets and steaming bamboo baskets, walking down the street, happi coats, headbands, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "seiro",
+   "n": 6,
+   "seed": 32040,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western food, pasta, spaghetti, ramen, egg yolk",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, stacked round wooden steamer baskets seiro full of steaming glutinous rice on a traditional clay stove kamado with firewood, big steam clouds, outdoor",
+   "expect": [
+    "steamer",
+    "rice",
+    "basket",
+    "stove",
+    "steam"
+   ]
+  },
+  {
+   "id": "shop",
+   "n": 8,
+   "seed": 32050,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+   "prompt": "mochitsuki in front of a big merchant shop, several workmen pounding mochi with wooden mallet and mortar, merchant family watching and cheering, festive, lively crowd, noren, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "order",
+   "n": 6,
+   "seed": 32060,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+   "prompt": "japanese sweets shop counter, shopkeeper man with chonmage bowing apologetically, waving hand no, sweat drop, wooden boards with orders, many trays of round white mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "town",
+   "n": 6,
+   "seed": 32070,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella",
+   "prompt": "no humans, scenery, edo street in winter morning, steam rising from many houses, wooden mortars and mallets in front of houses, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, bright sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "girl_shocked",
+   "n": 6,
+   "seed": 32080,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, tongue, tongue out, open mouth wide, calligraphy, kanji, new year card, chibi",
+   "prompt": "1girl, shocked, wide eyes, small open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "mochi",
+   "n": 6,
+   "seed": 32090,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western food, pasta, spaghetti, ramen, egg yolk",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly made soft white japanese mochi rice cakes, kirimochi and round marumochi on a wooden board dusted with potato starch, soft and stretchy, close-up",
+   "expect": [
+    "mochi",
+    "rice cake",
+    "dumpling",
+    "dough"
+   ]
+  },
+  {
+   "id": "kagami",
+   "n": 6,
+   "seed": 32095,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "scheduler": "dpm",
+   "steps": 30,
+   "cfg": 5.0,
+   "negative": "dark, low light, night, gloomy, underexposed, dim, moody, lemon, broccoli, tomato, potato, parsley, plastic, glass bottle, modern kitchen, modern clothing, electric wire, power lines, light bulb, text, letters, watermark, logo, signature, geisha, white face makeup, samurai armor, ninja, chinese clothing, blurry, deformed hands, extra fingers, extra limbs, deformed face, cartoon, anime, illustration, painting, lowres, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western food, pasta, spaghetti, ramen, egg yolk",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, japanese kagami mochi new year decoration, two stacked round white mochi rice cakes with a small daidai orange on top, on a wooden sanbo stand with white paper, bright room",
+   "expect": [
+    "mochi",
+    "rice cake",
+    "kagami",
+    "decoration",
+    "orange"
+   ]
+  },
+  {
+   "id": "girl_eat",
+   "n": 6,
+   "seed": 32100,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, tongue, tongue out, open mouth wide, calligraphy, kanji, new year card, chibi",
+   "prompt": "1girl, eating a soft white mochi rice cake, stretchy mochi, happy, closed eyes smile, blush, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  },
+  {
+   "id": "girl_wave",
+   "n": 6,
+   "seed": 32110,
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, blurry, jpeg artifacts, photorealistic, 3d, realistic, salmon, orange fish, modern clothing, nsfw, nude, dark, night, gloomy, samurai armor, ninja, geisha, child, loli, cleavage, revealing clothes, multiple views, deformed face, extra eyes, multiple eyes, deformed fish, many holes, trypophobia, bad hands, extra arms, extra hands, three hands, multiple hands, fused fingers, missing fingers, western clothes, power lines, utility pole, gas stove, glass window, wristwatch, banknote, fur collar, santa, sword, katana, weapon, cat ears, expressionless, hakama, extra arms, extra hands, three hands, multiple girls, western architecture, european town, half-timbered, brick, stone pavement, awning, umbrella, tongue, tongue out, open mouth wide, calligraphy, kanji, new year card, chibi",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, happy smile, closed mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres"
+  }
+ ]
+}
