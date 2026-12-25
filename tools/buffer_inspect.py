@@ -1,4 +1,4 @@
-"""Buffer API の調査用（読み取りだけ）: python3 tools/buffer_inspect.py mutations | posts YYYY-MM-DD"""
+"""Buffer API の調査用（読み取りだけ）: python3 tools/buffer_inspect.py mutations | post ID... | ythistory | svchistory instagram"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import run_daily as R
@@ -16,12 +16,13 @@ if what == "post":
     for pid in sys.argv[2:]:
         r = R.gql("""query P($id: PostId!) { post(input: {id: $id}) { id dueAt status assets { ... on VideoAsset { source thumbnail } } } }""", {"id": pid})
         print(json.dumps(r, ensure_ascii=False))
-if what == "ythistory":
+if what in ("ythistory", "svchistory"):
+    svc = sys.argv[2] if what == "svchistory" and len(sys.argv) > 2 else "youtube"
     # YouTube の全投稿（送れた・失敗・予約中）を時刻順に。上限の原因調べ用
     orgs = R.gql("query { account { organizations { id name } } }")["account"]["organizations"]
     for o in orgs:
         chs = R.gql("""query Ch($org: OrganizationId!) { channels(input: {organizationId: $org}) { id name service } }""", {"org": o["id"]})["channels"]
-        yt = [c["id"] for c in chs if c["service"] == "youtube"]
+        yt = [c["id"] for c in chs if c["service"] == svc]
         if not yt:
             continue
         for st in ("sent", "error", "scheduled", "draft"):
