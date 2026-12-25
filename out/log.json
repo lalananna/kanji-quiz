@@ -1,0 +1,468 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 32210,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, mochitsuki, muscular cheerful japanese workman with chonmage swinging a big wooden mallet kine overhead with both hands, about to strike white mochi in a big wooden mortar usu, steam, headband, happi coat, energetic shout, emphasis lines, upper body, in front of a japanese house, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mushroom"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 32211,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, mochitsuki, muscular cheerful japanese workman with chonmage swinging a big wooden mallet kine overhead with both hands, about to strike white mochi in a big wooden mortar usu, steam, headband, happi coat, energetic shout, emphasis lines, upper body, in front of a japanese house, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tsunade's staff"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 32212,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, mochitsuki, muscular cheerful japanese workman with chonmage swinging a big wooden mallet kine overhead with both hands, about to strike white mochi in a big wooden mortar usu, steam, headband, happi coat, energetic shout, emphasis lines, upper body, in front of a japanese house, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mushroom"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 32213,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, mochitsuki, muscular cheerful japanese workman with chonmage swinging a big wooden mallet kine overhead with both hands, about to strike white mochi in a big wooden mortar usu, steam, headband, happi coat, energetic shout, emphasis lines, upper body, in front of a japanese house, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Drum"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 32214,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, mochitsuki, muscular cheerful japanese workman with chonmage swinging a big wooden mallet kine overhead with both hands, about to strike white mochi in a big wooden mortar usu, steam, headband, happi coat, energetic shout, emphasis lines, upper body, in front of a japanese house, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Drumming man"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 32215,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, mochitsuki, muscular cheerful japanese workman with chonmage swinging a big wooden mallet kine overhead with both hands, about to strike white mochi in a big wooden mortar usu, steam, headband, happi coat, energetic shout, emphasis lines, upper body, in front of a japanese house, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "JiuJitsu"
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 32216,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, mochitsuki, muscular cheerful japanese workman with chonmage swinging a big wooden mallet kine overhead with both hands, about to strike white mochi in a big wooden mortar usu, steam, headband, happi coat, energetic shout, emphasis lines, upper body, in front of a japanese house, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mushroom"
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 32217,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, mochitsuki, muscular cheerful japanese workman with chonmage swinging a big wooden mallet kine overhead with both hands, about to strike white mochi in a big wooden mortar usu, steam, headband, happi coat, energetic shout, emphasis lines, upper body, in front of a japanese house, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mallets"
+  },
+  {
+   "file": "cover2_0.jpg",
+   "id": "cover2",
+   "seed": 32220,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, mochitsuki, two japanese workmen with chonmage, one man raising a wooden mallet kine, other man kneeling and folding white mochi in a wooden mortar usu with wet hands, steam, happi coats, headbands, smiling, full body, in front of a merchant shop with noren, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soba noodles"
+  },
+  {
+   "file": "cover2_1.jpg",
+   "id": "cover2",
+   "seed": 32221,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, mochitsuki, two japanese workmen with chonmage, one man raising a wooden mallet kine, other man kneeling and folding white mochi in a wooden mortar usu with wet hands, steam, happi coats, headbands, smiling, full body, in front of a merchant shop with noren, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soba noodles"
+  },
+  {
+   "file": "cover2_2.jpg",
+   "id": "cover2",
+   "seed": 32222,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, mochitsuki, two japanese workmen with chonmage, one man raising a wooden mallet kine, other man kneeling and folding white mochi in a wooden mortar usu with wet hands, steam, happi coats, headbands, smiling, full body, in front of a merchant shop with noren, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi"
+  },
+  {
+   "file": "cover2_3.jpg",
+   "id": "cover2",
+   "seed": 32223,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, mochitsuki, two japanese workmen with chonmage, one man raising a wooden mallet kine, other man kneeling and folding white mochi in a wooden mortar usu with wet hands, steam, happi coats, headbands, smiling, full body, in front of a merchant shop with noren, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolling"
+  },
+  {
+   "file": "cover2_4.jpg",
+   "id": "cover2",
+   "seed": 32224,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, mochitsuki, two japanese workmen with chonmage, one man raising a wooden mallet kine, other man kneeling and folding white mochi in a wooden mortar usu with wet hands, steam, happi coats, headbands, smiling, full body, in front of a merchant shop with noren, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "cover2_5.jpg",
+   "id": "cover2",
+   "seed": 32225,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, mochitsuki, two japanese workmen with chonmage, one man raising a wooden mallet kine, other man kneeling and folding white mochi in a wooden mortar usu with wet hands, steam, happi coats, headbands, smiling, full body, in front of a merchant shop with noren, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Soy sauce"
+  },
+  {
+   "file": "cover2_6.jpg",
+   "id": "cover2",
+   "seed": 32226,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, mochitsuki, two japanese workmen with chonmage, one man raising a wooden mallet kine, other man kneeling and folding white mochi in a wooden mortar usu with wet hands, steam, happi coats, headbands, smiling, full body, in front of a merchant shop with noren, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Miso"
+  },
+  {
+   "file": "cover2_7.jpg",
+   "id": "cover2",
+   "seed": 32227,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "2boys, mochitsuki, two japanese workmen with chonmage, one man raising a wooden mallet kine, other man kneeling and folding white mochi in a wooden mortar usu with wet hands, steam, happi coats, headbands, smiling, full body, in front of a merchant shop with noren, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi roll"
+  },
+  {
+   "file": "cart_0.jpg",
+   "id": "cart",
+   "seed": 32230,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "three japanese workmen with chonmage and headbands pulling a big wooden two-wheeled handcart, a big wooden mortar usu and two long wooden mallets loaded on the cart, walking on a dirt road, smiling, full body, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden carts"
+  },
+  {
+   "file": "cart_1.jpg",
+   "id": "cart",
+   "seed": 32231,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "three japanese workmen with chonmage and headbands pulling a big wooden two-wheeled handcart, a big wooden mortar usu and two long wooden mallets loaded on the cart, walking on a dirt road, smiling, full body, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cart with sand"
+  },
+  {
+   "file": "cart_2.jpg",
+   "id": "cart",
+   "seed": 32232,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "three japanese workmen with chonmage and headbands pulling a big wooden two-wheeled handcart, a big wooden mortar usu and two long wooden mallets loaded on the cart, walking on a dirt road, smiling, full body, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cart with person in it"
+  },
+  {
+   "file": "cart_3.jpg",
+   "id": "cart",
+   "seed": 32233,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "three japanese workmen with chonmage and headbands pulling a big wooden two-wheeled handcart, a big wooden mortar usu and two long wooden mallets loaded on the cart, walking on a dirt road, smiling, full body, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden cart"
+  },
+  {
+   "file": "cart_4.jpg",
+   "id": "cart",
+   "seed": 32234,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "three japanese workmen with chonmage and headbands pulling a big wooden two-wheeled handcart, a big wooden mortar usu and two long wooden mallets loaded on the cart, walking on a dirt road, smiling, full body, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden cart"
+  },
+  {
+   "file": "cart_5.jpg",
+   "id": "cart",
+   "seed": 32235,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "three japanese workmen with chonmage and headbands pulling a big wooden two-wheeled handcart, a big wooden mortar usu and two long wooden mallets loaded on the cart, walking on a dirt road, smiling, full body, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden cart"
+  },
+  {
+   "file": "cart_6.jpg",
+   "id": "cart",
+   "seed": 32236,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "three japanese workmen with chonmage and headbands pulling a big wooden two-wheeled handcart, a big wooden mortar usu and two long wooden mallets loaded on the cart, walking on a dirt road, smiling, full body, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden cart with goods"
+  },
+  {
+   "file": "cart_7.jpg",
+   "id": "cart",
+   "seed": 32237,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "three japanese workmen with chonmage and headbands pulling a big wooden two-wheeled handcart, a big wooden mortar usu and two long wooden mallets loaded on the cart, walking on a dirt road, smiling, full body, east asian architecture, japanese wooden houses, tiled roofs, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "mochi_0.jpg",
+   "id": "mochi",
+   "seed": 32240,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, yakimochi, several square japanese kirimochi rice cakes grilling on a metal grill net, puffed up and swelling, crispy golden brown spots, close-up",
+   "blind": "Baked rice cake squares",
+   "blind_pass": true
+  },
+  {
+   "file": "mochi_1.jpg",
+   "id": "mochi",
+   "seed": 32241,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, yakimochi, several square japanese kirimochi rice cakes grilling on a metal grill net, puffed up and swelling, crispy golden brown spots, close-up",
+   "blind": "Baked rice cake squares",
+   "blind_pass": true
+  },
+  {
+   "file": "mochi_2.jpg",
+   "id": "mochi",
+   "seed": 32242,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, yakimochi, several square japanese kirimochi rice cakes grilling on a metal grill net, puffed up and swelling, crispy golden brown spots, close-up",
+   "blind": "Squares of fried bread on cooling rack",
+   "blind_pass": false
+  },
+  {
+   "file": "mochi_3.jpg",
+   "id": "mochi",
+   "seed": 32243,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, yakimochi, several square japanese kirimochi rice cakes grilling on a metal grill net, puffed up and swelling, crispy golden brown spots, close-up",
+   "blind": "Square rice cake",
+   "blind_pass": true
+  },
+  {
+   "file": "mochi_4.jpg",
+   "id": "mochi",
+   "seed": 32244,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, yakimochi, several square japanese kirimochi rice cakes grilling on a metal grill net, puffed up and swelling, crispy golden brown spots, close-up",
+   "blind": "Rice cake",
+   "blind_pass": true
+  },
+  {
+   "file": "mochi_5.jpg",
+   "id": "mochi",
+   "seed": 32245,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, yakimochi, several square japanese kirimochi rice cakes grilling on a metal grill net, puffed up and swelling, crispy golden brown spots, close-up",
+   "blind": "Square rice cake",
+   "blind_pass": true
+  },
+  {
+   "file": "stretch_0.jpg",
+   "id": "stretch",
+   "seed": 32250,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of soft white japanese mochi rice cake being pulled and stretched long with wooden chopsticks from a small bowl, stretchy, chewy",
+   "blind": "Sushi rice block",
+   "blind_pass": false
+  },
+  {
+   "file": "stretch_1.jpg",
+   "id": "stretch",
+   "seed": 32251,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of soft white japanese mochi rice cake being pulled and stretched long with wooden chopsticks from a small bowl, stretchy, chewy",
+   "blind": "White rice cake",
+   "blind_pass": true
+  },
+  {
+   "file": "stretch_2.jpg",
+   "id": "stretch",
+   "seed": 32252,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of soft white japanese mochi rice cake being pulled and stretched long with wooden chopsticks from a small bowl, stretchy, chewy",
+   "blind": "White rice balls",
+   "blind_pass": false
+  },
+  {
+   "file": "stretch_3.jpg",
+   "id": "stretch",
+   "seed": 32253,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of soft white japanese mochi rice cake being pulled and stretched long with wooden chopsticks from a small bowl, stretchy, chewy",
+   "blind": "White rice cake",
+   "blind_pass": true
+  },
+  {
+   "file": "stretch_4.jpg",
+   "id": "stretch",
+   "seed": 32254,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of soft white japanese mochi rice cake being pulled and stretched long with wooden chopsticks from a small bowl, stretchy, chewy",
+   "blind": "White rice cake",
+   "blind_pass": true
+  },
+  {
+   "file": "stretch_5.jpg",
+   "id": "stretch",
+   "seed": 32255,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, close-up of soft white japanese mochi rice cake being pulled and stretched long with wooden chopsticks from a small bowl, stretchy, chewy",
+   "blind": "Rice ball on chopsticks",
+   "blind_pass": false
+  },
+  {
+   "file": "usu_0.jpg",
+   "id": "usu",
+   "seed": 32260,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly pounded smooth glossy white mochi dough inside a big wooden mortar usu, a wooden mallet kine resting on the rim, steam, outdoor in a japanese garden",
+   "blind": "Crumpled dough in flour",
+   "blind_pass": true
+  },
+  {
+   "file": "usu_1.jpg",
+   "id": "usu",
+   "seed": 32261,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly pounded smooth glossy white mochi dough inside a big wooden mortar usu, a wooden mallet kine resting on the rim, steam, outdoor in a japanese garden",
+   "blind": "White rice ball in wooden bowl",
+   "blind_pass": false
+  },
+  {
+   "file": "usu_2.jpg",
+   "id": "usu",
+   "seed": 32262,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly pounded smooth glossy white mochi dough inside a big wooden mortar usu, a wooden mallet kine resting on the rim, steam, outdoor in a japanese garden",
+   "blind": "Baking soda in wooden bowl",
+   "blind_pass": false
+  },
+  {
+   "file": "usu_3.jpg",
+   "id": "usu",
+   "seed": 32263,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly pounded smooth glossy white mochi dough inside a big wooden mortar usu, a wooden mallet kine resting on the rim, steam, outdoor in a japanese garden",
+   "blind": "White rice ball in wooden bowl",
+   "blind_pass": false
+  },
+  {
+   "file": "usu_4.jpg",
+   "id": "usu",
+   "seed": 32264,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly pounded smooth glossy white mochi dough inside a big wooden mortar usu, a wooden mallet kine resting on the rim, steam, outdoor in a japanese garden",
+   "blind": "Dough balls in a wooden bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "usu_5.jpg",
+   "id": "usu",
+   "seed": 32265,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly pounded smooth glossy white mochi dough inside a big wooden mortar usu, a wooden mallet kine resting on the rim, steam, outdoor in a japanese garden",
+   "blind": "White sugar in wooden bowl",
+   "blind_pass": false
+  },
+  {
+   "file": "kagami_0.jpg",
+   "id": "kagami",
+   "seed": 32270,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese kagami mochi, two flat round white mochi stacked, the lower one bigger, one daidai bitter orange with a green leaf on top, on a small wooden sanbo stand with white paper, in a japanese tokonoma alcove",
+   "blind": "White and orange rice balls on wooden stand",
+   "blind_pass": false
+  },
+  {
+   "file": "kagami_1.jpg",
+   "id": "kagami",
+   "seed": 32271,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese kagami mochi, two flat round white mochi stacked, the lower one bigger, one daidai bitter orange with a green leaf on top, on a small wooden sanbo stand with white paper, in a japanese tokonoma alcove",
+   "blind": "Dango with mandarin orange",
+   "blind_pass": false
+  },
+  {
+   "file": "kagami_2.jpg",
+   "id": "kagami",
+   "seed": 32272,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese kagami mochi, two flat round white mochi stacked, the lower one bigger, one daidai bitter orange with a green leaf on top, on a small wooden sanbo stand with white paper, in a japanese tokonoma alcove",
+   "blind": "Mochi with green leaves",
+   "blind_pass": true
+  },
+  {
+   "file": "kagami_3.jpg",
+   "id": "kagami",
+   "seed": 32273,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese kagami mochi, two flat round white mochi stacked, the lower one bigger, one daidai bitter orange with a green leaf on top, on a small wooden sanbo stand with white paper, in a japanese tokonoma alcove",
+   "blind": "Dango (Japanese rice balls)",
+   "blind_pass": false
+  },
+  {
+   "file": "kagami_4.jpg",
+   "id": "kagami",
+   "seed": 32274,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese kagami mochi, two flat round white mochi stacked, the lower one bigger, one daidai bitter orange with a green leaf on top, on a small wooden sanbo stand with white paper, in a japanese tokonoma alcove",
+   "blind": "Orange and rice cake",
+   "blind_pass": true
+  },
+  {
+   "file": "kagami_5.jpg",
+   "id": "kagami",
+   "seed": 32275,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese kagami mochi, two flat round white mochi stacked, the lower one bigger, one daidai bitter orange with a green leaf on top, on a small wooden sanbo stand with white paper, in a japanese tokonoma alcove",
+   "blind": "Dango with orange slices",
+   "blind_pass": false
+  },
+  {
+   "file": "seiro_0.jpg",
+   "id": "seiro",
+   "seed": 32280,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional square wooden japanese seiro steamer boxes stacked on a big iron pot on a clay kamado stove, thick white steam, steaming glutinous rice visible on top, outdoor",
+   "blind": "Baking dishes",
+   "blind_pass": false
+  },
+  {
+   "file": "seiro_1.jpg",
+   "id": "seiro",
+   "seed": 32281,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional square wooden japanese seiro steamer boxes stacked on a big iron pot on a clay kamado stove, thick white steam, steaming glutinous rice visible on top, outdoor",
+   "blind": "Steamer",
+   "blind_pass": true
+  },
+  {
+   "file": "seiro_2.jpg",
+   "id": "seiro",
+   "seed": 32282,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional square wooden japanese seiro steamer boxes stacked on a big iron pot on a clay kamado stove, thick white steam, steaming glutinous rice visible on top, outdoor",
+   "blind": "Stacked ceramic dishes",
+   "blind_pass": false
+  },
+  {
+   "file": "seiro_3.jpg",
+   "id": "seiro",
+   "seed": 32283,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional square wooden japanese seiro steamer boxes stacked on a big iron pot on a clay kamado stove, thick white steam, steaming glutinous rice visible on top, outdoor",
+   "blind": "Rice in trays",
+   "blind_pass": true
+  },
+  {
+   "file": "seiro_4.jpg",
+   "id": "seiro",
+   "seed": 32284,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional square wooden japanese seiro steamer boxes stacked on a big iron pot on a clay kamado stove, thick white steam, steaming glutinous rice visible on top, outdoor",
+   "blind": "Rice in wooden steamer",
+   "blind_pass": true
+  },
+  {
+   "file": "seiro_5.jpg",
+   "id": "seiro",
+   "seed": 32285,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional square wooden japanese seiro steamer boxes stacked on a big iron pot on a clay kamado stove, thick white steam, steaming glutinous rice visible on top, outdoor",
+   "blind": "Rice cooker",
+   "blind_pass": true
+  }
+ ],
+ "sec": 1894.5007605552673
+}
