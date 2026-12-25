@@ -1,0 +1,183 @@
+{
+ "no": 31,
+ "title": "江戸の借金取り、夜明けで時間切れだった",
+ "style": "manga",
+ "punch": [
+  "借金取りに",
+  "時間切れ!?"
+ ],
+ "topline": "江戸の借金取りが必死すぎる",
+ "next": "江戸の出張餅つき",
+ "sources": {
+  "edog": {
+   "name": "江戸ガイド「大晦日といえば借金取り立て！」",
+   "url": "https://edo-g.com/blog/2016/12/new_year_holiday_season"
+  },
+  "haneda": {
+   "name": "羽田会の部屋「大晦日の借金攻防事情」",
+   "url": "https://ashitanojyo.cocolog-nifty.com/blog/2009/12/post-fd38.html"
+  },
+  "waraku": {
+   "name": "和樂web「大晦日とは？歴史や由来を3分で解説！」",
+   "url": "https://intojapanwaraku.com/culture/180351/"
+  },
+  "saikaku": {
+   "name": "ゴールドオンライン「おおつごもり」（神永曉）",
+   "url": "https://gentosha-go.com/articles/-/11301"
+  },
+  "jk": {
+   "name": "ジャパンナレッジ「『おおみそか』と『おおつごもり』」",
+   "url": "https://japanknowledge.com/articles/blognihongo/entry.html?entryid=39"
+  },
+  "hugkum": {
+   "name": "HugKum「おおみそかのもうひとつの呼び方」",
+   "url": "https://hugkum.sho.jp/315107/2"
+  },
+  "petit": {
+   "name": "内海友華「『世間胸算用』の主題」（山口大学）",
+   "url": "https://petit.lib.yamaguchi-u.ac.jp/19611/files/152891"
+  },
+  "kigo": {
+   "name": "ジャパンナレッジ 季語「年の暮」",
+   "url": "https://japanknowledge.com/articles/kkotoba/40.html"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の借金取りには、時間切れがあった！",
+   "voice": "江戸の借金取りには、時間切れがあった！",
+   "caption": "借金取りに時間切れ!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "edog",
+    "haneda"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "えっ、借金取りに時間切れってなに？",
+   "voice": "えっ、借金取りに時間切れってなに？",
+   "caption": "時間切れって？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "大晦日の夜が明けたら、取り立ては半年先まで延期！",
+   "voice": "おおみそかの夜が明けたら、取り立ては半年先まで延期！",
+   "caption": "夜明けで半年延期！",
+   "shots": [
+    "sunrise",
+    "banzai"
+   ],
+   "sources": [
+    "haneda",
+    "waraku",
+    "edog"
+   ]
+  },
+  {
+   "say": "だから借金取りは、提灯を手に夜通し走りました。",
+   "voice": "だから借金取りは、ちょうちんを手に夜通し走りました。",
+   "caption": "提灯を手に徹夜！",
+   "shots": [
+    "run_w"
+   ],
+   "sources": [
+    "edog",
+    "haneda"
+   ]
+  },
+  {
+   "say": "お客のほうも必死で、居留守にけんか仕掛け！",
+   "voice": "お客のほうも必死で、いるすにけんかじかけ！",
+   "caption": "居留守にけんか！",
+   "shots": [
+    "irusu",
+    "fight"
+   ],
+   "sources": [
+    "saikaku",
+    "jk"
+   ]
+  },
+  {
+   "say": "西鶴の小説には、大芝居で追い返す亭主も！",
+   "voice": "さいかくの小説には、大しばいで追い返すていしゅも！",
+   "caption": "大芝居で追い返す",
+   "shots": [
+    "act"
+   ],
+   "sources": [
+    "petit",
+    "edog"
+   ]
+  },
+  {
+   "say": "ところが材木屋の小僧だけは、うそを見やぶったんです。",
+   "voice": "ところが、ざいもくやのこぞうだけは、うそを見やぶったんです。",
+   "caption": "小僧が見やぶった！",
+   "shots": [
+    "kozo",
+    "girl_laugh"
+   ],
+   "sources": [
+    "petit",
+    "edog"
+   ]
+  },
+  {
+   "say": "この小説の副題は「大晦日は一日千金」。",
+   "voice": "この小説の副題は、おおつごもりは、いちにちせんきん。",
+   "caption": "大晦日は一日千金",
+   "shots": [
+    "book"
+   ],
+   "sources": [
+    "jk",
+    "saikaku",
+    "hugkum"
+   ]
+  },
+  {
+   "say": "1年の決算をする大晦日は、勝負の一日だったんです。",
+   "voice": "いちねんの決算をするおおみそかは、勝負の一日だったんです。",
+   "caption": "1年の総決算日",
+   "shots": [
+    "money"
+   ],
+   "sources": [
+    "jk",
+    "edog",
+    "kigo"
+   ]
+  },
+  {
+   "say": "次回は、江戸の出張餅つき。フォローしてね！",
+   "voice": "次回は、江戸の出張もちつき。フォローしてね！",
+   "caption": "次回：出張餅つき",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の借金取りが必死すぎる",
+  "words": [
+   "借金取りに",
+   "時間切れ!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}

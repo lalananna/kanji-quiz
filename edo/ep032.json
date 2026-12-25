@@ -1,0 +1,180 @@
+{
+ "no": 32,
+ "title": "江戸の餅つき、家まで来る出張サービスだった",
+ "style": "manga",
+ "punch": [
+  "餅つきが",
+  "出張!?"
+ ],
+ "topline": "江戸の餅つきが意外すぎる",
+ "next": "三行半の意外な話",
+ "sources": {
+  "kabuki": {
+   "name": "歌舞伎美人「美しく仕舞う年の末」",
+   "url": "https://www.kabuki-bito.jp/special/knowledge/tepco-life/post-life-15/4/"
+  },
+  "getnews": {
+   "name": "ガジェット通信（SUUMOジャーナル）「江戸時代の餅の調達法は4通り」",
+   "url": "https://getnews.jp/archives/1324564"
+  },
+  "edog": {
+   "name": "江戸ガイド「江戸時代の年末風物詩」",
+   "url": "https://edo-g.com/blog/2016/12/new_year_holiday_season"
+  },
+  "haiku": {
+   "name": "おうちde俳句 季語「引摺り餅」",
+   "url": "https://ouchidehaiku.com/contents/352724"
+  },
+  "edococo": {
+   "name": "Edo-CoCo「江戸の町に響く餅つきの音」",
+   "url": "https://edococo.exblog.jp/18294883"
+  },
+  "ndl": {
+   "name": "国立国会図書館 錦絵でたのしむ江戸の名所「師走」",
+   "url": "https://www.ndl.go.jp/imagebank/column/shiwasu"
+  },
+  "allabout": {
+   "name": "All About「暮らしの歳時記 冬の行事」",
+   "url": "https://allabout.co.jp/gm/gc/460433/"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸の餅つきは、家まで来てくれる出張サービス！",
+   "voice": "江戸のもちつきは、家まで来てくれる出張サービス！",
+   "caption": "餅つきが出張!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "kabuki",
+    "getnews",
+    "edog"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "えっ、餅つき屋さんが家に来るの？",
+   "voice": "えっ、もちつき屋さんが家に来るの？",
+   "caption": "家に来るの？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "4〜5人で道具を大八車に積んで、町を回ったんです。",
+   "voice": "よにんか、ごにんで道具をだいはちぐるまに積んで、町を回ったんです。",
+   "caption": "大八車で町を回る",
+   "shots": [
+    "cart"
+   ],
+   "sources": [
+    "haiku",
+    "edococo"
+   ]
+  },
+  {
+   "say": "かまどやせいろまで持ってきて、家の前でつきます。",
+   "voice": "かまどやせいろまで持ってきて、家の前でつきます。",
+   "caption": "家の前でつく！",
+   "shots": [
+    "seiro",
+    "cover_real"
+   ],
+   "sources": [
+    "kabuki",
+    "edococo",
+    "getnews"
+   ]
+  },
+  {
+   "say": "その名も「引きずり餅」。にぎやかで商家に大人気！",
+   "voice": "その名も、ひきずりもち。にぎやかで商家に大人気！",
+   "caption": "その名も引きずり餅",
+   "shots": [
+    "shop"
+   ],
+   "sources": [
+    "kabuki",
+    "getnews",
+    "edog"
+   ]
+  },
+  {
+   "say": "お店に頼む餅も予約制で、15日を過ぎると断られたとか。",
+   "voice": "お店に頼むもちも予約制で、じゅうごにちを過ぎると断られたとか。",
+   "caption": "予約は15日まで",
+   "shots": [
+    "order",
+    "mochi"
+   ],
+   "sources": [
+    "getnews",
+    "edog"
+   ]
+  },
+  {
+   "say": "年末の江戸は、朝から晩まで餅つきの音が響きました。",
+   "voice": "年末の江戸は、朝から晩までもちつきの音が響きました。",
+   "caption": "朝から晩まで響く",
+   "shots": [
+    "town"
+   ],
+   "sources": [
+    "kabuki",
+    "getnews",
+    "edog"
+   ]
+  },
+  {
+   "say": "ただし29日は「苦餅」といって、避けたんです。",
+   "voice": "ただし、にじゅうくにちは、くもちといって避けたんです。",
+   "caption": "29日は「苦餅」",
+   "shots": [
+    "girl_shocked"
+   ],
+   "sources": [
+    "ndl",
+    "edog",
+    "allabout"
+   ]
+  },
+  {
+   "say": "大晦日につくのも「一夜餅」で縁起が悪い！",
+   "voice": "おおみそかにつくのも、いちやもちで縁起が悪い！",
+   "caption": "31日は「一夜餅」",
+   "shots": [
+    "kagami"
+   ],
+   "sources": [
+    "ndl",
+    "edog"
+   ]
+  },
+  {
+   "say": "次回は、三行半の意外な話。フォローしてね！",
+   "voice": "次回は、みくだりはんの意外な話。フォローしてね！",
+   "caption": "次回：三行半の話",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の餅つきが意外すぎる",
+  "words": [
+   "餅つきが",
+   "出張!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {}
+}
