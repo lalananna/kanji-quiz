@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:55+09:00",
+ "updated": "2026-12-25T09:57+09:00",
  "channels": [
   {
    "name": "lalan.anna2匹目",
@@ -3426,6 +3426,39 @@
    "metrics_at": "2026-12-24T10:31:28.071Z",
    "title": "江戸の宝くじ、千両当たっても3割消えた【江戸の常識 #24】",
    "id": "edo_ep024",
+   "series": "江戸の常識",
+   "gags": []
+  },
+  {
+   "post_id": "6b2ab8e26fe4b730c8e83e26",
+   "service": "instagram",
+   "due": "2026-12-24T22:00:00.000Z",
+   "sent": "2026-12-24T22:05:07.357Z",
+   "status": "sent",
+   "error": null,
+   "metrics": {},
+   "metrics_at": "2026-12-22T17:52:34.417Z",
+   "title": "江戸の甘酒、実は夏の飲み物だった【江戸の常識 #25】",
+   "id": "edo_ep025",
+   "series": "江戸の常識",
+   "gags": []
+  },
+  {
+   "post_id": "6b2ab8e1c97acf3c10c5917d",
+   "service": "youtube",
+   "due": "2026-12-24T22:00:00.000Z",
+   "sent": null,
+   "status": "error",
+   "error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_at": "2026-12-22T17:52:33.968Z",
+   "title": "江戸の甘酒、実は夏の飲み物だった【江戸の常識 #25】",
+   "id": "edo_ep025",
    "series": "江戸の常識",
    "gags": []
   }
