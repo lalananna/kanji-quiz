@@ -1,0 +1,702 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 32010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki, 2boys, energetic japanese men pounding rice cake, one man swinging a big wooden mallet kine high overhead, another man kneeling beside a big wooden mortar usu, white mochi in the mortar, steam, dynamic, motion lines, happy shouting, headband, happi coat, in front of a shop, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mushroom soup"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 32011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki, 2boys, energetic japanese men pounding rice cake, one man swinging a big wooden mallet kine high overhead, another man kneeling beside a big wooden mortar usu, white mochi in the mortar, steam, dynamic, motion lines, happy shouting, headband, happi coat, in front of a shop, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Snowball fight"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 32012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki, 2boys, energetic japanese men pounding rice cake, one man swinging a big wooden mallet kine high overhead, another man kneeling beside a big wooden mortar usu, white mochi in the mortar, steam, dynamic, motion lines, happy shouting, headband, happi coat, in front of a shop, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Eyes"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 32013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki, 2boys, energetic japanese men pounding rice cake, one man swinging a big wooden mallet kine high overhead, another man kneeling beside a big wooden mortar usu, white mochi in the mortar, steam, dynamic, motion lines, happy shouting, headband, happi coat, in front of a shop, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 32014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki, 2boys, energetic japanese men pounding rice cake, one man swinging a big wooden mallet kine high overhead, another man kneeling beside a big wooden mortar usu, white mochi in the mortar, steam, dynamic, motion lines, happy shouting, headband, happi coat, in front of a shop, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Snowball fight in a temple"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 32015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki, 2boys, energetic japanese men pounding rice cake, one man swinging a big wooden mallet kine high overhead, another man kneeling beside a big wooden mortar usu, white mochi in the mortar, steam, dynamic, motion lines, happy shouting, headband, happi coat, in front of a shop, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tsunade's ninja staff"
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 32016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki, 2boys, energetic japanese men pounding rice cake, one man swinging a big wooden mallet kine high overhead, another man kneeling beside a big wooden mortar usu, white mochi in the mortar, steam, dynamic, motion lines, happy shouting, headband, happi coat, in front of a shop, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tsunade's Shinto shrine"
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 32017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki, 2boys, energetic japanese men pounding rice cake, one man swinging a big wooden mallet kine high overhead, another man kneeling beside a big wooden mortar usu, white mochi in the mortar, steam, dynamic, motion lines, happy shouting, headband, happi coat, in front of a shop, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mushroom"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 32020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly patterns"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 32021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 32022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly patterns"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 32023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly patterns"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 32024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple hair, purple butterfly"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 32025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "cart_0.jpg",
+   "id": "cart",
+   "seed": 32030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four cheerful japanese workmen with chonmage pulling a big wooden two-wheeled handcart loaded with a big wooden mortar usu and wooden mallets and steaming bamboo baskets, walking down the street, happi coats, headbands, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden cart with goods"
+  },
+  {
+   "file": "cart_1.jpg",
+   "id": "cart",
+   "seed": 32031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four cheerful japanese workmen with chonmage pulling a big wooden two-wheeled handcart loaded with a big wooden mortar usu and wooden mallets and steaming bamboo baskets, walking down the street, happi coats, headbands, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "cart_2.jpg",
+   "id": "cart",
+   "seed": 32032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four cheerful japanese workmen with chonmage pulling a big wooden two-wheeled handcart loaded with a big wooden mortar usu and wooden mallets and steaming bamboo baskets, walking down the street, happi coats, headbands, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls on skewers"
+  },
+  {
+   "file": "cart_3.jpg",
+   "id": "cart",
+   "seed": 32033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four cheerful japanese workmen with chonmage pulling a big wooden two-wheeled handcart loaded with a big wooden mortar usu and wooden mallets and steaming bamboo baskets, walking down the street, happi coats, headbands, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Baskets of rice"
+  },
+  {
+   "file": "cart_4.jpg",
+   "id": "cart",
+   "seed": 32034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four cheerful japanese workmen with chonmage pulling a big wooden two-wheeled handcart loaded with a big wooden mortar usu and wooden mallets and steaming bamboo baskets, walking down the street, happi coats, headbands, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden cart"
+  },
+  {
+   "file": "cart_5.jpg",
+   "id": "cart",
+   "seed": 32035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four cheerful japanese workmen with chonmage pulling a big wooden two-wheeled handcart loaded with a big wooden mortar usu and wooden mallets and steaming bamboo baskets, walking down the street, happi coats, headbands, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bread baskets"
+  },
+  {
+   "file": "cart_6.jpg",
+   "id": "cart",
+   "seed": 32036,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four cheerful japanese workmen with chonmage pulling a big wooden two-wheeled handcart loaded with a big wooden mortar usu and wooden mallets and steaming bamboo baskets, walking down the street, happi coats, headbands, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "cart_7.jpg",
+   "id": "cart",
+   "seed": 32037,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "group of four cheerful japanese workmen with chonmage pulling a big wooden two-wheeled handcart loaded with a big wooden mortar usu and wooden mallets and steaming bamboo baskets, walking down the street, happi coats, headbands, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Katsudon"
+  },
+  {
+   "file": "shop_0.jpg",
+   "id": "shop",
+   "seed": 32050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki in front of a big merchant shop, several workmen pounding mochi with wooden mallet and mortar, merchant family watching and cheering, festive, lively crowd, noren, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "shop_1.jpg",
+   "id": "shop",
+   "seed": 32051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki in front of a big merchant shop, several workmen pounding mochi with wooden mallet and mortar, merchant family watching and cheering, festive, lively crowd, noren, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dance performance"
+  },
+  {
+   "file": "shop_2.jpg",
+   "id": "shop",
+   "seed": 32052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki in front of a big merchant shop, several workmen pounding mochi with wooden mallet and mortar, merchant family watching and cheering, festive, lively crowd, noren, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "shop_3.jpg",
+   "id": "shop",
+   "seed": 32053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki in front of a big merchant shop, several workmen pounding mochi with wooden mallet and mortar, merchant family watching and cheering, festive, lively crowd, noren, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "shop_4.jpg",
+   "id": "shop",
+   "seed": 32054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki in front of a big merchant shop, several workmen pounding mochi with wooden mallet and mortar, merchant family watching and cheering, festive, lively crowd, noren, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls on skewers"
+  },
+  {
+   "file": "shop_5.jpg",
+   "id": "shop",
+   "seed": 32055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki in front of a big merchant shop, several workmen pounding mochi with wooden mallet and mortar, merchant family watching and cheering, festive, lively crowd, noren, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls on skewers"
+  },
+  {
+   "file": "shop_6.jpg",
+   "id": "shop",
+   "seed": 32056,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki in front of a big merchant shop, several workmen pounding mochi with wooden mallet and mortar, merchant family watching and cheering, festive, lively crowd, noren, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls on skewers"
+  },
+  {
+   "file": "shop_7.jpg",
+   "id": "shop",
+   "seed": 32057,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "mochitsuki in front of a big merchant shop, several workmen pounding mochi with wooden mallet and mortar, merchant family watching and cheering, festive, lively crowd, noren, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls on skewers"
+  },
+  {
+   "file": "order_0.jpg",
+   "id": "order",
+   "seed": 32060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese sweets shop counter, shopkeeper man with chonmage bowing apologetically, waving hand no, sweat drop, wooden boards with orders, many trays of round white mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Mochi in a shop"
+  },
+  {
+   "file": "order_1.jpg",
+   "id": "order",
+   "seed": 32061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese sweets shop counter, shopkeeper man with chonmage bowing apologetically, waving hand no, sweat drop, wooden boards with orders, many trays of round white mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dango (Japanese rice balls)"
+  },
+  {
+   "file": "order_2.jpg",
+   "id": "order",
+   "seed": 32062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese sweets shop counter, shopkeeper man with chonmage bowing apologetically, waving hand no, sweat drop, wooden boards with orders, many trays of round white mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Egg rolls"
+  },
+  {
+   "file": "order_3.jpg",
+   "id": "order",
+   "seed": 32063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese sweets shop counter, shopkeeper man with chonmage bowing apologetically, waving hand no, sweat drop, wooden boards with orders, many trays of round white mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese sweets"
+  },
+  {
+   "file": "order_4.jpg",
+   "id": "order",
+   "seed": 32064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese sweets shop counter, shopkeeper man with chonmage bowing apologetically, waving hand no, sweat drop, wooden boards with orders, many trays of round white mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Matcha mochi"
+  },
+  {
+   "file": "order_5.jpg",
+   "id": "order",
+   "seed": 32065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "japanese sweets shop counter, shopkeeper man with chonmage bowing apologetically, waving hand no, sweat drop, wooden boards with orders, many trays of round white mochi, japanese room, shouji, tatami, sunlight, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese sweets"
+  },
+  {
+   "file": "town_0.jpg",
+   "id": "town",
+   "seed": 32070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo street in winter morning, steam rising from many houses, wooden mortars and mallets in front of houses, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, bright sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese street with traditional houses"
+  },
+  {
+   "file": "town_1.jpg",
+   "id": "town",
+   "seed": 32071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo street in winter morning, steam rising from many houses, wooden mortars and mallets in front of houses, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, bright sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese traditional architecture"
+  },
+  {
+   "file": "town_2.jpg",
+   "id": "town",
+   "seed": 32072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo street in winter morning, steam rising from many houses, wooden mortars and mallets in front of houses, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, bright sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "stone path"
+  },
+  {
+   "file": "town_3.jpg",
+   "id": "town",
+   "seed": 32073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo street in winter morning, steam rising from many houses, wooden mortars and mallets in front of houses, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, bright sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "stone path"
+  },
+  {
+   "file": "town_4.jpg",
+   "id": "town",
+   "seed": 32074,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo street in winter morning, steam rising from many houses, wooden mortars and mallets in front of houses, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, bright sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese wooden houses"
+  },
+  {
+   "file": "town_5.jpg",
+   "id": "town",
+   "seed": 32075,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "no humans, scenery, edo street in winter morning, steam rising from many houses, wooden mortars and mallets in front of houses, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, bright sunny, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese street with traditional houses"
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 32080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, small open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes and purple hair"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 32081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, small open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, butterfly pattern"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 32082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, small open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly patterns"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 32083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, small open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes with flower pattern"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 32084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, small open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple kimono"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 32085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, shocked, wide eyes, small open mouth, hands on own cheeks, sweat drop, emphasis lines, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple hair, purple eyes, purple hair, purple eyes, purple hair, purple eyes, purple hair,"
+  },
+  {
+   "file": "girl_eat_0.jpg",
+   "id": "girl_eat",
+   "seed": 32100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating a soft white mochi rice cake, stretchy mochi, happy, closed eyes smile, blush, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice ball"
+  },
+  {
+   "file": "girl_eat_1.jpg",
+   "id": "girl_eat",
+   "seed": 32101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating a soft white mochi rice cake, stretchy mochi, happy, closed eyes smile, blush, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Cupcake"
+  },
+  {
+   "file": "girl_eat_2.jpg",
+   "id": "girl_eat",
+   "seed": 32102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating a soft white mochi rice cake, stretchy mochi, happy, closed eyes smile, blush, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Bun"
+  },
+  {
+   "file": "girl_eat_3.jpg",
+   "id": "girl_eat",
+   "seed": 32103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating a soft white mochi rice cake, stretchy mochi, happy, closed eyes smile, blush, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Rice ball"
+  },
+  {
+   "file": "girl_eat_4.jpg",
+   "id": "girl_eat",
+   "seed": 32104,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating a soft white mochi rice cake, stretchy mochi, happy, closed eyes smile, blush, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Dessert on plate"
+  },
+  {
+   "file": "girl_eat_5.jpg",
+   "id": "girl_eat",
+   "seed": 32105,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, eating a soft white mochi rice cake, stretchy mochi, happy, closed eyes smile, blush, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple-eyed girl with a cat"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 32110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, happy smile, closed mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly pattern"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 32111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, happy smile, closed mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 32112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, happy smile, closed mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 32113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, happy smile, closed mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly eyes"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 32114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, happy smile, closed mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 32115,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving, one raised open hand, one eye closed, happy smile, closed mouth, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple-haired girl in purple kimono"
+  },
+  {
+   "file": "cover_real_0.jpg",
+   "id": "cover_real",
+   "seed": 32015,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese mochitsuki, a big wooden mallet kine striking soft white sticky mochi rice cake in a large wooden mortar usu, steam rising, motion blur, outdoor, close-up",
+   "blind": "White rice cake",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_real_1.jpg",
+   "id": "cover_real",
+   "seed": 32016,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese mochitsuki, a big wooden mallet kine striking soft white sticky mochi rice cake in a large wooden mortar usu, steam rising, motion blur, outdoor, close-up",
+   "blind": "White rice in wooden bowl",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_real_2.jpg",
+   "id": "cover_real",
+   "seed": 32017,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese mochitsuki, a big wooden mallet kine striking soft white sticky mochi rice cake in a large wooden mortar usu, steam rising, motion blur, outdoor, close-up",
+   "blind": "Sushi rice in wooden bowl",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_real_3.jpg",
+   "id": "cover_real",
+   "seed": 32018,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese mochitsuki, a big wooden mallet kine striking soft white sticky mochi rice cake in a large wooden mortar usu, steam rising, motion blur, outdoor, close-up",
+   "blind": "Steamed Rice Cake",
+   "blind_pass": true
+  },
+  {
+   "file": "cover_real_4.jpg",
+   "id": "cover_real",
+   "seed": 32019,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese mochitsuki, a big wooden mallet kine striking soft white sticky mochi rice cake in a large wooden mortar usu, steam rising, motion blur, outdoor, close-up",
+   "blind": "Salted rice cube",
+   "blind_pass": false
+  },
+  {
+   "file": "cover_real_5.jpg",
+   "id": "cover_real",
+   "seed": 32020,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, traditional japanese mochitsuki, a big wooden mallet kine striking soft white sticky mochi rice cake in a large wooden mortar usu, steam rising, motion blur, outdoor, close-up",
+   "blind": "Sushi rice ball",
+   "blind_pass": false
+  },
+  {
+   "file": "seiro_0.jpg",
+   "id": "seiro",
+   "seed": 32040,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, stacked round wooden steamer baskets seiro full of steaming glutinous rice on a traditional clay stove kamado with firewood, big steam clouds, outdoor",
+   "blind": "Rice in clay pots",
+   "blind_pass": true
+  },
+  {
+   "file": "seiro_1.jpg",
+   "id": "seiro",
+   "seed": 32041,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, stacked round wooden steamer baskets seiro full of steaming glutinous rice on a traditional clay stove kamado with firewood, big steam clouds, outdoor",
+   "blind": "Rice in wooden bowl",
+   "blind_pass": true
+  },
+  {
+   "file": "seiro_2.jpg",
+   "id": "seiro",
+   "seed": 32042,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, stacked round wooden steamer baskets seiro full of steaming glutinous rice on a traditional clay stove kamado with firewood, big steam clouds, outdoor",
+   "blind": "Rice in a pot",
+   "blind_pass": true
+  },
+  {
+   "file": "seiro_3.jpg",
+   "id": "seiro",
+   "seed": 32043,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, stacked round wooden steamer baskets seiro full of steaming glutinous rice on a traditional clay stove kamado with firewood, big steam clouds, outdoor",
+   "blind": "Rice in steaming baskets",
+   "blind_pass": true
+  },
+  {
+   "file": "seiro_4.jpg",
+   "id": "seiro",
+   "seed": 32044,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, stacked round wooden steamer baskets seiro full of steaming glutinous rice on a traditional clay stove kamado with firewood, big steam clouds, outdoor",
+   "blind": "Steaming rice",
+   "blind_pass": true
+  },
+  {
+   "file": "seiro_5.jpg",
+   "id": "seiro",
+   "seed": 32045,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, stacked round wooden steamer baskets seiro full of steaming glutinous rice on a traditional clay stove kamado with firewood, big steam clouds, outdoor",
+   "blind": "Wood-fired hot tub",
+   "blind_pass": false
+  },
+  {
+   "file": "mochi_0.jpg",
+   "id": "mochi",
+   "seed": 32090,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly made soft white japanese mochi rice cakes, kirimochi and round marumochi on a wooden board dusted with potato starch, soft and stretchy, close-up",
+   "blind": "Mochi on wooden board",
+   "blind_pass": true
+  },
+  {
+   "file": "mochi_1.jpg",
+   "id": "mochi",
+   "seed": 32091,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly made soft white japanese mochi rice cakes, kirimochi and round marumochi on a wooden board dusted with potato starch, soft and stretchy, close-up",
+   "blind": "Dessert mochi on wooden board",
+   "blind_pass": true
+  },
+  {
+   "file": "mochi_2.jpg",
+   "id": "mochi",
+   "seed": 32092,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly made soft white japanese mochi rice cakes, kirimochi and round marumochi on a wooden board dusted with potato starch, soft and stretchy, close-up",
+   "blind": "Mochi balls on cutting board",
+   "blind_pass": true
+  },
+  {
+   "file": "mochi_3.jpg",
+   "id": "mochi",
+   "seed": 32093,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly made soft white japanese mochi rice cakes, kirimochi and round marumochi on a wooden board dusted with potato starch, soft and stretchy, close-up",
+   "blind": "Dango (Japanese rice cake)",
+   "blind_pass": true
+  },
+  {
+   "file": "mochi_4.jpg",
+   "id": "mochi",
+   "seed": 32094,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly made soft white japanese mochi rice cakes, kirimochi and round marumochi on a wooden board dusted with potato starch, soft and stretchy, close-up",
+   "blind": "Mochi with colorful toppings",
+   "blind_pass": true
+  },
+  {
+   "file": "mochi_5.jpg",
+   "id": "mochi",
+   "seed": 32095,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, freshly made soft white japanese mochi rice cakes, kirimochi and round marumochi on a wooden board dusted with potato starch, soft and stretchy, close-up",
+   "blind": "Mochi on wooden tray",
+   "blind_pass": true
+  },
+  {
+   "file": "kagami_0.jpg",
+   "id": "kagami",
+   "seed": 32095,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, japanese kagami mochi new year decoration, two stacked round white mochi rice cakes with a small daidai orange on top, on a wooden sanbo stand with white paper, bright room",
+   "blind": "Orange and white cake on wooden stand",
+   "blind_pass": true
+  },
+  {
+   "file": "kagami_1.jpg",
+   "id": "kagami",
+   "seed": 32096,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, japanese kagami mochi new year decoration, two stacked round white mochi rice cakes with a small daidai orange on top, on a wooden sanbo stand with white paper, bright room",
+   "blind": "White rice cake with orange slices",
+   "blind_pass": true
+  },
+  {
+   "file": "kagami_2.jpg",
+   "id": "kagami",
+   "seed": 32097,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, japanese kagami mochi new year decoration, two stacked round white mochi rice cakes with a small daidai orange on top, on a wooden sanbo stand with white paper, bright room",
+   "blind": "White rice cakes with orange slices",
+   "blind_pass": true
+  },
+  {
+   "file": "kagami_3.jpg",
+   "id": "kagami",
+   "seed": 32098,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, japanese kagami mochi new year decoration, two stacked round white mochi rice cakes with a small daidai orange on top, on a wooden sanbo stand with white paper, bright room",
+   "blind": "Orange Macarons",
+   "blind_pass": true
+  },
+  {
+   "file": "kagami_4.jpg",
+   "id": "kagami",
+   "seed": 32099,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, japanese kagami mochi new year decoration, two stacked round white mochi rice cakes with a small daidai orange on top, on a wooden sanbo stand with white paper, bright room",
+   "blind": "White and orange cake",
+   "blind_pass": true
+  },
+  {
+   "file": "kagami_5.jpg",
+   "id": "kagami",
+   "seed": 32100,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, japanese kagami mochi new year decoration, two stacked round white mochi rice cakes with a small daidai orange on top, on a wooden sanbo stand with white paper, bright room",
+   "blind": "Dango (Japanese rice cake)",
+   "blind_pass": true
+  }
+ ],
+ "sec": 2676.9562277793884
+}
