@@ -1,0 +1,38 @@
+[
+ {
+  "file": "001.jpg",
+  "query": "Meireki fire",
+  "title": "File:Meireki fire.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Meireki_fire.JPG",
+  "license": "Public domain",
+  "artist": "田代幸春",
+  "date": "1814",
+  "desc": "Contemporary handscroll of the Great Fire of Meireki. Owned by Edo-Tokyo Museum.",
+  "w": 3375,
+  "h": 1340
+ },
+ {
+  "file": "002.jpg",
+  "query": "Meireki fire",
+  "title": "File:Meireki Taika sign sign.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Meireki_Taika_sign_sign.jpg",
+  "license": "Public domain",
+  "artist": "Fg2",
+  "date": "11 November 2006 (upload date)",
+  "desc": "Plaque for Great Fire of Meireki memorial among other historical sites at Honmyo-ji in Sugamo, Toshima Ward, Tokyo, Japan",
+  "w": 1500,
+  "h": 1154
+ },
+ {
+  "file": "003.jpg",
+  "query": "Meireki fire",
+  "title": "File:Eko-in.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eko-in.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "date": "17th centurydate QS:P,+1650-00-00T00:00:00Z/7",
+  "desc": "Ekoin temple with earthmound for the Meiriki deaths",
+  "w": 901,
+  "h": 1200
+ }
+]
