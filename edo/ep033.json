@@ -1,0 +1,186 @@
+{
+ "no": 33,
+ "title": "江戸の三行半、実は妻の再婚許可証だった",
+ "style": "manga",
+ "punch": [
+  "三行半は",
+  "妻のため!?"
+ ],
+ "topline": "江戸の離婚が意外すぎる",
+ "next": "宵越しの銭の意外な話",
+ "sources": {
+  "gendai": {
+   "name": "現代ビジネス（河合敦）「江戸の城下町では離婚・バツイチが当たり前だったのはなぜか」",
+   "url": "https://gendai.media/articles/-/52427"
+  },
+  "president": {
+   "name": "PRESIDENT Online（河合敦）「江戸時代の日本は『離婚大国』だった… 三行半は再婚許可状でもあった」",
+   "url": "https://president.jp/articles/-/85531"
+  },
+  "hugkum": {
+   "name": "HugKum（小学館）「『三行半』って文字制限数じゃないよ！」",
+   "url": "https://hugkum.sho.jp/697503"
+  },
+  "mynavi": {
+   "name": "マイナビニュース「離婚・再婚率は今より高く『三行半』は愛情だった!? 江戸時代の結婚・離婚事情」",
+   "url": "https://news.mynavi.jp/article/20150621-edo/"
+  },
+  "ota": {
+   "name": "太田市「縁切寺満徳寺」",
+   "url": "https://www.city.ota.gunma.jp/uploaded/attachment/10758.pdf"
+  },
+  "enkiri": {
+   "name": "縁切寺（百科事典・Wikipedia 由来）",
+   "url": "https://ja.wikid.org/%E7%B8%81%E5%88%87%E5%AF%BA"
+  }
+ },
+ "lines": [
+  {
+   "say": "三行半は、実は妻のための書類だった！",
+   "voice": "みくだりはんは、実は妻のための書類だった！",
+   "caption": "三行半は妻のため!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "gendai",
+    "president",
+    "mynavi"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "えっ、夫が突きつける離縁状でしょ？",
+   "voice": "えっ、夫が突きつける離縁状でしょ？",
+   "caption": "夫が突きつける…？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "ところが中身は「誰と再婚してもいい」。",
+   "voice": "ところが中身は、だれと再婚してもいい。",
+   "caption": "「誰と再婚してもいい」",
+   "shots": [
+    "letter"
+   ],
+   "sources": [
+    "president",
+    "gendai",
+    "mynavi"
+   ]
+  },
+  {
+   "say": "つまり、妻の再婚許可証だったんです。",
+   "voice": "つまり、妻の再婚許可証だったんです。",
+   "caption": "妻の再婚許可証！",
+   "shots": [
+    "letter2"
+   ],
+   "sources": [
+    "gendai",
+    "president",
+    "hugkum",
+    "mynavi"
+   ]
+  },
+  {
+   "say": "これを受け取って、やっと再婚できました。",
+   "voice": "これを受け取って、やっと再婚できました。",
+   "caption": "これで再婚OK",
+   "shots": [
+    "wedding"
+   ],
+   "sources": [
+    "hugkum",
+    "mynavi"
+   ]
+  },
+  {
+   "say": "渡さずに再婚した夫は、罰を受けることも！",
+   "voice": "渡さずに再婚した夫は、罰を受けることも！",
+   "caption": "渡さない夫は罰！",
+   "shots": [
+    "bugyo"
+   ],
+   "sources": [
+    "president",
+    "hugkum"
+   ]
+  },
+  {
+   "say": "結婚前に、先にもらっておく妻もいたとか。",
+   "voice": "結婚前に、先にもらっておく妻もいたとか。",
+   "caption": "結婚前に先にもらう",
+   "shots": [
+    "girl_shocked"
+   ],
+   "sources": [
+    "hugkum",
+    "gendai"
+   ]
+  },
+  {
+   "say": "夫が書かないなら、縁切寺へ駆け込み！",
+   "voice": "夫が書かないなら、えんきりでらへ駆け込み！",
+   "caption": "縁切寺へ駆け込み！",
+   "shots": [
+    "run"
+   ],
+   "sources": [
+    "ota",
+    "enkiri"
+   ]
+  },
+  {
+   "say": "幕府公認の寺に入られたら、夫は断れません。",
+   "voice": "幕府公認の寺に入られたら、夫は断れません。",
+   "caption": "夫は断れない",
+   "shots": [
+    "husband"
+   ],
+   "sources": [
+    "ota",
+    "enkiri"
+   ]
+  },
+  {
+   "say": "妻から出ていく離婚も多かったといわれます。",
+   "voice": "妻から出ていく離婚も、多かったといわれます。",
+   "caption": "妻から出ていく離婚も",
+   "shots": [
+    "leave"
+   ],
+   "sources": [
+    "enkiri",
+    "gendai"
+   ]
+  },
+  {
+   "say": "次回は、宵越しの銭の意外な話。フォローしてね！",
+   "voice": "次回は、よいごしのぜにの意外な話。フォローしてね！",
+   "caption": "次回：宵越しの銭",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸の離婚が意外すぎる",
+  "words": [
+   "三行半は",
+   "妻のため!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {},
+ "pick_from": {}
+}

@@ -1,0 +1,175 @@
+{
+ "no": 34,
+ "title": "江戸っ子、貯金は格好悪いと思っていた",
+ "style": "manga",
+ "punch": [
+  "貯金は",
+  "格好悪い!?"
+ ],
+ "topline": "江戸っ子のお金が意外すぎる",
+ "next": "江戸の年賀の意外な話",
+ "sources": {
+  "waraku": {
+   "name": "和樂web「江戸っ子は宵越しの銭は持たない？江戸町民の金銭感覚や収入と支出」",
+   "url": "https://intojapanwaraku.com/rock/culture-rock/102379/"
+  },
+  "tfd": {
+   "name": "東京消防庁「宵ごしの銭と江戸の華」",
+   "url": "https://www.tfd.metro.tokyo.lg.jp/learning/elib/qa/qa_34.html"
+  },
+  "ff": {
+   "name": "ファイナンシャルフィールド「江戸っ子が『宵越しの銭』を持たなかった理由とは？」",
+   "url": "https://financial-field.com/household/entry-305026"
+  },
+  "serai": {
+   "name": "サライ.jp「『宵越しの銭は持たない』江戸っ子は、いったい何にお金を使い尽くしたのか？」",
+   "url": "https://serai.jp/hobby/1208631"
+  }
+ },
+ "lines": [
+  {
+   "say": "江戸っ子は、お金を貯めるのが格好悪かった！",
+   "voice": "えどっこは、お金をためるのが格好悪かった！",
+   "caption": "貯金は格好悪い!?",
+   "shots": [
+    "cover"
+   ],
+   "sources": [
+    "waraku",
+    "ff",
+    "tfd"
+   ],
+   "style": "shout"
+  },
+  {
+   "say": "えっ、貯金ってえらいことじゃないの？",
+   "voice": "えっ、貯金ってえらいことじゃないの？",
+   "caption": "貯金はえらいのに？",
+   "shots": [
+    "girl_puzzled"
+   ],
+   "fact": false
+  },
+  {
+   "say": "実は江戸は、貯めても燃えちゃう町だったんです。",
+   "voice": "実は江戸は、貯めても燃えちゃう町だったんです。",
+   "caption": "貯めても燃える！",
+   "shots": [
+    "fire"
+   ],
+   "sources": [
+    "tfd",
+    "ff"
+   ]
+  },
+  {
+   "say": "大火事が、3年に1度ほど起きたといわれます。",
+   "voice": "大火事が、さんねんにいちどほど起きたといわれます。",
+   "caption": "大火事が3年に1度",
+   "shots": [
+    "fire2"
+   ],
+   "sources": [
+    "ff",
+    "tfd"
+   ]
+  },
+  {
+   "say": "火事になれば、貯めたお金まで焼けてしまいます。",
+   "voice": "火事になれば、貯めたお金まで焼けてしまいます。",
+   "caption": "お金まで焼ける",
+   "shots": [
+    "coins"
+   ],
+   "sources": [
+    "tfd",
+    "ff"
+   ]
+  },
+  {
+   "say": "でも火事のあとは、大工の仕事が山ほど！",
+   "voice": "でも火事のあとは、大工の仕事が山ほど！",
+   "caption": "火事のあとは大忙し",
+   "shots": [
+    "carpenter"
+   ],
+   "sources": [
+    "ff",
+    "waraku"
+   ]
+  },
+  {
+   "say": "今日使っても、明日また稼げたんです。",
+   "voice": "今日使っても、明日また稼げたんです。",
+   "caption": "明日また稼げる",
+   "shots": [
+    "carpenters"
+   ],
+   "sources": [
+    "tfd",
+    "ff"
+   ]
+  },
+  {
+   "say": "残ったお金は、寄席や芝居でパーッと遊びました。",
+   "voice": "残ったお金は、よせや芝居でパーッと遊びました。",
+   "caption": "寄席や芝居でパーッと",
+   "shots": [
+    "yakusha"
+   ],
+   "sources": [
+    "serai",
+    "waraku"
+   ]
+  },
+  {
+   "say": "ただ本当は「持てない」だけ、という説も…",
+   "voice": "ただ本当は、持てないだけという説も…",
+   "caption": "本当は持てない…？",
+   "shots": [
+    "girl_shocked"
+   ],
+   "sources": [
+    "waraku",
+    "tfd"
+   ]
+  },
+  {
+   "say": "その強がりこそ、江戸っ子の粋だったんです。",
+   "voice": "その強がりこそ、えどっこの粋だったんです。",
+   "caption": "強がりこそ粋！",
+   "shots": [
+    "tsuyogari"
+   ],
+   "sources": [
+    "tfd",
+    "waraku"
+   ]
+  },
+  {
+   "say": "次回は、江戸の年賀の意外な話。フォローしてね！",
+   "voice": "次回は、江戸の年賀の意外な話。フォローしてね！",
+   "caption": "次回：江戸の年賀",
+   "shots": [
+    "girl_wave"
+   ],
+   "fact": false,
+   "end": true
+  }
+ ],
+ "thumb": {
+  "shot": "cover",
+  "question": "江戸っ子のお金が意外すぎる",
+  "words": [
+   "貯金は",
+   "格好悪い!?"
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0
+ },
+ "pick": {},
+ "pick_from": {}
+}
