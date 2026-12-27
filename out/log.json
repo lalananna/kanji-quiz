@@ -1,0 +1,519 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "lighthouse_keeper_0.jpg",
+   "id": "lighthouse_keeper",
+   "seed": 32000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, middle-aged japanese lighthouse keeper man with short hair in dark western uniform, holding an oil lantern, wrapping a blanket around an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor sitting on the floor of a small wooden room, warm lamplight",
+   "blind": "Lamp",
+   "blind_pass": false
+  },
+  {
+   "file": "lighthouse_keeper_1.jpg",
+   "id": "lighthouse_keeper",
+   "seed": 32001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, middle-aged japanese lighthouse keeper man with short hair in dark western uniform, holding an oil lantern, wrapping a blanket around an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor sitting on the floor of a small wooden room, warm lamplight",
+   "blind": "Lamp and lantern",
+   "blind_pass": true
+  },
+  {
+   "file": "lighthouse_keeper_2.jpg",
+   "id": "lighthouse_keeper",
+   "seed": 32002,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, middle-aged japanese lighthouse keeper man with short hair in dark western uniform, holding an oil lantern, wrapping a blanket around an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor sitting on the floor of a small wooden room, warm lamplight",
+   "blind": "Japanese lantern",
+   "blind_pass": true
+  },
+  {
+   "file": "village_chief_0.jpg",
+   "id": "village_chief",
+   "seed": 32011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, middle-aged japanese village headman with topknot-free short hair in dark haori jacket, raising his arm and calling out to a group of japanese village men holding paper lanterns, fishing village at dawn, wide shot",
+   "blind": "Japanese food: Sushi",
+   "blind_pass": false
+  },
+  {
+   "file": "village_chief_1.jpg",
+   "id": "village_chief",
+   "seed": 32012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, middle-aged japanese village headman with topknot-free short hair in dark haori jacket, raising his arm and calling out to a group of japanese village men holding paper lanterns, fishing village at dawn, wide shot",
+   "blind": "Green kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "village_chief_2.jpg",
+   "id": "village_chief",
+   "seed": 32013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, middle-aged japanese village headman with topknot-free short hair in dark haori jacket, raising his arm and calling out to a group of japanese village men holding paper lanterns, fishing village at dawn, wide shot",
+   "blind": "Japanese food: Sushi",
+   "blind_pass": false
+  },
+  {
+   "file": "carry_door_0.jpg",
+   "id": "carry_door",
+   "seed": 32022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, four japanese village men in work kimono carrying an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor lying on a wooden door as a stretcher, rocky coastal path in the rain, wide shot",
+   "blind": "Japanese police officers",
+   "blind_pass": false
+  },
+  {
+   "file": "carry_door_1.jpg",
+   "id": "carry_door",
+   "seed": 32023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, four japanese village men in work kimono carrying an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor lying on a wooden door as a stretcher, rocky coastal path in the rain, wide shot",
+   "blind": "Japanese food: Sushi",
+   "blind_pass": false
+  },
+  {
+   "file": "carry_door_2.jpg",
+   "id": "carry_door",
+   "seed": 32024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, four japanese village men in work kimono carrying an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor lying on a wooden door as a stretcher, rocky coastal path in the rain, wide shot",
+   "blind": "Japanese food: Tofu rice cake",
+   "blind_pass": false
+  },
+  {
+   "file": "hospital_0.jpg",
+   "id": "hospital",
+   "seed": 32033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, japanese doctor in white coat with mustache examining bandaged ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailors lying in rows of hospital beds, bright old wooden ward, wide shot",
+   "blind": "Mushroom",
+   "blind_pass": false
+  },
+  {
+   "file": "hospital_1.jpg",
+   "id": "hospital",
+   "seed": 32034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, japanese doctor in white coat with mustache examining bandaged ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailors lying in rows of hospital beds, bright old wooden ward, wide shot",
+   "blind": "Japanese food: Sushi",
+   "blind_pass": false
+  },
+  {
+   "file": "hospital_2.jpg",
+   "id": "hospital",
+   "seed": 32035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, japanese doctor in white coat with mustache examining bandaged ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailors lying in rows of hospital beds, bright old wooden ward, wide shot",
+   "blind": "Japanese food: Sushi",
+   "blind_pass": false
+  },
+  {
+   "file": "flashback_village_0.jpg",
+   "id": "flashback_village",
+   "seed": 32044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, sepia toned, nostalgic soft glow, japanese village men carrying an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor on a wooden stretcher, back view, wide shot",
+   "blind": "Japanese food",
+   "blind_pass": false
+  },
+  {
+   "file": "flashback_village_1.jpg",
+   "id": "flashback_village",
+   "seed": 32045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, sepia toned, nostalgic soft glow, japanese village men carrying an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor on a wooden stretcher, back view, wide shot",
+   "blind": "Japanese food: Sushi",
+   "blind_pass": false
+  },
+  {
+   "file": "flashback_village_2.jpg",
+   "id": "flashback_village",
+   "seed": 32046,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, sepia toned, nostalgic soft glow, japanese village men carrying an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor on a wooden stretcher, back view, wide shot",
+   "blind": "mustache",
+   "blind_pass": false
+  },
+  {
+   "file": "storyteller_0.jpg",
+   "id": "storyteller",
+   "seed": 32055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, old ottoman sailor with gray mustache and red fez telling a story to his wife and small children sitting on a carpet in a cozy istanbul home with arched windows, warm lamplight, wide shot",
+   "blind": "red mat",
+   "blind_pass": false
+  },
+  {
+   "file": "storyteller_1.jpg",
+   "id": "storyteller",
+   "seed": 32056,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, old ottoman sailor with gray mustache and red fez telling a story to his wife and small children sitting on a carpet in a cozy istanbul home with arched windows, warm lamplight, wide shot",
+   "blind": "Japanese tea",
+   "blind_pass": false
+  },
+  {
+   "file": "storyteller_2.jpg",
+   "id": "storyteller",
+   "seed": 32057,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, old ottoman sailor with gray mustache and red fez telling a story to his wife and small children sitting on a carpet in a cozy istanbul home with arched windows, warm lamplight, wide shot",
+   "blind": "Japanese kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "tehran_airport_0.jpg",
+   "id": "tehran_airport",
+   "seed": 32066,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airport departure hall, crowd of japanese businessmen in suits with suitcases waiting anxiously, a large passenger jet airliner visible through big glass windows on the tarmac, wide shot",
+   "blind": "Train station",
+   "blind_pass": false
+  },
+  {
+   "file": "tehran_airport_1.jpg",
+   "id": "tehran_airport",
+   "seed": 32067,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airport departure hall, crowd of japanese businessmen in suits with suitcases waiting anxiously, a large passenger jet airliner visible through big glass windows on the tarmac, wide shot",
+   "blind": "train interior",
+   "blind_pass": false
+  },
+  {
+   "file": "tehran_airport_2.jpg",
+   "id": "tehran_airport",
+   "seed": 32068,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airport departure hall, crowd of japanese businessmen in suits with suitcases waiting anxiously, a large passenger jet airliner visible through big glass windows on the tarmac, wide shot",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "foreigners_leave_0.jpg",
+   "id": "foreigners_leave",
+   "seed": 32077,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airport tarmac, white wide-body passenger jet airliner, 1980s, with boarding stairs, crowd of foreign travelers in coats carrying luggage climbing the stairs, wide shot, daytime",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "foreigners_leave_1.jpg",
+   "id": "foreigners_leave",
+   "seed": 32078,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airport tarmac, white wide-body passenger jet airliner, 1980s, with boarding stairs, crowd of foreign travelers in coats carrying luggage climbing the stairs, wide shot, daytime",
+   "blind": "airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "foreigners_leave_2.jpg",
+   "id": "foreigners_leave",
+   "seed": 32079,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airport tarmac, white wide-body passenger jet airliner, 1980s, with boarding stairs, crowd of foreign travelers in coats carrying luggage climbing the stairs, wide shot, daytime",
+   "blind": "Airplanes",
+   "blind_pass": true
+  },
+  {
+   "file": "boarding_0.jpg",
+   "id": "boarding",
+   "seed": 32088,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s japanese businessmen in suits climbing the boarding stairs of a white wide-body passenger jet airliner, 1980s, on the tarmac at dusk, relieved, wide shot",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "boarding_1.jpg",
+   "id": "boarding",
+   "seed": 32089,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s japanese businessmen in suits climbing the boarding stairs of a white wide-body passenger jet airliner, 1980s, on the tarmac at dusk, relieved, wide shot",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "boarding_2.jpg",
+   "id": "boarding",
+   "seed": 32090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s japanese businessmen in suits climbing the boarding stairs of a white wide-body passenger jet airliner, 1980s, on the tarmac at dusk, relieved, wide shot",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "kushimoto_plane_0.jpg",
+   "id": "kushimoto_plane",
+   "seed": 32099,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner, 1980s, landing on a runway, japanese island with white lighthouse and green hills in the background, blue sky, wide shot",
+   "blind": "Blue airplane flying over lighthouse",
+   "blind_pass": true
+  },
+  {
+   "file": "kushimoto_plane_1.jpg",
+   "id": "kushimoto_plane",
+   "seed": 32100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner, 1980s, landing on a runway, japanese island with white lighthouse and green hills in the background, blue sky, wide shot",
+   "blind": "Airplane on runway",
+   "blind_pass": true
+  },
+  {
+   "file": "kushimoto_plane_2.jpg",
+   "id": "kushimoto_plane",
+   "seed": 32101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner, 1980s, landing on a runway, japanese island with white lighthouse and green hills in the background, blue sky, wide shot",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "two_flags_0.jpg",
+   "id": "two_flags",
+   "seed": 32110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner, 1980s, flying above a small japanese island with a white lighthouse at sunrise, calm sea, golden light, wide shot",
+   "blind": "Airplane flying in clouds",
+   "blind_pass": true
+  },
+  {
+   "file": "two_flags_1.jpg",
+   "id": "two_flags",
+   "seed": 32111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner, 1980s, flying above a small japanese island with a white lighthouse at sunrise, calm sea, golden light, wide shot",
+   "blind": "Solar-powered airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "two_flags_2.jpg",
+   "id": "two_flags",
+   "seed": 32112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner, 1980s, flying above a small japanese island with a white lighthouse at sunrise, calm sea, golden light, wide shot",
+   "blind": "Blue airplane in the sky",
+   "blind_pass": true
+  },
+  {
+   "file": "ambassador_reply_0.jpg",
+   "id": "ambassador_reply",
+   "seed": 32121,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, middle-aged turkish diplomat man with mustache in a dark suit, gentle warm smile, nodding, sitting at a desk in a 1980s embassy office, upper body",
+   "blind": "Cup of coffee",
+   "blind_pass": false
+  },
+  {
+   "file": "ambassador_reply_1.jpg",
+   "id": "ambassador_reply",
+   "seed": 32122,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, middle-aged turkish diplomat man with mustache in a dark suit, gentle warm smile, nodding, sitting at a desk in a 1980s embassy office, upper body",
+   "blind": "Man in suit",
+   "blind_pass": true
+  },
+  {
+   "file": "ambassador_reply_2.jpg",
+   "id": "ambassador_reply",
+   "seed": 32123,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, middle-aged turkish diplomat man with mustache in a dark suit, gentle warm smile, nodding, sitting at a desk in a 1980s embassy office, upper body",
+   "blind": "Man at desk",
+   "blind_pass": true
+  },
+  {
+   "file": "ambassadors_0.jpg",
+   "id": "ambassadors",
+   "seed": 32132,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s embassy office, middle-aged japanese diplomat man in a dark suit bowing and earnestly asking a middle-aged turkish diplomat man with mustache across a wooden desk, wide shot",
+   "blind": "Man in suit at desk",
+   "blind_pass": true
+  },
+  {
+   "file": "ambassadors_1.jpg",
+   "id": "ambassadors",
+   "seed": 32133,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s embassy office, middle-aged japanese diplomat man in a dark suit bowing and earnestly asking a middle-aged turkish diplomat man with mustache across a wooden desk, wide shot",
+   "blind": "A courtroom",
+   "blind_pass": false
+  },
+  {
+   "file": "ambassadors_2.jpg",
+   "id": "ambassadors",
+   "seed": 32134,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s embassy office, middle-aged japanese diplomat man in a dark suit bowing and earnestly asking a middle-aged turkish diplomat man with mustache across a wooden desk, wide shot",
+   "blind": "desk",
+   "blind_pass": true
+  },
+  {
+   "file": "empty_runway_0.jpg",
+   "id": "empty_runway",
+   "seed": 32143,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airport, empty runway at dusk with no airplanes, japanese businessmen in suits seen from behind looking out of a large terminal window, worried, wide shot",
+   "blind": "Train station interior",
+   "blind_pass": false
+  },
+  {
+   "file": "empty_runway_1.jpg",
+   "id": "empty_runway",
+   "seed": 32144,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airport, empty runway at dusk with no airplanes, japanese businessmen in suits seen from behind looking out of a large terminal window, worried, wide shot",
+   "blind": "airplane seat",
+   "blind_pass": false
+  },
+  {
+   "file": "empty_runway_2.jpg",
+   "id": "empty_runway",
+   "seed": 32145,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airport, empty runway at dusk with no airplanes, japanese businessmen in suits seen from behind looking out of a large terminal window, worried, wide shot",
+   "blind": "Train car",
+   "blind_pass": false
+  },
+  {
+   "file": "crew_volunteer_0.jpg",
+   "id": "crew_volunteer",
+   "seed": 32154,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airline briefing room, group of adult male airline pilots in navy captain uniforms with caps raising their hands to volunteer, serious faces, wide shot",
+   "blind": "ship officers in meeting",
+   "blind_pass": false
+  },
+  {
+   "file": "crew_volunteer_1.jpg",
+   "id": "crew_volunteer",
+   "seed": 32155,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airline briefing room, group of adult male airline pilots in navy captain uniforms with caps raising their hands to volunteer, serious faces, wide shot",
+   "blind": "Train car interior",
+   "blind_pass": false
+  },
+  {
+   "file": "crew_volunteer_2.jpg",
+   "id": "crew_volunteer",
+   "seed": 32156,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airline briefing room, group of adult male airline pilots in navy captain uniforms with caps raising their hands to volunteer, serious faces, wide shot",
+   "blind": "police officers in courtroom",
+   "blind_pass": true
+  },
+  {
+   "file": "pilot_0.jpg",
+   "id": "pilot",
+   "seed": 32165,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, middle-aged airline captain man with mustache and graying hair in a 1980s navy uniform and captain cap, standing in a cockpit doorway, calm proud smile, upper body",
+   "blind": "Captain America",
+   "blind_pass": false
+  },
+  {
+   "file": "pilot_1.jpg",
+   "id": "pilot",
+   "seed": 32166,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, middle-aged airline captain man with mustache and graying hair in a 1980s navy uniform and captain cap, standing in a cockpit doorway, calm proud smile, upper body",
+   "blind": "pilots in cockpit",
+   "blind_pass": true
+  },
+  {
+   "file": "pilot_2.jpg",
+   "id": "pilot",
+   "seed": 32167,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, middle-aged airline captain man with mustache and graying hair in a 1980s navy uniform and captain cap, standing in a cockpit doorway, calm proud smile, upper body",
+   "blind": "\"Two men in a cockpit\"",
+   "blind_pass": true
+  },
+  {
+   "file": "countdown_0.jpg",
+   "id": "countdown",
+   "seed": 32176,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a large analog wall clock in a 1980s airport terminal, hands near twelve, dramatic lighting, departure board below",
+   "blind": "A sleeping character in a spaceship.",
+   "blind_pass": false
+  },
+  {
+   "file": "countdown_1.jpg",
+   "id": "countdown",
+   "seed": 32177,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a large analog wall clock in a 1980s airport terminal, hands near twelve, dramatic lighting, departure board below",
+   "blind": "Green eyes in a futuristic setting",
+   "blind_pass": false
+  },
+  {
+   "file": "countdown_2.jpg",
+   "id": "countdown",
+   "seed": 32178,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a large analog wall clock in a 1980s airport terminal, hands near twelve, dramatic lighting, departure board below",
+   "blind": "Train car",
+   "blind_pass": false
+  },
+  {
+   "file": "lantern_sea_0.jpg",
+   "id": "lantern_sea",
+   "seed": 32187,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm sea at dawn after a storm, white chrysanthemum flowers floating on the water near rocky shore, soft light, quiet, no people",
+   "blind": "Clouds over ocean",
+   "blind_pass": true
+  },
+  {
+   "file": "lantern_sea_1.jpg",
+   "id": "lantern_sea",
+   "seed": 32188,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm sea at dawn after a storm, white chrysanthemum flowers floating on the water near rocky shore, soft light, quiet, no people",
+   "blind": "Ocean waves",
+   "blind_pass": true
+  },
+  {
+   "file": "lantern_sea_2.jpg",
+   "id": "lantern_sea",
+   "seed": 32189,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm sea at dawn after a storm, white chrysanthemum flowers floating on the water near rocky shore, soft light, quiet, no people",
+   "blind": "ocean waves",
+   "blind_pass": true
+  },
+  {
+   "file": "handshake_0.jpg",
+   "id": "handshake",
+   "seed": 32198,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of two men's hands in a firm handshake, one in a black meiji era japanese formal uniform sleeve, one in a navy ottoman uniform sleeve with gold buttons, warm light, five fingers each",
+   "blind": "Hands shaking",
+   "blind_pass": true
+  },
+  {
+   "file": "handshake_1.jpg",
+   "id": "handshake",
+   "seed": 32199,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of two men's hands in a firm handshake, one in a black meiji era japanese formal uniform sleeve, one in a navy ottoman uniform sleeve with gold buttons, warm light, five fingers each",
+   "blind": "handshake",
+   "blind_pass": true
+  },
+  {
+   "file": "handshake_2.jpg",
+   "id": "handshake",
+   "seed": 32200,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of two men's hands in a firm handshake, one in a black meiji era japanese formal uniform sleeve, one in a navy ottoman uniform sleeve with gold buttons, warm light, five fingers each",
+   "blind": "Hands holding each other",
+   "blind_pass": true
+  }
+ ],
+ "sec": 1566.1956923007965
+}
