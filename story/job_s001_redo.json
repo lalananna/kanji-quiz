@@ -1,0 +1,292 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 7000,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone",
+ "slug": "story-s001-redo",
+ "delete_before": [
+  "story-s001-all2"
+ ],
+ "items": [
+  {
+   "id": "lighthouse_keeper",
+   "n": 3,
+   "seed": 32000,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, middle-aged japanese lighthouse keeper man with short hair in dark western uniform, holding an oil lantern, wrapping a blanket around an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor sitting on the floor of a small wooden room, warm lamplight",
+   "expect": [
+    "man",
+    "men",
+    "room",
+    "lantern"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "village_chief",
+   "n": 3,
+   "seed": 32011,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, middle-aged japanese village headman with topknot-free short hair in dark haori jacket, raising his arm and calling out to a group of japanese village men holding paper lanterns, fishing village at dawn, wide shot",
+   "expect": [
+    "men",
+    "village",
+    "people",
+    "crowd"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "carry_door",
+   "n": 3,
+   "seed": 32022,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, four japanese village men in work kimono carrying an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor lying on a wooden door as a stretcher, rocky coastal path in the rain, wide shot",
+   "expect": [
+    "men",
+    "people",
+    "stretcher",
+    "carrying"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "hospital",
+   "n": 3,
+   "seed": 32033,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, japanese doctor in white coat with mustache examining bandaged ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailors lying in rows of hospital beds, bright old wooden ward, wide shot",
+   "expect": [
+    "hospital",
+    "beds",
+    "men",
+    "doctor"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "flashback_village",
+   "n": 3,
+   "seed": 32044,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, meiji era japan 1890, sepia toned, nostalgic soft glow, japanese village men carrying an injured ottoman navy sailors in dark navy uniforms with red fez hats, mustache, sailor on a wooden stretcher, back view, wide shot",
+   "expect": [
+    "men",
+    "people",
+    "stretcher"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "storyteller",
+   "n": 3,
+   "seed": 32055,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, old ottoman sailor with gray mustache and red fez telling a story to his wife and small children sitting on a carpet in a cozy istanbul home with arched windows, warm lamplight, wide shot",
+   "expect": [
+    "family",
+    "room",
+    "people",
+    "man"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "tehran_airport",
+   "n": 3,
+   "seed": 32066,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airport departure hall, crowd of japanese businessmen in suits with suitcases waiting anxiously, a large passenger jet airliner visible through big glass windows on the tarmac, wide shot",
+   "expect": [
+    "airport",
+    "airplane",
+    "people",
+    "men",
+    "terminal"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "foreigners_leave",
+   "n": 3,
+   "seed": 32077,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airport tarmac, white wide-body passenger jet airliner, 1980s, with boarding stairs, crowd of foreign travelers in coats carrying luggage climbing the stairs, wide shot, daytime",
+   "expect": [
+    "airplane",
+    "plane",
+    "people"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "boarding",
+   "n": 3,
+   "seed": 32088,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s japanese businessmen in suits climbing the boarding stairs of a white wide-body passenger jet airliner, 1980s, on the tarmac at dusk, relieved, wide shot",
+   "expect": [
+    "airplane",
+    "plane",
+    "people",
+    "men",
+    "stairs"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "kushimoto_plane",
+   "n": 3,
+   "seed": 32099,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner, 1980s, landing on a runway, japanese island with white lighthouse and green hills in the background, blue sky, wide shot",
+   "expect": [
+    "airplane",
+    "plane",
+    "runway"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "two_flags",
+   "n": 3,
+   "seed": 32110,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner, 1980s, flying above a small japanese island with a white lighthouse at sunrise, calm sea, golden light, wide shot",
+   "expect": [
+    "airplane",
+    "plane",
+    "lighthouse",
+    "island"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "ambassador_reply",
+   "n": 3,
+   "seed": 32121,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, middle-aged turkish diplomat man with mustache in a dark suit, gentle warm smile, nodding, sitting at a desk in a 1980s embassy office, upper body",
+   "expect": [
+    "man",
+    "person",
+    "office",
+    "desk"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "ambassadors",
+   "n": 3,
+   "seed": 32132,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s embassy office, middle-aged japanese diplomat man in a dark suit bowing and earnestly asking a middle-aged turkish diplomat man with mustache across a wooden desk, wide shot",
+   "expect": [
+    "men",
+    "office",
+    "desk",
+    "people"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "empty_runway",
+   "n": 3,
+   "seed": 32143,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airport, empty runway at dusk with no airplanes, japanese businessmen in suits seen from behind looking out of a large terminal window, worried, wide shot",
+   "expect": [
+    "runway",
+    "airport",
+    "window",
+    "men"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "crew_volunteer",
+   "n": 3,
+   "seed": 32154,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, 1980s airline briefing room, group of adult male airline pilots in navy captain uniforms with caps raising their hands to volunteer, serious faces, wide shot",
+   "expect": [
+    "men",
+    "pilots",
+    "room",
+    "people"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "pilot",
+   "n": 3,
+   "seed": 32165,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, male focus, adult men only, middle-aged airline captain man with mustache and graying hair in a 1980s navy uniform and captain cap, standing in a cockpit doorway, calm proud smile, upper body",
+   "expect": [
+    "pilot",
+    "man",
+    "cockpit"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "countdown",
+   "n": 3,
+   "seed": 32176,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a large analog wall clock in a 1980s airport terminal, hands near twelve, dramatic lighting, departure board below",
+   "expect": [
+    "clock"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "lantern_sea",
+   "n": 3,
+   "seed": 32187,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm sea at dawn after a storm, white chrysanthemum flowers floating on the water near rocky shore, soft light, quiet, no people",
+   "expect": [
+    "sea",
+    "flowers",
+    "water",
+    "ocean"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  },
+  {
+   "id": "handshake",
+   "n": 3,
+   "seed": 32198,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of two men's hands in a firm handshake, one in a black meiji era japanese formal uniform sleeve, one in a navy ottoman uniform sleeve with gold buttons, warm light, five fingers each",
+   "expect": [
+    "handshake",
+    "hands"
+   ],
+   "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone, 1girl, girl, female, woman, women, schoolgirl, school uniform, sailor collar, serafuku, child, loli, young boy, cute face"
+  }
+ ]
+}

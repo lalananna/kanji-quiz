@@ -1,0 +1,942 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "tehran_airport_0.jpg",
+   "id": "tehran_airport",
+   "seed": 30000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s crowded airport terminal, japanese businessmen and families with suitcases waiting anxiously, departure board, tense, daytime",
+   "blind": "Train station platform",
+   "blind_pass": false
+  },
+  {
+   "file": "tehran_airport_1.jpg",
+   "id": "tehran_airport",
+   "seed": 30001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s crowded airport terminal, japanese businessmen and families with suitcases waiting anxiously, departure board, tense, daytime",
+   "blind": "Suitcases",
+   "blind_pass": false
+  },
+  {
+   "file": "thy_plane_0.jpg",
+   "id": "thy_plane",
+   "seed": 30007,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, parked on a desert airport runway, mountains in distance, sunlight",
+   "blind": "Blue airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "thy_plane_1.jpg",
+   "id": "thy_plane",
+   "seed": 30008,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, parked on a desert airport runway, mountains in distance, sunlight",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "plane_sky_0.jpg",
+   "id": "plane_sky",
+   "seed": 30014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, flying in blue sky above clouds, side view",
+   "blind": "Airplane flying over clouds",
+   "blind_pass": true
+  },
+  {
+   "file": "plane_sky_1.jpg",
+   "id": "plane_sky",
+   "seed": 30015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, flying in blue sky above clouds, side view",
+   "blind": "Airplane in clouds",
+   "blind_pass": true
+  },
+  {
+   "file": "island_night_0.jpg",
+   "id": "island_night",
+   "seed": 30021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, small rocky island with a white stone lighthouse at night, its beam over dark stormy sea, wide shot",
+   "blind": "wave",
+   "blind_pass": false
+  },
+  {
+   "file": "island_night_1.jpg",
+   "id": "island_night",
+   "seed": 30022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, small rocky island with a white stone lighthouse at night, its beam over dark stormy sea, wide shot",
+   "blind": "Iceberg",
+   "blind_pass": false
+  },
+  {
+   "file": "ship_depart_0.jpg",
+   "id": "ship_depart",
+   "seed": 30028,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, departing from istanbul harbor with mosques and minarets on the shore, sunny, wide shot",
+   "blind": "Sailboats",
+   "blind_pass": true
+  },
+  {
+   "file": "ship_depart_1.jpg",
+   "id": "ship_depart",
+   "seed": 30029,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, departing from istanbul harbor with mosques and minarets on the shore, sunny, wide shot",
+   "blind": "ship",
+   "blind_pass": true
+  },
+  {
+   "file": "ship_sea_0.jpg",
+   "id": "ship_sea",
+   "seed": 30035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, sailing on calm blue ocean, sails and smoke, sunny, wide shot",
+   "blind": "Sailboat",
+   "blind_pass": true
+  },
+  {
+   "file": "ship_sea_1.jpg",
+   "id": "ship_sea",
+   "seed": 30036,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, sailing on calm blue ocean, sails and smoke, sunny, wide shot",
+   "blind": "Sailboat",
+   "blind_pass": true
+  },
+  {
+   "file": "meiji_tokyo_0.jpg",
+   "id": "meiji_tokyo",
+   "seed": 30042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, tokyo street with western style brick buildings and rickshaws, people in kimono, daytime, wide shot",
+   "blind": "Japanese street food cart",
+   "blind_pass": true
+  },
+  {
+   "file": "meiji_tokyo_1.jpg",
+   "id": "meiji_tokyo",
+   "seed": 30043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, tokyo street with western style brick buildings and rickshaws, people in kimono, daytime, wide shot",
+   "blind": "Japanese street food",
+   "blind_pass": true
+  },
+  {
+   "file": "handshake_0.jpg",
+   "id": "handshake",
+   "seed": 30049,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, close-up of a japanese official's hand and an ottoman officer's hand in a firm handshake, formal uniforms, warm light",
+   "blind": "Handshake",
+   "blind_pass": true
+  },
+  {
+   "file": "handshake_1.jpg",
+   "id": "handshake",
+   "seed": 30050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, close-up of a japanese official's hand and an ottoman officer's hand in a firm handshake, formal uniforms, warm light",
+   "blind": "Handshake",
+   "blind_pass": true
+  },
+  {
+   "file": "palace_0.jpg",
+   "id": "palace",
+   "seed": 30056,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, ottoman navy sailors in dark blue uniforms and red fez hats, envoys bowing in a grand japanese palace hall, formal ceremony, no faces visible, from behind",
+   "blind": "Japanese Imperial Palace",
+   "blind_pass": true
+  },
+  {
+   "file": "palace_1.jpg",
+   "id": "palace",
+   "seed": 30057,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, ottoman navy sailors in dark blue uniforms and red fez hats, envoys bowing in a grand japanese palace hall, formal ceremony, no faces visible, from behind",
+   "blind": "A man in a robe stands in the center of a room with a podium.",
+   "blind_pass": true
+  },
+  {
+   "file": "ship_leave_yokohama_0.jpg",
+   "id": "ship_leave_yokohama",
+   "seed": 30063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, leaving a japanese port in late summer, gray clouds gathering on horizon, wide shot",
+   "blind": "ship",
+   "blind_pass": true
+  },
+  {
+   "file": "ship_leave_yokohama_1.jpg",
+   "id": "ship_leave_yokohama",
+   "seed": 30064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, leaving a japanese port in late summer, gray clouds gathering on horizon, wide shot",
+   "blind": "Large ship in harbor",
+   "blind_pass": true
+  },
+  {
+   "file": "typhoon_0.jpg",
+   "id": "typhoon",
+   "seed": 30070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, in a violent typhoon, huge waves, dark clouds, rain, lightning, wide shot",
+   "blind": "ship in stormy sea",
+   "blind_pass": true
+  },
+  {
+   "file": "typhoon_1.jpg",
+   "id": "typhoon",
+   "seed": 30071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, in a violent typhoon, huge waves, dark clouds, rain, lightning, wide shot",
+   "blind": "battle ship",
+   "blind_pass": true
+  },
+  {
+   "file": "night_sea_cliff_0.jpg",
+   "id": "night_sea_cliff",
+   "seed": 30077,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, steep sea cliffs at night in a storm, giant waves crashing on rocks, lighthouse beam above, wide shot",
+   "blind": "Lighthouse in stormy sea",
+   "blind_pass": true
+  },
+  {
+   "file": "night_sea_cliff_1.jpg",
+   "id": "night_sea_cliff",
+   "seed": 30078,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, steep sea cliffs at night in a storm, giant waves crashing on rocks, lighthouse beam above, wide shot",
+   "blind": "Lighthouse and waves",
+   "blind_pass": true
+  },
+  {
+   "file": "ship_rocks_0.jpg",
+   "id": "ship_rocks",
+   "seed": 30084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, crashing into jagged rocks near a cliff at night, waves, storm, dramatic",
+   "blind": "Ship in stormy sea",
+   "blind_pass": true
+  },
+  {
+   "file": "ship_rocks_1.jpg",
+   "id": "ship_rocks",
+   "seed": 30085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, crashing into jagged rocks near a cliff at night, waves, storm, dramatic",
+   "blind": "ship in stormy sea",
+   "blind_pass": true
+  },
+  {
+   "file": "ship_sink_0.jpg",
+   "id": "ship_sink",
+   "seed": 30091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, broken in two and sinking at night, smoke and steam, storm waves, distant, no people",
+   "blind": "Battleship in stormy sea",
+   "blind_pass": true
+  },
+  {
+   "file": "ship_sink_1.jpg",
+   "id": "ship_sink",
+   "seed": 30092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, broken in two and sinking at night, smoke and steam, storm waves, distant, no people",
+   "blind": "Ship in stormy sea",
+   "blind_pass": true
+  },
+  {
+   "file": "lantern_sea_0.jpg",
+   "id": "lantern_sea",
+   "seed": 30098,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm sea at dawn after a storm, floating paper lanterns of mourning, soft light, quiet, no people",
+   "blind": "Lanterns floating in the sky",
+   "blind_pass": true
+  },
+  {
+   "file": "lantern_sea_1.jpg",
+   "id": "lantern_sea",
+   "seed": 30099,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm sea at dawn after a storm, floating paper lanterns of mourning, soft light, quiet, no people",
+   "blind": "Lanterns",
+   "blind_pass": true
+  },
+  {
+   "file": "survivor_shore_0.jpg",
+   "id": "survivor_shore",
+   "seed": 30105,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman navy sailors in dark blue uniforms and red fez hats, exhausted shipwreck survivors crawling onto a rocky shore at night in the rain, back view",
+   "blind": "Two boys in red hats",
+   "blind_pass": false
+  },
+  {
+   "file": "survivor_shore_1.jpg",
+   "id": "survivor_shore",
+   "seed": 30106,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman navy sailors in dark blue uniforms and red fez hats, exhausted shipwreck survivors crawling onto a rocky shore at night in the rain, back view",
+   "blind": "Two girls in uniform",
+   "blind_pass": false
+  },
+  {
+   "file": "cliff_lighthouse_0.jpg",
+   "id": "cliff_lighthouse",
+   "seed": 30112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman navy sailors in dark blue uniforms and red fez hats, survivors climbing a steep cliff toward a glowing lighthouse at night, rain, back view, wide shot",
+   "blind": "rainbow lantern",
+   "blind_pass": false
+  },
+  {
+   "file": "cliff_lighthouse_1.jpg",
+   "id": "cliff_lighthouse",
+   "seed": 30113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman navy sailors in dark blue uniforms and red fez hats, survivors climbing a steep cliff toward a glowing lighthouse at night, rain, back view, wide shot",
+   "blind": "raindrops",
+   "blind_pass": false
+  },
+  {
+   "file": "lighthouse_keeper_0.jpg",
+   "id": "lighthouse_keeper",
+   "seed": 30119,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese lighthouse keeper with a lantern giving first aid with a blanket to a wounded ottoman navy sailors in dark blue uniforms and red fez hats inside a small wooden room, warm lamplight",
+   "blind": "Wooden tub",
+   "blind_pass": false
+  },
+  {
+   "file": "lighthouse_keeper_1.jpg",
+   "id": "lighthouse_keeper",
+   "seed": 30120,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese lighthouse keeper with a lantern giving first aid with a blanket to a wounded ottoman navy sailors in dark blue uniforms and red fez hats inside a small wooden room, warm lamplight",
+   "blind": "Sushi roll",
+   "blind_pass": false
+  },
+  {
+   "file": "village_chief_0.jpg",
+   "id": "village_chief",
+   "seed": 30126,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, middle-aged japanese village headman in haori calling out to villagers with lanterns at dawn, fishing village",
+   "blind": "Japanese street with lanterns",
+   "blind_pass": false
+  },
+  {
+   "file": "village_chief_1.jpg",
+   "id": "village_chief",
+   "seed": 30127,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, middle-aged japanese village headman in haori calling out to villagers with lanterns at dawn, fishing village",
+   "blind": "Japanese lanterns",
+   "blind_pass": false
+  },
+  {
+   "file": "carry_door_0.jpg",
+   "id": "carry_door",
+   "seed": 30133,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese villagers in kimono carrying an injured foreign sailor on a wooden door used as a stretcher along a rocky path, rain",
+   "blind": "Japanese kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "carry_door_1.jpg",
+   "id": "carry_door",
+   "seed": 30134,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese villagers in kimono carrying an injured foreign sailor on a wooden door used as a stretcher along a rocky path, rain",
+   "blind": "Rainy day in a kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "village_food_0.jpg",
+   "id": "village_food",
+   "seed": 30140,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese village women in kimono offering baskets of sweet potatoes and eggs and a live chicken to ottoman navy sailors in dark blue uniforms and red fez hats, inside a farmhouse, warm light",
+   "blind": "Sugukiya (sweet rice balls)",
+   "blind_pass": false
+  },
+  {
+   "file": "village_food_1.jpg",
+   "id": "village_food",
+   "seed": 30141,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese village women in kimono offering baskets of sweet potatoes and eggs and a live chicken to ottoman navy sailors in dark blue uniforms and red fez hats, inside a farmhouse, warm light",
+   "blind": "Basket of bread",
+   "blind_pass": false
+  },
+  {
+   "file": "warm_hug_0.jpg",
+   "id": "warm_hug",
+   "seed": 30147,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese villagers wrapping freezing ottoman navy sailors in dark blue uniforms and red fez hats, in blankets beside a hearth fire, caring, warm light, back view",
+   "blind": "Fireplace",
+   "blind_pass": true
+  },
+  {
+   "file": "warm_hug_1.jpg",
+   "id": "warm_hug",
+   "seed": 30148,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese villagers wrapping freezing ottoman navy sailors in dark blue uniforms and red fez hats, in blankets beside a hearth fire, caring, warm light, back view",
+   "blind": "fire and firewood",
+   "blind_pass": true
+  },
+  {
+   "file": "survivors_smile_0.jpg",
+   "id": "survivors_smile",
+   "seed": 30154,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman navy sailors in dark blue uniforms and red fez hats, bandaged survivors smiling gratefully at japanese villagers in a farmhouse, morning sunlight",
+   "blind": "Japanese food: Sushi",
+   "blind_pass": false
+  },
+  {
+   "file": "survivors_smile_1.jpg",
+   "id": "survivors_smile",
+   "seed": 30155,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman navy sailors in dark blue uniforms and red fez hats, bandaged survivors smiling gratefully at japanese villagers in a farmhouse, morning sunlight",
+   "blind": "red hat",
+   "blind_pass": false
+  },
+  {
+   "file": "hospital_0.jpg",
+   "id": "hospital",
+   "seed": 30161,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, red cross nurses in white uniforms caring for ottoman navy sailors in dark blue uniforms and red fez hats, in hospital beds, bright ward",
+   "blind": "Nurse in kimono",
+   "blind_pass": true
+  },
+  {
+   "file": "hospital_1.jpg",
+   "id": "hospital",
+   "seed": 30162,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, red cross nurses in white uniforms caring for ottoman navy sailors in dark blue uniforms and red fez hats, in hospital beds, bright ward",
+   "blind": "Nurse and patient",
+   "blind_pass": true
+  },
+  {
+   "file": "warships_0.jpg",
+   "id": "warships",
+   "seed": 30168,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, two 1890 japanese navy wooden warships with masts and funnels sailing side by side on the ocean, rising sun flag, sunny, wide shot",
+   "blind": "Sailboat in stormy sea",
+   "blind_pass": true
+  },
+  {
+   "file": "warships_1.jpg",
+   "id": "warships",
+   "seed": 30169,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, two 1890 japanese navy wooden warships with masts and funnels sailing side by side on the ocean, rising sun flag, sunny, wide shot",
+   "blind": "Sailboat on the sea",
+   "blind_pass": true
+  },
+  {
+   "file": "burial_0.jpg",
+   "id": "burial",
+   "seed": 30175,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese villagers bowing their heads at simple wooden grave markers on a green hill by the sea, quiet, wide shot",
+   "blind": "Two people in robes",
+   "blind_pass": true
+  },
+  {
+   "file": "burial_1.jpg",
+   "id": "burial",
+   "seed": 30176,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese villagers bowing their heads at simple wooden grave markers on a green hill by the sea, quiet, wide shot",
+   "blind": "Grilled eel kabayaki on skewers",
+   "blind_pass": false
+  },
+  {
+   "file": "memorial_0.jpg",
+   "id": "memorial",
+   "seed": 30182,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, stone memorial monument on a green seaside cliff with flowers, japanese and turkish flags, blue sky, wide shot",
+   "blind": "River, flowers, cliffs, flags",
+   "blind_pass": true
+  },
+  {
+   "file": "memorial_1.jpg",
+   "id": "memorial",
+   "seed": 30183,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, stone memorial monument on a green seaside cliff with flowers, japanese and turkish flags, blue sky, wide shot",
+   "blind": "rocky monument",
+   "blind_pass": true
+  },
+  {
+   "file": "storyteller_0.jpg",
+   "id": "storyteller",
+   "seed": 30189,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman sailor telling a story to children and family in an istanbul home, warm lamplight, cozy",
+   "blind": "Sushi on a plate",
+   "blind_pass": false
+  },
+  {
+   "file": "storyteller_1.jpg",
+   "id": "storyteller",
+   "seed": 30190,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman sailor telling a story to children and family in an istanbul home, warm lamplight, cozy",
+   "blind": "Japanese girl in traditional clothing",
+   "blind_pass": false
+  },
+  {
+   "file": "war_city_0.jpg",
+   "id": "war_city",
+   "seed": 30196,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s middle eastern city skyline with distant smoke rising, dusk, tense mood, wide shot, no fire close-up",
+   "blind": "skyscraper",
+   "blind_pass": false
+  },
+  {
+   "file": "war_city_1.jpg",
+   "id": "war_city",
+   "seed": 30197,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s middle eastern city skyline with distant smoke rising, dusk, tense mood, wide shot, no fire close-up",
+   "blind": "cityscape",
+   "blind_pass": true
+  },
+  {
+   "file": "countdown_0.jpg",
+   "id": "countdown",
+   "seed": 30203,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a 1980s analog wall clock in an airport, ticking, dramatic lighting",
+   "blind": "Train station clock",
+   "blind_pass": true
+  },
+  {
+   "file": "countdown_1.jpg",
+   "id": "countdown",
+   "seed": 30204,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a 1980s analog wall clock in an airport, ticking, dramatic lighting",
+   "blind": "Clock",
+   "blind_pass": true
+  },
+  {
+   "file": "foreigners_leave_0.jpg",
+   "id": "foreigners_leave",
+   "seed": 30210,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airport tarmac, foreign travelers with luggage hurrying up the stairs of a passenger jet, daytime",
+   "blind": "Staircase",
+   "blind_pass": false
+  },
+  {
+   "file": "foreigners_leave_1.jpg",
+   "id": "foreigners_leave",
+   "seed": 30211,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airport tarmac, foreign travelers with luggage hurrying up the stairs of a passenger jet, daytime",
+   "blind": "Suitcase on escalator",
+   "blind_pass": false
+  },
+  {
+   "file": "empty_runway_0.jpg",
+   "id": "empty_runway",
+   "seed": 30217,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, empty airport runway at dusk with no airplanes, japanese businessmen looking at the sky through a terminal window, back view",
+   "blind": "Woman looking out of airplane window",
+   "blind_pass": true
+  },
+  {
+   "file": "empty_runway_1.jpg",
+   "id": "empty_runway",
+   "seed": 30218,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, empty airport runway at dusk with no airplanes, japanese businessmen looking at the sky through a terminal window, back view",
+   "blind": "Woman in futuristic control room",
+   "blind_pass": false
+  },
+  {
+   "file": "ambassadors_0.jpg",
+   "id": "ambassadors",
+   "seed": 30224,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s embassy office, japanese diplomat in a suit earnestly talking with a turkish diplomat in a suit across a desk, flags in background",
+   "blind": "Japanese schoolgirl",
+   "blind_pass": false
+  },
+  {
+   "file": "ambassadors_1.jpg",
+   "id": "ambassadors",
+   "seed": 30225,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s embassy office, japanese diplomat in a suit earnestly talking with a turkish diplomat in a suit across a desk, flags in background",
+   "blind": "Desk",
+   "blind_pass": true
+  },
+  {
+   "file": "ambassador_reply_0.jpg",
+   "id": "ambassador_reply",
+   "seed": 30231,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s turkish diplomat in a suit smiling warmly and nodding, office with turkish flag, close-up",
+   "blind": "Red eye",
+   "blind_pass": false
+  },
+  {
+   "file": "ambassador_reply_1.jpg",
+   "id": "ambassador_reply",
+   "seed": 30232,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s turkish diplomat in a suit smiling warmly and nodding, office with turkish flag, close-up",
+   "blind": "Blue eye",
+   "blind_pass": false
+  },
+  {
+   "file": "flashback_village_0.jpg",
+   "id": "flashback_village",
+   "seed": 30238,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, sepia toned memory of japanese villagers carrying a foreign sailor on a stretcher, soft glow, nostalgic",
+   "blind": "Kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "flashback_village_1.jpg",
+   "id": "flashback_village",
+   "seed": 30239,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, sepia toned memory of japanese villagers carrying a foreign sailor on a stretcher, soft glow, nostalgic",
+   "blind": "Kimono",
+   "blind_pass": false
+  },
+  {
+   "file": "crew_volunteer_0.jpg",
+   "id": "crew_volunteer",
+   "seed": 30245,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airline flight crew pilots and flight attendants in uniforms raising their hands to volunteer in a briefing room",
+   "blind": "classroom",
+   "blind_pass": true
+  },
+  {
+   "file": "crew_volunteer_1.jpg",
+   "id": "crew_volunteer",
+   "seed": 30246,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airline flight crew pilots and flight attendants in uniforms raising their hands to volunteer in a briefing room",
+   "blind": "Blue-haired girl in uniform",
+   "blind_pass": false
+  },
+  {
+   "file": "boarding_0.jpg",
+   "id": "boarding",
+   "seed": 30252,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s japanese families and businessmen boarding a passenger jet by stairs on the tarmac, relief, evening light",
+   "blind": "Escalator",
+   "blind_pass": false
+  },
+  {
+   "file": "boarding_1.jpg",
+   "id": "boarding",
+   "seed": 30253,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s japanese families and businessmen boarding a passenger jet by stairs on the tarmac, relief, evening light",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "plane_sunset_0.jpg",
+   "id": "plane_sunset",
+   "seed": 30259,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, taking off into an orange sunset sky, silhouette, wide shot",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "plane_sunset_1.jpg",
+   "id": "plane_sunset",
+   "seed": 30260,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, taking off into an orange sunset sky, silhouette, wide shot",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "pilot_0.jpg",
+   "id": "pilot",
+   "seed": 30266,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airline captain in uniform standing proudly in a cockpit doorway, gentle smile, middle-aged man",
+   "blind": "\"two pilots in a cockpit\"",
+   "blind_pass": true
+  },
+  {
+   "file": "pilot_1.jpg",
+   "id": "pilot",
+   "seed": 30267,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airline captain in uniform standing proudly in a cockpit doorway, gentle smile, middle-aged man",
+   "blind": "Green-haired man in cockpit",
+   "blind_pass": true
+  },
+  {
+   "file": "cinema_0.jpg",
+   "id": "cinema",
+   "seed": 30273,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, movie theater audience watching a film about a ship at sea on the big screen, back view, warm light",
+   "blind": "Ocean view from movie theater",
+   "blind_pass": true
+  },
+  {
+   "file": "cinema_1.jpg",
+   "id": "cinema",
+   "seed": 30274,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, movie theater audience watching a film about a ship at sea on the big screen, back view, warm light",
+   "blind": "movie theater",
+   "blind_pass": true
+  },
+  {
+   "file": "kushimoto_plane_0.jpg",
+   "id": "kushimoto_plane",
+   "seed": 30280,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, landing at a japanese airport, cabin crew waving japanese and turkish flags at the stairs, daytime",
+   "blind": "Train car interior",
+   "blind_pass": false
+  },
+  {
+   "file": "kushimoto_plane_1.jpg",
+   "id": "kushimoto_plane",
+   "seed": 30281,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, landing at a japanese airport, cabin crew waving japanese and turkish flags at the stairs, daytime",
+   "blind": "Train interior",
+   "blind_pass": false
+  },
+  {
+   "file": "island_dawn_0.jpg",
+   "id": "island_dawn",
+   "seed": 30287,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, small japanese island with a white lighthouse at sunrise, calm sea, beautiful, wide shot",
+   "blind": "Lighthouse",
+   "blind_pass": true
+  },
+  {
+   "file": "island_dawn_1.jpg",
+   "id": "island_dawn",
+   "seed": 30288,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, small japanese island with a white lighthouse at sunrise, calm sea, beautiful, wide shot",
+   "blind": "Lighthouse",
+   "blind_pass": true
+  },
+  {
+   "file": "two_flags_0.jpg",
+   "id": "two_flags",
+   "seed": 30294,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, japanese flag and turkish flag waving side by side in the wind against a blue sky, sunlight",
+   "blind": "Sailboats",
+   "blind_pass": false
+  },
+  {
+   "file": "two_flags_1.jpg",
+   "id": "two_flags",
+   "seed": 30295,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, japanese flag and turkish flag waving side by side in the wind against a blue sky, sunlight",
+   "blind": "Japanese flags",
+   "blind_pass": true
+  },
+  {
+   "file": "ending_0.jpg",
+   "id": "ending",
+   "seed": 30301,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm ocean horizon at sunrise with gentle waves, hopeful, wide shot",
+   "blind": "Sunrise over ocean",
+   "blind_pass": true
+  },
+  {
+   "file": "ending_1.jpg",
+   "id": "ending",
+   "seed": 30302,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm ocean horizon at sunrise with gentle waves, hopeful, wide shot",
+   "blind": "Woman on beach",
+   "blind_pass": false
+  },
+  {
+   "file": "v_airport_0.jpg",
+   "id": "v_airport",
+   "seed": 31000,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s crowded airport terminal, japanese businessmen and families with suitcases waiting anxiously, departure board, tense, daytime",
+   "blind": "Train interior",
+   "blind_pass": false
+  },
+  {
+   "file": "v_airport_1.jpg",
+   "id": "v_airport",
+   "seed": 31001,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s crowded airport terminal, japanese businessmen and families with suitcases waiting anxiously, departure board, tense, daytime",
+   "blind": "Green signboard",
+   "blind_pass": false
+  },
+  {
+   "file": "v_countdown_0.jpg",
+   "id": "v_countdown",
+   "seed": 31007,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a 1980s analog wall clock in an airport, ticking, dramatic lighting",
+   "blind": "Clock",
+   "blind_pass": true
+  },
+  {
+   "file": "v_countdown_1.jpg",
+   "id": "v_countdown",
+   "seed": 31008,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a 1980s analog wall clock in an airport, ticking, dramatic lighting",
+   "blind": "Clock",
+   "blind_pass": true
+  },
+  {
+   "file": "v_empty_runway_0.jpg",
+   "id": "v_empty_runway",
+   "seed": 31014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, empty airport runway at dusk with no airplanes, japanese businessmen looking at the sky through a terminal window, back view",
+   "blind": "airplane runway",
+   "blind_pass": true
+  },
+  {
+   "file": "v_empty_runway_1.jpg",
+   "id": "v_empty_runway",
+   "seed": 31015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, empty airport runway at dusk with no airplanes, japanese businessmen looking at the sky through a terminal window, back view",
+   "blind": "skyscraper",
+   "blind_pass": false
+  },
+  {
+   "file": "v_plane_0.jpg",
+   "id": "v_plane",
+   "seed": 31021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, parked on a desert airport runway, mountains in distance, sunlight",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "v_plane_1.jpg",
+   "id": "v_plane",
+   "seed": 31022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, parked on a desert airport runway, mountains in distance, sunlight",
+   "blind": "Airplane",
+   "blind_pass": true
+  },
+  {
+   "file": "v_boarding_0.jpg",
+   "id": "v_boarding",
+   "seed": 31028,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s japanese families and businessmen boarding a passenger jet by stairs on the tarmac, relief, evening light",
+   "blind": "Stairs and door",
+   "blind_pass": true
+  },
+  {
+   "file": "v_boarding_1.jpg",
+   "id": "v_boarding",
+   "seed": 31029,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s japanese families and businessmen boarding a passenger jet by stairs on the tarmac, relief, evening light",
+   "blind": "seaplane",
+   "blind_pass": true
+  },
+  {
+   "file": "v_question_0.jpg",
+   "id": "v_question",
+   "seed": 31035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s japanese man in a suit looking up at the sky in wonder, airport window, close-up",
+   "blind": "train window",
+   "blind_pass": true
+  },
+  {
+   "file": "v_question_1.jpg",
+   "id": "v_question",
+   "seed": 31036,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s japanese man in a suit looking up at the sky in wonder, airport window, close-up",
+   "blind": "Blue airplane",
+   "blind_pass": false
+  },
+  {
+   "file": "v_storm_ship_0.jpg",
+   "id": "v_storm_ship",
+   "seed": 31042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, in a violent typhoon, huge waves, dark clouds, rain, lightning, wide shot",
+   "blind": "battlecruiser ship",
+   "blind_pass": true
+  },
+  {
+   "file": "v_storm_ship_1.jpg",
+   "id": "v_storm_ship",
+   "seed": 31043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, in a violent typhoon, huge waves, dark clouds, rain, lightning, wide shot",
+   "blind": "Stormy ship",
+   "blind_pass": true
+  },
+  {
+   "file": "v_lighthouse_0.jpg",
+   "id": "v_lighthouse",
+   "seed": 31049,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, small rocky island with a white stone lighthouse at night, its beam over dark stormy sea, wide shot",
+   "blind": "Lighthouse",
+   "blind_pass": true
+  },
+  {
+   "file": "v_lighthouse_1.jpg",
+   "id": "v_lighthouse",
+   "seed": 31050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, small rocky island with a white stone lighthouse at night, its beam over dark stormy sea, wide shot",
+   "blind": "Lighthouse",
+   "blind_pass": true
+  }
+ ],
+ "sec": 2554.075459957123
+}
