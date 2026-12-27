@@ -229,7 +229,9 @@ def draw_text_layer(ep, line, tt, t_line0, sub, first):
         k = min(1.0, tt / 0.15)
         sc = 1.35 - 0.35 * k
         for i, s in enumerate(ep["punch"]):
-            f = F(MARU_K, int(190 * sc))
+            # 長い文字は画面幅（左右50pxの余白）に収まるまで小さくする
+            base = min(190, int(190 * 980 / max(1, d.textlength(s, font=F(MARU_K, 190)))))
+            f = F(MARU_K, int(base * sc))
             w = d.textlength(s, font=f)
             stroke_text(d, ((W - w) / 2, 560 + i * int(230 * sc)), s, f, YELLOW if i == 0 else (255, 255, 255), sw=16)
     else:

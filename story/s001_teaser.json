@@ -13,7 +13,7 @@
   "取り残された"
  ],
  "thumb": {
-  "shot": "v_airport",
+  "shot": "v_plane",
   "question": "1985年 戦場の空港",
   "words": [
    "救ったのは",
@@ -152,5 +152,15 @@
    ],
    "fact": false
   }
- ]
+ ],
+ "pick": {
+  "v_airport": "v_airport_1",
+  "v_countdown": "v_countdown_1",
+  "v_empty_runway": "v_empty_runway_0",
+  "v_plane": "v_plane_0",
+  "v_boarding": "v_boarding_1",
+  "v_question": "v_question_1",
+  "v_storm_ship": "v_storm_ship_1",
+  "v_lighthouse": "v_lighthouse_0"
+ }
 }
