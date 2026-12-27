@@ -1,0 +1,166 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "items": [
+  {
+   "file": "watercolor_carry_0.jpg",
+   "id": "watercolor_carry",
+   "seed": 40000,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "soft watercolor painting, picture book illustration, gentle warm colors, paper texture, loose brush strokes, emotional, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "red umbrella, rocky beach, red building"
+  },
+  {
+   "file": "watercolor_carry_1.jpg",
+   "id": "watercolor_carry",
+   "seed": 40001,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "soft watercolor painting, picture book illustration, gentle warm colors, paper texture, loose brush strokes, emotional, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "Japanese temple and ocean"
+  },
+  {
+   "file": "watercolor_airport_0.jpg",
+   "id": "watercolor_airport",
+   "seed": 40010,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "soft watercolor painting, picture book illustration, gentle warm colors, paper texture, loose brush strokes, emotional, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Businessmen with suitcases and airplane"
+  },
+  {
+   "file": "watercolor_airport_1.jpg",
+   "id": "watercolor_airport",
+   "seed": 40011,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "soft watercolor painting, picture book illustration, gentle warm colors, paper texture, loose brush strokes, emotional, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Businessmen walking towards airplane"
+  },
+  {
+   "file": "oil_carry_0.jpg",
+   "id": "oil_carry",
+   "seed": 40100,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "classical oil painting, 19th century historical painting, dramatic chiaroscuro lighting, rich brush texture, museum masterpiece, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "boat on ocean"
+  },
+  {
+   "file": "oil_carry_1.jpg",
+   "id": "oil_carry",
+   "seed": 40101,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "classical oil painting, 19th century historical painting, dramatic chiaroscuro lighting, rich brush texture, museum masterpiece, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "Japanese painting of two people walking"
+  },
+  {
+   "file": "oil_airport_0.jpg",
+   "id": "oil_airport",
+   "seed": 40110,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "classical oil painting, 19th century historical painting, dramatic chiaroscuro lighting, rich brush texture, museum masterpiece, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Businessmen with luggage and airplane"
+  },
+  {
+   "file": "oil_airport_1.jpg",
+   "id": "oil_airport",
+   "seed": 40111,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "classical oil painting, 19th century historical painting, dramatic chiaroscuro lighting, rich brush texture, museum masterpiece, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Boeing 747"
+  },
+  {
+   "file": "gekiga_carry_0.jpg",
+   "id": "gekiga_carry",
+   "seed": 40200,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "gekiga style, realistic japanese manga illustration, bold ink lines, screentone shading, dramatic, serious adult men, muted colors, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "Japanese men in kimono"
+  },
+  {
+   "file": "gekiga_carry_1.jpg",
+   "id": "gekiga_carry",
+   "seed": 40201,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "gekiga style, realistic japanese manga illustration, bold ink lines, screentone shading, dramatic, serious adult men, muted colors, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "Rainy day on a pier"
+  },
+  {
+   "file": "gekiga_airport_0.jpg",
+   "id": "gekiga_airport",
+   "seed": 40210,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "gekiga style, realistic japanese manga illustration, bold ink lines, screentone shading, dramatic, serious adult men, muted colors, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Businessmen with luggage and airplane"
+  },
+  {
+   "file": "gekiga_airport_1.jpg",
+   "id": "gekiga_airport",
+   "seed": 40211,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "gekiga style, realistic japanese manga illustration, bold ink lines, screentone shading, dramatic, serious adult men, muted colors, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Businessmen boarding airplane"
+  },
+  {
+   "file": "ukiyoe_carry_0.jpg",
+   "id": "ukiyoe_carry",
+   "seed": 40300,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "japanese woodblock print, ukiyo-e style, flat colors, bold outlines, washi paper texture, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "Three people in traditional clothing walking near a shrine"
+  },
+  {
+   "file": "ukiyoe_carry_1.jpg",
+   "id": "ukiyoe_carry",
+   "seed": 40301,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "japanese woodblock print, ukiyo-e style, flat colors, bold outlines, washi paper texture, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "Japanese woodblock print of a moonlit beach"
+  },
+  {
+   "file": "ukiyoe_airport_0.jpg",
+   "id": "ukiyoe_airport",
+   "seed": 40310,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "japanese woodblock print, ukiyo-e style, flat colors, bold outlines, washi paper texture, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Businessmen with suitcases and airplane"
+  },
+  {
+   "file": "ukiyoe_airport_1.jpg",
+   "id": "ukiyoe_airport",
+   "seed": 40311,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "japanese woodblock print, ukiyo-e style, flat colors, bold outlines, washi paper texture, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Airplane with luggage"
+  },
+  {
+   "file": "film_carry_0.jpg",
+   "id": "film_carry",
+   "seed": 40400,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "hand-painted animated feature film background art, painterly cel animation still, warm nostalgic lighting, detailed scenery, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "Rainy night on a pier"
+  },
+  {
+   "file": "film_carry_1.jpg",
+   "id": "film_carry",
+   "seed": 40401,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "hand-painted animated feature film background art, painterly cel animation still, warm nostalgic lighting, detailed scenery, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "blind": "Rainy night at a temple"
+  },
+  {
+   "file": "film_airport_0.jpg",
+   "id": "film_airport",
+   "seed": 40410,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "hand-painted animated feature film background art, painterly cel animation still, warm nostalgic lighting, detailed scenery, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Airplane"
+  },
+  {
+   "file": "film_airport_1.jpg",
+   "id": "film_airport",
+   "seed": 40411,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "hand-painted animated feature film background art, painterly cel animation still, warm nostalgic lighting, detailed scenery, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "blind": "Airplane"
+  }
+ ],
+ "sec": 727.9881503582001
+}
