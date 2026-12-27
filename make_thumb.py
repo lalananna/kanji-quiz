@@ -96,7 +96,7 @@ def cover_long(wk, out):
     W, H = 1280, 720
     im = hero(wk["img"], W, H, tuple(wk.get("focus", (0.6, 0.45))), wk.get("zoom", 1.05)).convert("RGB")
     d = ImageDraw.Draw(im)
-    x = badge(d, 34, 30, "江戸の常識", 40)
+    x = badge(d, 34, 30, wk.get("series", "江戸の常識"), 40)
     if wk.get("count"):
         badge(d, x + 10, 30, wk["count"], 40, fill=(20, 20, 20))
     big_text(im, (400, 150), wk["title"], [150, 130], [WHITE, YEL], 740)
