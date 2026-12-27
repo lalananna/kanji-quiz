@@ -1,0 +1,534 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 33010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, japanese married couple, young wife standing with arms crossed, triumphant confident smile, nose up, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono kneeling on the floor beside her, sweating, panicking, sweatdrop, open mouth, japanese room, shouji, tatami, sunlight, full body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Tofu"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 33011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, japanese married couple, young wife standing with arms crossed, triumphant confident smile, nose up, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono kneeling on the floor beside her, sweating, panicking, sweatdrop, open mouth, japanese room, shouji, tatami, sunlight, full body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Tofu and rice"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 33012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, japanese married couple, young wife standing with arms crossed, triumphant confident smile, nose up, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono kneeling on the floor beside her, sweating, panicking, sweatdrop, open mouth, japanese room, shouji, tatami, sunlight, full body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 33013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, japanese married couple, young wife standing with arms crossed, triumphant confident smile, nose up, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono kneeling on the floor beside her, sweating, panicking, sweatdrop, open mouth, japanese room, shouji, tatami, sunlight, full body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Tofu"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 33014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, japanese married couple, young wife standing with arms crossed, triumphant confident smile, nose up, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono kneeling on the floor beside her, sweating, panicking, sweatdrop, open mouth, japanese room, shouji, tatami, sunlight, full body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 33015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, japanese married couple, young wife standing with arms crossed, triumphant confident smile, nose up, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono kneeling on the floor beside her, sweating, panicking, sweatdrop, open mouth, japanese room, shouji, tatami, sunlight, full body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 33016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, japanese married couple, young wife standing with arms crossed, triumphant confident smile, nose up, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono kneeling on the floor beside her, sweating, panicking, sweatdrop, open mouth, japanese room, shouji, tatami, sunlight, full body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler and girl"
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 33017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, japanese married couple, young wife standing with arms crossed, triumphant confident smile, nose up, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono kneeling on the floor beside her, sweating, panicking, sweatdrop, open mouth, japanese room, shouji, tatami, sunlight, full body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono and man in suit"
+  },
+  {
+   "file": "cover_b_0.jpg",
+   "id": "cover_b",
+   "seed": 33015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, young wife in red kimono with tasuki pointing at the door with a big smile, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono crying comically, waterfall tears, japanese room, shouji, tatami, sunlight, dynamic, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "cover_b_1.jpg",
+   "id": "cover_b",
+   "seed": 33016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, young wife in red kimono with tasuki pointing at the door with a big smile, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono crying comically, waterfall tears, japanese room, shouji, tatami, sunlight, dynamic, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese man and woman in traditional clothing"
+  },
+  {
+   "file": "cover_b_2.jpg",
+   "id": "cover_b",
+   "seed": 33017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, young wife in red kimono with tasuki pointing at the door with a big smile, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono crying comically, waterfall tears, japanese room, shouji, tatami, sunlight, dynamic, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler and sumo robe"
+  },
+  {
+   "file": "cover_b_3.jpg",
+   "id": "cover_b",
+   "seed": 33018,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, young wife in red kimono with tasuki pointing at the door with a big smile, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono crying comically, waterfall tears, japanese room, shouji, tatami, sunlight, dynamic, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "red kimono"
+  },
+  {
+   "file": "cover_b_4.jpg",
+   "id": "cover_b",
+   "seed": 33019,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, young wife in red kimono with tasuki pointing at the door with a big smile, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono crying comically, waterfall tears, japanese room, shouji, tatami, sunlight, dynamic, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "cover_b_5.jpg",
+   "id": "cover_b",
+   "seed": 33020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1girl 1boy, young wife in red kimono with tasuki pointing at the door with a big smile, her husband plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono crying comically, waterfall tears, japanese room, shouji, tatami, sunlight, dynamic, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Waterfall"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 33020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterflies"
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 33021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple butterfly, purple kimono"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 33022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 33023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple hair"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 33024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterflies"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 33025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 33030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple hair, purple kimono"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 33031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly eyes"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 33032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly design"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 33033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 33034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple hair, purple kimono"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 33035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly patterns"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 33040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple kimono"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 33041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly patterns"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 33042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly patterns"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 33043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterflies"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 33044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterflies"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 33045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, butterfly pattern, kimono"
+  },
+  {
+   "file": "wedding_0.jpg",
+   "id": "wedding",
+   "seed": 33050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl 1boy, japanese wedding, smiling bride in white shiromuku kimono and white wataboshi hood, kind groom with chonmage topknot in black montsuki haori, sitting side by side, happy, sake cups, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tea cup"
+  },
+  {
+   "file": "wedding_1.jpg",
+   "id": "wedding",
+   "seed": 33051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl 1boy, japanese wedding, smiling bride in white shiromuku kimono and white wataboshi hood, kind groom with chonmage topknot in black montsuki haori, sitting side by side, happy, sake cups, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tea cups"
+  },
+  {
+   "file": "wedding_2.jpg",
+   "id": "wedding",
+   "seed": 33052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl 1boy, japanese wedding, smiling bride in white shiromuku kimono and white wataboshi hood, kind groom with chonmage topknot in black montsuki haori, sitting side by side, happy, sake cups, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese couple in traditional clothing"
+  },
+  {
+   "file": "wedding_3.jpg",
+   "id": "wedding",
+   "seed": 33053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl 1boy, japanese wedding, smiling bride in white shiromuku kimono and white wataboshi hood, kind groom with chonmage topknot in black montsuki haori, sitting side by side, happy, sake cups, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "wedding_4.jpg",
+   "id": "wedding",
+   "seed": 33054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl 1boy, japanese wedding, smiling bride in white shiromuku kimono and white wataboshi hood, kind groom with chonmage topknot in black montsuki haori, sitting side by side, happy, sake cups, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "wedding_5.jpg",
+   "id": "wedding",
+   "seed": 33055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl 1boy, japanese wedding, smiling bride in white shiromuku kimono and white wataboshi hood, kind groom with chonmage topknot in black montsuki haori, sitting side by side, happy, sake cups, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese couple in kimono"
+  },
+  {
+   "file": "bugyo_0.jpg",
+   "id": "bugyo",
+   "seed": 33060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, stern angry glare, pointing finger at viewer, scolding, magistrate office, japanese room, shouji, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and robe"
+  },
+  {
+   "file": "bugyo_1.jpg",
+   "id": "bugyo",
+   "seed": 33061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, stern angry glare, pointing finger at viewer, scolding, magistrate office, japanese room, shouji, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and kimono"
+  },
+  {
+   "file": "bugyo_2.jpg",
+   "id": "bugyo",
+   "seed": 33062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, stern angry glare, pointing finger at viewer, scolding, magistrate office, japanese room, shouji, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and kimono"
+  },
+  {
+   "file": "bugyo_3.jpg",
+   "id": "bugyo",
+   "seed": 33063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, stern angry glare, pointing finger at viewer, scolding, magistrate office, japanese room, shouji, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and kimono"
+  },
+  {
+   "file": "bugyo_4.jpg",
+   "id": "bugyo",
+   "seed": 33064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, stern angry glare, pointing finger at viewer, scolding, magistrate office, japanese room, shouji, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and robe"
+  },
+  {
+   "file": "bugyo_5.jpg",
+   "id": "bugyo",
+   "seed": 33065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, stern angry glare, pointing finger at viewer, scolding, magistrate office, japanese room, shouji, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and robe"
+  },
+  {
+   "file": "bugyo_6.jpg",
+   "id": "bugyo",
+   "seed": 33066,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, stern angry glare, pointing finger at viewer, scolding, magistrate office, japanese room, shouji, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword"
+  },
+  {
+   "file": "bugyo_7.jpg",
+   "id": "bugyo",
+   "seed": 33067,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "katana sheathed at left hip, hand on sword hilt, 1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, silver-white hair in a high ponytail, sharp blue eyes, stern cool expression, white kimono and dark navy hakama, stern angry glare, pointing finger at viewer, scolding, magistrate office, japanese room, shouji, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "sword and kimono"
+  },
+  {
+   "file": "husband_0.jpg",
+   "id": "husband",
+   "seed": 33070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, shocked, despair, pale, sweating, open mouth, hands on head, comedy, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler"
+  },
+  {
+   "file": "husband_1.jpg",
+   "id": "husband",
+   "seed": 33071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, shocked, despair, pale, sweating, open mouth, hands on head, comedy, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler"
+  },
+  {
+   "file": "husband_2.jpg",
+   "id": "husband",
+   "seed": 33072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, shocked, despair, pale, sweating, open mouth, hands on head, comedy, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Egg"
+  },
+  {
+   "file": "husband_3.jpg",
+   "id": "husband",
+   "seed": 33073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, shocked, despair, pale, sweating, open mouth, hands on head, comedy, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in a robe"
+  },
+  {
+   "file": "husband_4.jpg",
+   "id": "husband",
+   "seed": 33074,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, shocked, despair, pale, sweating, open mouth, hands on head, comedy, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in a green robe."
+  },
+  {
+   "file": "husband_5.jpg",
+   "id": "husband",
+   "seed": 33075,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, shocked, despair, pale, sweating, open mouth, hands on head, comedy, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler"
+  },
+  {
+   "file": "run_0.jpg",
+   "id": "run",
+   "seed": 33080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, young japanese wife in plain blue cotton kimono running toward a big wooden japanese buddhist temple gate, determined face, from side, holding sleeve, stone steps, green trees, blue sky, buddhist temple, sanmon gate, full body, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green skirt and white kimono"
+  },
+  {
+   "file": "run_1.jpg",
+   "id": "run",
+   "seed": 33081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, young japanese wife in plain blue cotton kimono running toward a big wooden japanese buddhist temple gate, determined face, from side, holding sleeve, stone steps, green trees, blue sky, buddhist temple, sanmon gate, full body, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Blue-haired girl in traditional dress"
+  },
+  {
+   "file": "run_2.jpg",
+   "id": "run",
+   "seed": 33082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, young japanese wife in plain blue cotton kimono running toward a big wooden japanese buddhist temple gate, determined face, from side, holding sleeve, stone steps, green trees, blue sky, buddhist temple, sanmon gate, full body, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "run_3.jpg",
+   "id": "run",
+   "seed": 33083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, young japanese wife in plain blue cotton kimono running toward a big wooden japanese buddhist temple gate, determined face, from side, holding sleeve, stone steps, green trees, blue sky, buddhist temple, sanmon gate, full body, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Shinto shrine"
+  },
+  {
+   "file": "run_4.jpg",
+   "id": "run",
+   "seed": 33084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, young japanese wife in plain blue cotton kimono running toward a big wooden japanese buddhist temple gate, determined face, from side, holding sleeve, stone steps, green trees, blue sky, buddhist temple, sanmon gate, full body, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue pants and shirt"
+  },
+  {
+   "file": "run_5.jpg",
+   "id": "run",
+   "seed": 33085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, young japanese wife in plain blue cotton kimono running toward a big wooden japanese buddhist temple gate, determined face, from side, holding sleeve, stone steps, green trees, blue sky, buddhist temple, sanmon gate, full body, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Torii gate"
+  },
+  {
+   "file": "run_6.jpg",
+   "id": "run",
+   "seed": 33086,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, young japanese wife in plain blue cotton kimono running toward a big wooden japanese buddhist temple gate, determined face, from side, holding sleeve, stone steps, green trees, blue sky, buddhist temple, sanmon gate, full body, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue kimono"
+  },
+  {
+   "file": "run_7.jpg",
+   "id": "run",
+   "seed": 33087,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, young japanese wife in plain blue cotton kimono running toward a big wooden japanese buddhist temple gate, determined face, from side, holding sleeve, stone steps, green trees, blue sky, buddhist temple, sanmon gate, full body, motion lines, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue kimono"
+  },
+  {
+   "file": "leave_0.jpg",
+   "id": "leave",
+   "seed": 33090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, cheerful young japanese woman walking away from a house carrying a furoshiki cloth bundle on her back, waving goodbye, refreshed big smile, plain green cotton kimono, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, full body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono"
+  },
+  {
+   "file": "leave_1.jpg",
+   "id": "leave",
+   "seed": 33091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, cheerful young japanese woman walking away from a house carrying a furoshiki cloth bundle on her back, waving goodbye, refreshed big smile, plain green cotton kimono, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, full body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono"
+  },
+  {
+   "file": "leave_2.jpg",
+   "id": "leave",
+   "seed": 33092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, cheerful young japanese woman walking away from a house carrying a furoshiki cloth bundle on her back, waving goodbye, refreshed big smile, plain green cotton kimono, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, full body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono"
+  },
+  {
+   "file": "leave_3.jpg",
+   "id": "leave",
+   "seed": 33093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, cheerful young japanese woman walking away from a house carrying a furoshiki cloth bundle on her back, waving goodbye, refreshed big smile, plain green cotton kimono, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, full body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono"
+  },
+  {
+   "file": "leave_4.jpg",
+   "id": "leave",
+   "seed": 33094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, cheerful young japanese woman walking away from a house carrying a furoshiki cloth bundle on her back, waving goodbye, refreshed big smile, plain green cotton kimono, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, full body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono"
+  },
+  {
+   "file": "leave_5.jpg",
+   "id": "leave",
+   "seed": 33095,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, solo, cheerful young japanese woman walking away from a house carrying a furoshiki cloth bundle on her back, waving goodbye, refreshed big smile, plain green cotton kimono, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, full body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Green kimono"
+  }
+ ],
+ "sec": 1802.70272231102
+}
