@@ -2,7 +2,7 @@ name: 世界の泣ける実話（本編とティザーを作る）
 on:
   workflow_dispatch:
     inputs:
-      no:
+      ep:
         description: "話の番号（例 001）"
         default: "001"
 permissions:
@@ -33,7 +33,7 @@ jobs:
           VOICEVOX_URL: http://127.0.0.1:50021
         run: |
           mkdir -p out
-          N=${{ inputs.no }}
+          N=${{ inputs.ep }}
           python3 make_edo3.py story/s${N}_teaser.json out/s${N}_teaser.mp4
           python3 make_story_long.py story/s${N}_long.json out/s${N}_long.mp4
           python3 make_thumb.py long story/s${N}_thumb_long.json out/s${N}_long_thumb.jpg
