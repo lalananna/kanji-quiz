@@ -177,9 +177,9 @@
   ],
   "focus": [
    0.5,
-   0.5
+   0.7
   ],
-  "zoom": 1.0
+  "zoom": 1.3
  },
  "pick": {},
  "pick_from": {
@@ -188,9 +188,9 @@
   "letter": "穂積重遠『離縁状と縁切寺』1942年の三行半の写真（commons・PD）",
   "letter2": "同じ写真を edo_frame2",
   "wedding": "edo-ep033d wedding_1",
-  "bugyo": "edo-ep033d bugyo_5（L_samurai）",
+  "bugyo": "edo-ep033d bugyo_5（L_samurai）（edo_fit 0.85 で顔を下げた）",
   "girl_shocked": "edo-ep033d girl_shocked_0",
-  "run": "edo-ep033d run_7",
+  "run": "edo-ep033d run_7（edo_pick で人物を切り出し）",
   "husband": "edo-ep033d husband_1",
   "leave": "edo-ep033d leave_1",
   "girl_wave": "edo-ep033d girl_wave_2"
