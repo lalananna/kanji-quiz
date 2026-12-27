@@ -1,0 +1,483 @@
+{
+ "no": 1,
+ "series": "世界の泣ける実話",
+ "title": "95年後の恩返し　エルトゥールル号とトルコ航空の奇跡",
+ "format": "long",
+ "bgm": "emotional",
+ "ai_dir": "story/ai/s001",
+ "tagline": "本当にあった、世界の感動する歴史の話をお届けします。",
+ "next": "次の実話も準備中",
+ "hashtags": "#歴史 #感動 #実話 #エルトゥールル号 #トルコ #世界の泣ける実話",
+ "sources": {
+  "cao1": {
+   "name": "内閣府 防災情報「エルトゥールル号事件」（広報ぼうさい 76号）",
+   "url": "https://www.bousai.go.jp/kohou/kouhoubousai/h26/76/past.html"
+  },
+  "cao2": {
+   "name": "内閣府『災害教訓の継承に関する専門調査会報告書 1890エルトゥールル号事件』",
+   "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/rep/1890_ertugrul_jiken/"
+  },
+  "cao3": {
+   "name": "内閣府 広報誌 災害史に学ぶ（エルトゥールル号）",
+   "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/pdf/kouhou034_16-17.pdf"
+  },
+  "mofa1": {
+   "name": "外務省 外交史料館 Q&A（明治期）",
+   "url": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/qa/meiji_04.html"
+  },
+  "mofa2": {
+   "name": "外務省 外交史料館 特別展示（日本・トルコ）",
+   "url": "https://www.mofa.go.jp/mofaj/ms/da/page22_001052.html"
+  },
+  "wakayama": {
+   "name": "和歌山県教育委員会『樫野埼灯台・官舎及びエルトゥールル号事件に関する調査研究報告書』",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/bunkazaihoukokusho_d/fil/egouhoukokusho.pdf"
+  },
+  "nippon": {
+   "name": "nippon.com「エルトゥールル号遭難事件から125年」",
+   "url": "https://www.nippon.com/ja/behind/l00127/"
+  },
+  "jrc": {
+   "name": "日本赤十字社 愛媛県支部 資料",
+   "url": "https://www.jrc.or.jp/chapter/ehime/pdf/20220218-6821fd0d64697a168fb4c8855e374c5262d6966e.pdf"
+  },
+  "emb": {
+   "name": "在イスタンブール日本国総領事館（スヨルジュ機長について）",
+   "url": "https://www.istanbul.tr.emb-japan.go.jp/consulate_j/gyoji/pdf/pilot20130225.pdf"
+  },
+  "iwate": {
+   "name": "岩手県国際交流協会 海外ネットワーク通信（トルコ）",
+   "url": "https://iwate-ia.or.jp/cms/media/others/overseas_network/Turkey%20pilot's%20funeral.pdf"
+  },
+  "thy": {
+   "name": "Turkish Airlines Press Release（KUSHIMOTO 特別便）",
+   "url": "https://www.turkishairlines.com/en-us/press-room/featured-news/press-release-2/"
+  }
+ },
+ "lines": [
+  {
+   "say": "1985年、戦争のまっただ中の空港に、日本人215人が取り残されていました。",
+   "shots": [
+    "tehran_airport"
+   ],
+   "sources": [
+    "cao1",
+    "thy"
+   ]
+  },
+  {
+   "say": "助けに来たのは、日本の飛行機ではありません。トルコの飛行機でした。",
+   "shots": [
+    "thy_plane"
+   ],
+   "sources": [
+    "cao1",
+    "emb"
+   ]
+  },
+  {
+   "say": "なぜトルコは、危険をおかしてまで日本人を救ったのか。",
+   "shots": [
+    "plane_sky"
+   ],
+   "sources": []
+  },
+  {
+   "say": "その答えは、95年前、和歌山の小さな島で起きた、ある夜の出来事にありました。",
+   "shots": [
+    "island_night"
+   ],
+   "sources": [
+    "cao1"
+   ]
+  },
+  {
+   "say": "1889年、オスマン帝国、今のトルコから、一隻の軍艦が日本へ向かいました。",
+   "shots": [
+    "ship_depart"
+   ],
+   "sources": [
+    "mofa2"
+   ],
+   "chapter": "第1章　はるばる日本へ",
+   "voice": "千八百八十九年、オスマン帝国、今のトルコから、一隻の軍艦が日本へ向かいました。"
+  },
+  {
+   "say": "船の名前は、エルトゥールル号。トルコから日本へ来た、初めての使節団です。",
+   "shots": [
+    "ship_sea"
+   ],
+   "sources": [
+    "mofa2"
+   ]
+  },
+  {
+   "say": "当時、日本もトルコも、欧米の国々との不平等な条約に苦しんでいました。",
+   "shots": [
+    "meiji_tokyo"
+   ],
+   "sources": [
+    "nippon"
+   ]
+  },
+  {
+   "say": "遠く離れた二つの国が、手を取り合おうとしていたのです。",
+   "shots": [
+    "handshake"
+   ],
+   "sources": [
+    "nippon"
+   ]
+  },
+  {
+   "say": "使節団は、明治天皇に会い、大切な役目を果たしました。",
+   "shots": [
+    "palace"
+   ],
+   "sources": [
+    "wakayama"
+   ]
+  },
+  {
+   "say": "そして1890年9月、ふるさとへ帰る航海に出ます。",
+   "shots": [
+    "ship_leave_yokohama"
+   ],
+   "sources": [
+    "mofa1"
+   ],
+   "voice": "そして千八百九十年九月、ふるさとへ帰る航海に出ます。"
+  },
+  {
+   "say": "ところが、船は途中で、北へ進む台風に巻きこまれてしまいます。",
+   "shots": [
+    "typhoon"
+   ],
+   "sources": [
+    "cao3"
+   ],
+   "chapter": "第2章　嵐の夜"
+  },
+  {
+   "say": "9月16日の夜。和歌山県の紀伊大島、樫野埼の沖。",
+   "shots": [
+    "night_sea_cliff"
+   ],
+   "sources": [
+    "cao2",
+    "cao3"
+   ],
+   "voice": "九月十六日の夜。和歌山県の紀伊大島、かしのざきの沖。"
+  },
+  {
+   "say": "激しい波に押されて、船は岩にぶつかりました。",
+   "shots": [
+    "ship_rocks"
+   ],
+   "sources": [
+    "cao3",
+    "nippon"
+   ]
+  },
+  {
+   "say": "機関が爆発し、船は二つに割れて、沈んでいきました。",
+   "shots": [
+    "ship_sink"
+   ],
+   "sources": [
+    "nippon",
+    "cao3"
+   ]
+  },
+  {
+   "say": "500人をこえる乗組員が、帰らぬ人となりました。",
+   "shots": [
+    "lantern_sea"
+   ],
+   "sources": [
+    "cao2",
+    "nippon"
+   ],
+   "voice": "五百人をこえる乗組員が、帰らぬ人となりました。"
+  },
+  {
+   "say": "真っ暗な海から、なんとか岸にたどり着いた人たちがいました。",
+   "shots": [
+    "survivor_shore"
+   ],
+   "sources": [
+    "cao3"
+   ],
+   "chapter": "第3章　灯台の灯り"
+  },
+  {
+   "say": "彼らは、灯台の灯りをたよりに、けわしい崖をよじ登りました。",
+   "shots": [
+    "cliff_lighthouse"
+   ],
+   "sources": [
+    "cao3"
+   ]
+  },
+  {
+   "say": "灯台で働いていた人たちは、すぐに手当てをして、村へ知らせを走らせます。",
+   "shots": [
+    "lighthouse_keeper"
+   ],
+   "sources": [
+    "cao1",
+    "cao3"
+   ]
+  },
+  {
+   "say": "知らせを受けた村長は、医者を集め、村じゅうの人に呼びかけました。",
+   "shots": [
+    "village_chief"
+   ],
+   "sources": [
+    "cao3"
+   ]
+  },
+  {
+   "say": "村人たちは、けが人を戸板やカゴに乗せて、運びました。",
+   "shots": [
+    "carry_door"
+   ],
+   "sources": [
+    "cao1"
+   ]
+  },
+  {
+   "say": "着るものを持ち寄り、サツマイモや卵、そして大切なニワトリまで差し出しました。",
+   "shots": [
+    "village_food"
+   ],
+   "sources": [
+    "cao1"
+   ],
+   "voice": "着るものを持ち寄り、サツマイモや卵、そして大切なニワトリまで、差し出しました。"
+  },
+  {
+   "say": "冷えきった体を、村人が自分の体で温めた、とも言われています。",
+   "shots": [
+    "warm_hug"
+   ],
+   "sources": [
+    "cao1"
+   ]
+  },
+  {
+   "say": "こうして、69人の命が助かりました。",
+   "shots": [
+    "survivors_smile"
+   ],
+   "sources": [
+    "cao2",
+    "cao3"
+   ],
+   "voice": "こうして、六十九人の命が助かりました。"
+  },
+  {
+   "say": "生き残った人たちは、手厚い治療を受けました。",
+   "shots": [
+    "hospital"
+   ],
+   "sources": [
+    "jrc"
+   ],
+   "chapter": "第4章　祖国へ"
+  },
+  {
+   "say": "そして日本の軍艦、比叡と金剛に乗って、トルコへ送り届けられたのです。",
+   "shots": [
+    "warships"
+   ],
+   "sources": [
+    "mofa1",
+    "cao1"
+   ],
+   "voice": "そして日本の軍艦、ひえいと、こんごうに乗って、トルコへ送り届けられたのです。"
+  },
+  {
+   "say": "島の人たちは、その後も海を探し、亡くなった人たちを丁寧に葬りました。",
+   "shots": [
+    "burial"
+   ],
+   "sources": [
+    "cao1",
+    "jrc"
+   ]
+  },
+  {
+   "say": "今も樫野埼では、5年ごとに慰霊祭が開かれています。",
+   "shots": [
+    "memorial"
+   ],
+   "sources": [
+    "jrc"
+   ],
+   "voice": "今もかしのざきでは、五年ごとに慰霊祭が開かれています。"
+  },
+  {
+   "say": "帰国した人たちは、この島で受けた優しさを、トルコで語り伝えました。",
+   "shots": [
+    "storyteller"
+   ],
+   "sources": [
+    "cao1"
+   ]
+  },
+  {
+   "say": "時は流れて1985年。イランとイラクの戦争が、激しさを増していました。",
+   "shots": [
+    "war_city"
+   ],
+   "sources": [
+    "cao1"
+   ],
+   "chapter": "第5章　95年後",
+   "voice": "時は流れて千九百八十五年。イランとイラクの戦争が、激しさを増していました。"
+  },
+  {
+   "say": "イラクは、期限をすぎたらイランの空を飛ぶ飛行機は攻撃すると宣言します。",
+   "shots": [
+    "countdown"
+   ],
+   "sources": [
+    "cao1"
+   ]
+  },
+  {
+   "say": "外国人たちは、自分の国の飛行機で次々と脱出していきました。",
+   "shots": [
+    "foreigners_leave"
+   ],
+   "sources": [
+    "cao1"
+   ]
+  },
+  {
+   "say": "でも、日本からの救援機は、来ることができませんでした。",
+   "shots": [
+    "empty_runway"
+   ],
+   "sources": [
+    "iwate"
+   ]
+  },
+  {
+   "say": "日本の大使は、トルコの大使に、助けを求めました。",
+   "shots": [
+    "ambassadors"
+   ],
+   "sources": [
+    "iwate"
+   ]
+  },
+  {
+   "say": "そのとき返ってきたのが、この言葉だったといいます。",
+   "shots": [
+    "ambassador_reply"
+   ],
+   "sources": [
+    "iwate",
+    "cao1"
+   ]
+  },
+  {
+   "say": "「エルトゥールル号のとき、日本人がしてくれたことを、トルコの人は今も忘れていません」",
+   "shots": [
+    "flashback_village"
+   ],
+   "sources": [
+    "cao1"
+   ]
+  },
+  {
+   "say": "トルコ航空の乗員は、危険を知りながら自ら手を挙げ、テヘランへ飛びました。",
+   "shots": [
+    "crew_volunteer"
+   ],
+   "sources": [
+    "emb"
+   ]
+  },
+  {
+   "say": "空港にいた215人の日本人は、全員が無事に脱出しました。",
+   "shots": [
+    "boarding"
+   ],
+   "sources": [
+    "cao1",
+    "thy"
+   ],
+   "voice": "空港にいた二百十五人の日本人は、全員が無事に脱出しました。"
+  },
+  {
+   "say": "期限まで、残りおよそ1時間。ぎりぎりの救出でした。",
+   "shots": [
+    "plane_sunset"
+   ],
+   "sources": [
+    "cao1"
+   ],
+   "voice": "期限まで、残りおよそ一時間。ぎりぎりの救出でした。"
+  },
+  {
+   "say": "このとき機長を務めたオルハン・スヨルジュさんは、のちに日本から勲章を贈られました。",
+   "shots": [
+    "pilot"
+   ],
+   "sources": [
+    "emb"
+   ],
+   "chapter": "第6章　つながる恩"
+  },
+  {
+   "say": "2015年には、この二つの出来事が、日本とトルコの合作映画になりました。",
+   "shots": [
+    "cinema"
+   ],
+   "sources": [
+    "nippon",
+    "thy"
+   ],
+   "voice": "二千十五年には、この二つの出来事が、日本とトルコの合作映画になりました。"
+  },
+  {
+   "say": "その年、トルコ航空は、クシモトと名づけた飛行機を日本へ飛ばしています。",
+   "shots": [
+    "kushimoto_plane"
+   ],
+   "sources": [
+    "thy"
+   ]
+  },
+  {
+   "say": "95年前、名もない島の人たちが、見知らぬ人に差しのべた手。",
+   "shots": [
+    "island_dawn"
+   ],
+   "sources": [
+    "cao1"
+   ],
+   "voice": "九十五年前、名もない島の人たちが、見知らぬ人に差しのべた手。"
+  },
+  {
+   "say": "その優しさは、時をこえて、海をこえて、ちゃんと返ってきたのです。",
+   "shots": [
+    "two_flags"
+   ],
+   "sources": [
+    "cao1"
+   ]
+  },
+  {
+   "say": "このチャンネルでは、世界の本当にあった感動の歴史を届けています。チャンネル登録で、また会いましょう。",
+   "shots": [
+    "ending"
+   ],
+   "sources": []
+  }
+ ]
+}

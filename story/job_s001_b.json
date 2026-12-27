@@ -1,0 +1,414 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone",
+ "delete_before": [],
+ "slug": "story-s001-b",
+ "items": [
+  {
+   "id": "survivors_smile",
+   "n": 2,
+   "seed": 30154,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman navy sailors in dark blue uniforms and red fez hats, bandaged survivors smiling gratefully at japanese villagers in a farmhouse, morning sunlight",
+   "expect": [
+    "people",
+    "men",
+    "smiling"
+   ]
+  },
+  {
+   "id": "hospital",
+   "n": 2,
+   "seed": 30161,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, red cross nurses in white uniforms caring for ottoman navy sailors in dark blue uniforms and red fez hats, in hospital beds, bright ward",
+   "expect": [
+    "hospital",
+    "nurse",
+    "bed",
+    "people"
+   ]
+  },
+  {
+   "id": "warships",
+   "n": 2,
+   "seed": 30168,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, two 1890 japanese navy wooden warships with masts and funnels sailing side by side on the ocean, rising sun flag, sunny, wide shot",
+   "expect": [
+    "ship",
+    "ships",
+    "boat",
+    "warship"
+   ]
+  },
+  {
+   "id": "burial",
+   "n": 2,
+   "seed": 30175,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese villagers bowing their heads at simple wooden grave markers on a green hill by the sea, quiet, wide shot",
+   "expect": [
+    "grave",
+    "cemetery",
+    "people",
+    "hill"
+   ]
+  },
+  {
+   "id": "memorial",
+   "n": 2,
+   "seed": 30182,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, stone memorial monument on a green seaside cliff with flowers, japanese and turkish flags, blue sky, wide shot",
+   "expect": [
+    "monument",
+    "memorial",
+    "flags",
+    "stone"
+   ]
+  },
+  {
+   "id": "storyteller",
+   "n": 2,
+   "seed": 30189,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman sailor telling a story to children and family in an istanbul home, warm lamplight, cozy",
+   "expect": [
+    "people",
+    "family",
+    "room",
+    "children"
+   ]
+  },
+  {
+   "id": "war_city",
+   "n": 2,
+   "seed": 30196,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s middle eastern city skyline with distant smoke rising, dusk, tense mood, wide shot, no fire close-up",
+   "expect": [
+    "city",
+    "skyline",
+    "smoke"
+   ]
+  },
+  {
+   "id": "countdown",
+   "n": 2,
+   "seed": 30203,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a 1980s analog wall clock in an airport, ticking, dramatic lighting",
+   "expect": [
+    "clock"
+   ]
+  },
+  {
+   "id": "foreigners_leave",
+   "n": 2,
+   "seed": 30210,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airport tarmac, foreign travelers with luggage hurrying up the stairs of a passenger jet, daytime",
+   "expect": [
+    "airplane",
+    "plane",
+    "people",
+    "airport"
+   ]
+  },
+  {
+   "id": "empty_runway",
+   "n": 2,
+   "seed": 30217,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, empty airport runway at dusk with no airplanes, japanese businessmen looking at the sky through a terminal window, back view",
+   "expect": [
+    "runway",
+    "airport",
+    "window",
+    "people"
+   ]
+  },
+  {
+   "id": "ambassadors",
+   "n": 2,
+   "seed": 30224,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s embassy office, japanese diplomat in a suit earnestly talking with a turkish diplomat in a suit across a desk, flags in background",
+   "expect": [
+    "office",
+    "men",
+    "desk",
+    "people"
+   ]
+  },
+  {
+   "id": "ambassador_reply",
+   "n": 2,
+   "seed": 30231,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s turkish diplomat in a suit smiling warmly and nodding, office with turkish flag, close-up",
+   "expect": [
+    "man",
+    "person",
+    "smiling"
+   ]
+  },
+  {
+   "id": "flashback_village",
+   "n": 2,
+   "seed": 30238,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, sepia toned memory of japanese villagers carrying a foreign sailor on a stretcher, soft glow, nostalgic",
+   "expect": [
+    "people",
+    "men",
+    "stretcher",
+    "carrying"
+   ]
+  },
+  {
+   "id": "crew_volunteer",
+   "n": 2,
+   "seed": 30245,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airline flight crew pilots and flight attendants in uniforms raising their hands to volunteer in a briefing room",
+   "expect": [
+    "people",
+    "crew",
+    "room",
+    "pilots"
+   ]
+  },
+  {
+   "id": "boarding",
+   "n": 2,
+   "seed": 30252,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s japanese families and businessmen boarding a passenger jet by stairs on the tarmac, relief, evening light",
+   "expect": [
+    "airplane",
+    "plane",
+    "people",
+    "stairs"
+   ]
+  },
+  {
+   "id": "plane_sunset",
+   "n": 2,
+   "seed": 30259,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, taking off into an orange sunset sky, silhouette, wide shot",
+   "expect": [
+    "airplane",
+    "plane",
+    "jet",
+    "aircraft"
+   ]
+  },
+  {
+   "id": "pilot",
+   "n": 2,
+   "seed": 30266,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s airline captain in uniform standing proudly in a cockpit doorway, gentle smile, middle-aged man",
+   "expect": [
+    "pilot",
+    "man",
+    "cockpit"
+   ]
+  },
+  {
+   "id": "cinema",
+   "n": 2,
+   "seed": 30273,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, movie theater audience watching a film about a ship at sea on the big screen, back view, warm light",
+   "expect": [
+    "theater",
+    "cinema",
+    "screen",
+    "audience"
+   ]
+  },
+  {
+   "id": "kushimoto_plane",
+   "n": 2,
+   "seed": 30280,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, landing at a japanese airport, cabin crew waving japanese and turkish flags at the stairs, daytime",
+   "expect": [
+    "airplane",
+    "plane",
+    "flags",
+    "people"
+   ]
+  },
+  {
+   "id": "island_dawn",
+   "n": 2,
+   "seed": 30287,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, small japanese island with a white lighthouse at sunrise, calm sea, beautiful, wide shot",
+   "expect": [
+    "lighthouse",
+    "island",
+    "sea"
+   ]
+  },
+  {
+   "id": "two_flags",
+   "n": 2,
+   "seed": 30294,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, japanese flag and turkish flag waving side by side in the wind against a blue sky, sunlight",
+   "expect": [
+    "flag",
+    "flags"
+   ]
+  },
+  {
+   "id": "ending",
+   "n": 2,
+   "seed": 30301,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm ocean horizon at sunrise with gentle waves, hopeful, wide shot",
+   "expect": [
+    "sea",
+    "ocean",
+    "sunrise"
+   ]
+  },
+  {
+   "id": "v_airport",
+   "n": 2,
+   "seed": 31000,
+   "w": 832,
+   "h": 1216,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s crowded airport terminal, japanese businessmen and families with suitcases waiting anxiously, departure board, tense, daytime",
+   "expect": [
+    "airport",
+    "terminal",
+    "people",
+    "crowd"
+   ]
+  },
+  {
+   "id": "v_countdown",
+   "n": 2,
+   "seed": 31007,
+   "w": 832,
+   "h": 1216,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, close-up of a 1980s analog wall clock in an airport, ticking, dramatic lighting",
+   "expect": [
+    "clock"
+   ]
+  },
+  {
+   "id": "v_empty_runway",
+   "n": 2,
+   "seed": 31014,
+   "w": 832,
+   "h": 1216,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, empty airport runway at dusk with no airplanes, japanese businessmen looking at the sky through a terminal window, back view",
+   "expect": [
+    "runway",
+    "airport",
+    "window",
+    "people"
+   ]
+  },
+  {
+   "id": "v_plane",
+   "n": 2,
+   "seed": 31021,
+   "w": 832,
+   "h": 1216,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, parked on a desert airport runway, mountains in distance, sunlight",
+   "expect": [
+    "airplane",
+    "plane",
+    "jet",
+    "aircraft",
+    "airliner"
+   ]
+  },
+  {
+   "id": "v_boarding",
+   "n": 2,
+   "seed": 31028,
+   "w": 832,
+   "h": 1216,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s japanese families and businessmen boarding a passenger jet by stairs on the tarmac, relief, evening light",
+   "expect": [
+    "airplane",
+    "plane",
+    "people",
+    "stairs"
+   ]
+  },
+  {
+   "id": "v_question",
+   "n": 2,
+   "seed": 31035,
+   "w": 832,
+   "h": 1216,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s japanese man in a suit looking up at the sky in wonder, airport window, close-up",
+   "expect": [
+    "man",
+    "person",
+    "window"
+   ]
+  },
+  {
+   "id": "v_storm_ship",
+   "n": 2,
+   "seed": 31042,
+   "w": 832,
+   "h": 1216,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, in a violent typhoon, huge waves, dark clouds, rain, lightning, wide shot",
+   "expect": [
+    "ship",
+    "boat",
+    "storm"
+   ]
+  },
+  {
+   "id": "v_lighthouse",
+   "n": 2,
+   "seed": 31049,
+   "w": 832,
+   "h": 1216,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, small rocky island with a white stone lighthouse at night, its beam over dark stormy sea, wide shot",
+   "expect": [
+    "lighthouse"
+   ]
+  }
+ ]
+}

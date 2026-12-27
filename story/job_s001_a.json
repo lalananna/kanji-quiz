@@ -1,0 +1,311 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "scheduler": "euler_a",
+ "steps": 28,
+ "cfg": 5.0,
+ "wait": 5400,
+ "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone",
+ "delete_before": [],
+ "slug": "story-s001-a",
+ "items": [
+  {
+   "id": "tehran_airport",
+   "n": 2,
+   "seed": 30000,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1980s crowded airport terminal, japanese businessmen and families with suitcases waiting anxiously, departure board, tense, daytime",
+   "expect": [
+    "airport",
+    "terminal",
+    "people",
+    "crowd"
+   ]
+  },
+  {
+   "id": "thy_plane",
+   "n": 2,
+   "seed": 30007,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, parked on a desert airport runway, mountains in distance, sunlight",
+   "expect": [
+    "airplane",
+    "plane",
+    "jet",
+    "aircraft",
+    "airliner"
+   ]
+  },
+  {
+   "id": "plane_sky",
+   "n": 2,
+   "seed": 30014,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, white wide-body passenger jet airliner with red tail, 1980s, flying in blue sky above clouds, side view",
+   "expect": [
+    "airplane",
+    "plane",
+    "jet",
+    "aircraft"
+   ]
+  },
+  {
+   "id": "island_night",
+   "n": 2,
+   "seed": 30021,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, small rocky island with a white stone lighthouse at night, its beam over dark stormy sea, wide shot",
+   "expect": [
+    "lighthouse"
+   ]
+  },
+  {
+   "id": "ship_depart",
+   "n": 2,
+   "seed": 30028,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, departing from istanbul harbor with mosques and minarets on the shore, sunny, wide shot",
+   "expect": [
+    "ship",
+    "boat"
+   ]
+  },
+  {
+   "id": "ship_sea",
+   "n": 2,
+   "seed": 30035,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, sailing on calm blue ocean, sails and smoke, sunny, wide shot",
+   "expect": [
+    "ship",
+    "boat"
+   ]
+  },
+  {
+   "id": "meiji_tokyo",
+   "n": 2,
+   "seed": 30042,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, tokyo street with western style brick buildings and rickshaws, people in kimono, daytime, wide shot",
+   "expect": [
+    "street",
+    "city",
+    "town"
+   ]
+  },
+  {
+   "id": "handshake",
+   "n": 2,
+   "seed": 30049,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, close-up of a japanese official's hand and an ottoman officer's hand in a firm handshake, formal uniforms, warm light",
+   "expect": [
+    "handshake",
+    "hands",
+    "shaking"
+   ]
+  },
+  {
+   "id": "palace",
+   "n": 2,
+   "seed": 30056,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, ottoman navy sailors in dark blue uniforms and red fez hats, envoys bowing in a grand japanese palace hall, formal ceremony, no faces visible, from behind",
+   "expect": [
+    "hall",
+    "palace",
+    "room",
+    "ceremony",
+    "people"
+   ]
+  },
+  {
+   "id": "ship_leave_yokohama",
+   "n": 2,
+   "seed": 30063,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, leaving a japanese port in late summer, gray clouds gathering on horizon, wide shot",
+   "expect": [
+    "ship",
+    "boat"
+   ]
+  },
+  {
+   "id": "typhoon",
+   "n": 2,
+   "seed": 30070,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, in a violent typhoon, huge waves, dark clouds, rain, lightning, wide shot",
+   "expect": [
+    "ship",
+    "boat",
+    "storm"
+   ]
+  },
+  {
+   "id": "night_sea_cliff",
+   "n": 2,
+   "seed": 30077,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, steep sea cliffs at night in a storm, giant waves crashing on rocks, lighthouse beam above, wide shot",
+   "expect": [
+    "cliff",
+    "sea",
+    "waves",
+    "rocks",
+    "lighthouse"
+   ]
+  },
+  {
+   "id": "ship_rocks",
+   "n": 2,
+   "seed": 30084,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, crashing into jagged rocks near a cliff at night, waves, storm, dramatic",
+   "expect": [
+    "ship",
+    "boat",
+    "wreck"
+   ]
+  },
+  {
+   "id": "ship_sink",
+   "n": 2,
+   "seed": 30091,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, 1890 ottoman steam frigate warship, three masts and one black funnel, wooden hull, broken in two and sinking at night, smoke and steam, storm waves, distant, no people",
+   "expect": [
+    "ship",
+    "boat",
+    "wreck",
+    "sinking"
+   ]
+  },
+  {
+   "id": "lantern_sea",
+   "n": 2,
+   "seed": 30098,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, calm sea at dawn after a storm, floating paper lanterns of mourning, soft light, quiet, no people",
+   "expect": [
+    "sea",
+    "ocean",
+    "lanterns",
+    "water"
+   ]
+  },
+  {
+   "id": "survivor_shore",
+   "n": 2,
+   "seed": 30105,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman navy sailors in dark blue uniforms and red fez hats, exhausted shipwreck survivors crawling onto a rocky shore at night in the rain, back view",
+   "expect": [
+    "people",
+    "men",
+    "shore",
+    "beach",
+    "sailors"
+   ]
+  },
+  {
+   "id": "cliff_lighthouse",
+   "n": 2,
+   "seed": 30112,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, ottoman navy sailors in dark blue uniforms and red fez hats, survivors climbing a steep cliff toward a glowing lighthouse at night, rain, back view, wide shot",
+   "expect": [
+    "lighthouse",
+    "cliff",
+    "people",
+    "men"
+   ]
+  },
+  {
+   "id": "lighthouse_keeper",
+   "n": 2,
+   "seed": 30119,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese lighthouse keeper with a lantern giving first aid with a blanket to a wounded ottoman navy sailors in dark blue uniforms and red fez hats inside a small wooden room, warm lamplight",
+   "expect": [
+    "people",
+    "man",
+    "men",
+    "room"
+   ]
+  },
+  {
+   "id": "village_chief",
+   "n": 2,
+   "seed": 30126,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, middle-aged japanese village headman in haori calling out to villagers with lanterns at dawn, fishing village",
+   "expect": [
+    "people",
+    "village",
+    "men",
+    "crowd"
+   ]
+  },
+  {
+   "id": "carry_door",
+   "n": 2,
+   "seed": 30133,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese villagers in kimono carrying an injured foreign sailor on a wooden door used as a stretcher along a rocky path, rain",
+   "expect": [
+    "people",
+    "stretcher",
+    "men",
+    "carrying"
+   ]
+  },
+  {
+   "id": "village_food",
+   "n": 2,
+   "seed": 30140,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese village women in kimono offering baskets of sweet potatoes and eggs and a live chicken to ottoman navy sailors in dark blue uniforms and red fez hats, inside a farmhouse, warm light",
+   "expect": [
+    "people",
+    "chicken",
+    "food",
+    "women"
+   ]
+  },
+  {
+   "id": "warm_hug",
+   "n": 2,
+   "seed": 30147,
+   "w": 1216,
+   "h": 832,
+   "prompt": "masterpiece, high score, great score, absurdres, anime coloring, cel shading, clean bold lineart, cinematic lighting, highly detailed background, meiji era japan 1890, japanese villagers wrapping freezing ottoman navy sailors in dark blue uniforms and red fez hats, in blankets beside a hearth fire, caring, warm light, back view",
+   "expect": [
+    "people",
+    "fire",
+    "blanket",
+    "men"
+   ]
+  }
+ ]
+}
