@@ -174,7 +174,7 @@
  "pick_from": {
   "cover": "edo-ep034d cover_5",
   "girl_puzzled": "edo-ep034d girl_puzzled_0",
-  "fire": "edo-ep034d fire_1（右下の火を edo_pick で切り出し）",
+  "fire": "edo-ep034d fire_1（右下の火を edo_pick 352 600 480 で大きく切り出し）",
   "fire2": "田代幸春「江戸火事図巻」（commons・PD）",
   "coins": "edo-ep034d coins_real_0（blind: Chinese coins on wooden table・blind_pass true）",
   "carpenter": "edo-ep034d carpenter_1",
