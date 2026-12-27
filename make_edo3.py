@@ -117,6 +117,41 @@ def sfx_pop():
     return (0.22 * np.sin(2 * np.pi * (900 + 1400 * t / t[-1]) * t) * np.exp(-t * 40)).astype(np.float32)
 
 
+def bgm_emotional(sec, bpm=76):
+    """感動系（明るめ）：ピアノのアルペジオ C–G–Am–F ＋やわらかいパッド。後半に向けて少しずつ盛り上がる。オリジナル"""
+    n = int(SR * sec)
+    out = np.zeros(n, np.float32)
+    beat = 60 / bpm
+    prog = [[261.6, 329.6, 392.0, 523.3], [196.0, 246.9, 293.7, 392.0], [220.0, 261.6, 329.6, 440.0], [174.6, 220.0, 261.6, 349.2]]
+    roots = [130.8, 98.0, 110.0, 87.3]
+    order = [0, 1, 2, 3, 2, 1, 2, 3]
+    t0, i = 0.0, 0
+    while t0 < sec:
+        bar = int(t0 // (beat * 4)); ch = prog[bar % 4]
+        prog_ratio = min(1.0, t0 / max(sec, 1))
+        for k in range(2):                                   # 8分音符のアルペジオ
+            ss = int((t0 + k * beat / 2) * SR)
+            if ss >= n:
+                break
+            f0 = ch[order[(i * 2 + k) % 8]] * (2 if (i * 2 + k) % 8 in (3, 7) else 1)
+            m = min(int(SR * 1.2), n - ss); tt = np.arange(m) / SR
+            y = (np.sin(2 * np.pi * f0 * tt) + 0.3 * np.sin(4 * np.pi * f0 * tt) + 0.08 * np.sin(6 * np.pi * f0 * tt)) * np.exp(-tt * 2.6) * np.minimum(1, tt / 0.004)
+            out[ss:ss + m] += 0.045 * y
+        if i % 4 == 0:                                       # 小節の頭：低音とパッド
+            st = int(t0 * SR); m = min(int(SR * beat * 4), n - st); tt = np.arange(m) / SR
+            sw = np.sin(np.pi * tt / (beat * 4)) ** 0.7
+            out[st:st + m] += 0.06 * np.sin(2 * np.pi * roots[bar % 4] * tt) * np.exp(-tt * 0.6)
+            pad = sum(np.sin(2 * np.pi * f * tt * (1 + 0.002 * np.sin(2 * np.pi * 0.5 * tt))) for f in ch[:3])
+            out[st:st + m] += (0.012 + 0.03 * prog_ratio) * pad * sw
+        if prog_ratio > 0.45 and i % 2 == 0:                 # 後半はやさしいキックで前へ
+            st = int(t0 * SR); m = min(int(SR * 0.2), n - st); tt = np.arange(m) / SR
+            out[st:st + m] += 0.07 * np.sin(2 * np.pi * (55 + 60 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 14)
+        i += 1
+        t0 += beat
+    fade = np.minimum(1, np.arange(n) / (SR * 0.5)) * np.minimum(1, (n - np.arange(n)) / (SR * 1.2))
+    return (out * fade).astype(np.float32)
+
+
 def bgm(sec, bpm=120):
     """明るい和風ポップ（ペンタトニックの三味線風フレーズ＋ベース＋キック＋手拍子）。オリジナル"""
     n = int(SR * sec)
@@ -184,7 +219,7 @@ def draw_text_layer(ep, line, tt, t_line0, sub, first):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     # 左上：シリーズ名
-    lab = f" 江戸の常識 #{ep['no']} "
+    lab = f" {ep.get('series', '江戸の常識')} #{ep['no']} "
     lf = F(MARU_K, 40)
     lw = d.textlength(lab, font=lf)
     d.rounded_rectangle([36, 70, 36 + lw + 20, 132], radius=14, fill=(200, 30, 40, 235))
@@ -245,7 +280,7 @@ def build(ep_path, out):
     for st, a in voice:
         i = int(st * SR)
         mix[i:i + len(a)] += a
-    mix[:n] += bgm(total)[:n] * 0.9
+    mix[:n] += (bgm_emotional(total) if ep.get("bgm") == "emotional" else bgm(total))[:n] * 0.9
     mix[:int(SR * 0.6)] += sfx_hit()[:int(SR * 0.6)]
     for p in plan[1:]:
         i = int(max(0, p["t0"] - 0.12) * SR)
@@ -311,10 +346,11 @@ def build(ep_path, out):
             if s not in used:
                 used.append(s)
     src = "\n".join(f"・{ep['sources'][s]['name']}\n　{ep['sources'][s]['url']}" for s in used)
-    desc = (f"{ep['title']}\n江戸の常識は、今の非常識。江戸の暮らしを1話1分で。\n次回：{ep['next']}\n\n"
+    SER = ep.get("series", "江戸の常識")
+    desc = (f"{ep['title']}\n{ep.get('tagline', '江戸の常識は、今の非常識。江戸の暮らしを1話1分で。')}\n次回：{ep['next']}\n\n"
             f"【参考にした資料】\n{src}\n\n※映像はAIで作った再現イメージです（実際の写真・記録映像ではありません）。\n\n"
-            f"#江戸時代 #歴史 #雑学 #江戸の常識 #shorts\n\n{V.credit()}")
-    meta = {"title": f"{ep['title']}【江戸の常識 #{ep['no']}】", "description": desc, "duration": total}
+            f"{ep.get('hashtags', '#江戸時代 #歴史 #雑学 #江戸の常識')} #shorts\n\n{V.credit()}")
+    meta = {"title": f"{ep['title']}【{SER} #{ep['no']}】", "description": desc, "duration": total}
     json.dump(meta, open(out[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return meta
 

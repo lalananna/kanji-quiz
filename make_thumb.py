@@ -81,7 +81,7 @@ def cover_short(ep, out):
     im = hero(f"{ep.get('ai_dir', 'edo/ai/' + no)}/{f}.jpg", W, H, tuple(th.get("focus", (0.5, 0.45))), th.get("zoom", 1.08)).convert("RGB")
     d = ImageDraw.Draw(im)
     # 看板（4:5 の範囲の上端より下に置く）
-    x = badge(d, 60, 300, "江戸の常識", 58)
+    x = badge(d, 60, 300, ep.get("series", "江戸の常識"), 58)
     badge(d, x + 12, 300, f"#{ep['no']}", 58, fill=(20, 20, 20))
     q = th.get("question") or ep.get("topline", "")
     big_text(im, (W // 2, 470), [q], [70], [YEL], 980)
