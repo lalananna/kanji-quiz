@@ -1,0 +1,640 @@
+{
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "items": [
+  {
+   "file": "cover_0.jpg",
+   "id": "cover",
+   "seed": 34010,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1boy, solo, cheerful edo carpenter man with chonmage topknot and headband, happi coat, throwing many copper coins into the air, coins flying, big laughing grin, motion lines, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Money shower"
+  },
+  {
+   "file": "cover_1.jpg",
+   "id": "cover",
+   "seed": 34011,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1boy, solo, cheerful edo carpenter man with chonmage topknot and headband, happi coat, throwing many copper coins into the air, coins flying, big laughing grin, motion lines, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins flying"
+  },
+  {
+   "file": "cover_2.jpg",
+   "id": "cover",
+   "seed": 34012,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1boy, solo, cheerful edo carpenter man with chonmage topknot and headband, happi coat, throwing many copper coins into the air, coins flying, big laughing grin, motion lines, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Grilled Eel Kabayaki on Skewers"
+  },
+  {
+   "file": "cover_3.jpg",
+   "id": "cover",
+   "seed": 34013,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1boy, solo, cheerful edo carpenter man with chonmage topknot and headband, happi coat, throwing many copper coins into the air, coins flying, big laughing grin, motion lines, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins falling from a roof"
+  },
+  {
+   "file": "cover_4.jpg",
+   "id": "cover",
+   "seed": 34014,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1boy, solo, cheerful edo carpenter man with chonmage topknot and headband, happi coat, throwing many copper coins into the air, coins flying, big laughing grin, motion lines, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins falling"
+  },
+  {
+   "file": "cover_5.jpg",
+   "id": "cover",
+   "seed": 34015,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1boy, solo, cheerful edo carpenter man with chonmage topknot and headband, happi coat, throwing many copper coins into the air, coins flying, big laughing grin, motion lines, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins falling"
+  },
+  {
+   "file": "cover_6.jpg",
+   "id": "cover",
+   "seed": 34016,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1boy, solo, cheerful edo carpenter man with chonmage topknot and headband, happi coat, throwing many copper coins into the air, coins flying, big laughing grin, motion lines, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins falling"
+  },
+  {
+   "file": "cover_7.jpg",
+   "id": "cover",
+   "seed": 34017,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "comedy, 1boy, solo, cheerful edo carpenter man with chonmage topknot and headband, happi coat, throwing many copper coins into the air, coins flying, big laughing grin, motion lines, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, dynamic, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins"
+  },
+  {
+   "file": "girl_puzzled_0.jpg",
+   "id": "girl_puzzled",
+   "seed": 34020,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple-haired girl with question mark."
+  },
+  {
+   "file": "girl_puzzled_1.jpg",
+   "id": "girl_puzzled",
+   "seed": 34021,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_puzzled_2.jpg",
+   "id": "girl_puzzled",
+   "seed": 34022,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly patterns"
+  },
+  {
+   "file": "girl_puzzled_3.jpg",
+   "id": "girl_puzzled",
+   "seed": 34023,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple question mark, purple butterfly pattern"
+  },
+  {
+   "file": "girl_puzzled_4.jpg",
+   "id": "girl_puzzled",
+   "seed": 34024,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple kimono"
+  },
+  {
+   "file": "girl_puzzled_5.jpg",
+   "id": "girl_puzzled",
+   "seed": 34025,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, head tilt, puzzled, confused, question mark, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_shocked_0.jpg",
+   "id": "girl_shocked",
+   "seed": 34030,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterflies"
+  },
+  {
+   "file": "girl_shocked_1.jpg",
+   "id": "girl_shocked",
+   "seed": 34031,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple-eyed girl in kimono"
+  },
+  {
+   "file": "girl_shocked_2.jpg",
+   "id": "girl_shocked",
+   "seed": 34032,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple hair"
+  },
+  {
+   "file": "girl_shocked_3.jpg",
+   "id": "girl_shocked",
+   "seed": 34033,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "girl_shocked_4.jpg",
+   "id": "girl_shocked",
+   "seed": 34034,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, purple hair, purple eyes, purple hair"
+  },
+  {
+   "file": "girl_shocked_5.jpg",
+   "id": "girl_shocked",
+   "seed": 34035,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, surprised, wide eyes, hands on cheeks, sweatdrop, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, japanese room, shouji, tatami, sunlight, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterflies"
+  },
+  {
+   "file": "girl_wave_0.jpg",
+   "id": "girl_wave",
+   "seed": 34040,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterflies"
+  },
+  {
+   "file": "girl_wave_1.jpg",
+   "id": "girl_wave",
+   "seed": 34041,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterflies"
+  },
+  {
+   "file": "girl_wave_2.jpg",
+   "id": "girl_wave",
+   "seed": 34042,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterfly patterns"
+  },
+  {
+   "file": "girl_wave_3.jpg",
+   "id": "girl_wave",
+   "seed": 34043,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple eyes, butterfly pattern, purple kimono"
+  },
+  {
+   "file": "girl_wave_4.jpg",
+   "id": "girl_wave",
+   "seed": 34044,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple kimono with butterflies"
+  },
+  {
+   "file": "girl_wave_5.jpg",
+   "id": "girl_wave",
+   "seed": 34045,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1girl, waving hand, happy smile, closed eyes, looking at viewer, 1girl, solo focus, cute young woman, round face, big sparkling eyes, long straight black hair with hime cut, purple eyes, mischievous smirk, closed mouth, purple kimono with butterfly pattern, adult woman, young adult, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Purple butterfly kimono"
+  },
+  {
+   "file": "fire_0.jpg",
+   "id": "fire",
+   "seed": 34050,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "daytime, big fire in the distance over japanese wooden town rooftops, orange flames and grey smoke rising into bright blue sky, edo firefighters with matoi standard on a roof, tiled roofs, wide shot, no humans close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "fire in the sky"
+  },
+  {
+   "file": "fire_1.jpg",
+   "id": "fire",
+   "seed": 34051,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "daytime, big fire in the distance over japanese wooden town rooftops, orange flames and grey smoke rising into bright blue sky, edo firefighters with matoi standard on a roof, tiled roofs, wide shot, no humans close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "roofs"
+  },
+  {
+   "file": "fire_2.jpg",
+   "id": "fire",
+   "seed": 34052,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "daytime, big fire in the distance over japanese wooden town rooftops, orange flames and grey smoke rising into bright blue sky, edo firefighters with matoi standard on a roof, tiled roofs, wide shot, no humans close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Tiled roofs"
+  },
+  {
+   "file": "fire_3.jpg",
+   "id": "fire",
+   "seed": 34053,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "daytime, big fire in the distance over japanese wooden town rooftops, orange flames and grey smoke rising into bright blue sky, edo firefighters with matoi standard on a roof, tiled roofs, wide shot, no humans close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese wooden houses"
+  },
+  {
+   "file": "fire_4.jpg",
+   "id": "fire",
+   "seed": 34054,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "daytime, big fire in the distance over japanese wooden town rooftops, orange flames and grey smoke rising into bright blue sky, edo firefighters with matoi standard on a roof, tiled roofs, wide shot, no humans close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese pagoda"
+  },
+  {
+   "file": "fire_5.jpg",
+   "id": "fire",
+   "seed": 34055,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "daytime, big fire in the distance over japanese wooden town rooftops, orange flames and grey smoke rising into bright blue sky, edo firefighters with matoi standard on a roof, tiled roofs, wide shot, no humans close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "rooftops"
+  },
+  {
+   "file": "fire_6.jpg",
+   "id": "fire",
+   "seed": 34056,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "daytime, big fire in the distance over japanese wooden town rooftops, orange flames and grey smoke rising into bright blue sky, edo firefighters with matoi standard on a roof, tiled roofs, wide shot, no humans close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "fire in city"
+  },
+  {
+   "file": "fire_7.jpg",
+   "id": "fire",
+   "seed": 34057,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "daytime, big fire in the distance over japanese wooden town rooftops, orange flames and grey smoke rising into bright blue sky, edo firefighters with matoi standard on a roof, tiled roofs, wide shot, no humans close-up, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese wooden houses"
+  },
+  {
+   "file": "coins_0.jpg",
+   "id": "coins",
+   "seed": 34060,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "close-up, pile of old japanese copper mon coins with square holes strung on a straw string, on a wooden floor, no humans, still life, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_1.jpg",
+   "id": "coins",
+   "seed": 34061,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "close-up, pile of old japanese copper mon coins with square holes strung on a straw string, on a wooden floor, no humans, still life, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_2.jpg",
+   "id": "coins",
+   "seed": 34062,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "close-up, pile of old japanese copper mon coins with square holes strung on a straw string, on a wooden floor, no humans, still life, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_3.jpg",
+   "id": "coins",
+   "seed": 34063,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "close-up, pile of old japanese copper mon coins with square holes strung on a straw string, on a wooden floor, no humans, still life, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_4.jpg",
+   "id": "coins",
+   "seed": 34064,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "close-up, pile of old japanese copper mon coins with square holes strung on a straw string, on a wooden floor, no humans, still life, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_5.jpg",
+   "id": "coins",
+   "seed": 34065,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "close-up, pile of old japanese copper mon coins with square holes strung on a straw string, on a wooden floor, no humans, still life, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Gold coins",
+   "blind_pass": true
+  },
+  {
+   "file": "carpenter_0.jpg",
+   "id": "carpenter",
+   "seed": 34070,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful muscular edo carpenter man with chonmage topknot and twisted headband, happi coat, carrying a long wooden beam on his shoulder, big grin, building a new wooden house frame, sawdust, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden log"
+  },
+  {
+   "file": "carpenter_1.jpg",
+   "id": "carpenter",
+   "seed": 34071,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful muscular edo carpenter man with chonmage topknot and twisted headband, happi coat, carrying a long wooden beam on his shoulder, big grin, building a new wooden house frame, sawdust, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden beam"
+  },
+  {
+   "file": "carpenter_2.jpg",
+   "id": "carpenter",
+   "seed": 34072,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful muscular edo carpenter man with chonmage topknot and twisted headband, happi coat, carrying a long wooden beam on his shoulder, big grin, building a new wooden house frame, sawdust, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden logs"
+  },
+  {
+   "file": "carpenter_3.jpg",
+   "id": "carpenter",
+   "seed": 34073,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful muscular edo carpenter man with chonmage topknot and twisted headband, happi coat, carrying a long wooden beam on his shoulder, big grin, building a new wooden house frame, sawdust, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden pole"
+  },
+  {
+   "file": "carpenter_4.jpg",
+   "id": "carpenter",
+   "seed": 34074,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful muscular edo carpenter man with chonmage topknot and twisted headband, happi coat, carrying a long wooden beam on his shoulder, big grin, building a new wooden house frame, sawdust, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden post"
+  },
+  {
+   "file": "carpenter_5.jpg",
+   "id": "carpenter",
+   "seed": 34075,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful muscular edo carpenter man with chonmage topknot and twisted headband, happi coat, carrying a long wooden beam on his shoulder, big grin, building a new wooden house frame, sawdust, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in traditional clothing"
+  },
+  {
+   "file": "carpenter_6.jpg",
+   "id": "carpenter",
+   "seed": 34076,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful muscular edo carpenter man with chonmage topknot and twisted headband, happi coat, carrying a long wooden beam on his shoulder, big grin, building a new wooden house frame, sawdust, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "wooden house"
+  },
+  {
+   "file": "carpenter_7.jpg",
+   "id": "carpenter",
+   "seed": 34077,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, cheerful muscular edo carpenter man with chonmage topknot and twisted headband, happi coat, carrying a long wooden beam on his shoulder, big grin, building a new wooden house frame, sawdust, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Wooden pole"
+  },
+  {
+   "file": "carpenters_0.jpg",
+   "id": "carpenters",
+   "seed": 34080,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy edo carpenters with chonmage topknot and headbands building a wooden house frame, hammering, busy, plain blue and brown cotton kimono, happi coat, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese village"
+  },
+  {
+   "file": "carpenters_1.jpg",
+   "id": "carpenters",
+   "seed": 34081,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy edo carpenters with chonmage topknot and headbands building a wooden house frame, hammering, busy, plain blue and brown cotton kimono, happi coat, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls on skewers"
+  },
+  {
+   "file": "carpenters_2.jpg",
+   "id": "carpenters",
+   "seed": 34082,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy edo carpenters with chonmage topknot and headbands building a wooden house frame, hammering, busy, plain blue and brown cotton kimono, happi coat, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "carpenters_3.jpg",
+   "id": "carpenters",
+   "seed": 34083,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy edo carpenters with chonmage topknot and headbands building a wooden house frame, hammering, busy, plain blue and brown cotton kimono, happi coat, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi rolls"
+  },
+  {
+   "file": "carpenters_4.jpg",
+   "id": "carpenters",
+   "seed": 34084,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy edo carpenters with chonmage topknot and headbands building a wooden house frame, hammering, busy, plain blue and brown cotton kimono, happi coat, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "blue roofed buildings"
+  },
+  {
+   "file": "carpenters_5.jpg",
+   "id": "carpenters",
+   "seed": 34085,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, three happy edo carpenters with chonmage topknot and headbands building a wooden house frame, hammering, busy, plain blue and brown cotton kimono, happi coat, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, wide shot, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: tempura"
+  },
+  {
+   "file": "yakusha_0.jpg",
+   "id": "yakusha",
+   "seed": 34090,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, kabuki actor off stage, long crimson red hair, golden eyes, alluring smirk, flamboyant red and gold kimono, on a kabuki theater stage, wooden stage, paper lanterns, colorful backdrop, dramatic pose, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red-haired man in kimono"
+  },
+  {
+   "file": "yakusha_1.jpg",
+   "id": "yakusha",
+   "seed": 34091,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, kabuki actor off stage, long crimson red hair, golden eyes, alluring smirk, flamboyant red and gold kimono, on a kabuki theater stage, wooden stage, paper lanterns, colorful backdrop, dramatic pose, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red-haired man with red hair"
+  },
+  {
+   "file": "yakusha_2.jpg",
+   "id": "yakusha",
+   "seed": 34092,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, kabuki actor off stage, long crimson red hair, golden eyes, alluring smirk, flamboyant red and gold kimono, on a kabuki theater stage, wooden stage, paper lanterns, colorful backdrop, dramatic pose, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red-haired man in kimono"
+  },
+  {
+   "file": "yakusha_3.jpg",
+   "id": "yakusha",
+   "seed": 34093,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, kabuki actor off stage, long crimson red hair, golden eyes, alluring smirk, flamboyant red and gold kimono, on a kabuki theater stage, wooden stage, paper lanterns, colorful backdrop, dramatic pose, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red-haired man with kimono"
+  },
+  {
+   "file": "yakusha_4.jpg",
+   "id": "yakusha",
+   "seed": 34094,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, kabuki actor off stage, long crimson red hair, golden eyes, alluring smirk, flamboyant red and gold kimono, on a kabuki theater stage, wooden stage, paper lanterns, colorful backdrop, dramatic pose, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red-haired man in kimono"
+  },
+  {
+   "file": "yakusha_5.jpg",
+   "id": "yakusha",
+   "seed": 34095,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, kabuki actor off stage, long crimson red hair, golden eyes, alluring smirk, flamboyant red and gold kimono, on a kabuki theater stage, wooden stage, paper lanterns, colorful backdrop, dramatic pose, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red-haired man with necklace"
+  },
+  {
+   "file": "yakusha_6.jpg",
+   "id": "yakusha",
+   "seed": 34096,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, kabuki actor off stage, long crimson red hair, golden eyes, alluring smirk, flamboyant red and gold kimono, on a kabuki theater stage, wooden stage, paper lanterns, colorful backdrop, dramatic pose, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red-haired man with red hair"
+  },
+  {
+   "file": "yakusha_7.jpg",
+   "id": "yakusha",
+   "seed": 34097,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, male focus, adult man, 20s, handsome, bishounen, masculine, sharp jawline, adam's apple, broad shoulders, closed kimono, covered chest, neat collar, beautiful detailed eyes, kabuki actor off stage, long crimson red hair, golden eyes, alluring smirk, flamboyant red and gold kimono, on a kabuki theater stage, wooden stage, paper lanterns, colorful backdrop, dramatic pose, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Red-haired man in kimono"
+  },
+  {
+   "file": "yose_0.jpg",
+   "id": "yose",
+   "seed": 34100,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, crowd of happy edo townsmen with chonmage laughing out loud, sitting on tatami, watching a rakugo storyteller on a small stage, yose theater, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Soba noodles"
+  },
+  {
+   "file": "yose_1.jpg",
+   "id": "yose",
+   "seed": 34101,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, crowd of happy edo townsmen with chonmage laughing out loud, sitting on tatami, watching a rakugo storyteller on a small stage, yose theater, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Tofu"
+  },
+  {
+   "file": "yose_2.jpg",
+   "id": "yose",
+   "seed": 34102,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, crowd of happy edo townsmen with chonmage laughing out loud, sitting on tatami, watching a rakugo storyteller on a small stage, yose theater, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "yose_3.jpg",
+   "id": "yose",
+   "seed": 34103,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, crowd of happy edo townsmen with chonmage laughing out loud, sitting on tatami, watching a rakugo storyteller on a small stage, yose theater, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese food: Sushi"
+  },
+  {
+   "file": "yose_4.jpg",
+   "id": "yose",
+   "seed": 34104,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, crowd of happy edo townsmen with chonmage laughing out loud, sitting on tatami, watching a rakugo storyteller on a small stage, yose theater, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese kimono"
+  },
+  {
+   "file": "yose_5.jpg",
+   "id": "yose",
+   "seed": 34105,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "male focus, crowd of happy edo townsmen with chonmage laughing out loud, sitting on tatami, watching a rakugo storyteller on a small stage, yose theater, bright, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Japanese tea ceremony"
+  },
+  {
+   "file": "tsuyogari_0.jpg",
+   "id": "tsuyogari",
+   "seed": 34110,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, empty pockets, turning out empty cloth wallet, forced proud smile, sweatdrop, comedy, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler with belt"
+  },
+  {
+   "file": "tsuyogari_1.jpg",
+   "id": "tsuyogari",
+   "seed": 34111,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, empty pockets, turning out empty cloth wallet, forced proud smile, sweatdrop, comedy, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler"
+  },
+  {
+   "file": "tsuyogari_2.jpg",
+   "id": "tsuyogari",
+   "seed": 34112,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, empty pockets, turning out empty cloth wallet, forced proud smile, sweatdrop, comedy, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler"
+  },
+  {
+   "file": "tsuyogari_3.jpg",
+   "id": "tsuyogari",
+   "seed": 34113,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, empty pockets, turning out empty cloth wallet, forced proud smile, sweatdrop, comedy, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sumo wrestler in traditional attire"
+  },
+  {
+   "file": "tsuyogari_4.jpg",
+   "id": "tsuyogari",
+   "seed": 34114,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, empty pockets, turning out empty cloth wallet, forced proud smile, sweatdrop, comedy, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "Sushi skewers"
+  },
+  {
+   "file": "tsuyogari_5.jpg",
+   "id": "tsuyogari",
+   "seed": 34115,
+   "model": "cagliostrolab/animagine-xl-4.0",
+   "prompt": "1boy, solo, plump cheerful middle-aged townsman man with chonmage topknot hairstyle, shaved forehead, plain brown cotton kimono, empty pockets, turning out empty cloth wallet, forced proud smile, sweatdrop, comedy, east asian architecture, japanese wooden houses, tiled roofs, noren, dirt road, blue sky, upper body, edo period japan, anime coloring, cel shading, vivid colors, bright daylight, masterpiece, high score, absurdres",
+   "blind": "A man in traditional clothing"
+  },
+  {
+   "file": "coins_real_0.jpg",
+   "id": "coins_real",
+   "seed": 34065,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a string of old japanese edo period copper mon coins with square holes in the center, kan'ei tsuho, threaded on a straw rope, on a light wooden table, close-up, product photo",
+   "blind": "Chinese coins on wooden table",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_real_1.jpg",
+   "id": "coins_real",
+   "seed": 34066,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a string of old japanese edo period copper mon coins with square holes in the center, kan'ei tsuho, threaded on a straw rope, on a light wooden table, close-up, product photo",
+   "blind": "Copper coins on wooden table",
+   "blind_pass": true
+  },
+  {
+   "file": "coins_real_2.jpg",
+   "id": "coins_real",
+   "seed": 34067,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a string of old japanese edo period copper mon coins with square holes in the center, kan'ei tsuho, threaded on a straw rope, on a light wooden table, close-up, product photo",
+   "blind": "Wooden square pendant",
+   "blind_pass": false
+  },
+  {
+   "file": "coins_real_3.jpg",
+   "id": "coins_real",
+   "seed": 34068,
+   "model": "RunDiffusion/Juggernaut-XL-v9",
+   "prompt": "photorealistic, bright natural daylight, high-key, sharp, a string of old japanese edo period copper mon coins with square holes in the center, kan'ei tsuho, threaded on a straw rope, on a light wooden table, close-up, product photo",
+   "blind": "Square-shaped coins",
+   "blind_pass": true
+  }
+ ],
+ "sec": 2275.5224170684814
+}
