@@ -6,11 +6,9 @@
  "wait": 7000,
  "negative": "lowres, bad anatomy, bad hands, extra digits, fewer digits, extra arms, extra hands, worst quality, low quality, low score, bad score, average score, signature, watermark, username, text, letters, logo, blurry, jpeg artifacts, photorealistic, 3d, nsfw, nude, gore, blood, corpse, dead body, extra eyes, deformed face, modern smartphone",
  "delete_before": [
-  "story-s001-a-r3",
-  "story-s001-b-r3",
-  "cpu-probe"
+  "story-s001-all"
  ],
- "slug": "story-s001-all",
+ "slug": "story-s001-all2",
  "items": [
   {
    "id": "tehran_airport",
