@@ -1,0 +1,114 @@
+{
+ "model": "RunDiffusion/Juggernaut-XL-v9",
+ "scheduler": "dpmpp_2m_karras",
+ "steps": 30,
+ "cfg": 5.5,
+ "wait": 7000,
+ "slug": "story-style-test",
+ "delete_before": [
+  "story-s001-redo"
+ ],
+ "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, ",
+ "items": [
+  {
+   "id": "watercolor_carry",
+   "n": 2,
+   "seed": 40000,
+   "w": 1216,
+   "h": 832,
+   "prompt": "soft watercolor painting, picture book illustration, gentle warm colors, paper texture, loose brush strokes, emotional, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, photorealistic, 3d render, anime",
+   "depth": false
+  },
+  {
+   "id": "watercolor_airport",
+   "n": 2,
+   "seed": 40010,
+   "w": 1216,
+   "h": 832,
+   "prompt": "soft watercolor painting, picture book illustration, gentle warm colors, paper texture, loose brush strokes, emotional, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, photorealistic, 3d render, anime",
+   "depth": false
+  },
+  {
+   "id": "oil_carry",
+   "n": 2,
+   "seed": 40100,
+   "w": 1216,
+   "h": 832,
+   "prompt": "classical oil painting, 19th century historical painting, dramatic chiaroscuro lighting, rich brush texture, museum masterpiece, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, photorealistic, 3d render, anime, cartoon",
+   "depth": false
+  },
+  {
+   "id": "oil_airport",
+   "n": 2,
+   "seed": 40110,
+   "w": 1216,
+   "h": 832,
+   "prompt": "classical oil painting, 19th century historical painting, dramatic chiaroscuro lighting, rich brush texture, museum masterpiece, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, photorealistic, 3d render, anime, cartoon",
+   "depth": false
+  },
+  {
+   "id": "gekiga_carry",
+   "n": 2,
+   "seed": 40200,
+   "w": 1216,
+   "h": 832,
+   "prompt": "gekiga style, realistic japanese manga illustration, bold ink lines, screentone shading, dramatic, serious adult men, muted colors, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, 3d render, cute, chibi, moe, girl",
+   "depth": false
+  },
+  {
+   "id": "gekiga_airport",
+   "n": 2,
+   "seed": 40210,
+   "w": 1216,
+   "h": 832,
+   "prompt": "gekiga style, realistic japanese manga illustration, bold ink lines, screentone shading, dramatic, serious adult men, muted colors, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, 3d render, cute, chibi, moe, girl",
+   "depth": false
+  },
+  {
+   "id": "ukiyoe_carry",
+   "n": 2,
+   "seed": 40300,
+   "w": 1216,
+   "h": 832,
+   "prompt": "japanese woodblock print, ukiyo-e style, flat colors, bold outlines, washi paper texture, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, photorealistic, 3d render, anime",
+   "depth": false
+  },
+  {
+   "id": "ukiyoe_airport",
+   "n": 2,
+   "seed": 40310,
+   "w": 1216,
+   "h": 832,
+   "prompt": "japanese woodblock print, ukiyo-e style, flat colors, bold outlines, washi paper texture, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, photorealistic, 3d render, anime",
+   "depth": false
+  },
+  {
+   "id": "film_carry",
+   "n": 2,
+   "seed": 40400,
+   "w": 1216,
+   "h": 832,
+   "prompt": "hand-painted animated feature film background art, painterly cel animation still, warm nostalgic lighting, detailed scenery, 1890 japan, stormy night, four japanese fishing village men in kimono carrying an injured foreign sailor with a red fez hat on a wooden door as a stretcher, a white lighthouse on the cliff above, rain",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, photorealistic, 3d render, moe, chibi",
+   "depth": false
+  },
+  {
+   "id": "film_airport",
+   "n": 2,
+   "seed": 40410,
+   "w": 1216,
+   "h": 832,
+   "prompt": "hand-painted animated feature film background art, painterly cel animation still, warm nostalgic lighting, detailed scenery, 1980s airport tarmac at dusk, japanese businessmen in suits with suitcases walking toward a white passenger jet airliner with boarding stairs, relief and hope",
+   "negative": "lowres, bad anatomy, bad hands, extra fingers, extra arms, extra hands, extra eyes, deformed face, blurry, watermark, text, signature, nsfw, nude, gore, blood, photo, photorealistic, 3d render, moe, chibi",
+   "depth": false
+  }
+ ]
+}
