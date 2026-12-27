@@ -13,6 +13,7 @@ code = open(script, encoding="utf-8").read().replace("__JOB__", open(job, encodi
 open(os.path.join(d, "run.py"), "w", encoding="utf-8").write(code)
 json.dump({"id": f"{user}/{slug}", "title": slug, "code_file": "run.py", "language": "python",
            "kernel_type": "script", "is_private": True, "enable_gpu": JOBD.get("gpu", True), "enable_internet": True,
+           **({"machine_shape": JOBD.get("machine", "NvidiaTeslaT4")} if JOBD.get("gpu", True) else {}),
            "dataset_sources": [], "competition_sources": [], "kernel_sources": []},
           open(os.path.join(d, "kernel-metadata.json"), "w"))
 
