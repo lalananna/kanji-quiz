@@ -115,7 +115,7 @@
    "voice": "残ったお金は、よせや芝居でパーッと遊びました。",
    "caption": "寄席や芝居でパーッと",
    "shots": [
-    "yakusha"
+    "yose"
    ],
    "sources": [
     "serai",
@@ -171,5 +171,17 @@
   "zoom": 1.0
  },
  "pick": {},
- "pick_from": {}
+ "pick_from": {
+  "cover": "edo-ep034d cover_5",
+  "girl_puzzled": "edo-ep034d girl_puzzled_0",
+  "fire": "edo-ep034d fire_1（右下の火を edo_pick で切り出し）",
+  "fire2": "田代幸春「江戸火事図巻」（commons・PD）",
+  "coins": "edo-ep034d coins_real_0（blind: Chinese coins on wooden table・blind_pass true）",
+  "carpenter": "edo-ep034d carpenter_1",
+  "carpenters": "edo-ep034d carpenter_7",
+  "yose": "edo-ep034d yose_0（寄席。美形の役者は #33 に侍を出したので使わない）",
+  "girl_shocked": "edo-ep034d girl_shocked_0",
+  "tsuyogari": "edo-ep034d tsuyogari_1",
+  "girl_wave": "edo-ep034d girl_wave_4"
+ }
 }

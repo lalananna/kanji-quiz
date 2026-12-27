@@ -182,5 +182,17 @@
   "zoom": 1.0
  },
  "pick": {},
- "pick_from": {}
+ "pick_from": {
+  "cover": "edo-ep033d cover_5",
+  "girl_puzzled": "edo-ep033d girl_puzzled_4",
+  "letter": "穂積重遠『離縁状と縁切寺』1942年の三行半の写真（commons・PD）",
+  "letter2": "同じ写真を edo_frame2",
+  "wedding": "edo-ep033d wedding_1",
+  "bugyo": "edo-ep033d bugyo_5（L_samurai）",
+  "girl_shocked": "edo-ep033d girl_shocked_0",
+  "run": "edo-ep033d run_7",
+  "husband": "edo-ep033d husband_1",
+  "leave": "edo-ep033d leave_1",
+  "girl_wave": "edo-ep033d girl_wave_2"
+ }
 }
