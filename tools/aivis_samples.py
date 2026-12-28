@@ -24,7 +24,10 @@ def req(path, data=None, method="GET", ctype="application/json"):
 for uuid, name in MODELS.items():
     try:
         dl = f"https://api.aivis-project.com/v1/aivm-models/{uuid}/download?model_type=AIVMX"
-        req("/aivm_models/install?" + urllib.parse.urlencode({"url": dl}), data=b"", method="POST")
+        import requests
+        r = requests.post(URL + "/aivm_models/install", files={"url": (None, dl)}, timeout=900)
+        if r.status_code >= 300:
+            raise RuntimeError(f"{r.status_code} {r.text[:300]}")
         print("installed", name, flush=True)
     except Exception as e:
         print("install fail", name, e, flush=True)
@@ -32,6 +35,8 @@ sp = json.loads(req("/speakers"))
 print([(s["name"], [x["name"] for x in s["styles"]]) for s in sp], flush=True)
 n = 0
 for s in sp:
+    if s["name"] in ("まお", "コハク"):   # 最初から入っている女性の声は飛ばす
+        continue
     for st in s["styles"]:
         if st["name"] in ("Shout", "Surprise", "surprise", "Happy", "Silly", "Anger", "怒り", "close-shout", "far-shout"):
             continue
