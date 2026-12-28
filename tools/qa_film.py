@@ -86,7 +86,7 @@ def main():
     me = os.path.basename(ep_path).split("_")[0]
     uses = {}
     for k, ids in led.items():
-        if k.split("_")[0] != me:
+        if k.split("_")[0] < me:                 # 自分より前の話だけ（後の話が使い回した分は数えない）
             for x in ids: uses.setdefault(str(x), set()).add(k)
     mine = {str(sh.get("px") or sh.get("wm")) for ln in ep["lines"] for sh in ln.get("shots", []) if sh.get("px") or sh.get("wm")}
     reused = [x for x in mine if x in uses]
