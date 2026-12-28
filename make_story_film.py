@@ -409,6 +409,10 @@ def build(ep_path, out):
     for i in range(len(plan) - 1):
         plan[i]["t1"] = max(plan[i]["t1"], plan[i + 1]["t0"])
     plan[0]["t0"] = 0.0
+    if os.environ.get("PLAN_ONLY"):            # 調べる用：割り当てだけ出して終わる
+        json.dump({"plan": [{k: v for k, v in q.items() if k in ("t0", "t1", "line")} | {"seg": (q.get("seg") or {}).get("kind")} for q in plan],
+                   "v": [ln["_v"] for ln in lines], "t": [ln["_t"] for ln in lines]}, open(os.environ["PLAN_ONLY"], "w"))
+        return
     # 5) 1コマずつ描く
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                              "-i", "-", "-i", wav2, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
