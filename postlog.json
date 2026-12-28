@@ -1853,5 +1853,15 @@
   "due": "2026-12-29T12:30:00+09:00",
   "title": "敵同士の兵士が握手した、たった一日のクリスマス #shorts",
   "gags": []
+ },
+ {
+  "id": "s003_film",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "9GBrl6g5T3c",
+  "due": "2026-12-29T18:00:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "6000人の命を救った1枚のビザ　杉原千畝の実話【世界の泣ける実話】",
+  "status": "scheduled"
  }
 ]
