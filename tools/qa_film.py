@@ -129,7 +129,9 @@ def main():
                 text = "".join(s.text for s in segs)
                 r = difflib.SequenceMatcher(None, norm(x["sub"]), norm(text)).ratio()
                 asr.append({"i": x["i"], "sub": x["sub"], "heard": text, "match": round(r, 2)})
-                if r < 0.8:
+                if r < 0.5:
+                    F(x["i"], f"聞き取りと台本が大きく違う（一致 {r:.0%}）声が壊れている恐れ。台本「{norm(x['sub'])}」／聞こえた「{text}」")
+                elif r < 0.8:
                     Wn(x["i"], f"聞き取りと台本が違う（一致 {r:.0%}）台本「{norm(x['sub'])}」／聞こえた「{text}」 モーラ「{x['moras']}」")
             json.dump(asr, open(os.path.join(qa, "asr.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         except ImportError:
@@ -181,25 +183,37 @@ def main():
         if not short and "Scott Buckley" not in desc: F(None, "説明欄に音楽のクレジットが無い")
         if not short and "0:00" not in desc: F(None, "説明欄に章立て（0:00〜）が無い")
 
-    # ---- 4. カット一覧（確認役が見る）：5秒ごと、20枚で1枚
-    step = 2.5 if short else 5.0
-    tw = 216 if short else 384
+    # ---- 4. カット一覧（確認役が見る）：各行の語りの真ん中の1コマ＋章カード。行番号つき
+    tw = 300 if short else 480
+    tj = os.path.join(qa, "timing.json")
+    pts = []
+    if os.path.exists(tj):
+        T = json.load(open(tj, encoding="utf-8"))
+        for c in T["cards"]:
+            pts.append(((c["t0"] + c["t1"]) / 2, f"{c['kind']}（行{c['line']}）"))
+        for x in T["lines"]:
+            pts.append(((x["v"][0] + x["v"][1]) / 2, f"行{x['i']}"))
+    else:
+        pts = [(k * 5 + 2.5, "") for k in range(int(dur // 5))]
+    pts.sort()
     fr = os.path.join(qa, "frames"); os.makedirs(fr, exist_ok=True)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", mp4, "-vf", f"fps=1/{step},scale={tw}:-2", "-q:v", "4",
-                    os.path.join(fr, "f_%04d.jpg")], check=True)
-    fs = sorted(glob.glob(os.path.join(fr, "f_*.jpg")))
-    cols, rows = (6, 2) if short else (4, 5)
+    fs = []
+    for k, (t, lab) in enumerate(pts):
+        fn = os.path.join(fr, f"f_{k:04d}.jpg")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.2f}", "-i", mp4, "-frames:v", "1", "-vf", f"scale={tw}:-2", "-q:v", "4", fn])
+        if os.path.exists(fn): fs.append((fn, t, lab))
+    cols, rows = (6, 2) if short else (4, 4)
     per = cols * rows
+    fnt = ImageFont.truetype(os.path.join(ROOT, "fonts", "ShipporiMincho-Medium.ttf"), 20)
     for n in range(0, len(fs), per):
-        ims = [Image.open(f) for f in fs[n:n + per]]
-        w, h = ims[0].size
+        ims = [(Image.open(f), t, lab) for f, t, lab in fs[n:n + per]]
+        w, h = ims[0][0].size
         sh = Image.new("RGB", (cols * (w + 6), rows * (h + 30)), (255, 255, 255))
         dd = ImageDraw.Draw(sh)
-        for k, im in enumerate(ims):
+        for k, (im, t, lab) in enumerate(ims):
             x, y = (k % cols) * (w + 6), (k // cols) * (h + 30)
             sh.paste(im, (x, y + 26))
-            t = (n + k + 1) * step
-            dd.text((x + 4, y + 2), f"{int(t // 60)}:{t % 60:04.1f}", fill=(0, 0, 0), font=ImageFont.truetype(os.path.join(ROOT, "fonts", "ShipporiMincho-Medium.ttf"), 20))
+            dd.text((x + 4, y + 2), f"{int(t // 60)}:{t % 60:04.1f}  {lab}", fill=(0, 0, 0), font=fnt)
         sh.save(os.path.join(qa, f"sheet_{n // per + 1:02d}.jpg"), quality=85)
     subprocess.run(["rm", "-rf", fr])
 

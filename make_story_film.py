@@ -90,12 +90,14 @@ def synth_all(lines, sid, qa_dir=None):
     if sid is not None:
         base = float(np.median([r["f0"] for r in res if r["f0"]]))
         for i, (ln, r) in enumerate(zip(lines, res)):
-            for pitch, inton in ((-0.03, 0.6), (-0.06, 0.5), (-0.09, 0.45), (-0.12, 0.4), (-0.15, 0.35), (-0.18, 0.3)):
+            for pitch, inton in ((-0.03, 0.6), (-0.06, 0.5), (-0.09, 0.45), (-0.12, 0.4)):
                 if r["f0"] <= base * 1.12: break
                 a = tts(ln.get("voice") or ln["say"], sid, pitch, inton)
                 f = f0_median(a)
-                print(f"  声が高い行 {i}: {r['f0']:.0f}Hz → 読み直し {f:.0f}Hz（基準 {base:.0f}Hz）", flush=True)
-                if f < r["f0"]:
+                ratio = len(a) / max(1, len(r["a"]))
+                rms = float(np.sqrt(np.mean(a ** 2))) if len(a) else 0.0
+                print(f"  声が高い行 {i}: {r['f0']:.0f}Hz → 読み直し {f:.0f}Hz（基準 {base:.0f}Hz）長さ比 {ratio:.2f}", flush=True)
+                if f > 60 and 0.8 <= ratio <= 1.25 and rms > 0.02 and f < r["f0"]:   # 壊れた音（無音・短すぎ）は使わない
                     r.update(a=a, f0=f, fix=f"pitch{pitch} inton{inton}")
         if qa_dir:
             os.makedirs(qa_dir, exist_ok=True)
@@ -180,12 +182,15 @@ def layer(ep, ln, sub, card_k, kind, W=None, H=None, note=""):
         num, name, place = (ln["chapter"].split("|") + ["", "", ""])[:3]
         a = int(255 * card_k)
         if name:
-            soft_text(lay, (W / 2, H / 2 - 95), spaced(num), FONT("Regular", 34), fill=(222, 200, 160, a))
+            soft_text(lay, (W / 2, H / 2 - 95), spaced(num), FONT("Regular", 34), fill=(222, 200, 160, a), shadow=230)
             soft_text(lay, (W / 2, H / 2), spaced(name), FONT("SemiBold", 96), fill=(255, 255, 255, a))
             d.line([(W / 2 - 170, H / 2 + 78), (W / 2 + 170, H / 2 + 78)], fill=(222, 200, 160, a), width=1)
-            soft_text(lay, (W / 2, H / 2 + 122), place, FONT("Regular", 32), fill=(236, 236, 236, a))
+            soft_text(lay, (W / 2, H / 2 + 122), place, FONT("Regular", 32), fill=(236, 236, 236, a), shadow=230)
         else:                                   # 冒頭：左下に日付と場所だけ
-            soft_text(lay, (110, H - BAR - 70), place, FONT("Regular", 40), fill=(240, 240, 240, a), anchor="lm")
+            band = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ImageDraw.Draw(band).rectangle([0, H - BAR - 130, 900, H - BAR - 10], fill=(0, 0, 0, int(150 * card_k)))
+            lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(30)))
+            soft_text(lay, (110, H - BAR - 70), place, FONT("Regular", 40), fill=(240, 240, 240, a), anchor="lm", shadow=230)
     if kind == "title" and card_k > 0:
         a = int(255 * card_k)
         soft_text(lay, (W / 2, H / 2 - 40), spaced(ep["film_title"]), FONT("SemiBold", 118), fill=(255, 255, 255, a))
@@ -409,6 +414,11 @@ def build(ep_path, out):
     for i in range(len(plan) - 1):
         plan[i]["t1"] = max(plan[i]["t1"], plan[i + 1]["t0"])
     plan[0]["t0"] = 0.0
+    qa_dir = os.path.join(os.path.dirname(out) or ".", "qa_" + os.path.basename(out)[:-4])
+    if os.path.isdir(qa_dir):
+        json.dump({"lines": [{"i": i, "v": ln["_v"], "sub": ln.get("sub", ln["say"])} for i, ln in enumerate(lines)],
+                   "cards": [{"kind": s_["kind"], "line": s_["line"], "t0": s_["t0"], "t1": s_["t1"]} for s_ in segs]},
+                  open(os.path.join(qa_dir, "timing.json"), "w"), ensure_ascii=False, indent=1)
     if os.environ.get("PLAN_ONLY"):            # 調べる用：割り当てだけ出して終わる
         json.dump({"plan": [{k: v for k, v in q.items() if k in ("t0", "t1", "line")} | {"seg": (q.get("seg") or {}).get("kind")} for q in plan],
                    "v": [ln["_v"] for ln in lines], "t": [ln["_t"] for ln in lines]}, open(os.environ["PLAN_ONLY"], "w"))
@@ -452,7 +462,7 @@ def build(ep_path, out):
         seg = p.get("seg")
         if seg:                                  # 章カード・タイトルは暗くして文字を立てる
             u = (tt - seg["t0"]) / (seg["t1"] - seg["t0"])
-            frame = (frame * 0.45).astype(np.uint8)
+            frame = (frame * 0.3).astype(np.uint8)   # 小さい文字も読めるようにしっかり暗く
         frame = (frame.astype(np.float32) * vig).astype(np.uint8)
         if tt < 1.5:
             frame = (frame * (tt / 1.5)).astype(np.uint8)
@@ -512,7 +522,7 @@ def build(ep_path, out):
     music_cred = "\n".join(sorted({mc[c["track"]]["credit"] for c in cues}))
     desc = (f"{ep['title']}\n{ep.get('tagline', '')}\n\n【チャプター】\n" + "\n".join(chap) +
             f"\n\n【参考にした資料】\n{src}\n\n【映像】\n実写映像：Pixabay（Pixabay Content License）\n当時の写真：Wikimedia Commons（パブリックドメイン）\n"
-            "※実写映像はイメージです（当時の実際の映像ではありません）。当時の写真には画面左下に説明を入れています。\n\n"
+            "※実写映像はイメージです（当時の実際の映像ではありません）。当時の写真には画面右上に説明を入れています。\n\n"
             f"【音楽】\n{music_cred}\n\n【ナレーション】\nAivisSpeech：阿井田 茂\n\n{ep.get('hashtags', '')}")
     meta = {"title": f"{ep['title']}【{ep['series']}】", "description": desc, "duration": total, "chapters": chap}
     json.dump(meta, open(out[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
