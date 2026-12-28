@@ -8,4 +8,5 @@ def req(path, data=None, method="GET"):
 sid = next(x["id"] for s in json.loads(req("/speakers")) if s["name"] == "阿井田 茂" for x in s["styles"] if x["name"] == "Heavy")
 for i, l in enumerate(json.load(open(sys.argv[1], encoding="utf-8"))["lines"]):
     q = json.loads(req(f"/audio_query?text={urllib.parse.quote(l['voice'])}&speaker={sid}", data=b"", method="POST"))
-    print(f"KANA {i:02d} {q.get('kana','')}", flush=True)
+    yomi = "　".join("".join(m["text"] for m in ap["moras"]) for ap in q["accent_phrases"])
+    print(f"KANA {i:02d} {yomi}", flush=True)
