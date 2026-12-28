@@ -1,11 +1,53 @@
-{"_note": "音楽はすべて Scott Buckley（CC BY 4.0）。説明欄に music/credits.json のクレジットを必ず載せる",
+{
+ "_note": "音楽はすべて Scott Buckley（CC BY 4.0）。説明欄に music/credits.json のクレジットを必ず載せる",
  "cues": [
-  {"from_chapter": "", "track": "sb_shadows-and-dust", "start": 20, "role": "冒頭：1985年の空港・謎"},
-  {"from_chapter": "第一章", "track": "sb_sanctum", "start": 0, "role": "はるかなる航海・希望と異国"},
-  {"from_chapter": "第二章", "track": "sb_undertow", "start": 30, "role": "嵐の夜・暗く沈む"},
-  {"from_chapter": "第三章", "track": "sb_a-kind-of-hope", "start": 10, "role": "灯台の灯り・村人のぬくもり"},
-  {"from_chapter": "第四章", "track": "sb_the-long-dark", "start": 0, "role": "祖国へ・追悼"},
-  {"from_chapter": "第五章", "track": "sb_shadows-and-dust", "start": 150, "role": "1985年・期限が迫る"},
-  {"from_say": "215人の日本人が", "track": "sb_light", "start": 40, "role": "救援機が飛び立つ"},
-  {"from_chapter": "第六章", "track": "sb_phoenix", "start": 200, "role": "めぐる恩・終幕へ盛り上がる"}
- ]}
+  {
+   "from_chapter": "",
+   "track": "sb_shadows-and-dust",
+   "start": 20,
+   "role": "冒頭：1985年の空港・謎"
+  },
+  {
+   "from_chapter": "第一章",
+   "track": "sb_sanctum",
+   "start": 0,
+   "role": "はるかなる航海・希望と異国"
+  },
+  {
+   "from_chapter": "第二章",
+   "track": "sb_undertow",
+   "start": 30,
+   "role": "嵐の夜・暗く沈む"
+  },
+  {
+   "from_chapter": "第三章",
+   "track": "sb_a-kind-of-hope",
+   "start": 10,
+   "role": "灯台の灯り・村人のぬくもり"
+  },
+  {
+   "from_chapter": "第四章",
+   "track": "sb_the-long-dark",
+   "start": 0,
+   "role": "祖国へ・追悼"
+  },
+  {
+   "from_chapter": "第五章",
+   "track": "sb_shadows-and-dust",
+   "start": 150,
+   "role": "1985年・期限が迫る"
+  },
+  {
+   "from_say": "それでも、機長の",
+   "track": "sb_light",
+   "start": 0,
+   "role": "機長が手を挙げる→救援機が飛び立つ"
+  },
+  {
+   "from_chapter": "第六章",
+   "track": "sb_phoenix",
+   "start": 200,
+   "role": "めぐる恩・終幕へ盛り上がる"
+  }
+ ]
+}
