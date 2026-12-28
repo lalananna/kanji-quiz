@@ -19,9 +19,11 @@ def f0(x, sr):
         k = lo + np.argmax(ac[lo:hi])
         if ac[k] > 0.3 * ac[0]: out.append(sr / k)
     return np.array(out)
-for name, (text, inton) in V.items():
+for name, val in V.items():
+    text, inton = val[0], val[1]
+    pit = val[2] if len(val) > 2 else 0.0
     q = json.loads(req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid}", data=b"", method="POST"))
-    q.update(speedScale=0.92, intonationScale=inton, tempoDynamicsScale=0.85, pitchScale=0.0, outputSamplingRate=24000)
+    q.update(speedScale=0.92, intonationScale=inton, tempoDynamicsScale=0.85, pitchScale=pit, outputSamplingRate=24000)
     w = req(f"/synthesis?speaker={sid}", data=json.dumps(q).encode(), method="POST")
     with wave.open(io.BytesIO(w)) as wf:
         x = np.frombuffer(wf.readframes(wf.getnframes()), "<i2").astype(np.float32) / 32768
