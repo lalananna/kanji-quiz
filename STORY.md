@@ -1,36 +1,52 @@
-# 世界の泣ける実話（2026-12-27〜）
+# 世界の泣ける実話 — 制作の手順（2026-12-29〜）
 
-江戸の常識は 12/27 で終了（予約済み #31〜#34 は公開まで残す）。新シリーズは
-「世界の本当にあった感動する歴史のエピソード」。1話を **横長の本編（4〜6分）＋本編へ誘導するティザーショート（30〜45秒）** の2本立てで出す。
+持ち主の指示：毎日2本（本編＋縦ティザーのセット×2）。持ち主は確認しない。質の低い動画は出さない。費用0円。
+**公開前に story/RULES.md（指摘集）を全部満たすこと。** 新しい指摘はすぐ RULES.md に足す。
 
-## なぜ2本立てか
-- 収益化（YPP）は「登録1,000人＋長尺の総再生8,000時間／年」が現実的な道。ショートだけで達するのは難しい（江戸は1本あたり約1,000回で頭打ち）。
-- ショートで知ってもらい、本編で長く見てもらう。ティザーは結論を言わず「なぜ？」で止め、「続きは本編で」で終える。
-- 本編は説明欄にチャプターを入れる（0:00 はじめに＋各章）。
+## 公開時間（日本時間）
+| 枠 | 本編（YouTube） | ティザー（ショート＋インスタ） |
+|---|---|---|
+| 1本目 | 12:00 | 12:30 |
+| 2本目 | 18:00 | 21:00 |
+制作タスクは毎日 13時台に動き、**翌日**の2枠を作る（1日の余裕を持つ）。
 
-## 台本の決まり
-- **事実だけ**。各行に sources（資料の鍵）を付ける。資料は国・自治体・外務省・赤十字・当事者企業の発表・大手報道を優先。
-- 伝承や「〜と言われています」の話は、そのまま「と言われています」と言う。断定しない。
-- 数字は資料と同じに（例：生存69人、215人、期限の約1時間前）。資料ごとに数字が違うときは「500人をこえる」のように幅を持たせる。
-- 声の文は「、」を少なめ（tools/edo_check.py の決まりと同じ）。数字の読みは voice に漢数字で書く（例：千八百九十年）。
-- 本編：導入（いちばん心が動く場面を先に）→ 章ごとに時系列 → 結び（今につながる話）→ 登録のお願い。
-- ティザー：0秒目に特大テロップ（punch）、6〜8行、最後は「続きは横長の本編で」。
+## 1話の作り方
+1. **題材**：story/plan.json の `next` から選ぶ。直前2話と同じ `kind`（種類）は避ける。恩返しばかりにしない。
+   本当にあった話だけ。出典を2つ以上（公的機関・百科事典・博物館・報道）読んで確かめる。
+2. **台本の下書き**：story/draft/sNNN_lines.txt（形式は s002・s003 を見る）。
+   - `#ch 番号|章名|日時　場所`（冒頭は `#ch ||日時　場所`）、`#title` は冒頭の後。1行＝語り1文、`|beat=秒` は間。
+   - 冒頭（つかみ）→ 第一章〜第六章。起承転結：背景 → 絶望 → 救い → 勇気ある人物 → 大きな感動 → その後。
+   - 2300〜2600字（本編 9〜10分、8分以上）。1行45字まで。語尾は「〜た」「〜たんだ」。
+   - 出典の無い台詞を「」で作らない（伝聞は「〜という」「〜といわれている」）。
+3. **校閲役**：Agent ツール（general-purpose）に、RULES.md と下書きだけを渡して校閲させる（制作に関わっていない目）。
+   指摘（語り口・読み・構成・事実・長さ）を直す。
+4. **素材**：story/footage/sNNN_queries.json（Pixabay）と sNNN_commons.json（当時の写真）を作り、
+   footage_search.yml（spec, branch）で集める。候補のサムネを一覧画像にして**全部目で見て**選ぶ。
+   - CG・イラスト・AI画像・現代の物（送電線・現代の服や車・ロゴ）が入ったものは使わない。
+   - 当時の写真は PD / CC0 だけ。story/footage/wm/ に置き、sources.json に出典を足す。label に「何の写真か（年）」。
+   - ほかの話で使った映像は使ってよいが、1本の2割まで（story/footage/used.json）。
+5. **台本 JSON**：`python3 tools/draft_to_film.py 下書き story/sNNN_film.json 声の置き換え.json`
+   - 声の置き換え：読み間違えやすい人名・地名だけひらがなに（年・月は数字のまま。ひらがなにすると声が高く跳ねる）。
+   - 各行に shots（px か wm）、各章に card_shot、title_shot、series・title・film_title・film_subtitle・tagline・hashtags・credits・sources（name/url）・tags・teaser_title・readings を入れる（s002・s003 が見本）。
+   - 音楽 story/sNNN_music.json：music/full の Scott Buckley の曲から場面に合わせて選ぶ。前の話と同じ並びにしない。
+6. **縦ティザー**：`python3 tools/make_teaser.py story/sNNN_film.json "引きの1文" 終わりの映像px 曲 秒 引きの曲 秒`
+   出てきた改行を見て、語の途中で切れている行は手で直す。
+7. **サムネ**：story/thumb/sNNN.json を作り `python3 tools/poster.py story/thumb/sNNN.json story/thumb/sNNN_long.jpg`。
+   当時の写真・国旗や象徴になる物・題名を大きく。出来上がりを目で見て、要素が隠れていないか確かめる。
+8. **作る**：story_film.yml（ep=台本）を本編とティザーそれぞれで実行。中で tools/qa_film.py（自動チェック）が動き、
+   不合格なら実行が失敗になる（その動画は投稿ワークフローが受け付けない）。
+   結果とカット一覧は qa-sNNN_film / qa-sNNN_teaser_film ブランチ（report.md, sheet_*.jpg）。
+9. **確認**：report.md の不合格・注意を読む。カット一覧（sheet_*.jpg）を Agent ツールの確認役に RULES.md と一緒に見せ、
+   CG・現代の物・場面と合わない映像・字幕の読みにくさを探させる。直したら作り直す。
+10. **投稿**（合格した物だけ）：
+    - 本編：yt_film_upload.yml（run_id, at=YYYY-MM-DDTHH:MM, thumb=sNNN_long.jpg, ep=story/sNNN_film.json）
+    - 動画IDは postlog.json に記録される。
+    - ティザー：teaser_post.yml（run_id, at, video_id=本編のID, name=sNNN_teaser, ep=story/sNNN_film.json）
+11. **記録**：story/footage/used.json に使った映像を、story/plan.json の done に題材を足して push。
 
-## 絵の決まり
-- アニメ・漫画調（Animagine XL 4.0）。横長は 1216x832、ティザーは 832x1216。
-- **実在の人物の顔は描かない**（後ろ姿・遠景・手元。顔が出る人は「特定の人ではない人物」）。説明欄に「人物の姿は実在の人物を描いたものではありません」。
-- 遺体・流血・残酷な場面は描かない（YouTube の制限を避ける。悲しみは海・灯籠・祈る後ろ姿で表す）。
-- 船・飛行機など「何の絵か」が大事なものは `expect` を付けて自動の目隠しテスト（blind_pass）を通す。
-- 全部の絵を原寸で見て、手・目・手足の数を確認してから使う（tools/inspect_images.py）。
-- 国旗は実在の国旗の形が崩れていないか必ず見る。崩れていたら使わない。
-
-## 作り方
-1. `story/sNNN_long.json`・`story/sNNN_teaser.json`・`story/sNNN_thumb_long.json` を書く。
-2. 絵：`story/job_sNNN_*.json` を Kaggle で生成（kaggle_gen.yml）。順番待ちで止まったら別の名前で送り直す（delete_before）。状態は kaggle_status.yml で見られる。
-3. 生成した絵を `story/ai/sNNN/` に置き、原寸チェック。だめな絵は pick で2枚目に替えるか作り直す。
-4. `story_render.yml`（no=NNN）で本編・ティザー・サムネ2枚を作る → story-sample ブランチ。
-5. 全体を見てから公開。本編は YouTube のみ（Instagram は横長に向かない）。ティザーは YouTube ショートと Instagram リール。
-6. ティザーの説明欄・固定コメントに本編のリンクを入れる（本編を先に公開）。
-
-## 投稿
-- YouTube は Buffer だと24時間に1本しか通らない。本編とティザーの両方を出すには YouTube Data API で直接上げる（tools/yt_api.py、ユーザーの Google 設定待ち）。それまでは本編を Buffer の YouTube 枠、ティザーは Instagram のみ。
+## 道具のメモ
+- 声：AivisSpeech「阿井田 茂 Heavy」。エンジンは 44.1kHz で出させ、ノイズ除去＋11kHz より上を切ってから整える（make_story_film.py の FILM_VOICE）。
+  声の高さは1行ずつ測り、本文より12%以上高い行は自動で読み直す。
+- 映像：1920x1080、2.39:1 のレターボックス。字幕は明朝。ショートは 1080x1920。
+- GitHub API で workflow_dispatch するときは "Content-Type: application/json"。
+- daily.yml・long.yml は止めたまま。Secrets・Buffer・SNS のアカウント設定に触れない。お金のかかることはしない。
