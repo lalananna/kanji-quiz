@@ -40,7 +40,8 @@ jobs:
           path: film
           run-id: ${{ inputs.run_id }}
           github-token: ${{ github.token }}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q cryptography pillow numpy
+      - run: pip install -q cryptography pillow numpy
+        timeout-minutes: 10
       - name: 動画と説明文
         env:
           VID: ${{ inputs.video_id }}
@@ -50,7 +51,7 @@ jobs:
           mkdir -p docs/videos
           o=docs/videos/$NAME.mp4
           cp "$f" "$o"
-          if [ $(stat -c%s "$o") -gt 90000000 ]; then ffmpeg -loglevel error -y -i "$f" -c:v libx264 -preset slow -crf 22 -maxrate 9M -bufsize 18M -c:a aac -b:a 192k -movflags +faststart "$o"; fi
+          if [ $(stat -c%s "$o") -gt 90000000 ]; then (timeout 600 sudo apt-get install -y -qq ffmpeg || true); ffmpeg -loglevel error -y -i "$f" -c:v libx264 -preset slow -crf 22 -maxrate 9M -bufsize 18M -c:a aac -b:a 192k -movflags +faststart "$o"; fi
           ls -la "$o"
           python3 - "$f" "$o" "${{ inputs.ep }}" <<'PY'
           import json, os, sys

@@ -24,7 +24,7 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: |
-          sudo apt-get update -qq
+          timeout 300 sudo apt-get update -qq || true
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
           pip install -q -r requirements.txt opencv-python-headless requests faster-whisper fugashi unidic-lite
           (cd tools/textlint && npm install --silent --no-audit --no-fund)
