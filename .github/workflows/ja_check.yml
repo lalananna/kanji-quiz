@@ -1,0 +1,36 @@
+name: 日本語のチェックだけ（動画は作らない）
+on:
+  workflow_dispatch:
+    inputs:
+      eps:
+        description: "台本（空白区切り）"
+        required: true
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    services:
+      aivis:
+        image: ghcr.io/aivis-project/aivisspeech-engine:cpu-latest
+        ports:
+          - 10101:10101
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          pip install -q fugashi unidic-lite requests
+          (cd tools/textlint && npm install --silent --no-audit --no-fund)
+      - run: |
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
+          curl -sf -X POST http://127.0.0.1:10101/aivm_models/install -F "url=https://api.aivis-project.com/v1/aivm-models/47e53151-a378-46f3-abee-ce13aa07feb1/download?model_type=AIVMX"
+      - run: |
+          mkdir -p rep
+          for f in ${{ inputs.eps }}; do n=$(basename "$f" .json); python3 tools/ja_check.py "$f" "rep/$n" || true; cp rep/$n/ja_report.md rep/$n.md; done
+      - run: |
+          cd rep && git init -q && git checkout -q -b ja-check
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "日本語のチェック" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ja-check

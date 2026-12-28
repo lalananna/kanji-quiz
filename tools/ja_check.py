@@ -2,7 +2,7 @@
 """日本語のチェック（声にする前に行う）
 1. 文章の校正（textlint）：二重助詞・冗長表現・ら抜き・誤用・読点の多すぎ など → 不合格
 2. 読みの照合：日本語の辞書（形態素解析 UniDic）の読みと、音声エンジンが実際に読む読み（モーラ）を1語ずつ比べる。
-   食い違った語を全部書き出す。人名・地名（固有名詞）の食い違いは不合格（正しいと確かめたら台本の readings_ok に入れる）
+   食い違った語は全部不合格（声が正しいと確かめたら台本の readings_ok に入れる。声が誤りなら voice をひらがなにする）
 3. 声の辞書（story/voice_dict.json）を音声エンジンに登録してから比べる
   python3 tools/ja_check.py 台本.json 出力フォルダ   （AivisSpeech が 127.0.0.1:10101 で動いていること）"""
 import difflib, json, os, re, subprocess, sys, tempfile, urllib.parse, urllib.request
@@ -90,10 +90,11 @@ def main():
                 continue                         # 数字は辞書に読みが無いので比べない（数字の読みは qa の READINGS で見る）
             words = "".join(s[2] for s in hit) or "?"
             msg = f"行{i}: 読み「{words}」辞書={a[i1:i2] or '（無し）'}／声={b[j1:j2] or '（無し）'}　〔{text}〕"
-            if any(s[4] == "固有名詞" for s in hit) and words not in ok:
-                fails.append(msg + "　※人名・地名")
-            else:
-                warns.append(msg)
+            # 食い違いは全部止める（2026-12-29「敵同士」を「かたどうし」と読んだ）。
+            # 声が正しいと確かめた語は台本の readings_ok に入れる。声が間違いなら voice をひらがなにして直す
+            if words in ok or all(s[2] in ok for s in hit):
+                continue
+            fails.append(msg + ("　※人名・地名" if any(s[4] == "固有名詞" for s in hit) else ""))
     json.dump(rows, open(os.path.join(outd, "readings.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with open(os.path.join(outd, "ja_report.md"), "w", encoding="utf-8") as f:
         f.write(f"# 日本語のチェック {os.path.basename(ep_path)}\n\n## 不合格 {len(fails)}\n" + "".join(f"- {x}\n" for x in fails) +

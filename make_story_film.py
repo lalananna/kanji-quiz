@@ -334,8 +334,9 @@ def build(ep_path, out):
     credits_t0 = t + 1.0
     total = credits_t0 + 14.0
     if short:                                   # ショートは最後に「続きは本編で」
-        segs.append({"kind": "end", "line": len(lines) - 1, "t0": t, "t1": t + 6.0})
-        credits_t0 = total = t + 6.0
+        el = ep.get("end_len", 6.0)
+        segs.append({"kind": "end", "line": len(lines) - 1, "t0": t, "t1": t + el})
+        credits_t0 = total = t + el
     # 2) 声（映画品質に整音）
     n = int(total * SR)
     vtrack = np.zeros(n + SR, np.float32)
