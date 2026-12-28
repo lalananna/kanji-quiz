@@ -114,7 +114,10 @@ def spaced(t):
     return " ".join(t)
 
 
-def layer(ep, ln, sub, card_k, kind, W=W, H=H, note=""):
+def layer(ep, ln, sub, card_k, kind, W=None, H=None, note=""):
+    W, H = W or globals()["W"], H or globals()["H"]
+    if H > W:
+        return layer_v(ep, ln, sub, card_k, kind, W, H)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     if note:
@@ -147,9 +150,42 @@ def layer(ep, ln, sub, card_k, kind, W=W, H=H, note=""):
     return lay
 
 
-def label_layer(text, W=W, H=H):
+def label_layer(text, W=None, H=None):
+    W, H = W or globals()["W"], H or globals()["H"]
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    if H > W:
+        soft_text(lay, (W / 2, 300), text, FONT("Regular", 34), fill=(225, 215, 195, 255), shadow=180)
+        return lay
     soft_text(lay, (W - 60, BAR / 2), text, FONT("Regular", 26), fill=(205, 195, 175, 255), anchor="rm", shadow=0)
+    return lay
+
+
+def layer_v(ep, ln, sub, card_k, kind, W, H):
+    """縦（ショート・リール）：字幕は画面の中ほど下、上に小さく題。下の3割はアプリのボタンで隠れるので使わない"""
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    soft_text(lay, (W / 2, 190), spaced("本当にあった物語"), FONT("Medium", 34), fill=(235, 225, 205, 255), shadow=200)
+    soft_text(lay, (W / 2, 245), "映像はイメージです", FONT("Regular", 26), fill=(200, 200, 200, 255), shadow=200)
+    if sub:
+        f = FONT("SemiBold", 58)
+        rows = []
+        for r in (sub.split("\n") if "\n" in sub else wrap(d, sub, f, 960)):          # まだ長い行は、さらに半分に
+            while d.textlength(r, font=f) > 960:
+                cut = next((i for i in range(len(r) // 2, len(r)) if r[i - 1] in "　」、"), len(r) // 2)
+                rows.append(r[:cut].rstrip("　")); r = r[cut:].lstrip("　")
+            rows.append(r)
+        for i, t in enumerate(rows):
+            soft_text(lay, (W / 2, 1240 + i * 84), t, f, shadow=230)
+    if kind == "card" and card_k > 0:
+        place = (ln["chapter"].split("|") + ["", "", ""])[2]
+        soft_text(lay, (W / 2, 1060), place, FONT("Regular", 44), fill=(240, 240, 240, int(255 * card_k)), shadow=220)
+    if kind in ("title", "end") and card_k > 0:
+        a = int(255 * card_k)
+        soft_text(lay, (W / 2, 820), spaced(ep["film_title"]), FONT("SemiBold", 104), fill=(255, 255, 255, a), shadow=230)
+        soft_text(lay, (W / 2, 935), ep["film_subtitle"], FONT("Regular", 40), fill=(244, 215, 150, a), shadow=230)
+        if kind == "end":
+            soft_text(lay, (W / 2, 1120), "続きは本編で", FONT("SemiBold", 66), fill=(255, 255, 255, a), shadow=230)
+            soft_text(lay, (W / 2, 1210), "チャンネルの動画一覧からどうぞ", FONT("Regular", 38), fill=(225, 225, 225, a), shadow=230)
     return lay
 
 
@@ -164,6 +200,7 @@ class Photo:
         g = cv2.cvtColor(im, cv2.COLOR_RGB2GRAY)
         if shot.get("sepia", True):
             im = np.clip(cv2.merge([g, g, g]).astype(np.float32) * [1.07, 1.0, 0.86], 0, 255).astype(np.uint8)
+        W, H = globals()["W"], globals()["H"]
         ph = H - 2 * BAR
         bg = cv2.resize(im, (W // 8, int(W // 8 * im.shape[0] / im.shape[1])))
         s = max(W / bg.shape[1], H / bg.shape[0])
@@ -174,6 +211,7 @@ class Photo:
         self.bg, self.dur, self.n, self.k = bg, dur, 0, k
 
     def read(self):
+        W, H = globals()["W"], globals()["H"]
         self.n += 1
         r = min(1.0, self.n / (self.dur * FPS))
         z = 1 + 0.05 * r                          # ほんの少しずつ寄る
@@ -210,7 +248,11 @@ def grade(fr):
 
 # ───────── 組み立て ─────────
 def build(ep_path, out):
+    global W, H, BAR
     ep = json.load(open(ep_path, encoding="utf-8"))
+    short = ep.get("format") == "short"
+    if short:
+        W, H, BAR = 1080, 1920, 0
     cues = json.load(open(ep_path.replace("_film.json", "_music.json"), encoding="utf-8"))["cues"]
     lines = ep["lines"]
     sid = None if os.environ.get("FAKE_TTS") else speaker_id()
@@ -238,6 +280,9 @@ def build(ep_path, out):
             t += 7.0
     credits_t0 = t + 1.0
     total = credits_t0 + 14.0
+    if short:                                   # ショートは最後に「続きは本編で」
+        segs.append({"kind": "end", "line": len(lines) - 1, "t0": t, "t1": t + 6.0})
+        credits_t0 = total = t + 6.0
     # 2) 声（映画品質に整音）
     n = int(total * SR)
     vtrack = np.zeros(n + SR, np.float32)
@@ -297,6 +342,8 @@ def build(ep_path, out):
         for si, sh in enumerate(ln["shots"]):
             plan.append({"shot": sh, "t0": t0 + (t1 - t0) * si / k, "t1": t0 + (t1 - t0) * (si + 1) / k, "line": li})
     for s in segs:                              # 章カードとタイトルの背景
+        if s["kind"] == "end":
+            plan.append({"shot": ep["end_shot"], "t0": s["t0"], "t1": s["t1"], "line": s["line"], "seg": s})
         if s["kind"] in ("card", "title"):
             ln = lines[s["line"] + (1 if s["kind"] == "title" else 0)] if s["kind"] == "title" else lines[s["line"]]
             bg = ep.get("title_shot") if s["kind"] == "title" else (ln.get("card_shot") or ln["shots"][0])
@@ -316,7 +363,7 @@ def build(ep_path, out):
     black = np.zeros((H, W, 3), np.uint8)
     for fi in range(nf):
         tt = fi / FPS
-        if tt >= credits_t0 - 0.0:
+        if not short and tt >= credits_t0 - 0.0:
             frame = black
             ck = min(1.0, (tt - credits_t0) / 1.0, max(0.0, (total - tt) / 1.5))
             key = ("credits", round(ck, 1))
@@ -348,10 +395,13 @@ def build(ep_path, out):
         frame = (frame.astype(np.float32) * vig).astype(np.uint8)
         if tt < 1.5:
             frame = (frame * (tt / 1.5)).astype(np.uint8)
-        if tt > credits_t0 - 2.0:
+        if not short and tt > credits_t0 - 2.0:
             frame = (frame * max(0.0, (credits_t0 - tt) / 2.0)).astype(np.uint8)
-        frame[:BAR] = 0
-        frame[H - BAR:] = 0
+        if short and tt > total - 0.8:
+            frame = (frame * max(0.0, (total - tt) / 0.8)).astype(np.uint8)
+        if BAR:
+            frame[:BAR] = 0
+            frame[H - BAR:] = 0
         li = p["line"]
         ln = lines[li]
         sub = ln.get("sub", ln["say"]) if (not seg and ln["_v"][0] - 0.15 <= tt <= ln["_v"][1] + 0.35) else ""

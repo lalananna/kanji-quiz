@@ -1,0 +1,276 @@
+{
+ "series": "世界の泣ける実話",
+ "title": "日本人215人を救ったのは、トルコの飛行機だった",
+ "sources": {
+  "cao1": {
+   "name": "内閣府 防災情報「エルトゥールル号事件」（広報ぼうさい 76号）",
+   "url": "https://www.bousai.go.jp/kohou/kouhoubousai/h26/76/past.html"
+  },
+  "cao2": {
+   "name": "内閣府『災害教訓の継承に関する専門調査会報告書 1890エルトゥールル号事件』",
+   "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/rep/1890_ertugrul_jiken/"
+  },
+  "cao3": {
+   "name": "内閣府 広報誌 災害史に学ぶ（エルトゥールル号）",
+   "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/pdf/kouhou034_16-17.pdf"
+  },
+  "mofa1": {
+   "name": "外務省 外交史料館 Q&A（明治期）",
+   "url": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/qa/meiji_04.html"
+  },
+  "mofa2": {
+   "name": "外務省 外交史料館 特別展示（日本・トルコ）",
+   "url": "https://www.mofa.go.jp/mofaj/ms/da/page22_001052.html"
+  },
+  "wakayama": {
+   "name": "和歌山県教育委員会『樫野埼灯台・官舎及びエルトゥールル号事件に関する調査研究報告書』",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/500700/bunkazaihoukokusho_d/fil/egouhoukokusho.pdf"
+  },
+  "nippon": {
+   "name": "nippon.com「エルトゥールル号遭難事件から125年」",
+   "url": "https://www.nippon.com/ja/behind/l00127/"
+  },
+  "jrc": {
+   "name": "日本赤十字社 愛媛県支部 資料",
+   "url": "https://www.jrc.or.jp/chapter/ehime/pdf/20220218-6821fd0d64697a168fb4c8855e374c5262d6966e.pdf"
+  },
+  "emb": {
+   "name": "在イスタンブール日本国総領事館（スヨルジュ機長について）",
+   "url": "https://www.istanbul.tr.emb-japan.go.jp/consulate_j/gyoji/pdf/pilot20130225.pdf"
+  },
+  "iwate": {
+   "name": "岩手県国際交流協会 海外ネットワーク通信（トルコ）",
+   "url": "https://iwate-ia.or.jp/cms/media/others/overseas_network/Turkey%20pilot's%20funeral.pdf"
+  },
+  "thy": {
+   "name": "Turkish Airlines Press Release（KUSHIMOTO 特別便）",
+   "url": "https://www.turkishairlines.com/en-us/press-room/featured-news/press-release-2/"
+  },
+  "tk": {
+   "name": "Turkish Airlines Press Release（KUSHIMOTO 特別便・救出された沼田さんのスピーチ）",
+   "url": "https://www.turkishairlines.com/en-us/press-room/featured-news/press-release-2/"
+  },
+  "wiki_tr": {
+   "name": "Japanese Wiki Corpus「エルトゥールル号遭難事件」",
+   "url": "https://japanese-wiki-corpus.github.io/history/The%20distress%20of%20Frigate%20Ertu%C4%9Frul%20F%C4%B1rkateyni.html"
+  },
+  "nippon_en": {
+   "name": "nippon.com “The Sinking of the Ertugrul”",
+   "url": "https://www.nippon.com/en/behind/l00127/"
+  },
+  "hiei": {
+   "name": "Wikimedia Commons: Japanese Hiei, Kongō-class corvette, survivors of Ertuğrul, Constantinople 1891",
+   "url": "https://commons.wikimedia.org/wiki/File:Japanese-Hiei-Kong%C5%8D-Class-Corvette-Survivors-Ertugrul-Constantinople-1891.png"
+  },
+  "yamada": {
+   "name": "Wikipedia: Yamada Torajirō",
+   "url": "https://en.wikipedia.org/wiki/Yamada_Torajir%C5%8D"
+  },
+  "osman": {
+   "name": "Uni Halle 資料（Osman Pasha の最期）",
+   "url": "https://opendata.uni-halle.de/bitstream/1981185920/93403/2/521368405.pdf"
+  },
+  "kure": {
+   "name": "Türkiye Kültür Ansiklopedisi「Ertuğrul Frigate」",
+   "url": "https://kureansiklopedi.com/detay/ertugrul-frigate-9156a"
+  },
+  "mofa2011": {
+   "name": "外務省 報道発表（トルコ支援・救助隊、2011年4月11日）",
+   "url": "https://www.mofa.go.jp/mofaj/press/release/23/4/0411_06.html"
+  },
+  "mofa2023": {
+   "name": "外務省「トルコ南東部を震源とする地震」",
+   "url": "https://www.mofa.go.jp/mofaj/area/turkey/page24_002294.html"
+  },
+  "ottoman_wiki": {
+   "name": "Wikipedia: Ottoman frigate Ertuğrul",
+   "url": "https://en.wikipedia.org/wiki/Ottoman_frigate_Ertu%C4%9Frul"
+  },
+  "sa": {
+   "name": "Samurai Archives Wiki: Ertugrul",
+   "url": "https://samurai-archives.com/wiki/Ertugrul"
+  },
+  "osmanpic": {
+   "name": "Admiral Ali Osman Pasha（説明文：アブデュルハミト2世は明治維新後の日本の近代化に強い印象を受けた）",
+   "url": "https://ar.wikipedia.org/wiki/ملف:Admiral_Ali_Osman_Pasha_-_close.jpg"
+  },
+  "jiia": {
+   "name": "日本国際問題研究所「二度目のイラン勤務」（1985年春、イラクによるテヘラン攻撃）",
+   "url": "https://www2.jiia.or.jp/pdf/resarch/h17_afghanistan/h17_afgahanistan05_Chapter3.pdf"
+  }
+ },
+ "film_title": "95年後の恩返し",
+ "film_subtitle": "エルトゥールル号と、トルコ航空の215人",
+ "hashtags": "#エルトゥールル号 #トルコ #歴史 #実話 #感動 #日本 #世界の泣ける実話",
+ "format": "short",
+ "lines": [
+  {
+   "say": "1985年3月。イランとイラクの戦争が首都テヘランの空にまで迫ってたんだ。",
+   "sources": [
+    "cao1",
+    "tk"
+   ],
+   "shots": [
+    {
+     "px": 255761,
+     "t": 2,
+     "fx": 0.5
+    },
+    {
+     "px": 107336,
+     "t": 3,
+     "fx": 0.5
+    }
+   ],
+   "beat": 0.0,
+   "voice": "1985年3月。イランとイラクの戦争が首都テヘランの空にまで迫ってたんだ。",
+   "chapter": "||1985年3月　イラン テヘラン",
+   "sub": "1985年3月\nイランとイラクの戦争が\n首都テヘランの空にまで迫ってたんだ"
+  },
+  {
+   "say": "イラクは「期限を過ぎたら、イランの上空を飛ぶ飛行機は攻撃する」って警告してた。",
+   "sources": [
+    "tk",
+    "cao1"
+   ],
+   "shots": [
+    {
+     "px": 15604,
+     "t": 5,
+     "fx": 0.5
+    },
+    {
+     "px": 215347,
+     "t": 2,
+     "fx": 0.5
+    }
+   ],
+   "beat": 0.0,
+   "voice": "イラクは、期限を過ぎたら、イランの上空を飛ぶ飛行機は攻撃する、と警告してた。",
+   "sub": "イラクは\n「期限を過ぎたら　イランの上空を\n飛ぶ飛行機は攻撃する」と警告してた"
+  },
+  {
+   "say": "空港には、帰る手段をなくした日本人が取り残されていたんだ。",
+   "sources": [
+    "tk",
+    "iwate"
+   ],
+   "shots": [
+    {
+     "px": 10874,
+     "t": 5,
+     "fx": 0.5
+    },
+    {
+     "px": 36510,
+     "t": 1,
+     "fx": 0.5
+    }
+   ],
+   "beat": 0.0,
+   "voice": "空港には、帰る手段をなくした日本人が取り残されていたんだ。",
+   "sub": "空港には\n帰る手段をなくした日本人が\n取り残されていたんだ"
+  },
+  {
+   "say": "乗せてくれる飛行機なんて、どこにもなかった。",
+   "sources": [
+    "tk"
+   ],
+   "shots": [
+    {
+     "px": 1383,
+     "t": 0,
+     "fx": 0.5
+    },
+    {
+     "px": 29806,
+     "t": 3,
+     "fx": 0.5
+    }
+   ],
+   "beat": 1.0,
+   "voice": "乗せてくれる飛行機なんて、どこにもなかった。",
+   "sub": "乗せてくれる飛行機なんて\nどこにもなかった"
+  },
+  {
+   "say": "そんな時、一機の旅客機が迎えに来てくれたんだ。",
+   "sources": [
+    "cao1",
+    "emb"
+   ],
+   "shots": [
+    {
+     "px": 176930,
+     "t": 5,
+     "fx": 0.5
+    }
+   ],
+   "beat": 0.0,
+   "voice": "そんな時、一機の旅客機が迎えに来てくれたんだ。",
+   "sub": "そんな時\n一機の旅客機が\n迎えに来てくれたんだ"
+  },
+  {
+   "say": "日本の飛行機じゃない。トルコの飛行機だったんだ。",
+   "sources": [
+    "cao1",
+    "emb"
+   ],
+   "shots": [
+    {
+     "px": 23403,
+     "t": 4,
+     "fx": 0.5
+    },
+    {
+     "px": 379762,
+     "t": 0,
+     "fx": 0.5
+    }
+   ],
+   "beat": 1.2,
+   "voice": "日本の飛行機じゃない。トルコの飛行機だったんだ。",
+   "sub": "日本の飛行機じゃない\nトルコの飛行機だったんだ"
+  },
+  {
+   "say": "なんでトルコは、命がけで日本人を助けてくれたと思う？",
+   "sources": [],
+   "shots": [
+    {
+     "px": 32975,
+     "t": 5,
+     "fx": 0.5
+    }
+   ],
+   "beat": 0.0,
+   "voice": "なんでトルコは、命がけで日本人を助けてくれたと思う？",
+   "sub": "なんでトルコは\n命がけで日本人を\n助けてくれたと思う？"
+  },
+  {
+   "say": "その答えは95年前の、ある嵐の夜にあるんだ。",
+   "sources": [
+    "cao1"
+   ],
+   "shots": [
+    {
+     "px": 107336,
+     "t": 12,
+     "fx": 0.5
+    },
+    {
+     "px": 16160,
+     "t": 3,
+     "fx": 0.5
+    }
+   ],
+   "beat": 2.0,
+   "voice": "その答えは95年前の、ある嵐の夜にあるんだ。",
+   "sub": "その答えは\n95年前の\nある嵐の夜にあるんだ"
+  }
+ ],
+ "title_after": -1,
+ "end_shot": {
+  "px": 176930,
+  "t": 12
+ },
+ "tagline": "続きは本編「95年後の恩返し」で。チャンネルの動画一覧からどうぞ。"
+}
