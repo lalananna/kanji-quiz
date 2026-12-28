@@ -1,0 +1,14 @@
+{
+ "cues": [
+  {
+   "from_chapter": "",
+   "track": "sb_permafrost",
+   "start": 0.0
+  },
+  {
+   "from_say": "このあと、敵同士",
+   "track": "sb_clarion",
+   "start": 0.0
+  }
+ ]
+}
