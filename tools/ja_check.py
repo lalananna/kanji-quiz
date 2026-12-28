@@ -67,7 +67,8 @@ def main():
     import fugashi
     tg = fugashi.Tagger()
     sid = next(x["id"] for s in json.loads(req("/speakers")) if s["name"] == "阿井田 茂" for x in s["styles"] if x["name"] == "Heavy")
-    ok = set(ep.get("readings_ok", [])) | {"日本"}   # 日本はニホン・ニッポンどちらも正しい
+    # 声が正しいと確かめた読み「語:声の読み」（例 "数:カズ"）。語と読みの両方が合う時だけ通す
+    ok = set(ep.get("readings_ok", []))
     rows = []
     for i, ln in enumerate(ep["lines"]):
         text = ln.get("voice") or ln["say"]
@@ -84,15 +85,19 @@ def main():
         rows.append({"i": i, "text": text, "dict": dic, "engine": eng})
         for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
             if op == "equal": continue
-            if {a[i1:i2], b[j1:j2]} <= {"ッポ", "ホ"}: continue   # ニッポン／ニホン
+            if {a[i1:i2], b[j1:j2]} <= {"ッポ", "ホ"}: continue   # 日本：ニッポン／ニホン
+            if {a[i1:i2], b[j1:j2]} <= {"ユ", "イ"}: continue     # いう：ユー／イウ
             hit = [s for s in spans if (s[0] < i2 and s[1] > i1) or (i1 == i2 and s[0] <= i1 <= s[1])]
             if any(s[3] is None for s in hit) or any(re.search(r"[0-9０-９]", s[2]) for s in hit):
                 continue                         # 数字は辞書に読みが無いので比べない（数字の読みは qa の READINGS で見る）
+            after_num = [k for k, s in enumerate(spans) if s in hit and k > 0 and re.search(r"[0-9０-９]", spans[k - 1][2])]
+            if after_num and len(hit) == 1:
+                continue                         # 数字の後の助数詞（1人＝ヒトリ など）は数字ごと読みが変わるので比べない
             words = "".join(s[2] for s in hit) or "?"
             msg = f"行{i}: 読み「{words}」辞書={a[i1:i2] or '（無し）'}／声={b[j1:j2] or '（無し）'}　〔{text}〕"
             # 食い違いは全部止める（2026-12-29「敵同士」を「かたどうし」と読んだ）。
             # 声が正しいと確かめた語は台本の readings_ok に入れる。声が間違いなら voice をひらがなにして直す
-            if words in ok or all(s[2] in ok for s in hit):
+            if f"{words}:{b[j1:j2]}" in ok or f"{words}:{b[max(0,j1-3):j2+3]}" in ok or any(f"{words}:{r}" in ok and r in b for r in [x.split(':',1)[1] for x in ok if x.startswith(words + ':')]):
                 continue
             fails.append(msg + ("　※人名・地名" if any(s[4] == "固有名詞" for s in hit) else ""))
     json.dump(rows, open(os.path.join(outd, "readings.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
