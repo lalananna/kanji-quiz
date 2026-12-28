@@ -27,6 +27,7 @@
    - ほかの話で使った映像は使ってよいが、1本の2割まで（story/footage/used.json）。
 5. **台本 JSON**：`python3 tools/draft_to_film.py 下書き story/sNNN_film.json 声の置き換え.json`
    - 声の置き換え：読み間違えやすい人名・地名だけひらがなに（年・月は数字のまま。ひらがなにすると声が高く跳ねる）。
+   - **各行の shots は、その行の語りに合う映像を1つずつ選ぶ**（夜は夜・冬は冬・人の話には人の写真。章の候補を順に回すのは禁止）。選んだ映像は大きめの一覧にして全部見る。
    - 各行に shots（px か wm）、各章に card_shot、title_shot、series・title・film_title・film_subtitle・tagline・hashtags・credits・sources（name/url）・tags・teaser_title・readings を入れる（s002・s003 が見本）。
    - 音楽 story/sNNN_music.json：music/full の Scott Buckley の曲から場面に合わせて選ぶ。前の話と同じ並びにしない。
 6. **縦ティザー**：`python3 tools/make_teaser.py story/sNNN_film.json "引きの1文" 終わりの映像px 曲 秒 引きの曲 秒`
