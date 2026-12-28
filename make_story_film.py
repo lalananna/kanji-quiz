@@ -24,6 +24,7 @@ VOICE = ("阿井田 茂", "Heavy")
 FONT = lambda w, s: ImageFont.truetype(os.path.join(ROOT, "fonts", f"ShipporiMincho-{w}.ttf"), s)
 # 音声合成の出力には高い音域に「サー」というノイズがある（2026-12-28 調査）。
 # ノイズを先に取ってから整える：ノイズ除去 → 11kHz より上を切る → EQ → 圧縮（ノイズを持ち上げない設定）
+HOOK_T = 2.6          # 縦の冒頭に題名を出す秒数（1.0秒のコマをインスタの表紙にする）
 FILM_VOICE = ("afftdn=nr=18:nf=-50:tn=1,lowpass=f=11000:p=2,lowpass=f=11000:p=2,highpass=f=65,"
               "equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=3500:t=q:w=1.5:g=1.5,"
               "deesser=i=0.4:m=0.5:f=0.5,agate=threshold=0.008:ratio=3:attack=5:release=120,"
@@ -219,6 +220,24 @@ def label_layer(text, W=None, H=None):
         soft_text(lay, (W / 2, 300), text, FONT("Regular", 34), fill=(225, 215, 195, 255), shadow=180)
         return lay
     soft_text(lay, (W - 60, BAR / 2), text, FONT("Regular", 26), fill=(205, 195, 175, 255), anchor="rm", shadow=0)
+    return lay
+
+
+def hook_layer(ep, a, W, H):
+    """縦の冒頭：題名を大きく。インスタの表紙にもなる"""
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    band = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(band).rectangle([0, 430, W, 900], fill=(0, 0, 0, int(150 * a)))
+    lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(50)))
+    rows = [r for r in ep["title"].replace("！", "！、").split("、") if r] if "、" in ep["title"] else [ep["title"]]
+    size = 84
+    while any(d.textlength(r, font=FONT("SemiBold", size)) > 980 for r in rows) and size > 50:
+        size -= 2
+    y0 = 665 - (len(rows) - 1) * (size + 26) / 2
+    for i, r in enumerate(rows):
+        soft_text(lay, (W / 2, y0 + i * (size + 26)), r, FONT("SemiBold", size),
+                  fill=(255, 236, 190, int(255 * a)) if i == len(rows) - 1 else (255, 255, 255, int(255 * a)), shadow=240)
     return lay
 
 
@@ -473,7 +492,7 @@ def build(ep_path, out):
             u = (tt - seg["t0"]) / (seg["t1"] - seg["t0"])
             frame = (frame * 0.3).astype(np.uint8)   # 小さい文字も読めるようにしっかり暗く
         frame = (frame.astype(np.float32) * vig).astype(np.uint8)
-        if tt < 1.5:
+        if tt < 1.5 and not short:
             frame = (frame * (tt / 1.5)).astype(np.uint8)
         if not short and tt > credits_t0 - 2.0:
             frame = (frame * max(0.0, (credits_t0 - tt) / 2.0)).astype(np.uint8)
@@ -495,11 +514,16 @@ def build(ep_path, out):
             u = tt - ln.get("_place_t", 0)
             ck = max(0.0, min(1.0, u / 1.0, (6.0 - u) / 1.0))
         note = "映像はイメージです" if (li <= ep.get("title_after", -1) and not seg) else ""
-        key = (li, sub, kind, round(ck, 1), p["shot"].get("label") if not seg else None, note)
+        hook_a = 0.0
+        if short and tt < HOOK_T:
+            hook_a = 1.0 if tt < HOOK_T - 0.5 else (HOOK_T - tt) / 0.5
+        key = (li, sub, kind, round(ck, 1), p["shot"].get("label") if not seg else None, note, round(hook_a, 1))
         if key not in cache:
             lay = layer(ep, ln, sub, ck, kind, note=note)
             if p["shot"].get("label") and not seg:
                 lay.alpha_composite(label_layer(p["shot"]["label"]))
+            if hook_a > 0:
+                lay.alpha_composite(hook_layer(ep, hook_a, W, H))
             cache[key] = lay
         im = Image.fromarray(frame).convert("RGBA")
         im.alpha_composite(cache[key])
@@ -534,6 +558,8 @@ def build(ep_path, out):
             "※実写映像はイメージです（当時の実際の映像ではありません）。当時の写真には画面右上に説明を入れています。\n\n"
             f"【音楽】\n{music_cred}\n\n【ナレーション】\nAivisSpeech：阿井田 茂\n\n{ep.get('hashtags', '')}")
     meta = {"title": f"{ep['title']}【{ep['series']}】", "description": desc, "duration": total, "chapters": chap}
+    if short:
+        meta["cover_ms"] = 1000                   # インスタの表紙：題名が出ている1.0秒のコマ
     json.dump(meta, open(out[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return meta
 
