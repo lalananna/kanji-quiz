@@ -343,6 +343,9 @@ def build(ep_path, out):
         i = int(st * SR)
         vtrack[i:i + len(a)] += a
     vtrack = ff_filter(vtrack[:n], FILM_VOICE)[:n] if not os.environ.get("FAKE_TTS") else vtrack[:n]
+    qa_dir = os.path.join(os.path.dirname(out) or ".", "qa_" + os.path.basename(out)[:-4])
+    if os.path.isdir(qa_dir):                    # 声だけの音（ノイズ検査用）
+        write_wav(os.path.join(qa_dir, "voice.wav"), vtrack)
     # 3) 音楽（割り当て → 曲の切り替えは3秒で重ねる → 声の下では下げる）
     starts = []
     for c in cues:

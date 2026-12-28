@@ -129,6 +129,27 @@ def main():
     else:
         Wn(None, "声のデータ（lines.json）が無い")
 
+    # ---- 声の裏のノイズ（2026-12-28 指摘「ザーザー」）。声だけの音で測る
+    vw = os.path.join(qa, "voice.wav")
+    if os.path.exists(vw):
+        import numpy as np, wave
+        with wave.open(vw) as w_:
+            sr = w_.getframerate(); x = np.frombuffer(w_.readframes(w_.getnframes()), "<i2").astype(np.float32) / 32768
+        fr = np.fft.rfftfreq(4096, 1 / sr)
+        S = np.array([np.abs(np.fft.rfft(x[i:i + 4096] * np.hanning(4096))) ** 2 for i in range(0, len(x) - 4096, 4096)])
+        e = 10 * np.log10(S.sum(1) + 1e-15)
+        sp = e > e.max() - 30
+        band = lambda m, a, b: 10 * np.log10(S[m][:, (fr >= a) & (fr < b)].mean() + 1e-15)
+        hf = band(sp, 12000, 20000) - band(sp, 100, 1000)
+        # 語の間（話していて小さくなった所）。完全な無音は除く
+        gap = (e < e.max() - 40) & (e > e.max() - 100)
+        nz = (band(gap, 100, 20000) - band(sp, 100, 1000)) if gap.sum() > 20 else -99
+        if hf > -50: F(None, f"声の裏の高い音のノイズが多い（話し中 12-20kHz が {hf:.1f}dB、-50dB 以下に）")
+        if nz > -55: F(None, f"声の間のノイズが多い（{nz:.1f}dB、-55dB 以下に）")
+        Wn(None, f"声のノイズ：話し中 12-20kHz {hf:.1f}dB／間 {nz:.1f}dB") if hf <= -50 and nz <= -55 else None
+    else:
+        F(None, "声だけの音（voice.wav）が無いのでノイズを測れない")
+
     # ---- 3. 完成した動画
     pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=width,height",
                                     "-of", "json", mp4], capture_output=True, text=True).stdout)
