@@ -39,11 +39,12 @@ def speaker_id():
     raise RuntimeError("声のモデルが入っていません: " + VOICE[0])
 
 
-def tts(text, sid):
+def tts(text, sid, pitch=0.0, inton=0.7):
     if os.environ.get("FAKE_TTS"):
         return np.zeros(int(SR * len(text) / 6), np.float32)
     q = json.loads(_req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid}", data=b"", method="POST"))
-    q.update(speedScale=0.92, intonationScale=0.7, tempoDynamicsScale=0.85, pitchScale=0.0,
+    tts.moras = "".join(m["text"] for ap in q["accent_phrases"] for m in ap["moras"])
+    q.update(speedScale=0.92, intonationScale=inton, tempoDynamicsScale=0.85, pitchScale=pitch,
              prePhonemeLength=0.05, postPhonemeLength=0.05, outputSamplingRate=SR)   # 抑揚を抑えて落ち着いた語りに
     w = _req(f"/synthesis?speaker={sid}", data=json.dumps(q).encode(), method="POST")
     with wave.open(io.BytesIO(w)) as wf:
@@ -57,6 +58,47 @@ def tts(text, sid):
     if len(nz):
         x = x[max(0, nz[0] - int(SR * 0.03)): nz[-1] + int(SR * 0.12)]
     return x / (np.abs(x).max() or 1) * 0.8
+
+
+def f0_median(x, sr=None):
+    """声の高さ（中央値 Hz）。無声・小さい所は除く"""
+    sr = sr or SR
+    y = x[::2]; r = sr // 2                      # 24kHz で十分
+    fr, out = 1024, []
+    for i in range(0, len(y) - fr, 384):
+        s_ = y[i:i + fr]
+        if np.sqrt(np.mean(s_ ** 2)) < 0.03: continue
+        ac = np.correlate(s_, s_, "full")[fr - 1:]
+        lo, hi = r // 300, r // 60
+        k = lo + int(np.argmax(ac[lo:hi]))
+        if ac[k] > 0.3 * ac[0]: out.append(r / k)
+    return float(np.median(out)) if out else 0.0
+
+
+def synth_all(lines, sid, qa_dir=None):
+    """全行を読ませ、声の高さを測る。本文の中央値より 12% 以上高い行は、高さと抑揚を下げて読み直す"""
+    res = []
+    for ln in lines:
+        a = tts(ln.get("voice") or ln["say"], sid)
+        res.append({"a": a, "f0": 0.0 if sid is None else f0_median(a), "moras": getattr(tts, "moras", ""), "fix": ""})
+    if sid is not None:
+        base = float(np.median([r["f0"] for r in res if r["f0"]]))
+        for i, (ln, r) in enumerate(zip(lines, res)):
+            for pitch, inton in ((-0.03, 0.6), (-0.06, 0.5), (-0.09, 0.45)):
+                if r["f0"] <= base * 1.12: break
+                a = tts(ln.get("voice") or ln["say"], sid, pitch, inton)
+                f = f0_median(a)
+                print(f"  声が高い行 {i}: {r['f0']:.0f}Hz → 読み直し {f:.0f}Hz（基準 {base:.0f}Hz）", flush=True)
+                if f < r["f0"]:
+                    r.update(a=a, f0=f, fix=f"pitch{pitch} inton{inton}")
+        if qa_dir:
+            os.makedirs(qa_dir, exist_ok=True)
+            for i, r in enumerate(res):
+                write_wav(os.path.join(qa_dir, f"line_{i:03d}.wav"), r["a"])
+            json.dump({"base_f0": base, "lines": [{"i": i, "voice": ln.get("voice") or ln["say"], "sub": ln.get("sub", ln["say"]),
+                       "f0": r["f0"], "moras": r["moras"], "fix": r["fix"]} for i, (ln, r) in enumerate(zip(lines, res))]},
+                      open(os.path.join(qa_dir, "lines.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return [r["a"] for r in res]
 
 
 def ff_filter(x, af):
@@ -260,6 +302,7 @@ def build(ep_path, out):
     cues = json.load(open(ep_path.replace("_film.json", "_music.json"), encoding="utf-8"))["cues"]
     lines = ep["lines"]
     sid = None if os.environ.get("FAKE_TTS") else speaker_id()
+    audios = synth_all(lines, sid, os.path.join(os.path.dirname(out) or ".", "qa_" + os.path.basename(out)[:-4]))
     # 1) 時間割り
     t = 1.5
     segs, voice = [], []
@@ -272,7 +315,7 @@ def build(ep_path, out):
                 segs.append({"kind": "card", "line": li, "t0": t, "t1": t + cd})
                 t += cd
             ln["_place_t"] = t
-        a = tts(ln.get("voice") or ln["say"], sid)
+        a = audios[li]
         st = t + 0.35
         voice.append((st, a))
         end = st + len(a) / SR + GAP + ln.get("beat", 0)
