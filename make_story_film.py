@@ -99,6 +99,15 @@ def synth_all(lines, sid, qa_dir=None):
                 print(f"  声が高い行 {i}: {r['f0']:.0f}Hz → 読み直し {f:.0f}Hz（基準 {base:.0f}Hz）長さ比 {ratio:.2f}", flush=True)
                 if f > 60 and 0.8 <= ratio <= 1.25 and rms > 0.02 and f < r["f0"]:   # 壊れた音（無音・短すぎ）は使わない
                     r.update(a=a, f0=f, fix=f"pitch{pitch} inton{inton}")
+            # それでも高い行は、長さを変えずに音の高さだけ少し下げる（最後の手段）
+        for i, r in enumerate(res):
+            if r["f0"] > base * 1.10:
+                k = min(1.12, r["f0"] / (base * 1.05))
+                y = ff_filter(r["a"], f"asetrate={int(SR / k)},aresample={SR},atempo={k:.4f}")
+                f = f0_median(y)
+                print(f"  声の高さを下げる 行{i}: {r['f0']:.0f}Hz → {f:.0f}Hz", flush=True)
+                if f > 60 and f < r["f0"]:
+                    r.update(a=y.astype(np.float32), f0=f, fix=(r["fix"] + " shift").strip())
         if qa_dir:
             os.makedirs(qa_dir, exist_ok=True)
             for i, r in enumerate(res):
