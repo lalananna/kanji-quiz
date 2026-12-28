@@ -1,0 +1,10 @@
+{"cues": [
+ {"from_chapter": "", "track": "sb_permafrost", "start": 0, "role": "凍った聖夜の塹壕・灯るロウソク"},
+ {"from_chapter": "第一章", "track": "sb_legionnaire", "start": 0, "role": "開戦・若者たちが兵士に"},
+ {"from_chapter": "第二章", "track": "sb_hiraeth", "start": 20, "role": "泥と凍える冬・帰れない家"},
+ {"from_chapter": "第三章", "track": "sb_solace", "start": 0, "role": "聖夜・歌が行き交う"},
+ {"from_chapter": "第四章", "track": "sb_moonlight", "start": 0, "role": "握手・分け合う・家族の写真"},
+ {"from_say": "この日、西部戦線のあちこちで", "track": "sb_clarion", "start": 0, "role": "10万人が銃を置いた・高揚"},
+ {"from_chapter": "第五章", "track": "sb_undertow", "start": 60, "role": "また銃を向ける"},
+ {"from_chapter": "第六章", "track": "sb_hymn-to-the-dawn", "start": 30, "role": "その後・ただの人間に戻った"}
+]}

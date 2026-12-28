@@ -106,7 +106,7 @@ def main():
         for x in L["lines"]:
             if x["f0"] > base * 1.12:
                 F(x["i"], f"声が高い {x['f0']:.0f}Hz（本文 {base:.0f}Hz の {x['f0']/base:.2f} 倍）")
-            for k, kana in READINGS.items():
+            for k, kana in {**READINGS, **ep.get("readings", {})}.items():
                 if k in x["voice"] and kana not in x["moras"]:
                     F(x["i"], f"読み「{k}」が {kana} になっていない（モーラ: {x['moras'][:60]}）")
         # 文字起こしで照合（実際の音から読み違いを探す）

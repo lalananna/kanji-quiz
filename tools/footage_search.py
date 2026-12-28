@@ -46,13 +46,22 @@ def commons(q, n, out):
     api = "https://commons.wikimedia.org/w/api.php?"
     p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": q, "gsrnamespace": 6, "gsrlimit": 25,
          "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1920}
-    pages = get(api + urllib.parse.urlencode(p)).get("query", {}).get("pages", {})
+    pages, cont = {}, {}
+    for _ in range(4):                       # extmetadata は一度に全部返らないので続きを取る
+        r = get(api + urllib.parse.urlencode({**p, **cont}))
+        for k, v in r.get("query", {}).get("pages", {}).items():
+            if v.get("imageinfo") or k not in pages:
+                pages[k] = v
+        if "continue" not in r:
+            break
+        cont = r["continue"]; time.sleep(2)
     res = []
     for pg in sorted(pages.values(), key=lambda x: x.get("index", 99)):
         ii = (pg.get("imageinfo") or [{}])[0]
         md = ii.get("extmetadata", {})
         lic = md.get("LicenseShortName", {}).get("value", "")
-        if not re.search(r"public domain|^PD|CC0", lic, re.I):
+        if not re.search(r"public domain|^PD|CC0|no restrictions", lic, re.I):
+            print("  skip", q, pg["title"][:60], "|", lic or "(no license info)", flush=True)
             continue
         if not re.search(r"\.(jpe?g|png|tiff?)$", pg["title"], re.I):
             continue

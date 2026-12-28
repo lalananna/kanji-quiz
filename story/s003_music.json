@@ -1,0 +1,10 @@
+{"cues": [
+ {"from_chapter": "", "track": "sb_shadows-and-dust", "start": 60, "role": "門の前の群衆・張りつめた朝"},
+ {"from_chapter": "第一章", "track": "sb_the-long-dark", "start": 120, "role": "逃げ場のない人々"},
+ {"from_chapter": "第二章", "track": "sb_time-and-space", "start": 0, "role": "1枚のビザ・眠れない夜・決断"},
+ {"from_chapter": "第三章", "track": "sb_a-kind-of-hope", "start": 60, "role": "書き続けた手"},
+ {"from_chapter": "第四章", "track": "sb_phoenix", "start": 0, "role": "動き出した列車"},
+ {"from_chapter": "第五章", "track": "sb_childhood", "start": 0, "role": "海を越えて・敦賀のぬくもり"},
+ {"from_chapter": "第六章", "track": "sb_reverie", "start": 0, "role": "28年後の再会"},
+ {"from_say": "1985年。イスラエルは", "track": "sb_light", "start": 0, "role": "正義の人・未来をつないだ"}
+]}
