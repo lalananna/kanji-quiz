@@ -97,6 +97,8 @@ def soft_text(lay, xy, txt, font, fill=(255, 255, 255, 255), anchor="mm", shadow
 
 
 def wrap(d, txt, font, maxw):
+    if "\n" in txt:                              # 台本で改行位置を決めた行
+        return txt.split("\n")[:2]
     if d.textlength(txt, font=font) <= maxw:
         return [txt]
     best, bi = None, None
