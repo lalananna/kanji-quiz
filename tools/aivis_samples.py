@@ -7,11 +7,11 @@ MODELS = {  # ACML 1.0（商用可）のモデルだけ
     "47e53151-a378-46f3-abee-ce13aa07feb1": "阿井田茂",
     "b2bee8fc-3f65-4c99-9607-a1075a10066b": "立神ケイ",
     "470a41e2-863f-4bf2-8a20-bf7cde0d8f7b": "TANAKA",
-    "696c98a2-c0b7-4fe7-8cf2-c7e9b8a9bd82": "ろてじん長老",
     "80fe2db4-5891-4550-a3f3-dff9a91c0946": "ろてじん匿名",
-    "e5bd2b5e-90a8-4fb3-a69f-2fbd2d3a8a43": "hinakoyuhara",
 }
-TEXT = ["一八九〇年。", "九月十六日、夜。", "嵐の海に、一隻の軍艦が消えた。", "そして、九十五年後。", "その恩は、空から返ってきた。"]
+TEXT = ["千八百九十年、九月十六日、夜。", "紀伊大島の沖で、一隻の軍艦が、嵐に飲み込まれました。",
+        "闇の中、生き残った男たちが目指したのは、崖の上に灯る、小さな光でした。",
+        "そして、九十五年後。その恩は、思いもよらない形で、返ってくることになります。"]
 out = sys.argv[1]
 os.makedirs(out, exist_ok=True)
 
@@ -38,13 +38,13 @@ for s in sp:
     if s["name"] in ("まお", "コハク"):   # 最初から入っている女性の声は飛ばす
         continue
     for st in s["styles"]:
-        if st["name"] in ("Shout", "Surprise", "surprise", "Happy", "Silly", "Anger", "怒り", "close-shout", "far-shout"):
+        if st["name"] in ("Shout", "Surprise", "surprise", "Happy", "Silly", "Anger", "怒り", "close-shout", "far-shout", "Far", "Mid"):
             continue
         parts = []
         try:
             for t in TEXT:
                 q = json.loads(req(f"/audio_query?text={urllib.parse.quote(t)}&speaker={st['id']}", data=b"", method="POST"))
-                q.update(speedScale=0.9, prePhonemeLength=0.1, postPhonemeLength=0.45)
+                q.update(speedScale=0.92, prePhonemeLength=0.1, postPhonemeLength=0.6)
                 w = req(f"/synthesis?speaker={st['id']}", data=json.dumps(q).encode(), method="POST")
                 with wave.open(io.BytesIO(w)) as wf:
                     sr = wf.getframerate()
@@ -58,11 +58,15 @@ for s in sp:
         base = os.path.join(out, f"{n:02d}_{s['name']}_{st['name']}")
         with wave.open(base + ".wav", "wb") as wf:
             wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(sr); wf.writeframes((v * 32767).astype("<i2").tobytes())
-        # そのまま版と、予告編版（約1.5半音下げて声の胴を太く・低音を足し・圧縮・響き）
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", base + ".wav", "-b:a", "160k", base + "_そのまま.mp3"])
-        af = (f"asetrate={sr}*0.915,aresample={sr},atempo=1.0929,highpass=f=40,equalizer=f=95:t=q:w=0.9:g=7,"
-              "equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=3,acompressor=threshold=-22dB:ratio=5:attack=4:release=150:makeup=5,"
-              "aecho=0.85:0.45:70|130:0.16|0.08,alimiter=limit=0.95")
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", base + ".wav", "-af", af, "-b:a", "160k", base + "_予告編.mp3"])
+        # 映画のナレーション品質に整える（響きは付けない）：
+        #  低い不要音を切る → 胸の厚み(120Hz)を少し → こもり(300Hz)を抜く → 子音の明瞭さ(4kHz) → 刺さる「サ行」を抑える
+        #  → ゆるく圧縮して声の大きさをそろえる → 真空管のような軽い温かみ → YouTube の標準音量(-16LUFS)へ
+        film = ("highpass=f=65,equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=4200:t=q:w=1.5:g=2,"
+                "deesser=i=0.5:m=0.5:f=0.55,acompressor=threshold=-24dB:ratio=3:attack=8:release=200:makeup=3,"
+                "asoftclip=type=tanh:param=0.9,loudnorm=I=-16:TP=-1.5:LRA=7")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", base + ".wav", "-af", film, "-ar", "48000", "-b:a", "192k", base + "_映画品質.mp3"])
+        # 同じ処理＋声の質感はそのままに1半音だけ低く（自然さを保つ方式）
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", base + ".wav", "-af", "rubberband=pitch=0.944:formant=preserved," + film,
+                        "-ar", "48000", "-b:a", "192k", base + "_映画品質_少し低く.mp3"])
         os.remove(base + ".wav")
         print("made", base, flush=True)
