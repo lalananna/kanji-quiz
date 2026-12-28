@@ -11,6 +11,9 @@ on:
       thumb:
         description: "用意したサムネ（story/thumb/ の中）"
         default: "s001_long.jpg"
+      ep:
+        description: "台本（タグを読む）"
+        default: "story/s001_film.json"
       thumb_t:
         description: "サムネに使う場面（秒）"
         default: "440"
@@ -24,6 +27,13 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - name: 自動チェックに合格した動画だけ出す
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          c=$(gh api repos/${{ github.repository }}/actions/runs/${{ inputs.run_id }} --jq .conclusion)
+          echo "動画を作った実行の結果: $c"
+          [ "$c" = "success" ] || { echo "::error::自動チェックに合格していないので出さない"; exit 1; }
       - uses: actions/download-artifact@v4
         with:
           name: story-film
@@ -34,11 +44,11 @@ jobs:
       - name: サムネとタグ
         run: |
           f=$(ls film/*.mp4 | head -1)
-          if [ -f "story/thumb/${{ inputs.thumb }}" ]; then cp "story/thumb/${{ inputs.thumb }}" "${f%.mp4}_cover.jpg"; else python3 tools/film_thumb.py "$f" "${{ inputs.thumb_t }}" "95年後の恩返し" "日本人215人を救った トルコの飛行機" "${f%.mp4}_cover.jpg"; fi
+          test -f "story/thumb/${{ inputs.thumb }}" && cp "story/thumb/${{ inputs.thumb }}" "${f%.mp4}_cover.jpg"
           python3 - "$f" <<'PY'
           import json, sys
           p = sys.argv[1][:-4] + ".json"; m = json.load(open(p, encoding="utf-8"))
-          m["tags"] = ["エルトゥールル号", "トルコ", "トルコ航空", "テヘラン", "邦人救出", "1985年", "1890年", "串本", "紀伊大島", "歴史", "実話", "感動", "日本とトルコ", "世界の泣ける実話"]
+          m["tags"] = json.load(open("${{ inputs.ep }}", encoding="utf-8"))["tags"]
           m["series"] = "世界の泣ける実話"
           json.dump(m, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
           PY

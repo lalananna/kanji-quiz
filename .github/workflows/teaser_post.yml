@@ -14,6 +14,9 @@ on:
       name:
         description: "保存名"
         default: "s001_teaser"
+      ep:
+        description: "本編の台本（題名・タグ・紹介文を読む）"
+        default: "story/s001_film.json"
 permissions:
   contents: write
   actions: read
@@ -24,6 +27,13 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - name: 自動チェックに合格した動画だけ出す
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          c=$(gh api repos/${{ github.repository }}/actions/runs/${{ inputs.run_id }} --jq .conclusion)
+          echo "動画を作った実行の結果: $c"
+          [ "$c" = "success" ] || { echo "::error::自動チェックに合格していないので出さない"; exit 1; }
       - uses: actions/download-artifact@v4
         with:
           name: story-film
@@ -42,25 +52,18 @@ jobs:
           cp "$f" "$o"
           if [ $(stat -c%s "$o") -gt 90000000 ]; then ffmpeg -loglevel error -y -i "$f" -c:v libx264 -preset slow -crf 22 -maxrate 9M -bufsize 18M -c:a aac -b:a 192k -movflags +faststart "$o"; fi
           ls -la "$o"
-          python3 - "$f" "$o" <<'PY'
+          python3 - "$f" "$o" "${{ inputs.ep }}" <<'PY'
           import json, os, sys
           m = json.load(open(sys.argv[1][:-4] + ".json", encoding="utf-8"))
+          ep = json.load(open(sys.argv[3], encoding="utf-8"))
           url = "https://youtu.be/" + os.environ["VID"]
-          title = "日本人215人を救ったのは、トルコの飛行機だった #shorts"
-          desc = ("1985年、テヘランに取り残された日本人215人。\n"
-                  "命がけで迎えに来たのは、トルコの飛行機だった。\n"
-                  "その理由は、95年前のある嵐の夜にあった。\n\n"
-                  "▶ 本編「95年後の恩返し」はこちら\n" + url + "\n\n"
-                  "#世界の泣ける実話 #エルトゥールル号 #トルコ #日本とトルコ #実話 #感動 #歴史")
-          m.update(title=title, description=desc, series="世界の泣ける実話",
-                   tags=["エルトゥールル号", "トルコ", "トルコ航空", "テヘラン", "邦人救出", "実話", "感動", "歴史", "世界の泣ける実話", "shorts"])
+          tags = " ".join("#" + t for t in ep["tags"][:7])
+          title = ep["teaser_title"] + " #shorts"
+          desc = ep["tagline"] + "\n\n▶ 本編「" + ep["film_title"] + "」はこちら\n" + url + "\n\n" + tags
+          m.update(title=title, description=desc, series="世界の泣ける実話", tags=ep["tags"] + ["shorts"])
           json.dump(m, open(sys.argv[2][:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-          ig = dict(m, description=("1985年、テヘランに取り残された日本人215人。\n"
-                  "命がけで迎えに来たのは、トルコの飛行機だった。\n"
-                  "その理由は、95年前のある嵐の夜にあった。\n\n"
-                  "▶ 本編「95年後の恩返し」はYouTubeで\n" + url + "\n"
-                  "（YouTubeで「95年後の恩返し」と検索でも見られます）\n\n"
-                  "#世界の泣ける実話 #エルトゥールル号 #トルコ #日本とトルコ #実話 #感動 #歴史"))
+          ig = dict(m, description=ep["tagline"] + "\n\n▶ 本編「" + ep["film_title"] + "」はYouTubeで\n" + url +
+                    "\n（YouTubeで「" + ep["film_title"] + "」と検索でも見られます）\n\n" + tags)
           os.makedirs("ig", exist_ok=True)
           json.dump(ig, open("ig/meta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
           PY
