@@ -1,0 +1,21 @@
+name: 映画音楽（CC BY）を取ってくる
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "曲の名前（空白区切り・空なら既定の12曲）"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python3 tools/music_fetch.py preview ${{ inputs.slugs }}
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add music && git commit -m "映画音楽（Scott Buckley, CC BY 4.0）" && git pull --rebase && git push || true
+          cd preview && git init -q && git checkout -q -b music-preview && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "試聴" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" music-preview
