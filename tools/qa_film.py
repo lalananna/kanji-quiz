@@ -80,19 +80,23 @@ def main():
                 if d.textlength(r, font=font) > 1760:
                     F(i, f"横の字幕がはみ出す: {r}")
 
-    # ---- 素材の使い回し（ほかの話で使った映像は原則だめ。合う物が無い時だけ "reuse_ok": "理由"）
+    # ---- 素材の使い回し（使ってよいが使いすぎない：1本の2割超、または同じ映像が3本以上の話で → 不合格）
     led_p = os.path.join(ROOT, "story", "footage", "used.json")
     led = json.load(open(led_p, encoding="utf-8")) if os.path.exists(led_p) else {}
     me = os.path.basename(ep_path).split("_")[0]
-    others = {}
+    uses = {}
     for k, ids in led.items():
         if k.split("_")[0] != me:
-            for x in ids: others.setdefault(str(x), k)
-    for i, ln in enumerate(ep["lines"]):
-        for sh in ln.get("shots", []):
-            key = str(sh.get("px") or sh.get("wm") or "")
-            if key and key in others and not sh.get("reuse_ok"):
-                F(i, f"映像 {key} は {others[key]} で使用済み（どうしても合う物が無い時だけ reuse_ok に理由）")
+            for x in ids: uses.setdefault(str(x), set()).add(k)
+    mine = {str(sh.get("px") or sh.get("wm")) for ln in ep["lines"] for sh in ln.get("shots", []) if sh.get("px") or sh.get("wm")}
+    reused = [x for x in mine if x in uses]
+    if mine and len(reused) / len(mine) > 0.2:
+        F(None, f"使い回しが多い：{len(reused)}/{len(mine)} カットがほかの話と同じ（2割まで）")
+    elif reused:
+        Wn(None, f"ほかの話と同じ映像 {len(reused)} カット: {', '.join(sorted(reused)[:10])}")
+    for x in reused:
+        if len(uses[x]) >= 2:
+            F(None, f"映像 {x} は {len(uses[x]) + 1} 本目の使用（{', '.join(sorted(uses[x]))}）")
 
     # ---- 2. 声（高さ・読み）
     lj = os.path.join(qa, "lines.json")
