@@ -174,6 +174,10 @@ def layer_v(ep, ln, sub, card_k, kind, W, H):
                 cut = next((i for i in range(len(r) // 2, len(r)) if r[i - 1] in "　」、"), len(r) // 2)
                 rows.append(r[:cut].rstrip("　")); r = r[cut:].lstrip("　")
             rows.append(r)
+        top, bot = 1240 - 70, 1240 + (len(rows) - 1) * 84 + 70
+        band = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(band).rectangle([0, top, W, bot], fill=(0, 0, 0, 120))
+        lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(40)))
         for i, t in enumerate(rows):
             soft_text(lay, (W / 2, 1240 + i * 84), t, f, shadow=230)
     if kind == "card" and card_k > 0:
