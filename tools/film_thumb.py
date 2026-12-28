@@ -10,7 +10,8 @@ fr = os.path.join(tempfile.mkdtemp(), "f.png")
 subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", t, "-i", mp4, "-frames:v", "1", fr], check=True)
 im = Image.open(fr).convert("RGB")
 W, H = im.size
-im = im.crop((0, 138, W, H - 138)) if H == 1080 else im      # 黒帯を外す
+b = round(H * 138 / 1080)
+im = im.crop((0, b, W, H - b))                           # 黒帯を外す
 im = im.resize((1280, int(1280 * im.height / im.width)))
 bg = im.resize((1280, 720)) if im.height < 720 else im.crop((0, (im.height - 720) // 2, 1280, (im.height - 720) // 2 + 720))
 bg = ImageEnhance.Contrast(bg).enhance(1.12)

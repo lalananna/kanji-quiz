@@ -10,7 +10,7 @@ on:
         required: true
       thumb_t:
         description: "サムネに使う場面（秒）"
-        default: "520"
+        default: "440"
 permissions:
   contents: write
   actions: read
