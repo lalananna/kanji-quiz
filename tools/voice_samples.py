@@ -1,45 +1,46 @@
-"""VOICEVOX エンジンで、かわいい系の声の候補を読み上げて voice_samples/ に保存する"""
-import json, os, urllib.parse, urllib.request
+#!/usr/bin/env python3
+"""ナレーションの声の聞き比べ用サンプルを作る（VOICEVOX の中から落ち着いた語りに向く声）"""
+import io, json, os, sys, urllib.parse, urllib.request, wave
+import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import make_edo3 as E
 
-URL = os.environ.get("VOICEVOX_URL", "http://127.0.0.1:50021")
-TEXT = os.environ.get("TEXT") or "ぷよみだよ！きょうの雑学クイズ、いっしょに考えよう。"
-# かわいい系の候補（名前の一部で探す）
-WANT_DEFAULT = ["春日部つむぎ", "冥鳴ひまり", "四国めたん", "九州そら", "WhiteCUL", "小夜", "春歌ナナ",
-        "猫使ビィ", "中国うさぎ", "雨晴はう", "もち子さん", "東北イタコ", "櫻歌ミコ", "ちび式じい"]
-STYLES_OK = ["ノーマル", "あまあま", "たのしい", "かわいい", "人間ver.", "ぬいぐるみver."]
-WANT = [w for w in os.environ.get("NAMES", "").split(",") if w] or WANT_DEFAULT
-STYLES = [w for w in os.environ.get("STYLES", "").split(",") if w] or STYLES_OK
-PITCHES = [float(p) for p in os.environ.get("PITCHES", "0").split(",")]
-
-
-def get(path):
-    return json.load(urllib.request.urlopen(URL + path, timeout=60))
-
-
-def post(path, data=None, raw=False):
-    req = urllib.request.Request(URL + path, data=json.dumps(data).encode() if data is not None else b"",
-                                 headers={"Content-Type": "application/json"}, method="POST")
-    r = urllib.request.urlopen(req, timeout=120).read()
-    return r if raw else json.loads(r)
-
-
-os.makedirs("voice_samples", exist_ok=True)
-speakers = get("/speakers")
-print("使える声:", ", ".join(s["name"] for s in speakers))
+URL = os.environ["VOICEVOX_URL"]
+TEXT = ["九月十六日の夜。和歌山県、紀伊大島の沖。", "激しい波に押されて、船は岩にぶつかりました。",
+        "真っ暗な海から、なんとか岸にたどり着いた人たちがいました。", "彼らは、灯台の灯りをたよりに、けわしい崖をよじ登ったのです。"]
+WANT = [("青山龍星", ["ノーマル", "しっとり"]), ("麒ヶ島宗麟", ["ノーマル"]), ("雀松朱司", ["ノーマル"]), ("玄野武宏", ["ノーマル", "悲しみ"]),
+        ("剣崎雌雄", ["ノーマル"]), ("No.7", ["読み聞かせ", "アナウンス"]), ("白上虎太郎", ["ふつう"]), ("†聖騎士 紅桜†", ["ノーマル"])]
+sp = json.load(urllib.request.urlopen(f"{URL}/speakers"))
+print([(s["name"], [x["name"] for x in s["styles"]]) for s in sp])
+os.makedirs(sys.argv[1], exist_ok=True)
+SR = 24000
 n = 0
-for sp in speakers:
-    if not any(w in sp["name"] for w in WANT):
+for name, styles in WANT:
+    s = next((s for s in sp if s["name"] == name), None)
+    if not s:
         continue
-    for st in sp["styles"]:
-        if STYLES != ["*"] and st["name"] not in STYLES:
+    for st in styles:
+        sid = next((x["id"] for x in s["styles"] if x["name"] == st), None)
+        if sid is None:
             continue
-        for pitch in PITCHES:
-            q = post(f"/audio_query?text={urllib.parse.quote(TEXT)}&speaker={st['id']}")
-            q["speedScale"] = float(os.environ.get("SPEED", "1.1"))
-            q["pitchScale"] = pitch
-            wav = post(f"/synthesis?speaker={st['id']}", q, raw=True)
-            n += 1
-            tag = "" if pitch == 0 else ("_低め" if pitch > -0.1 else "_かなり低め")
-            name = f"{n:02d}_{sp['name']}_{st['name']}{tag}_id{st['id']}.wav".replace("/", "_")
-            open(os.path.join("voice_samples", name), "wb").write(wav)
-            print("作成:", name)
+        parts = []
+        for t in TEXT:
+            q = json.load(urllib.request.urlopen(urllib.request.Request(f"{URL}/audio_query?text={urllib.parse.quote(t)}&speaker={sid}", method="POST")))
+            q.update(speedScale=0.95, intonationScale=1.0, prePhonemeLength=0.1, postPhonemeLength=0.1, outputSamplingRate=SR)
+            w = urllib.request.urlopen(urllib.request.Request(f"{URL}/synthesis?speaker={sid}", data=json.dumps(q).encode(),
+                                                             headers={"Content-Type": "application/json"}, method="POST")).read()
+            with wave.open(io.BytesIO(w)) as wf:
+                x = np.frombuffer(wf.readframes(wf.getnframes()), "<i2").astype(np.float32) / 32768
+            parts += [x / (np.abs(x).max() or 1) * 0.85, np.zeros(int(SR * 0.6), np.float32)]
+        v = np.concatenate(parts)
+        b = E.bgm_emotional(len(v) / SR)
+        if len(b) != len(v):   # make_edo3 の BGM はその SR で作られるので長さを合わせる
+            b = np.interp(np.linspace(0, len(b) - 1, len(v)), np.arange(len(b)), b)
+        mix = v + b.astype(np.float32) * 0.5
+        mix /= max(1.0, np.abs(mix).max() / 0.95)
+        n += 1
+        fn = os.path.join(sys.argv[1], f"{n:02d}_{name}_{st}.wav".replace("/", "_"))
+        with wave.open(fn, "wb") as wf:
+            wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes((mix * 32767).astype("<i2").tobytes())
+        os.system(f'ffmpeg -loglevel error -y -i "{fn}" -b:a 128k "{fn[:-4]}.mp3" && rm "{fn}"')
+        print("made", fn)
