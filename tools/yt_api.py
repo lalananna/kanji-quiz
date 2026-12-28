@@ -114,7 +114,7 @@ def upload(mp4, when_s):
         status["privacyStatus"] = "public"
     body = {"snippet": {"title": meta["title"][:100], "description": meta.get("description", "")[:4900],
                         "categoryId": "27", "defaultLanguage": "ja", "defaultAudioLanguage": "ja",
-                        "tags": ["江戸時代", "雑学", "歴史", "江戸の常識"]}, "status": status}
+                        "tags": meta.get("tags") or ["江戸時代", "雑学", "歴史", "江戸の常識"]}, "status": status}
     size = os.path.getsize(mp4)
     init = api("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                body=body, token=tok, headers={"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
@@ -143,7 +143,7 @@ def upload(mp4, when_s):
         print("サムネ:", "OK" if "items" in t else t, flush=True)
     log = json.load(open("postlog.json", encoding="utf-8"))
     log.append({"id": os.path.basename(mp4)[:-4], "service": "youtube", "via": "youtube_api", "video_id": vid,
-                "due": when.isoformat(), "series": "江戸の常識", "title": meta["title"], "status": "scheduled" if "publishAt" in status else "sent"})
+                "due": when.isoformat(), "series": meta.get("series", "江戸の常識"), "title": meta["title"], "status": "scheduled" if "publishAt" in status else "sent"})
     json.dump(log, open("postlog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

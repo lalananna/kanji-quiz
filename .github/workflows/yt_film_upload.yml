@@ -1,0 +1,54 @@
+name: 本編を YouTube に予約投稿
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "本編を作った実行の番号"
+        required: true
+      at:
+        description: "公開日時（日本時間 例 2026-12-29T19:00）"
+        required: true
+      thumb_t:
+        description: "サムネに使う場面（秒）"
+        default: "520"
+permissions:
+  contents: write
+  actions: read
+concurrency: yt-api
+jobs:
+  up:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: story-film
+          path: film
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q cryptography pillow numpy
+      - name: サムネとタグ
+        run: |
+          f=$(ls film/*.mp4 | head -1)
+          python3 tools/film_thumb.py "$f" "${{ inputs.thumb_t }}" "95年後の恩返し" "日本人215人を救った トルコの飛行機" "${f%.mp4}_cover.jpg"
+          python3 - "$f" <<'PY'
+          import json, sys
+          p = sys.argv[1][:-4] + ".json"; m = json.load(open(p, encoding="utf-8"))
+          m["tags"] = ["エルトゥールル号", "トルコ", "トルコ航空", "テヘラン", "邦人救出", "1985年", "1890年", "串本", "紀伊大島", "歴史", "実話", "感動", "日本とトルコ", "世界の泣ける実話"]
+          m["series"] = "世界の泣ける実話"
+          json.dump(m, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+      - name: 投稿
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          ANIME_KEY: ${{ secrets.ANIME_KEY }}
+        run: |
+          f=$(ls film/*.mp4 | head -1)
+          python3 tools/yt_api.py upload "$f" "${{ inputs.at }}"
+      - name: 記録
+        if: ${{ always() }}
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add postlog.json; git commit -m "本編を YouTube に予約" && git pull --rebase && git push || true
