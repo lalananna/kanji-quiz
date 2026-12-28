@@ -1,0 +1,29 @@
+name: 声のノイズの原因を調べる
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    services:
+      aivis:
+        image: ghcr.io/aivis-project/aivisspeech-engine:cpu-latest
+        ports:
+          - 10101:10101
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt opencv-python-headless requests
+      - run: |
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
+          curl -sf -X POST http://127.0.0.1:10101/aivm_models/install -F "url=https://api.aivis-project.com/v1/aivm-models/47e53151-a378-46f3-abee-ce13aa07feb1/download?model_type=AIVMX"
+      - run: python3 tools/voice_noise_test.py | tee out_log.txt
+      - if: ${{ always() }}
+        run: |
+          mkdir -p out && cp out_log.txt out/ 2>/dev/null; cd out && git init -q && git checkout -q -b voice-noise
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "声のノイズ調査" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" voice-noise
