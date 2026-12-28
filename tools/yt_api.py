@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from cryptography.fernet import Fernet
 
 CID, CSEC = os.environ.get("YT_CLIENT_ID", ""), os.environ.get("YT_CLIENT_SECRET", "")
+_RAW = (CID, CSEC)
 F = Fernet(os.environ["ANIME_KEY"].encode())
 TOK = "secrets_enc/yt_refresh.enc"
 JST = dt.timezone(dt.timedelta(hours=9))
@@ -47,6 +48,9 @@ def auth():
 
 def auth_start():
     """コードを出して終わる（ログをすぐ読めるように2回に分ける）。device_code は暗号化して置く"""
+    # 値そのものは出さず、形だけ確かめる
+    print("ID の形:", {"長さ": len(CID), "前後に空白": CID != CID.strip(), "末尾が正しい": CID.strip().endswith(".apps.googleusercontent.com"),
+                     "シークレットの長さ": len(CSEC), "シークレットが GOCSPX- で始まる": CSEC.strip().startswith("GOCSPX-")}, flush=True)
     r = post("https://oauth2.googleapis.com/device/code", {"client_id": CID, "scope": SCOPE})
     if "user_code" not in r:
         sys.exit(f"コードを出せませんでした: {r}")

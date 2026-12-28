@@ -31,6 +31,7 @@ jobs:
       - name: 声を作る
         env:
           VOICEVOX_URL: http://127.0.0.1:50021
+          TRAILER: "1"
         run: python3 tools/voice_samples.py out
       - name: 保存
         if: ${{ always() }}
