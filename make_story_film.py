@@ -90,7 +90,7 @@ def synth_all(lines, sid, qa_dir=None):
     if sid is not None:
         base = float(np.median([r["f0"] for r in res if r["f0"]]))
         for i, (ln, r) in enumerate(zip(lines, res)):
-            for pitch, inton in ((-0.03, 0.6), (-0.06, 0.5), (-0.09, 0.45)):
+            for pitch, inton in ((-0.03, 0.6), (-0.06, 0.5), (-0.09, 0.45), (-0.12, 0.4), (-0.15, 0.35), (-0.18, 0.3)):
                 if r["f0"] <= base * 1.12: break
                 a = tts(ln.get("voice") or ln["say"], sid, pitch, inton)
                 f = f0_median(a)

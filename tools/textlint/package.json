@@ -1,0 +1,4 @@
+{"name": "story-textlint", "private": true,
+ "dependencies": {"textlint": "^14", "textlint-rule-no-doubled-joshi": "*", "textlint-rule-ja-no-redundant-expression": "*",
+  "textlint-rule-no-dropping-the-ra": "*", "textlint-rule-ja-no-abusage": "*", "textlint-rule-no-doubled-conjunctive-particle-ga": "*",
+  "textlint-rule-no-doubled-conjunction": "*", "textlint-rule-max-ten": "*", "textlint-rule-ja-no-successive-word": "*"}}

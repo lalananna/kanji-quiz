@@ -28,16 +28,27 @@ def px_file(pid, vertical):
     if os.path.exists(fn):
         return fn
     key = os.environ["PIXABAY_API_KEY"]
+
+    def fetch(req, timeout):
+        import time, urllib.error
+        for i in range(8):                       # 混んでいる時（429）は待って取り直す
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    return r.read()
+            except urllib.error.HTTPError as e:
+                if e.code not in (429, 500, 502, 503) or i == 7:
+                    raise
+                time.sleep(int(e.headers.get("Retry-After") or 0) or 10 * (i + 1))
     UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) kanji-quiz/1.0", "Referer": "https://pixabay.com/"}
-    meta = json.loads(urllib.request.urlopen(urllib.request.Request("https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": key, "id": pid}), headers=UA), timeout=60).read())
+    meta = json.loads(fetch(urllib.request.Request("https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": key, "id": pid}), headers=UA), 60))
     v = meta["hits"][0]["videos"]
     order = ["large", "medium", "small"] if vertical else ["medium", "large", "small"]
     for k in order:
         u = (v.get(k) or {}).get("url")
         if u and (v[k].get("width", 0) >= (1080 if vertical else 1920) or k == "small"):
             break
-    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=180) as r, open(fn + ".part", "wb") as f:
-        f.write(r.read())
+    with open(fn + ".part", "wb") as f:
+        f.write(fetch(urllib.request.Request(u, headers=UA), 180))
     os.replace(fn + ".part", fn)
     return fn
 

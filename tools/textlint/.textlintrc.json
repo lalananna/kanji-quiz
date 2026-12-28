@@ -1,0 +1,4 @@
+{"rules": {"no-doubled-joshi": {"min_interval": 1, "strict": false, "allow": ["も","や","か"]},
+  "ja-no-redundant-expression": true, "no-dropping-the-ra": true, "ja-no-abusage": true,
+  "no-doubled-conjunctive-particle-ga": true, "no-doubled-conjunction": true,
+  "max-ten": {"max": 2}, "ja-no-successive-word": true}}

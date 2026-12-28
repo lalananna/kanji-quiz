@@ -26,11 +26,22 @@ jobs:
       - run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
-          pip install -q -r requirements.txt opencv-python-headless requests faster-whisper
+          pip install -q -r requirements.txt opencv-python-headless requests faster-whisper fugashi unidic-lite
+          (cd tools/textlint && npm install --silent --no-audit --no-fund)
       - name: 声の準備（阿井田 茂, ACML 1.0）
         run: |
           for i in $(seq 1 90); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
           curl -sf -X POST http://127.0.0.1:10101/aivm_models/install -F "url=https://api.aivis-project.com/v1/aivm-models/47e53151-a378-46f3-abee-ce13aa07feb1/download?model_type=AIVMX" && echo installed
+      - name: 日本語のチェック（校正・読みの照合）
+        run: |
+          f="${{ inputs.ep }}"; n=$(basename "$f" .json); mkdir -p "out/qa_$n"
+          python3 tools/ja_check.py "$f" "out/qa_$n"
+      - name: 素材の置き場（前に取った映像を使い回して Pixabay の混雑を避ける）
+        uses: actions/cache@v4
+        with:
+          path: .footage_cache
+          key: footage-${{ github.run_id }}
+          restore-keys: footage-
       - name: 動画を作る
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
