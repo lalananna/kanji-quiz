@@ -1,0 +1,410 @@
+#!/usr/bin/env python3
+"""世界の泣ける実話：映画風の横長本編（1920x1080・上下黒帯 2.39:1）を作る。
+- 映像：Pixabay の実写（px）と、当時の写真（wm：全体を見せ、背景はぼかし、左下に注記）
+- 声：AivisSpeech「阿井田 茂 / Heavy」を映画ナレーション品質に整音（響きなし）
+- 音楽：story/sNNN_music.json の割り当て（Scott Buckley, CC BY 4.0）。声の下では自動で下げる
+- 文字：明朝体（Shippori Mincho）。字幕は下の黒帯、章は日付と場所の表示
+使い方: python3 make_story_film.py story/s001_film.json out/s001_film.mp4
+"""
+import io, json, os, subprocess, sys, tempfile, urllib.parse, urllib.request, wave
+
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+import make_story_real as R
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+W, H, FPS, SR = 1920, 1080, 30, 48000
+BAR = 138                       # 2.39:1 の黒帯
+XF = 0.8                        # カットの重ね（ゆっくり）
+GAP = 0.9                       # 文と文のあいだ
+AIVIS = os.environ.get("AIVIS_URL", "http://127.0.0.1:10101")
+VOICE = ("阿井田 茂", "Heavy")
+FONT = lambda w, s: ImageFont.truetype(os.path.join(ROOT, "fonts", f"ShipporiMincho-{w}.ttf"), s)
+FILM_VOICE = ("highpass=f=65,equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=4200:t=q:w=1.5:g=2,"
+              "deesser=i=0.5:m=0.5:f=0.55,acompressor=threshold=-24dB:ratio=3:attack=8:release=200:makeup=3,asoftclip=type=tanh:param=0.9")
+
+
+# ───────── 声 ─────────
+def _req(path, data=None, method="GET"):
+    r = urllib.request.Request(AIVIS + path, data=data, method=method, headers={"Content-Type": "application/json"} if data else {})
+    return urllib.request.urlopen(r, timeout=900).read()
+
+
+def speaker_id():
+    for s in json.loads(_req("/speakers")):
+        if s["name"] == VOICE[0]:
+            return next(x["id"] for x in s["styles"] if x["name"] == VOICE[1])
+    raise RuntimeError("声のモデルが入っていません: " + VOICE[0])
+
+
+def tts(text, sid):
+    if os.environ.get("FAKE_TTS"):
+        return np.zeros(int(SR * len(text) / 6), np.float32)
+    q = json.loads(_req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid}", data=b"", method="POST"))
+    q.update(speedScale=0.92, prePhonemeLength=0.05, postPhonemeLength=0.05, outputSamplingRate=SR)
+    w = _req(f"/synthesis?speaker={sid}", data=json.dumps(q).encode(), method="POST")
+    with wave.open(io.BytesIO(w)) as wf:
+        sr = wf.getframerate()
+        x = np.frombuffer(wf.readframes(wf.getnframes()), "<i2").astype(np.float32) / 32768
+        if wf.getnchannels() == 2:
+            x = x.reshape(-1, 2).mean(1)
+    if sr != SR:
+        x = np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / sr)), np.arange(len(x)), x).astype(np.float32)
+    nz = np.where(np.abs(x) > 0.01)[0]          # 前後の無音を詰める（間は台本で決める）
+    if len(nz):
+        x = x[max(0, nz[0] - int(SR * 0.03)): nz[-1] + int(SR * 0.12)]
+    return x / (np.abs(x).max() or 1) * 0.8
+
+
+def ff_filter(x, af):
+    t = tempfile.mkdtemp()
+    a, b = os.path.join(t, "a.wav"), os.path.join(t, "b.wav")
+    write_wav(a, x)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", a, "-af", af, "-ar", str(SR), "-ac", "1", b], check=True)
+    return read_wav(b)
+
+
+def write_wav(fn, x):
+    with wave.open(fn, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(x, -1, 1) * 32767).astype("<i2").tobytes())
+
+
+def read_wav(fn):
+    with wave.open(fn) as w:
+        return np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(np.float32) / 32768
+
+
+def load_track(name, start, dur):
+    fn = os.path.join(ROOT, "music", "full", name + ".mp3")
+    x = np.frombuffer(subprocess.check_output(["ffmpeg", "-loglevel", "error", "-ss", str(start), "-i", fn, "-t", f"{dur + 1:.2f}",
+                                               "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"]), np.int16).astype(np.float32) / 32768
+    if len(x) < int(dur * SR):                  # 足りなければ曲の頭から続ける
+        more = load_track(name, 0, dur - len(x) / SR) if len(x) > SR else np.zeros(int(dur * SR), np.float32)
+        x = np.concatenate([x, more])
+    return x[: int(dur * SR)]
+
+
+# ───────── 文字 ─────────
+def soft_text(lay, xy, txt, font, fill=(255, 255, 255, 255), anchor="mm", shadow=150):
+    sh = Image.new("RGBA", lay.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).text((xy[0] + 2, xy[1] + 3), txt, font=font, fill=(0, 0, 0, shadow), anchor=anchor)
+    lay.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4)))
+    ImageDraw.Draw(lay).text(xy, txt, font=font, fill=fill, anchor=anchor)
+
+
+def wrap(d, txt, font, maxw):
+    if d.textlength(txt, font=font) <= maxw:
+        return [txt]
+    best, bi = None, None
+    for i in range(1, len(txt)):            # 読点や句点の後ろで、半分に近いところで折る
+        if txt[i - 1] in "、。」" or i == len(txt) // 2:
+            score = abs(i - len(txt) / 2) - (8 if txt[i - 1] in "、。」" else 0)
+            if best is None or score < best:
+                best, bi = score, i
+    return [txt[:bi], txt[bi:]]
+
+
+def spaced(t):
+    return " ".join(t)
+
+
+def layer(ep, ln, sub, card_k, kind, W=W, H=H, note=""):
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    if note:
+        soft_text(lay, (60, BAR / 2), note, FONT("Regular", 24), fill=(170, 170, 170, 255), anchor="lm", shadow=0)
+    if sub:
+        f = FONT("Medium", 42)
+        rows = wrap(d, sub, f, 1700)
+        ys = [H - BAR / 2] if len(rows) == 1 else [H - BAR / 2 - 26, H - BAR / 2 + 28]
+        for y, t in zip(ys, rows):
+            soft_text(lay, (W / 2, y), t, f, shadow=0)
+    if kind == "card" and card_k > 0:
+        num, name, place = (ln["chapter"].split("|") + ["", "", ""])[:3]
+        a = int(255 * card_k)
+        if name:
+            soft_text(lay, (W / 2, H / 2 - 95), spaced(num), FONT("Regular", 34), fill=(222, 200, 160, a))
+            soft_text(lay, (W / 2, H / 2), spaced(name), FONT("SemiBold", 96), fill=(255, 255, 255, a))
+            d.line([(W / 2 - 170, H / 2 + 78), (W / 2 + 170, H / 2 + 78)], fill=(222, 200, 160, a), width=1)
+            soft_text(lay, (W / 2, H / 2 + 122), place, FONT("Regular", 32), fill=(236, 236, 236, a))
+        else:                                   # 冒頭：左下に日付と場所だけ
+            soft_text(lay, (110, H - BAR - 70), place, FONT("Regular", 40), fill=(240, 240, 240, a), anchor="lm")
+    if kind == "title" and card_k > 0:
+        a = int(255 * card_k)
+        soft_text(lay, (W / 2, H / 2 - 40), spaced(ep["film_title"]), FONT("SemiBold", 118), fill=(255, 255, 255, a))
+        soft_text(lay, (W / 2, H / 2 + 72), ep["film_subtitle"], FONT("Regular", 36), fill=(235, 225, 200, a))
+        soft_text(lay, (W / 2, H - BAR / 2), spaced(ep["series"]), FONT("Regular", 26), fill=(190, 190, 190, a), shadow=0)
+    if kind == "credits":
+        y = H / 2 - 40 * len(ep["credits"]) / 2
+        for i, t in enumerate(ep["credits"]):
+            soft_text(lay, (W / 2, y + i * 54), t, FONT("Regular", 30 if i else 34), fill=(225, 225, 225, int(255 * card_k)), shadow=0)
+    return lay
+
+
+def label_layer(text, W=W, H=H):
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    soft_text(lay, (W - 60, BAR / 2), text, FONT("Regular", 26), fill=(205, 195, 175, 255), anchor="rm", shadow=0)
+    return lay
+
+
+# ───────── 写真（当時の写真は全体を見せる） ─────────
+class Photo:
+    def __init__(self, shot, dur, k):
+        im = cv2.cvtColor(cv2.imread(os.path.join(ROOT, shot["wm"])), cv2.COLOR_BGR2RGB)
+        if shot.get("crop"):
+            x0, y0, x1, y1 = shot["crop"]
+            h, w = im.shape[:2]
+            im = im[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)]
+        g = cv2.cvtColor(im, cv2.COLOR_RGB2GRAY)
+        if shot.get("sepia", True):
+            im = np.clip(cv2.merge([g, g, g]).astype(np.float32) * [1.07, 1.0, 0.86], 0, 255).astype(np.uint8)
+        ph = H - 2 * BAR
+        bg = cv2.resize(im, (W // 8, int(W // 8 * im.shape[0] / im.shape[1])))
+        s = max(W / bg.shape[1], H / bg.shape[0])
+        bg = cv2.resize(bg, (int(bg.shape[1] * s) + 2, int(bg.shape[0] * s) + 2))[:H, :W]
+        bg = (cv2.GaussianBlur(bg, (0, 0), 25) * 0.35).astype(np.uint8)
+        s = min(W * 0.86 / im.shape[1], ph * 0.92 / im.shape[0])
+        self.fg = cv2.resize(im, (int(im.shape[1] * s), int(im.shape[0] * s)), interpolation=cv2.INTER_LANCZOS4)
+        self.bg, self.dur, self.n, self.k = bg, dur, 0, k
+
+    def read(self):
+        self.n += 1
+        r = min(1.0, self.n / (self.dur * FPS))
+        z = 1 + 0.05 * r                          # ほんの少しずつ寄る
+        fh, fw = self.fg.shape[:2]
+        fg = cv2.resize(self.fg, (int(fw * z), int(fh * z)), interpolation=cv2.INTER_LINEAR)
+        out = self.bg.copy()
+        y0, x0 = (H - fg.shape[0]) // 2, (W - fg.shape[1]) // 2
+        ys, xs = max(0, -y0), max(0, -x0)
+        sub = fg[ys: ys + H - max(0, y0), xs: xs + W - max(0, x0)]
+        out[max(0, y0): max(0, y0) + sub.shape[0], max(0, x0): max(0, x0) + sub.shape[1]] = sub
+        return out
+
+    def close(self):
+        pass
+
+
+def make_clip(shot, dur, k):
+    if "wm" in shot:
+        return Photo(shot, dur, k)
+    if os.environ.get("FAKE_TTS") and "px" in shot:   # 手元確認用（Pixabay に届かないとき）
+        return Photo({"wm": "story/footage/wm/wm_Ottoman_frigate_Ertugrul_jpg.jpg", "sepia": False}, dur, k)
+    return R.Clip({**shot, "sat": shot.get("sat", 0.82)}, dur, W, H, k)
+
+
+def grade(fr):
+    """映画風の色：わずかに彩度を落とし、影を青緑・明るい所を暖色に"""
+    f = fr.astype(np.float32)
+    lum = f.mean(axis=2, keepdims=True)
+    f = lum + (f - lum) * 0.9
+    t = np.clip(lum / 255.0, 0, 1)
+    f += (1 - t) * np.array([-4, 2, 6], np.float32) + t * np.array([6, 2, -5], np.float32)
+    return np.clip(f, 0, 255).astype(np.uint8)
+
+
+# ───────── 組み立て ─────────
+def build(ep_path, out):
+    ep = json.load(open(ep_path, encoding="utf-8"))
+    cues = json.load(open(ep_path.replace("_film.json", "_music.json"), encoding="utf-8"))["cues"]
+    lines = ep["lines"]
+    sid = None if os.environ.get("FAKE_TTS") else speaker_id()
+    # 1) 時間割り
+    t = 1.5
+    segs, voice = [], []
+    for li, ln in enumerate(lines):
+        if ln.get("chapter"):
+            num, name, place = (ln["chapter"].split("|") + ["", "", ""])[:3]
+            cd = 5.5 if name else 0.0
+            if cd:
+                t += 1.0
+                segs.append({"kind": "card", "line": li, "t0": t, "t1": t + cd})
+                t += cd
+            ln["_place_t"] = t
+        a = tts(ln.get("voice") or ln["say"], sid)
+        st = t + 0.35
+        voice.append((st, a))
+        end = st + len(a) / SR + GAP + ln.get("beat", 0)
+        ln["_v"] = (st, st + len(a) / SR)
+        ln["_t"] = (t, end)
+        t = end
+        if li == ep.get("title_after", -1):
+            segs.append({"kind": "title", "line": li, "t0": t, "t1": t + 7.0})
+            t += 7.0
+    credits_t0 = t + 1.0
+    total = credits_t0 + 14.0
+    # 2) 声（映画品質に整音）
+    n = int(total * SR)
+    vtrack = np.zeros(n + SR, np.float32)
+    for st, a in voice:
+        i = int(st * SR)
+        vtrack[i:i + len(a)] += a
+    vtrack = ff_filter(vtrack[:n], FILM_VOICE)[:n] if not os.environ.get("FAKE_TTS") else vtrack[:n]
+    # 3) 音楽（割り当て → 曲の切り替えは3秒で重ねる → 声の下では下げる）
+    starts = []
+    for c in cues:
+        if "from_chapter" in c:
+            li = next((i for i, l in enumerate(lines) if (c["from_chapter"] == "" and i == 0) or
+                       (c["from_chapter"] and l.get("chapter", "").startswith(c["from_chapter"] + "|"))), None)
+            if li is None:
+                continue
+            tt = 0.0 if li == 0 else lines[li]["_t"][0] - (6.5 if c["from_chapter"] else 0)
+            for s in segs:      # 章カードの少し前から曲を始める
+                if s["kind"] == "card" and s["line"] == li:
+                    tt = s["t0"] - 1.0
+        else:
+            li = next((i for i, l in enumerate(lines) if l["say"].startswith(c["from_say"])), None)
+            if li is None:
+                continue
+            tt = lines[li]["_t"][0] - 1.0
+        starts.append((max(0.0, tt), c))
+    starts.sort(key=lambda x: x[0])
+    music = np.zeros(n, np.float32)
+    for i, (tt, c) in enumerate(starts):
+        t_end = starts[i + 1][0] + 3.0 if i + 1 < len(starts) else total
+        x = load_track(c["track"], c.get("start", 0), t_end - tt)
+        fi, fo = int(SR * 3.0), int(SR * (3.0 if i + 1 < len(starts) else 6.0))
+        x[:fi] *= np.linspace(0, 1, fi)
+        x[-fo:] *= np.linspace(1, 0, fo)
+        a = int(tt * SR)
+        music[a:a + len(x)] += x[: n - a]
+    env = np.abs(vtrack)
+    k = int(SR * 0.05)
+    env = np.convolve(env, np.ones(k) / k, "same")
+    talk = (env > 0.01).astype(np.float32)
+    k2 = int(SR * 0.6)                         # 話し出す少し前から下げ、話し終えてからゆっくり戻す
+    talk = np.clip(np.convolve(talk, np.ones(k2) / k2, "same") * 3, 0, 1)
+    duck = 1.0 - 0.62 * talk
+    mix = vtrack * 1.0 + music * 0.55 * duck
+    tmp = tempfile.mkdtemp()
+    wav = os.path.join(tmp, "mix.wav")
+    write_wav(wav, mix / max(1.0, np.abs(mix).max() / 0.98))
+    wav2 = os.path.join(tmp, "mix2.wav")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), wav2], check=True)
+    # 4) 映像の割り当て（行の時間を、その行のカットで割る）
+    plan = []
+    for li, ln in enumerate(lines):
+        t0, t1 = ln["_t"]
+        if li + 1 < len(lines):
+            nxt = next((s["t0"] for s in segs if s["line"] == li + 1 and s["kind"] == "card"), None)
+            t1 = nxt if nxt is not None else lines[li + 1]["_t"][0]
+        k = len(ln["shots"])
+        for si, sh in enumerate(ln["shots"]):
+            plan.append({"shot": sh, "t0": t0 + (t1 - t0) * si / k, "t1": t0 + (t1 - t0) * (si + 1) / k, "line": li})
+    for s in segs:                              # 章カードとタイトルの背景
+        if s["kind"] in ("card", "title"):
+            ln = lines[s["line"] + (1 if s["kind"] == "title" else 0)] if s["kind"] == "title" else lines[s["line"]]
+            bg = ep.get("title_shot") if s["kind"] == "title" else (ln.get("card_shot") or ln["shots"][0])
+            plan.append({"shot": bg, "t0": s["t0"], "t1": s["t1"], "line": s["line"], "seg": s})
+    plan.sort(key=lambda p: p["t0"])
+    for i in range(len(plan) - 1):
+        plan[i]["t1"] = max(plan[i]["t1"], plan[i + 1]["t0"])
+    plan[0]["t0"] = 0.0
+    # 5) 1コマずつ描く
+    proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+                             "-i", "-", "-i", wav2, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+                             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", out[:-4] + ".tmp.mp4"],
+                            stdin=subprocess.PIPE)
+    vig = R.vignette(W, H)
+    clips, cache = {}, {}
+    nf = int(total * FPS)
+    black = np.zeros((H, W, 3), np.uint8)
+    for fi in range(nf):
+        tt = fi / FPS
+        if tt >= credits_t0 - 0.0:
+            frame = black
+            ck = min(1.0, (tt - credits_t0) / 1.0, max(0.0, (total - tt) / 1.5))
+            key = ("credits", round(ck, 1))
+            if key not in cache:
+                cache[key] = layer(ep, None, "", ck, "credits")
+            im = Image.fromarray(frame).convert("RGBA")
+            im.alpha_composite(cache[key])
+            proc.stdin.write(im.convert("RGB").tobytes())
+            continue
+        k = next((i for i, q in enumerate(plan) if q["t0"] <= tt < q["t1"]), len(plan) - 1)
+        for j in list(clips):
+            if j < k:
+                clips.pop(j).close()
+        p = plan[k]
+        if k not in clips:
+            clips[k] = make_clip(p["shot"], p["t1"] - p["t0"] + XF + 0.2, k)
+        frame = clips[k].read()
+        if k + 1 < len(plan) and tt > p["t1"] - XF:
+            q = plan[k + 1]
+            if k + 1 not in clips:
+                clips[k + 1] = make_clip(q["shot"], q["t1"] - q["t0"] + XF + 0.2, k + 1)
+            a = (tt - (p["t1"] - XF)) / XF
+            frame = cv2.addWeighted(frame, 1 - a, clips[k + 1].read(), a, 0)
+        frame = grade(frame)
+        seg = p.get("seg")
+        if seg:                                  # 章カード・タイトルは暗くして文字を立てる
+            u = (tt - seg["t0"]) / (seg["t1"] - seg["t0"])
+            frame = (frame * 0.45).astype(np.uint8)
+        frame = (frame.astype(np.float32) * vig).astype(np.uint8)
+        if tt < 1.5:
+            frame = (frame * (tt / 1.5)).astype(np.uint8)
+        if tt > credits_t0 - 2.0:
+            frame = (frame * max(0.0, (credits_t0 - tt) / 2.0)).astype(np.uint8)
+        frame[:BAR] = 0
+        frame[H - BAR:] = 0
+        li = p["line"]
+        ln = lines[li]
+        sub = ln["say"] if (not seg and ln["_v"][0] - 0.15 <= tt <= ln["_v"][1] + 0.35) else ""
+        kind, ck = "", 0.0
+        if seg:
+            kind = seg["kind"]
+            u = tt - seg["t0"]
+            ck = max(0.0, min(1.0, u / 1.0, (seg["t1"] - seg["t0"] - u) / 1.0))
+        elif ln.get("chapter") and not ln["chapter"].split("|")[1]:
+            kind = "card"                       # 冒頭の左下表示
+            u = tt - ln.get("_place_t", 0)
+            ck = max(0.0, min(1.0, u / 1.0, (6.0 - u) / 1.0))
+        note = "映像はイメージです" if (li <= ep.get("title_after", -1) and not seg) else ""
+        key = (li, sub, kind, round(ck, 1), p["shot"].get("label") if not seg else None, note)
+        if key not in cache:
+            lay = layer(ep, ln, sub, ck, kind, note=note)
+            if p["shot"].get("label") and not seg:
+                lay.alpha_composite(label_layer(p["shot"]["label"]))
+            cache[key] = lay
+        im = Image.fromarray(frame).convert("RGBA")
+        im.alpha_composite(cache[key])
+        proc.stdin.write(im.convert("RGB").tobytes())
+        if len(cache) > 400:
+            cache.clear()
+    for c in clips.values():
+        c.close()
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("ffmpeg failed")
+    os.replace(out[:-4] + ".tmp.mp4", out)
+    # 6) 説明欄
+    def ts(s):
+        s = int(s)
+        return f"{s // 60}:{s % 60:02d}"
+    chap = ["0:00 はじめに"]
+    for s in segs:
+        if s["kind"] == "card":
+            num, name, place = lines[s["line"]]["chapter"].split("|")
+            chap.append(f"{ts(s['t0'])} {num} {name}")
+    used = []
+    for ln in lines:
+        for s in ln.get("sources", []):
+            if s not in used:
+                used.append(s)
+    src = "\n".join(f"・{ep['sources'][s]['name']}\n　{ep['sources'][s]['url']}" for s in used if s in ep["sources"])
+    mc = json.load(open(os.path.join(ROOT, "music", "credits.json")))
+    music_cred = "\n".join(sorted({mc[c["track"]]["credit"] for c in cues}))
+    desc = (f"{ep['title']}\n{ep.get('tagline', '')}\n\n【チャプター】\n" + "\n".join(chap) +
+            f"\n\n【参考にした資料】\n{src}\n\n【映像】\n実写映像：Pixabay（Pixabay Content License）\n当時の写真：Wikimedia Commons（パブリックドメイン）\n"
+            "※実写映像はイメージです（当時の実際の映像ではありません）。当時の写真には画面左下に説明を入れています。\n\n"
+            f"【音楽】\n{music_cred}\n\n【ナレーション】\nAivisSpeech：阿井田 茂\n\n{ep.get('hashtags', '')}")
+    meta = {"title": f"{ep['title']}【{ep['series']}】", "description": desc, "duration": total, "chapters": chap}
+    json.dump(meta, open(out[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return meta
+
+
+if __name__ == "__main__":
+    m = build(sys.argv[1], sys.argv[2])
+    print(json.dumps({k: m[k] for k in ("title", "duration", "chapters")}, ensure_ascii=False, indent=1))

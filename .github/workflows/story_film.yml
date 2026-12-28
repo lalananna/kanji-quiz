@@ -1,0 +1,47 @@
+name: 世界の泣ける実話（映画風の本編を作る）
+on:
+  workflow_dispatch:
+    inputs:
+      ep:
+        description: "台本（例 story/s001_film.json）"
+        default: "story/s001_film.json"
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    services:
+      aivis:
+        image: ghcr.io/aivis-project/aivisspeech-engine:cpu-latest
+        ports:
+          - 10101:10101
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
+          pip install -q -r requirements.txt opencv-python-headless requests
+      - name: 声の準備（阿井田 茂, ACML 1.0）
+        run: |
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
+          curl -sf -X POST http://127.0.0.1:10101/aivm_models/install -F "url=https://api.aivis-project.com/v1/aivm-models/47e53151-a378-46f3-abee-ce13aa07feb1/download?model_type=AIVMX" && echo installed
+      - name: 動画を作る
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          mkdir -p out
+          f="${{ inputs.ep }}"; python3 make_story_film.py "$f" "out/$(basename "$f" .json).mp4"
+      - name: 保存
+        if: ${{ always() }}
+        run: |
+          cd out
+          git init -q && git checkout -q -b story-film
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "確認用" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" story-film
