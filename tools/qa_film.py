@@ -117,7 +117,15 @@ def main():
             asr = []
             for x in L["lines"]:
                 wav = os.path.join(qa, f"line_{x['i']:03d}.wav")
-                segs, _ = model.transcribe(wav, language="ja", beam_size=5, initial_prompt=x["sub"].replace("\n", ""))
+                # 頭に0.6秒の無音をつける（声がいきなり始まると頭の語を聞き落とすため）
+                import wave as _w, numpy as _np
+                with _w.open(wav) as w0:
+                    sr0 = w0.getframerate(); y0 = _np.frombuffer(w0.readframes(w0.getnframes()), "<i2")
+                pad = os.path.join(qa, "_pad.wav")
+                with _w.open(pad, "wb") as w1:
+                    w1.setnchannels(1); w1.setsampwidth(2); w1.setframerate(sr0)
+                    z = _np.zeros(int(sr0 * 0.6), "<i2"); w1.writeframes(_np.concatenate([z, y0, z]).tobytes())
+                segs, _ = model.transcribe(pad, language="ja", beam_size=5, vad_filter=False, condition_on_previous_text=False)
                 text = "".join(s.text for s in segs)
                 r = difflib.SequenceMatcher(None, norm(x["sub"]), norm(text)).ratio()
                 asr.append({"i": x["i"], "sub": x["sub"], "heard": text, "match": round(r, 2)})
