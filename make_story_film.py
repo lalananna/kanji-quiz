@@ -24,6 +24,7 @@ VOICE = ("阿井田 茂", "Heavy")
 FONT = lambda w, s: ImageFont.truetype(os.path.join(ROOT, "fonts", f"ShipporiMincho-{w}.ttf"), s)
 # 音声合成の出力には高い音域に「サー」というノイズがある（2026-12-28 調査）。
 # ノイズを先に取ってから整える：ノイズ除去 → 11kHz より上を切る → EQ → 圧縮（ノイズを持ち上げない設定）
+SLOW = 0.82           # 演出：山場の行（"slow": true）はゆっくり語る
 HOOK_T = 2.6          # 縦の冒頭に題名を出す秒数（1.0秒のコマをインスタの表紙にする）
 FILM_VOICE = ("afftdn=nr=18:nf=-50:tn=1,lowpass=f=11000:p=2,lowpass=f=11000:p=2,highpass=f=65,"
               "equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=3500:t=q:w=1.5:g=1.5,"
@@ -44,12 +45,12 @@ def speaker_id():
     raise RuntimeError("声のモデルが入っていません: " + VOICE[0])
 
 
-def tts(text, sid, pitch=0.0, inton=0.7):
+def tts(text, sid, pitch=0.0, inton=0.7, speed=0.92):
     if os.environ.get("FAKE_TTS"):
         return np.zeros(int(SR * len(text) / 6), np.float32)
     q = json.loads(_req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid}", data=b"", method="POST"))
     tts.moras = "".join(m["text"] for ap in q["accent_phrases"] for m in ap["moras"])
-    q.update(speedScale=0.92, intonationScale=inton, tempoDynamicsScale=0.85, pitchScale=pitch,
+    q.update(speedScale=speed, intonationScale=inton, tempoDynamicsScale=0.85, pitchScale=pitch,
              prePhonemeLength=0.05, postPhonemeLength=0.05, outputSamplingRate=44100)   # 抑揚を抑えて落ち着いた語りに
     w = _req(f"/synthesis?speaker={sid}", data=json.dumps(q).encode(), method="POST")
     with wave.open(io.BytesIO(w)) as wf:
@@ -86,14 +87,14 @@ def synth_all(lines, sid, qa_dir=None):
     """全行を読ませ、声の高さを測る。本文の中央値より 12% 以上高い行は、高さと抑揚を下げて読み直す"""
     res = []
     for ln in lines:
-        a = tts(ln.get("voice") or ln["say"], sid)
+        a = tts(ln.get("voice") or ln["say"], sid, speed=SLOW if ln.get("slow") else 0.92)
         res.append({"a": a, "f0": 0.0 if sid is None else f0_median(a), "moras": getattr(tts, "moras", ""), "fix": ""})
     if sid is not None:
         base = float(np.median([r["f0"] for r in res if r["f0"]]))
         for i, (ln, r) in enumerate(zip(lines, res)):
             for pitch, inton in ((-0.03, 0.6), (-0.06, 0.5), (-0.09, 0.45), (-0.12, 0.4), (-0.15, 0.35), (-0.18, 0.3)):
                 if r["f0"] <= base * 1.12: break
-                a = tts(ln.get("voice") or ln["say"], sid, pitch, inton)
+                a = tts(ln.get("voice") or ln["say"], sid, pitch, inton, speed=SLOW if ln.get("slow") else 0.92)
                 f = f0_median(a)
                 ratio = len(a) / max(1, len(r["a"]))
                 rms = float(np.sqrt(np.mean(a ** 2))) if len(a) else 0.0
@@ -182,7 +183,15 @@ def layer(ep, ln, sub, card_k, kind, W=None, H=None, note=""):
     d = ImageDraw.Draw(lay)
     if note:
         soft_text(lay, (60, BAR / 2), note, FONT("Regular", 24), fill=(170, 170, 170, 255), anchor="lm", shadow=0)
-    if sub:
+    if sub and ln is not None and ln.get("big"):
+        f = FONT("SemiBold", 66)
+        rows = sub.split("\n") if "\n" in sub else wrap(d, sub, f, 1500)
+        band = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(band).rectangle([0, H / 2 - 60 - 45 * len(rows), W, H / 2 + 60 + 45 * len(rows)], fill=(0, 0, 0, 150))
+        lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(50)))
+        for i, t in enumerate(rows):
+            soft_text(lay, (W / 2, H / 2 + (i - (len(rows) - 1) / 2) * 92), t, f, shadow=240)
+    elif sub:
         f = FONT("Medium", 42)
         rows = wrap(d, sub, f, 1700)
         ys = [H - BAR / 2] if len(rows) == 1 else [H - BAR / 2 - 26, H - BAR / 2 + 28]
@@ -354,6 +363,10 @@ def build(ep_path, out):
                 segs.append({"kind": "card", "line": li, "t0": t, "t1": t + cd})
                 t += cd
             ln["_place_t"] = t
+        if ln.get("hush_before"):
+            hb = float(ln["hush_before"])
+            segs.append({"kind": "black", "line": li, "t0": t, "t1": t + hb})
+            t += hb
         a = audios[li]
         st = t + 0.35
         voice.append((st, a))
@@ -364,6 +377,9 @@ def build(ep_path, out):
         if li == ep.get("title_after", -1):
             segs.append({"kind": "title", "line": li, "t0": t, "t1": t + 7.0})
             t += 7.0
+    if ep.get("outro_hold") and not ep.get("format") == "short":
+        segs.append({"kind": "black", "line": len(lines) - 1, "t0": t, "t1": t + float(ep["outro_hold"]), "outro": True})
+        t += float(ep["outro_hold"])
     credits_t0 = t + 1.0
     total = credits_t0 + 14.0
     if short:                                   # ショートは最後に「続きは本編で」
@@ -407,7 +423,16 @@ def build(ep_path, out):
         x[:fi] *= np.linspace(0, 1, fi)
         x[-fo:] *= np.linspace(1, 0, fo)
         a = int(tt * SR)
-        music[a:a + len(x)] += x[: n - a]
+        music[a:a + len(x)] += x[: n - a] * float(c.get("gain", 1.0))
+    for sgm in segs:                             # 静寂：音楽を1.5秒かけて消し、黒の間は無音、明けたら1.5秒で戻す
+        if sgm["kind"] == "black":
+            a0, a1 = int(sgm["t0"] * SR), int(sgm["t1"] * SR)
+            f = int(1.5 * SR)
+            m = np.ones(n, np.float32)
+            m[max(0, a0 - f):a0] = np.linspace(1, 0, a0 - max(0, a0 - f))
+            m[a0:a1] = 0
+            m[a1:min(n, a1 + f)] = np.linspace(0, 1, min(n, a1 + f) - a1)
+            music *= m
     env = np.abs(vtrack)
     k = int(SR * 0.05)
     env = np.convolve(env, np.ones(k) / k, "same")
@@ -426,12 +451,14 @@ def build(ep_path, out):
     for li, ln in enumerate(lines):
         t0, t1 = ln["_t"]
         if li + 1 < len(lines):
-            nxt = next((s["t0"] for s in segs if s["line"] == li + 1 and s["kind"] == "card"), None)
+            nxt = min([s["t0"] for s in segs if s["line"] == li + 1 and s["kind"] in ("card", "black") and not s.get("outro")] or [None], key=lambda v: 1e9 if v is None else v)
             t1 = nxt if nxt is not None else lines[li + 1]["_t"][0]
         k = len(ln["shots"])
         for si, sh in enumerate(ln["shots"]):
             plan.append({"shot": sh, "t0": t0 + (t1 - t0) * si / k, "t1": t0 + (t1 - t0) * (si + 1) / k, "line": li})
     for s in segs:                              # 章カードとタイトルの背景
+        if s["kind"] == "black":
+            plan.append({"shot": None, "t0": s["t0"], "t1": s["t1"], "line": s["line"], "seg": s})
         if s["kind"] == "end":
             plan.append({"shot": ep["end_shot"], "t0": s["t0"], "t1": s["t1"], "line": s["line"], "seg": s})
         if s["kind"] in ("card", "title"):
@@ -477,15 +504,22 @@ def build(ep_path, out):
             if j < k:
                 clips.pop(j).close()
         p = plan[k]
+        if p["shot"] is None:                    # 静寂の黒
+            proc.stdin.write(black.tobytes())
+            continue
         if k not in clips:
             clips[k] = make_clip(p["shot"], p["t1"] - p["t0"] + XF + 0.2, k)
         frame = clips[k].read()
         if k + 1 < len(plan) and tt > p["t1"] - XF:
             q = plan[k + 1]
-            if k + 1 not in clips:
-                clips[k + 1] = make_clip(q["shot"], q["t1"] - q["t0"] + XF + 0.2, k + 1)
+            if q["shot"] is None:
+                nxt_f = black
+            else:
+                if k + 1 not in clips:
+                    clips[k + 1] = make_clip(q["shot"], q["t1"] - q["t0"] + XF + 0.2, k + 1)
+                nxt_f = clips[k + 1].read()
             a = (tt - (p["t1"] - XF)) / XF
-            frame = cv2.addWeighted(frame, 1 - a, clips[k + 1].read(), a, 0)
+            frame = cv2.addWeighted(frame, 1 - a, nxt_f, a, 0)
         frame = grade(frame)
         seg = p.get("seg")
         if seg:                                  # 章カード・タイトルは暗くして文字を立てる

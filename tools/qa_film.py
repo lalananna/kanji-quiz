@@ -98,6 +98,20 @@ def main():
         if len(uses[x]) >= 2:
             F(None, f"映像 {x} は {len(uses[x]) + 1} 本目の使用（{', '.join(sorted(uses[x]))}）")
 
+    # ---- 演出（本編）：静寂・決めの行・余韻・山場の音楽
+    if not short:
+        L_ = ep["lines"]
+        if not any(l.get("hush_before") for l in L_): F(None, "演出：山場の前の静寂（hush_before）が無い")
+        if not any(l.get("slow") and l.get("big") for l in L_): F(None, "演出：決めの行（slow と big）が無い")
+        if not ep.get("outro_hold"): F(None, "演出：最後の余韻（outro_hold）が無い")
+        mj = ep_path.replace("_film.json", "_music.json")
+        if os.path.exists(mj) and not any(c.get("gain", 1) > 1 for c in json.load(open(mj, encoding="utf-8"))["cues"]):
+            F(None, "演出：山場で音楽を盛り上げる cue（gain）が無い")
+    else:
+        import subprocess as _sp
+        y = _sp.run(["ffmpeg", "-v", "error", "-ss", "0", "-i", mp4, "-frames:v", "1", "-vf", "scale=54:96", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+        if y and sum(y) / len(y) < 25: F(None, "1コマ目が真っ黒（インスタの表紙が黒くなる）")
+
     # ---- 2. 声（高さ・読み）
     lj = os.path.join(qa, "lines.json")
     if os.path.exists(lj):
