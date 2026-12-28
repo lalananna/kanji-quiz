@@ -43,7 +43,8 @@ def tts(text, sid):
     if os.environ.get("FAKE_TTS"):
         return np.zeros(int(SR * len(text) / 6), np.float32)
     q = json.loads(_req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid}", data=b"", method="POST"))
-    q.update(speedScale=0.92, prePhonemeLength=0.05, postPhonemeLength=0.05, outputSamplingRate=SR)
+    q.update(speedScale=0.92, intonationScale=0.7, tempoDynamicsScale=0.85, pitchScale=0.0,
+             prePhonemeLength=0.05, postPhonemeLength=0.05, outputSamplingRate=SR)   # 抑揚を抑えて落ち着いた語りに
     w = _req(f"/synthesis?speaker={sid}", data=json.dumps(q).encode(), method="POST")
     with wave.open(io.BytesIO(w)) as wf:
         sr = wf.getframerate()
@@ -100,11 +101,11 @@ def wrap(d, txt, font, maxw):
         return [txt]
     best, bi = None, None
     for i in range(1, len(txt)):            # 読点や句点の後ろで、半分に近いところで折る
-        if txt[i - 1] in "、。」" or i == len(txt) // 2:
-            score = abs(i - len(txt) / 2) - (8 if txt[i - 1] in "、。」" else 0)
+        if txt[i - 1] in "、。」　" or i == len(txt) // 2:
+            score = abs(i - len(txt) / 2) - (8 if txt[i - 1] in "、。」　" else 0)
             if best is None or score < best:
                 best, bi = score, i
-    return [txt[:bi], txt[bi:]]
+    return [txt[:bi].rstrip("　"), txt[bi:].lstrip("　")]
 
 
 def spaced(t):
@@ -351,7 +352,7 @@ def build(ep_path, out):
         frame[H - BAR:] = 0
         li = p["line"]
         ln = lines[li]
-        sub = ln["say"] if (not seg and ln["_v"][0] - 0.15 <= tt <= ln["_v"][1] + 0.35) else ""
+        sub = ln.get("sub", ln["say"]) if (not seg and ln["_v"][0] - 0.15 <= tt <= ln["_v"][1] + 0.35) else ""
         kind, ck = "", 0.0
         if seg:
             kind = seg["kind"]
