@@ -1,79 +1,63 @@
-"""AivisSpeech Engine で、自然で幼い声のサンプルを作る。
-AivisHub で「少女・幼い」系のモデルを探して入れ、さらに既存の声を高めにした版も作る。"""
-import json, os, urllib.parse, urllib.request
-
+#!/usr/bin/env python3
+"""AivisSpeech（無料・商用可モデルのみ）で予告編風ナレーションのサンプルを作る"""
+import io, json, os, subprocess, sys, time, urllib.parse, urllib.request, wave
+import numpy as np
 URL = os.environ.get("AIVIS_URL", "http://127.0.0.1:10101")
-LINES = ["……ん？　あ、おはよ。", "ねえねえ、これ何？　……え、食べれるの？", "ふふっ、地球って、ほんと変なとこだね。"]
+MODELS = {  # ACML 1.0（商用可）のモデルだけ
+    "47e53151-a378-46f3-abee-ce13aa07feb1": "阿井田茂",
+    "b2bee8fc-3f65-4c99-9607-a1075a10066b": "立神ケイ",
+    "470a41e2-863f-4bf2-8a20-bf7cde0d8f7b": "TANAKA",
+    "696c98a2-c0b7-4fe7-8cf2-c7e9b8a9bd82": "ろてじん長老",
+    "80fe2db4-5891-4550-a3f3-dff9a91c0946": "ろてじん匿名",
+    "e5bd2b5e-90a8-4fb3-a69f-2fbd2d3a8a43": "hinakoyuhara",
+}
+TEXT = ["一八九〇年。", "九月十六日、夜。", "嵐の海に、一隻の軍艦が消えた。", "そして、九十五年後。", "その恩は、空から返ってきた。"]
+out = sys.argv[1]
+os.makedirs(out, exist_ok=True)
 
 
-def req(path, data=None, method="GET", raw=False, timeout=300, ctype="application/json"):
-    r = urllib.request.Request(URL + path, data=data, method=method, headers={"Content-Type": ctype} if data is not None else {})
-    b = urllib.request.urlopen(r, timeout=timeout).read()
-    return b if raw else (json.loads(b) if b else None)
+def req(path, data=None, method="GET", ctype="application/json"):
+    r = urllib.request.Request(URL + path, data=data, method=method, headers={"Content-Type": ctype} if data else {})
+    return urllib.request.urlopen(r, timeout=900).read()
 
 
-def hub(path):
-    r = urllib.request.Request("https://api.aivis-project.com" + path, headers={"User-Agent": "kanji-quiz-sample"})
-    return json.load(urllib.request.urlopen(r, timeout=60))
-
-
-found = {}
-for kw in ["少女", "幼い", "ロリ", "子供", "女の子", "かわいい", "ショタ"]:
+for uuid, name in MODELS.items():
     try:
-        res = hub(f"/v1/aivm-models/search?keyword={urllib.parse.quote(kw)}&sort=download&limit=15")
-        for m in res.get("aivm_models", []):
-            found.setdefault(m["aivm_model_uuid"], m)
+        dl = f"https://api.aivis-project.com/v1/aivm-models/{uuid}/download?model_type=AIVMX"
+        req("/aivm_models/install?" + urllib.parse.urlencode({"url": dl}), data=b"", method="POST")
+        print("installed", name, flush=True)
     except Exception as e:
-        print("検索失敗", kw, e)
-cands = sorted(found.values(), key=lambda m: -m.get("total_download_count", 0))
-print("候補:")
-for m in cands[:25]:
-    lic = [f.get("license_type") for f in m.get("model_files", [])]
-    print(" ", m["name"], "| DL", m.get("total_download_count"), "| tags", [t.get("name") for t in m.get("tags", [])][:6], "| license", lic,
-          "|", m["aivm_model_uuid"])
-
-installed = []
-for m in cands:
-    if len(installed) >= 6:
-        break
-    tags = " ".join(t.get("name", "") for t in m.get("tags", []))
-    if any(w in tags for w in ("男性", "ショタ", "男の子", "おじ")):
-        continue
-    url = f"https://api.aivis-project.com/v1/aivm-models/{m['aivm_model_uuid']}/download?model_type=AIVMX"
-    try:
-        req("/aivm_models/install", data=urllib.parse.urlencode({"url": url}).encode(), method="POST", timeout=900,
-            ctype="application/x-www-form-urlencoded")
-        installed.append(m["name"])
-        print("入れた:", m["name"], [f.get("license_type") for f in m.get("model_files", [])])
-    except Exception as e:
-        body = getattr(e, "read", lambda: b"")()[:300]
-        print("入れられない:", m["name"], e, body)
-
-speakers = req("/speakers")
-os.makedirs("voice_samples", exist_ok=True)
+        print("install fail", name, e, flush=True)
+sp = json.loads(req("/speakers"))
+print([(s["name"], [x["name"] for x in s["styles"]]) for s in sp], flush=True)
 n = 0
-plans = []
-for sp in speakers:
-    if sp["name"] in ("まお", "コハク"):
-        st = next((s for s in sp["styles"] if "あまあま" in s["name"]), sp["styles"][0])
-        for pitch in (0.06, 0.12):
-            plans.append((sp["name"], st, pitch))
-    else:
-        for st in sp["styles"][:2]:
-            plans.append((sp["name"], st, 0.0))
-for name, st, pitch in plans:
-    n += 1
-    parts = []
-    try:
-        for line in LINES:
-            q = req(f"/audio_query?text={urllib.parse.quote(line)}&speaker={st['id']}", data=b"", method="POST")
-            q["pitchScale"] = pitch
-            parts.append(req(f"/synthesis?speaker={st['id']}", data=json.dumps(q).encode(), method="POST", raw=True))
-    except Exception as e:
-        print("失敗:", name, st["name"], e)
-        continue
-    for k, wav in enumerate(parts):
-        open(f"voice_samples/{n:02d}_{k}.wav", "wb").write(wav)
-    label = f"{n:02d}_{name}_{st['name']}" + (f"_高め{int(pitch*100)}" if pitch else "")
-    open(f"voice_samples/{n:02d}.name", "w").write(label.replace("/", "_").replace(" ", ""))
-    print("作成:", label)
+for s in sp:
+    for st in s["styles"]:
+        if st["name"] in ("Shout", "Surprise", "surprise", "Happy", "Silly", "Anger", "怒り", "close-shout", "far-shout"):
+            continue
+        parts = []
+        try:
+            for t in TEXT:
+                q = json.loads(req(f"/audio_query?text={urllib.parse.quote(t)}&speaker={st['id']}", data=b"", method="POST"))
+                q.update(speedScale=0.9, prePhonemeLength=0.1, postPhonemeLength=0.45)
+                w = req(f"/synthesis?speaker={st['id']}", data=json.dumps(q).encode(), method="POST")
+                with wave.open(io.BytesIO(w)) as wf:
+                    sr = wf.getframerate()
+                    x = np.frombuffer(wf.readframes(wf.getnframes()), "<i2").astype(np.float32) / 32768
+                parts.append(x / (np.abs(x).max() or 1) * 0.85)
+        except Exception as e:
+            print("synth fail", s["name"], st["name"], e, flush=True)
+            continue
+        v = np.concatenate(parts)
+        n += 1
+        base = os.path.join(out, f"{n:02d}_{s['name']}_{st['name']}")
+        with wave.open(base + ".wav", "wb") as wf:
+            wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(sr); wf.writeframes((v * 32767).astype("<i2").tobytes())
+        # そのまま版と、予告編版（約1.5半音下げて声の胴を太く・低音を足し・圧縮・響き）
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", base + ".wav", "-b:a", "160k", base + "_そのまま.mp3"])
+        af = (f"asetrate={sr}*0.915,aresample={sr},atempo=1.0929,highpass=f=40,equalizer=f=95:t=q:w=0.9:g=7,"
+              "equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=3,acompressor=threshold=-22dB:ratio=5:attack=4:release=150:makeup=5,"
+              "aecho=0.85:0.45:70|130:0.16|0.08,alimiter=limit=0.95")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", base + ".wav", "-af", af, "-b:a", "160k", base + "_予告編.mp3"])
+        os.remove(base + ".wav")
+        print("made", base, flush=True)
