@@ -1,0 +1,32 @@
+name: 本編の確認用コピーを作る
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "本編を作った実行の番号"
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: story-film
+          path: film
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          mkdir -p out
+          f=$(ls film/*.mp4 | head -1)
+          ffmpeg -loglevel error -y -i "$f" -vf scale=1280:720 -c:v libx264 -preset veryfast -crf 26 -c:a aac -b:a 160k -movflags +faststart out/preview_720p.mp4
+          cp film/*.json out/
+          for s in 30 95 160 250 330 420 500 580 650 700; do ffmpeg -loglevel error -y -ss $s -i "$f" -frames:v 1 -vf scale=960:-1 out/frame_$s.jpg; done
+          ls -la out
+      - run: |
+          cd out && git init -q && git checkout -q -b film-preview
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "確認用" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" film-preview
