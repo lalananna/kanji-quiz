@@ -1824,5 +1824,15 @@
   "due": "2026-12-28T23:05:00+09:00",
   "title": "日本人215人を救ったのは、トルコの飛行機だった #shorts",
   "gags": []
+ },
+ {
+  "id": "s002_film",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "Dw1JjhvhiGo",
+  "due": "2026-12-29T12:00:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "敵同士が握手した夜　1914年クリスマス休戦の実話【世界の泣ける実話】",
+  "status": "scheduled"
  }
 ]
