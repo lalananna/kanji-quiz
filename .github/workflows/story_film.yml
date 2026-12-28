@@ -37,11 +37,11 @@ jobs:
         run: |
           mkdir -p out
           f="${{ inputs.ep }}"; python3 make_story_film.py "$f" "out/$(basename "$f" .json).mp4"
-      - name: 保存
+      - name: 保存（大きいのでダウンロード用ファイルとして）
         if: ${{ always() }}
-        run: |
-          cd out
-          git init -q && git checkout -q -b story-film
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add . && git commit -qm "確認用" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" story-film
+        uses: actions/upload-artifact@v4
+        with:
+          name: story-film
+          path: out/
+          retention-days: 30
+          compression-level: 0
