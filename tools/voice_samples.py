@@ -46,7 +46,7 @@ for name, styles in WANT:
         b = E.bgm_emotional(len(v) / SR)
         if len(b) != len(v):   # make_edo3 の BGM はその SR で作られるので長さを合わせる
             b = np.interp(np.linspace(0, len(b) - 1, len(v)), np.arange(len(b)), b)
-        mix = v + b.astype(np.float32) * 0.5
+        mix = v + (0 if TRAILER else b.astype(np.float32) * 0.5)
         mix /= max(1.0, np.abs(mix).max() / 0.95)
         n += 1
         fn = os.path.join(sys.argv[1], f"{n:02d}_{name}_{st}.wav".replace("/", "_"))
