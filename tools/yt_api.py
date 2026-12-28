@@ -7,7 +7,7 @@ import datetime as dt, json, os, sys, time, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from cryptography.fernet import Fernet
 
-CID, CSEC = os.environ.get("YT_CLIENT_ID", ""), os.environ.get("YT_CLIENT_SECRET", "")
+CID, CSEC = os.environ.get("YT_CLIENT_ID", "").strip(), os.environ.get("YT_CLIENT_SECRET", "").strip()
 _RAW = (CID, CSEC)
 F = Fernet(os.environ["ANIME_KEY"].encode())
 TOK = "secrets_enc/yt_refresh.enc"
