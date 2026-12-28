@@ -42,7 +42,7 @@ def main():
     maxw = 960 if short else 1700
     for i, ln in enumerate(ep["lines"]):
         sub, say, voice = ln.get("sub", ln["say"]), ln["say"], ln.get("voice") or ln["say"]
-        for k, txt in (("字幕", sub), ("語り", say), ("声", voice)):
+        for k, txt in (("字幕", sub), ("語り", say)):
             for part in re.split(r"[。\n　]", txt):
                 p = part.strip("」』 ")
                 if p and BANNED_END.search(p):
