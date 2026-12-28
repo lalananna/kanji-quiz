@@ -67,12 +67,12 @@ def main():
     import fugashi
     tg = fugashi.Tagger()
     sid = next(x["id"] for s in json.loads(req("/speakers")) if s["name"] == "阿井田 茂" for x in s["styles"] if x["name"] == "Heavy")
-    ok = set(ep.get("readings_ok", []))
+    ok = set(ep.get("readings_ok", [])) | {"日本"}   # 日本はニホン・ニッポンどちらも正しい
     rows = []
     for i, ln in enumerate(ep["lines"]):
         text = ln.get("voice") or ln["say"]
         q = json.loads(req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid}", b""))
-        eng = "".join(m["text"] for ap in q["accent_phrases"] for m in ap["moras"])
+        eng = re.sub(r"[^ァ-ヴー]", "", "".join(m["text"] for ap in q["accent_phrases"] for m in ap["moras"]))   # 間の記号は除く
         dic, spans = "", []
         for w in tg(text):
             pron = w.feature.pron if w.feature.pron not in (None, "*") else None
@@ -84,6 +84,7 @@ def main():
         rows.append({"i": i, "text": text, "dict": dic, "engine": eng})
         for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
             if op == "equal": continue
+            if {a[i1:i2], b[j1:j2]} <= {"ッポ", "ホ"}: continue   # ニッポン／ニホン
             hit = [s for s in spans if (s[0] < i2 and s[1] > i1) or (i1 == i2 and s[0] <= i1 <= s[1])]
             if any(s[3] is None for s in hit) or any(re.search(r"[0-9０-９]", s[2]) for s in hit):
                 continue                         # 数字は辞書に読みが無いので比べない（数字の読みは qa の READINGS で見る）
