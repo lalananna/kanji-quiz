@@ -45,6 +45,36 @@ def auth():
     sys.exit("時間切れ（コードが入力されませんでした）")
 
 
+def auth_start():
+    """コードを出して終わる（ログをすぐ読めるように2回に分ける）。device_code は暗号化して置く"""
+    r = post("https://oauth2.googleapis.com/device/code", {"client_id": CID, "scope": SCOPE})
+    if "user_code" not in r:
+        sys.exit(f"コードを出せませんでした: {r}")
+    os.makedirs("secrets_enc", exist_ok=True)
+    open("secrets_enc/yt_device.enc", "wb").write(F.encrypt(json.dumps({**r, "t0": time.time()}).encode()))
+    print("=" * 50, flush=True)
+    print(f"USERCODE {r['user_code']}  URL {r['verification_url']}", flush=True)
+    print("=" * 50, flush=True)
+
+
+def auth_finish():
+    r = json.loads(F.decrypt(open("secrets_enc/yt_device.enc", "rb").read()))
+    end = r["t0"] + r.get("expires_in", 1800)
+    while time.time() < end:
+        t = post("https://oauth2.googleapis.com/token", {"client_id": CID, "client_secret": CSEC, "device_code": r["device_code"],
+                                                         "grant_type": "urn:ietf:params:oauth:grant-type:device_code"})
+        if "refresh_token" in t:
+            open(TOK, "wb").write(F.encrypt(t["refresh_token"].encode()))
+            os.remove("secrets_enc/yt_device.enc")
+            ch = api("GET", "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", token=t["access_token"])
+            print("認可できました。チャンネル:", [c["snippet"]["title"] for c in ch.get("items", [])], flush=True)
+            return
+        if t.get("error") not in ("authorization_pending", "slow_down"):
+            sys.exit(f"認可できませんでした: {t}")
+        time.sleep(r.get("interval", 5) + 1)
+    sys.exit("時間切れ（コードが入力されませんでした）")
+
+
 def access_token():
     rt = F.decrypt(open(TOK, "rb").read()).decode()
     t = post("https://oauth2.googleapis.com/token", {"client_id": CID, "client_secret": CSEC, "refresh_token": rt, "grant_type": "refresh_token"})
@@ -114,4 +144,4 @@ def upload(mp4, when_s):
 
 
 if __name__ == "__main__":
-    {"auth": lambda: auth(), "upload": lambda: upload(sys.argv[2], sys.argv[3])}[sys.argv[1]]()
+    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3])}[sys.argv[1]]()
