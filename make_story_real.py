@@ -28,14 +28,17 @@ def px_file(pid, vertical):
     if os.path.exists(fn):
         return fn
     key = os.environ["PIXABAY_API_KEY"]
-    meta = json.loads(urllib.request.urlopen("https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": key, "id": pid}), timeout=60).read())
+    UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) kanji-quiz/1.0", "Referer": "https://pixabay.com/"}
+    meta = json.loads(urllib.request.urlopen(urllib.request.Request("https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": key, "id": pid}), headers=UA), timeout=60).read())
     v = meta["hits"][0]["videos"]
     order = ["large", "medium", "small"] if vertical else ["medium", "large", "small"]
     for k in order:
         u = (v.get(k) or {}).get("url")
         if u and (v[k].get("width", 0) >= (1080 if vertical else 1920) or k == "small"):
             break
-    urllib.request.urlretrieve(u, fn)
+    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=180) as r, open(fn + ".part", "wb") as f:
+        f.write(r.read())
+    os.replace(fn + ".part", fn)
     return fn
 
 
