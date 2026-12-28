@@ -4,17 +4,23 @@
 - Wikimedia Commons：検索語ごとにファイルを探し、パブリックドメイン（PD）・CC0 のものだけ画像を保存
 使い方: python3 tools/footage_search.py story/footage/s001_queries.json out/
 """
-import json, os, re, sys, time, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 KEY = os.environ.get("PIXABAY_API_KEY", "")
 UA = {"User-Agent": "kanji-quiz-footage/1.0 (github.com/lalananna/kanji-quiz)"}
 
 
 def get(url, binary=False):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        b = r.read()
-    return b if binary else json.loads(b)
+    for i in range(6):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=60) as r:
+                b = r.read()
+            return b if binary else json.loads(b)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or i == 5:
+                raise
+            time.sleep(int(e.headers.get("Retry-After") or 0) or 15 * (i + 1))
 
 
 def pixabay(q, n, out):
@@ -62,7 +68,7 @@ def commons(q, n, out):
                     "page": ii.get("descriptionurl"), "w": ii.get("width"), "h": ii.get("height")})
         if len(res) >= n:
             break
-        time.sleep(0.3)
+        time.sleep(3)
     return res
 
 
@@ -79,6 +85,7 @@ if __name__ == "__main__":
     for q in spec.get("commons", []):
         try:
             found["commons"][q] = commons(q, spec.get("n_commons", 8), out)
+            time.sleep(5)
         except Exception as e:
             print("commons fail", q, e)
     json.dump(found, open(os.path.join(out, "candidates.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
