@@ -1834,5 +1834,24 @@
   "series": "世界の泣ける実話",
   "title": "敵同士が握手した夜　1914年クリスマス休戦の実話【世界の泣ける実話】",
   "status": "scheduled"
+ },
+ {
+  "id": "s002_teaser",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "XMvaIPOutV4",
+  "due": "2026-12-29T12:30:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "敵同士の兵士が握手した、たった一日のクリスマス #shorts",
+  "status": "scheduled"
+ },
+ {
+  "post_id": "6b32ba12bea3262700fdf832",
+  "id": "s002_teaser",
+  "series": "世界の泣ける実話",
+  "service": "instagram",
+  "due": "2026-12-29T12:30:00+09:00",
+  "title": "敵同士の兵士が握手した、たった一日のクリスマス #shorts",
+  "gags": []
  }
 ]
