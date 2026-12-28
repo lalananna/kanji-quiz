@@ -22,7 +22,7 @@ jobs:
       - run: |
           mkdir -p out
           f=$(ls film/*.mp4 | head -1)
-          ffmpeg -loglevel error -y -i "$f" -vf scale=1280:720 -c:v libx264 -preset veryfast -crf 26 -c:a aac -b:a 160k -movflags +faststart out/preview_720p.mp4
+          ffmpeg -loglevel error -y -i "$f" -vf "scale='if(gt(iw,ih),1280,720)':-2" -c:v libx264 -preset veryfast -crf 26 -c:a aac -b:a 160k -movflags +faststart out/preview_720p.mp4
           cp film/*.json out/
           for s in 30 95 160 250 330 420 500 580 650 700; do ffmpeg -loglevel error -y -ss $s -i "$f" -frames:v 1 -vf scale=960:-1,format=yuvj420p out/frame_$s.jpg; done
           ls -la out
