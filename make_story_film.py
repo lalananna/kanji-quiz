@@ -22,8 +22,12 @@ GAP = 0.9                       # 文と文のあいだ
 AIVIS = os.environ.get("AIVIS_URL", "http://127.0.0.1:10101")
 VOICE = ("阿井田 茂", "Heavy")
 FONT = lambda w, s: ImageFont.truetype(os.path.join(ROOT, "fonts", f"ShipporiMincho-{w}.ttf"), s)
-FILM_VOICE = ("highpass=f=65,equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=4200:t=q:w=1.5:g=2,"
-              "deesser=i=0.5:m=0.5:f=0.55,acompressor=threshold=-24dB:ratio=3:attack=8:release=200:makeup=3,asoftclip=type=tanh:param=0.9")
+# 音声合成の出力には高い音域に「サー」というノイズがある（2026-12-28 調査）。
+# ノイズを先に取ってから整える：ノイズ除去 → 11kHz より上を切る → EQ → 圧縮（ノイズを持ち上げない設定）
+FILM_VOICE = ("afftdn=nr=18:nf=-50:tn=1,lowpass=f=11000:p=2,lowpass=f=11000:p=2,highpass=f=65,"
+              "equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=3500:t=q:w=1.5:g=1.5,"
+              "deesser=i=0.4:m=0.5:f=0.5,agate=threshold=0.008:ratio=3:attack=5:release=120,"
+              "acompressor=threshold=-22dB:ratio=2.5:attack=10:release=200:makeup=2,alimiter=limit=0.95")
 
 
 # ───────── 声 ─────────
@@ -45,7 +49,7 @@ def tts(text, sid, pitch=0.0, inton=0.7):
     q = json.loads(_req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid}", data=b"", method="POST"))
     tts.moras = "".join(m["text"] for ap in q["accent_phrases"] for m in ap["moras"])
     q.update(speedScale=0.92, intonationScale=inton, tempoDynamicsScale=0.85, pitchScale=pitch,
-             prePhonemeLength=0.05, postPhonemeLength=0.05, outputSamplingRate=SR)   # 抑揚を抑えて落ち着いた語りに
+             prePhonemeLength=0.05, postPhonemeLength=0.05, outputSamplingRate=44100)   # 抑揚を抑えて落ち着いた語りに
     w = _req(f"/synthesis?speaker={sid}", data=json.dumps(q).encode(), method="POST")
     with wave.open(io.BytesIO(w)) as wf:
         sr = wf.getframerate()
@@ -53,7 +57,9 @@ def tts(text, sid, pitch=0.0, inton=0.7):
         if wf.getnchannels() == 2:
             x = x.reshape(-1, 2).mean(1)
     if sr != SR:
-        x = np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / sr)), np.arange(len(x)), x).astype(np.float32)
+        x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
+                                          "-af", f"aresample={SR}:resampler=soxr:precision=28", "-f", "f32le", "-"],
+                                         input=x.astype(np.float32).tobytes(), capture_output=True, check=True).stdout, np.float32).copy()
     nz = np.where(np.abs(x) > 0.01)[0]          # 前後の無音を詰める（間は台本で決める）
     if len(nz):
         x = x[max(0, nz[0] - int(SR * 0.03)): nz[-1] + int(SR * 0.12)]

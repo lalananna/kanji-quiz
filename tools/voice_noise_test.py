@@ -34,13 +34,13 @@ for ti, text in enumerate(TXT):
         open(f"out/raw_{ti}_{osr}.wav", "wb").write(w)
     a = M.tts(text, sid)
     print(f"[{ti}] tts()後（切り詰め・正規化）      {stats(a)}", flush=True)
-    steps = {"全部": M.FILM_VOICE,
-             "softclip無し": M.FILM_VOICE.replace(",asoftclip=type=tanh:param=0.9", ""),
-             "compressor無し": M.FILM_VOICE.replace(",acompressor=threshold=-24dB:ratio=3:attack=8:release=200:makeup=3", ""),
-             "EQだけ": "highpass=f=65,equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=4200:t=q:w=1.5:g=2",
-             "deesserだけ": "deesser=i=0.5:m=0.5:f=0.55"}
+    OLD = ("highpass=f=65,equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=4200:t=q:w=1.5:g=2,"
+           "deesser=i=0.5:m=0.5:f=0.55,acompressor=threshold=-24dB:ratio=3:attack=8:release=200:makeup=3,asoftclip=type=tanh:param=0.9")
+    steps = {"新しい加工": M.FILM_VOICE, "前の加工": OLD,
+             "ノイズ除去だけ": "afftdn=nr=18:nf=-50:tn=1"}
     for k, af in steps.items():
-        y = M.ff_filter(a, af)
+        pad = np.zeros(int(48000 * 0.6), np.float32)
+        y = M.ff_filter(np.concatenate([pad, a, pad, a, pad]), af)
         print(f"[{ti}] 処理 {k:14s}            {stats(y)}", flush=True)
         if ti == 0:
             M.write_wav(f"out/proc_{k}.wav", y)
