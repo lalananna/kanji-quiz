@@ -1,0 +1,88 @@
+name: ティザーをショートとインスタに予約
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "ティザーを作った実行の番号"
+        required: true
+      at:
+        description: "公開日時（日本時間 例 2026-12-28T23:05）"
+        required: true
+      video_id:
+        description: "本編の YouTube 動画ID（リンク先）"
+        required: true
+      name:
+        description: "保存名"
+        default: "s001_teaser"
+permissions:
+  contents: write
+  actions: read
+concurrency: yt-api
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: story-film
+          path: film
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q cryptography pillow numpy
+      - name: 動画と説明文
+        env:
+          VID: ${{ inputs.video_id }}
+          NAME: ${{ inputs.name }}
+        run: |
+          f=$(ls film/*.mp4 | head -1)
+          mkdir -p docs/videos
+          o=docs/videos/$NAME.mp4
+          cp "$f" "$o"
+          if [ $(stat -c%s "$o") -gt 90000000 ]; then ffmpeg -loglevel error -y -i "$f" -c:v libx264 -preset slow -crf 22 -maxrate 9M -bufsize 18M -c:a aac -b:a 192k -movflags +faststart "$o"; fi
+          ls -la "$o"
+          python3 - "$f" "$o" <<'PY'
+          import json, os, sys
+          m = json.load(open(sys.argv[1][:-4] + ".json", encoding="utf-8"))
+          url = "https://youtu.be/" + os.environ["VID"]
+          title = "日本人215人を救ったのは、トルコの飛行機だった #shorts"
+          desc = ("1985年、テヘランに取り残された日本人215人。\n"
+                  "命がけで迎えに来たのは、トルコの飛行機だった。\n"
+                  "その理由は、95年前のある嵐の夜にあった。\n\n"
+                  "▶ 本編「95年後の恩返し」はこちら\n" + url + "\n\n"
+                  "#世界の泣ける実話 #エルトゥールル号 #トルコ #日本とトルコ #実話 #感動 #歴史")
+          m.update(title=title, description=desc, series="世界の泣ける実話",
+                   tags=["エルトゥールル号", "トルコ", "トルコ航空", "テヘラン", "邦人救出", "実話", "感動", "歴史", "世界の泣ける実話", "shorts"])
+          json.dump(m, open(sys.argv[2][:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          ig = dict(m, description=("1985年、テヘランに取り残された日本人215人。\n"
+                  "命がけで迎えに来たのは、トルコの飛行機だった。\n"
+                  "その理由は、95年前のある嵐の夜にあった。\n\n"
+                  "▶ 本編「95年後の恩返し」はYouTubeで\n" + url + "\n"
+                  "（YouTubeで「95年後の恩返し」と検索でも見られます）\n\n"
+                  "#世界の泣ける実話 #エルトゥールル号 #トルコ #日本とトルコ #実話 #感動 #歴史"))
+          os.makedirs("ig", exist_ok=True)
+          json.dump(ig, open("ig/meta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$o" "${o%.mp4}.json" && git commit -qm "ティザーを置く" && git pull --rebase -q && git push
+      - name: YouTube ショート
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          ANIME_KEY: ${{ secrets.ANIME_KEY }}
+        run: python3 tools/yt_api.py upload "docs/videos/${{ inputs.name }}.mp4" "${{ inputs.at }}"
+      - name: Instagram（Buffer）
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PAGES_URL: https://lalananna.github.io/kanji-quiz
+        run: |
+          o=docs/videos/${{ inputs.name }}.mp4
+          cp ig/meta.json "${o%.mp4}.json"
+          python3 tools/edo_post.py "$o" "${{ inputs.at }}" instagram
+          git checkout -- "${o%.mp4}.json"
+      - name: 記録
+        if: ${{ always() }}
+        run: |
+          git add postlog.json && git commit -qm "ティザーの予約を記録" || true
+          git pull --rebase -q && git push || true

@@ -47,7 +47,7 @@ def main():
             continue
         if "post" in r:
             ok += 1
-            log.append({"post_id": r["post"]["id"], "id": os.path.basename(mp4)[:-4], "series": "江戸の常識",
+            log.append({"post_id": r["post"]["id"], "id": os.path.basename(mp4)[:-4], "series": meta.get("series", "江戸の常識"),
                         "service": c["service"], "due": when.isoformat(), "title": meta["title"], "gags": []})
             print(f"OK  {c['service']} {meta['title']} → {when:%m/%d %H:%M}")
         else:
