@@ -67,7 +67,9 @@ class Clip:
         avail = max(0.5, probe_dur(fn) - shot.get("t", 0) - 0.1)
         slow = min(2.0, max(1.0, dur / avail))          # 足りなければ少しゆっくり
         fx = shot.get("fx", 0.5)
-        vf = (f"setpts={slow:.3f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
+        z = shot.get("zoom", 1.0)                      # 拡大して不要な物（現代の街灯など）を画面の外へ出す
+        zw, zh = int(W * z) // 2 * 2, int(H * z) // 2 * 2
+        vf = (f"setpts={slow:.3f}*PTS,fps={FPS},scale={zw}:{zh}:force_original_aspect_ratio=increase:flags=lanczos,"
               f"crop={W}:{H}:(iw-{W})*{fx}:(ih-{H})*{shot.get('fy', 0.5)},"
               f"eq=saturation={shot.get('sat', 0.88)}:contrast=1.04:brightness={shot.get('br', 0.0)}")
         self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-ss", str(shot.get("t", 0)), "-i", fn,
