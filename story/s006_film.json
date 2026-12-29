@@ -83,7 +83,13 @@
    "say": "檻の前の札には、名前や年齢、身長や体重が書かれていた。",
    "voice": "檻の前の札には、名前や年齢、身長や体重が書かれていた。",
    "sub": "檻の前の札には名前や年齢　身長や体重が書かれていた",
-   "shots": [],
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Ota_Benga_New_York_Times_report_1906_fragment_jpeg.jpg",
+     "label": "オタの展示を伝える新聞（1906年9月）",
+     "sepia": false
+    }
+   ],
    "beat": 0.0,
    "sources": []
   },
