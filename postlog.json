@@ -1882,5 +1882,15 @@
   "due": "2026-12-29T21:00:00+09:00",
   "title": "国の命令に背いて、6000人の命を救った日本人 #shorts",
   "gags": []
+ },
+ {
+  "id": "s005_film",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "9hW36RXXGA4",
+  "due": "2026-12-30T18:00:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "沈む船で最後まで弾き続けた8人　タイタニック号の楽団【世界の泣ける実話】",
+  "status": "scheduled"
  }
 ]
