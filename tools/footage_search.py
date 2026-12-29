@@ -46,6 +46,12 @@ def commons(q, n, out):
     api = "https://commons.wikimedia.org/w/api.php?"
     p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": q, "gsrnamespace": 6, "gsrlimit": 25,
          "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1920}
+    if q.startswith("Category:"):           # 検索が混んでいる時でも使える：カテゴリの中を見る
+        p = {"action": "query", "format": "json", "generator": "categorymembers", "gcmtitle": q, "gcmtype": "file",
+             "gcmlimit": 40, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1920}
+    elif q.startswith("prefix:"):           # ファイル名の頭で探す
+        p = {"action": "query", "format": "json", "generator": "allimages", "gaifrom": q[7:], "gaito": q[7:] + "zzz",
+             "gailimit": 40, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1920}
     pages, cont = {}, {}
     for _ in range(4):                       # extmetadata は一度に全部返らないので続きを取る
         r = get(api + urllib.parse.urlencode({**p, **cont}))
