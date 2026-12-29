@@ -147,5 +147,32 @@ def upload(mp4, when_s):
     json.dump(log, open("postlog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def stats():
+    """自分のチャンネルの最近の動画の数字（再生・高評価・コメント・長さ・公開状態）を出す（読むだけ）"""
+    tok = access_token()
+    ch = api("GET", "https://www.googleapis.com/youtube/v3/channels?part=contentDetails,statistics,snippet&mine=true", token=tok)
+    c = ch["items"][0]
+    print("チャンネル", c["snippet"]["title"], json.dumps(c["statistics"], ensure_ascii=False))
+    up = c["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, page = [], ""
+    for _ in range(3):
+        r = api("GET", f"https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId={up}{page}", token=tok)
+        ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+        if not r.get("nextPageToken"):
+            break
+        page = "&pageToken=" + r["nextPageToken"]
+    rows = []
+    for k in range(0, len(ids), 50):
+        r = api("GET", "https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,contentDetails,status&id=" + ",".join(ids[k:k + 50]), token=tok)
+        for v in r.get("items", []):
+            st = v["statistics"]
+            rows.append({"id": v["id"], "公開": v["status"].get("publishAt") or v["snippet"]["publishedAt"], "状態": v["status"]["privacyStatus"],
+                         "長さ": v["contentDetails"]["duration"], "再生": int(st.get("viewCount", 0)), "高評価": int(st.get("likeCount", 0)),
+                         "コメント": int(st.get("commentCount", 0)), "題": v["snippet"]["title"]})
+    rows.sort(key=lambda x: x["公開"], reverse=True)
+    for x in rows[:80]:
+        print(json.dumps(x, ensure_ascii=False))
+
+
 if __name__ == "__main__":
-    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3])}[sys.argv[1]]()
+    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats}[sys.argv[1]]()

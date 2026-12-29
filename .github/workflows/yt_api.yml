@@ -26,7 +26,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           ANIME_KEY: ${{ secrets.ANIME_KEY }}
         run: |
-          if [ "${{ inputs.do }}" = "auth" ]; then python3 tools/yt_api.py auth; elif [ "${{ inputs.do }}" = "auth_start" ]; then python3 tools/yt_api.py auth_start; elif [ "${{ inputs.do }}" = "auth_finish" ]; then python3 tools/yt_api.py auth_finish; else python3 tools/yt_api.py upload "${{ inputs.file }}" "${{ inputs.at }}"; fi
+          if [ "${{ inputs.do }}" = "auth" ]; then python3 tools/yt_api.py auth; elif [ "${{ inputs.do }}" = "auth_start" ]; then python3 tools/yt_api.py auth_start; elif [ "${{ inputs.do }}" = "auth_finish" ]; then python3 tools/yt_api.py auth_finish; elif [ "${{ inputs.do }}" = "stats" ]; then python3 tools/yt_api.py stats; else python3 tools/yt_api.py upload "${{ inputs.file }}" "${{ inputs.at }}"; fi
       - name: 記録
         if: ${{ always() }}
         run: |
