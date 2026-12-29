@@ -45,21 +45,20 @@ for s in json.loads(M._req("/speakers")):
 print("スタイル", styles, flush=True)
 res = []
 for ti, t in enumerate(TXT):
-    for sname, sid in styles.items():
+    for sname, sid in [(M.VOICE[1], styles[M.VOICE[1]])]:
         raw = M.tts(t, sid)
         variants = {"raw": raw, "now": M.ff_filter(raw, M.FILM_VOICE)}
         if sname == M.VOICE[1]:
-            try:
-                d = dfn(raw)
-                variants["dfn"] = d
-                variants["dfn_now"] = M.ff_filter(d, M.FILM_VOICE.replace("afftdn=nr=18:nf=-50:tn=1,", ""))
-            except Exception as ex:
-                print("DeepFilterNet 失敗", ex, flush=True)
+            ss = M.denoise_ss(raw)
+            variants["ss"] = ss
+            variants["ss_now"] = M.ff_filter(ss, M.FILM_VOICE.replace("afftdn=nr=18:nf=-50:tn=1,", ""))
+            variants["ss3_now"] = M.ff_filter(M.denoise_ss(raw, over=3.0, floor_db=-32), M.FILM_VOICE.replace("afftdn=nr=18:nf=-50:tn=1,", ""))
+            variants["nr40"] = M.ff_filter(raw, M.FILM_VOICE.replace("nr=18:nf=-50", "nr=40:nf=-60"))
             variants["lp7k"] = M.ff_filter(raw, M.FILM_VOICE.replace("11000", "7000"))
         for k, x in variants.items():
             name = f"t{ti}_{sname}_{k}"
             M.write_wav(f"{OUT}/{name}.wav", x)
-            if ti == 0: spec_png(x, f"{OUT}/{name}.png")
+            spec_png(x, f"{OUT}/{name}.png")
             line = f"{name:28s} {noise_db(x)}"
             print(line, flush=True); res.append(line)
 open(f"{OUT}/result.txt", "w").write("\n".join(res))

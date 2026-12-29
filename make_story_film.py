@@ -120,6 +120,34 @@ def synth_all(lines, sid, qa_dir=None):
     return [r["a"] for r in res]
 
 
+
+def denoise_ss(x, over=2.0, floor_db=-28.0):
+    """音声合成の出力に、話している間もずっと乗っている「サー」（一定の雑音）を引き算で消す（2026-12-29）。
+    文の前後と息つぎの静かな所から雑音の形を測り、全体から引く。"""
+    import numpy as _np
+    N, H = 1024, 256
+    if len(x) < N * 4:
+        return x
+    win = _np.hanning(N)
+    fr = [_np.fft.rfft(x[i:i + N] * win) for i in range(0, len(x) - N, H)]
+    P = _np.array([_np.abs(f) ** 2 for f in fr])
+    e = 10 * _np.log10(P.sum(1) + 1e-12)
+    q = P[e < _np.percentile(e, 12)]                 # いちばん静かな所＝雑音だけの所
+    if len(q) < 3:
+        return x
+    noise = _np.median(q, 0)
+    fl = 10 ** (floor_db / 10)
+    y = _np.zeros(len(x) + N)
+    wsum = _np.zeros(len(x) + N)
+    for k, f in enumerate(fr):
+        p = _np.abs(f) ** 2
+        g = _np.maximum(1 - over * noise / (p + 1e-12), fl)
+        g = _np.sqrt(g)
+        y[k * H:k * H + N] += _np.fft.irfft(f * g, N) * win
+        wsum[k * H:k * H + N] += win ** 2
+    y = y[:len(x)] / _np.maximum(wsum[:len(x)], 1e-6)
+    return y.astype(_np.float32)
+
 def ff_filter(x, af):
     t = tempfile.mkdtemp()
     a, b = os.path.join(t, "a.wav"), os.path.join(t, "b.wav")
