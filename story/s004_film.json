@@ -59,8 +59,8 @@
    "sub": "船長の名前はジム・ラヴェル　42歳だった",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_The_Gemini_12_prime_crew_enjoys_a_breakfast_jpg.jpg",
-     "label": "ジェミニ12号の朝食の席のラヴェルさんたち（1966年）",
+     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_jpg.jpg",
+     "label": "着陸船の中のラヴェルさん（1970年4月）",
      "sepia": false
     }
    ],
@@ -115,9 +115,9 @@
    "sub": "その夜宇宙船の中に大きな音が響いた",
    "shots": [
     {
-     "t": 1,
-     "px": 11721,
-     "br": -0.1
+     "wm": "story/footage/wm/wm_AS13_60_8725_Apollo_13_Apollo_13_Mission_image_Distant_cresc.jpg",
+     "label": "アポロ13号から見た遠い地球（1970年4月）",
+     "sepia": false
     }
    ],
    "beat": 1.5,
@@ -162,8 +162,9 @@
    "sub": "ラヴェルさんにとっては　これが4度目の宇宙の旅だった",
    "shots": [
     {
-     "t": 3,
-     "px": 18492
+     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_jpg.jpg",
+     "label": "着陸船の中のラヴェルさん（1970年4月）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -189,8 +190,8 @@
    "sub": "実は打ち上げの少し前　予備の乗組員の1人が風疹にかかった",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Apollo_13_crew_training_S70_24009_jpg.jpg",
-     "label": "打ち上げ前の訓練（1970年1月）",
+     "wm": "story/footage/wm/wm_Lovell_Haise_during_EVA_training_jpg.jpg",
+     "label": "打ち上げ前の訓練（1970年2月）",
      "sepia": false
     }
    ],
@@ -245,8 +246,9 @@
    "sub": "地上ではヘイズさんの妻のメアリーさんが　4人目の子を身ごもっていた",
    "shots": [
     {
-     "t": 1,
-     "px": 153976
+     "wm": "story/footage/wm/wm_Lovell_and_Haise_geology_training_S70_20253_jpg.jpg",
+     "label": "訓練中のラヴェルさん（左）とヘイズさん（1970年1月）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -290,8 +292,9 @@
    "sub": "そのとき船の後ろにある酸素のタンクが　突然爆発した",
    "shots": [
     {
-     "t": 1,
-     "px": 7093
+     "wm": "story/footage/wm/wm_Saturn_Apollo_Program_7010516_jpg.jpg",
+     "label": "壊れた機械船（1970年4月17日）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -303,8 +306,9 @@
    "sub": "大きな音とともに船が揺れた",
    "shots": [
     {
-     "t": 1,
-     "px": 88738
+     "wm": "story/footage/wm/wm_Saturn_Apollo_Program_7010516_jpg.jpg",
+     "label": "壊れた機械船（1970年4月17日）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -329,8 +333,8 @@
    "sub": "ヒューストン問題が起きた",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_RECOVERY_APOLLO_XIII_SPACECRAFT_S_C_MSC_S70_35472_jpg.jpg",
-     "label": "ヒューストンの管制センター（1970年4月）",
+     "wm": "story/footage/wm/wm_Bill_Tindall_left_and_Gene_Kranz_in_Mission_Control_during_A.jpg",
+     "label": "管制センターの技術者たち（1969年）",
      "sepia": false
     }
    ],
@@ -343,8 +347,9 @@
    "sub": "船長のラヴェルさんも同じ言葉をくり返した",
    "shots": [
     {
-     "t": 5,
-     "px": 171435
+     "wm": "story/footage/wm/wm_Eugene_F_Kranz_at_his_console_at_the_NASA_Mission_Control_Ce.jpg",
+     "label": "管制センターの操作台（1965年）",
+     "sepia": false
     }
    ],
    "beat": 1.0,
@@ -356,8 +361,9 @@
    "sub": "窓の外には白いガスが宇宙へ噴き出していたという",
    "shots": [
     {
-     "t": 9,
-     "px": 18492
+     "wm": "story/footage/wm/wm_Modulo_Servi_o_Danificado_Apollo_13_jpg.jpg",
+     "label": "壊れた機械船（1970年4月17日）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -369,8 +375,9 @@
    "sub": "酸素が漏れていたんだ　電気を作る装置も　次々に止まっていった",
    "shots": [
     {
-     "t": 1,
-     "px": 71431
+     "t": 14,
+     "px": 139038,
+     "br": -0.1
     }
    ],
    "beat": 0.0,
@@ -382,8 +389,9 @@
    "sub": "このままでは地球へ帰る前に　空気も電気も尽きてしまうところだった",
    "shots": [
     {
-     "t": 6,
-     "px": 7093
+     "t": 1,
+     "px": 139038,
+     "br": -0.1
     }
    ],
    "beat": 0.0,
@@ -408,8 +416,9 @@
    "sub": "司令船の電気はあと少ししか残っていなかった",
    "shots": [
     {
-     "t": 6,
-     "px": 71431
+     "t": 3,
+     "px": 139038,
+     "br": -0.1
     }
    ],
    "beat": 0.0,
@@ -426,8 +435,9 @@
    "sub": "その電池は最後に地球へ飛び込むときのために　残しておかなければならなかった",
    "shots": [
     {
-     "t": 1,
-     "px": 107138
+     "t": 10,
+     "px": 139038,
+     "br": -0.1
     }
    ],
    "beat": 0.0,
@@ -481,8 +491,8 @@
    "sub": "電気を少しでも残すため　暖房もほとんどの機械も切った",
    "shots": [
     {
-     "t": 1,
-     "px": 216832
+     "t": 3,
+     "px": 7093
     }
    ],
    "beat": 0.0,
@@ -495,7 +505,9 @@
    "shots": [
     {
      "t": 1,
-     "px": 246894
+     "px": 246894,
+     "zoom": 1.8,
+     "fy": 0.2
     }
    ],
    "beat": 0.0,
@@ -520,8 +532,9 @@
    "sub": "飲み水は　1人あたり1日に200ミリリットル　コップ1杯ほどしかなかった",
    "shots": [
     {
-     "t": 6,
-     "px": 246894
+     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_jpg.jpg",
+     "label": "着陸船の中のラヴェルさん（1970年4月）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -533,8 +546,9 @@
    "sub": "ヘイズさんは水が足りないせいで　体をこわしてしまった",
    "shots": [
     {
-     "t": 8,
-     "px": 11721
+     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_jpg.jpg",
+     "label": "着陸船の中のラヴェルさん（1970年4月）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -688,7 +702,7 @@
    "shots": [
     {
      "t": 5,
-     "px": 88738
+     "px": 171435
     }
    ],
    "beat": 0.0,
@@ -713,8 +727,9 @@
    "sub": "あとで3人は　10億人もの人が見守っていたことを知った",
    "shots": [
     {
-     "t": 1,
-     "px": 4340
+     "wm": "story/footage/wm/wm_President_Richard_Nixon_visits_MSC_to_award_Apollo_13_Missio.jpg",
+     "label": "帰還を祝う人々（1970年4月18日）",
+     "sepia": false
     }
    ],
    "beat": 1.0,
@@ -726,8 +741,8 @@
    "sub": "4月15日　ヒューストンの管制センターでは　たくさんの人が眠らずに働いていた",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_RECOVERY_APOLLO_XIII_SPACECRAFT_S_C_MSC_S70_35472_jpg.jpg",
-     "label": "ヒューストンの管制センター（1970年4月）",
+     "wm": "story/footage/wm/wm_Bill_Tindall_left_and_Gene_Kranz_in_Mission_Control_during_A.jpg",
+     "label": "管制センターの技術者たち（1969年）",
      "sepia": false
     }
    ],
@@ -735,8 +750,9 @@
    "sources": [],
    "chapter": "第五章|地上の戦い|1970年4月15日　ヒューストン 管制センター",
    "card_shot": {
-    "px": 73144,
-    "t": 2
+    "px": 139038,
+    "t": 2,
+    "br": -0.1
    }
   },
   {
@@ -745,8 +761,9 @@
    "sub": "そこへ新しい問題が起きた　船の中に　二酸化炭素がたまり始めたんだ",
    "shots": [
     {
-     "t": 5,
-     "px": 107138
+     "wm": "story/footage/wm/wm_APOLLO_13_LITHIUM_HYDROXIDE_CANISTER_jpg.jpg",
+     "label": "司令船の四角い缶（博物館・2010年撮影）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -758,8 +775,9 @@
    "sub": "空気をきれいにする缶は司令船に積んであった",
    "shots": [
     {
-     "t": 1,
-     "px": 73144
+     "wm": "story/footage/wm/wm_APOLLO_13_LITHIUM_HYDROXIDE_CANISTER_jpg.jpg",
+     "label": "司令船の四角い缶（博物館・2010年撮影）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -784,8 +802,8 @@
    "sub": "このままでは3人は　自分の吐く息で命を落とすところだった",
    "shots": [
     {
-     "t": 10,
-     "px": 71431
+     "t": 12,
+     "px": 7093
     }
    ],
    "beat": 1.0,
@@ -825,7 +843,7 @@
    "sub": "無線で作り方を1つずつ伝えた",
    "shots": [
     {
-     "t": 9,
+     "t": 20,
      "px": 171435
     }
    ],
@@ -838,8 +856,15 @@
    "sub": "スワイガートさんとヘイズさんが　1時間ほどかけて組み立てた",
    "shots": [
     {
-     "t": 6,
-     "px": 73144
+     "wm": "story/footage/wm/wm_Apollo_13_Mailbox_at_Mission_Control_jpg.jpg",
+     "label": "郵便受けと呼ばれた道具（1970年4月15日）",
+     "sepia": false,
+     "crop": [
+      0.35,
+      0.35,
+      0.95,
+      0.95
+     ]
     }
    ],
    "beat": 0.0,
@@ -865,8 +890,15 @@
    "sub": "スイッチを入れると　二酸化炭素はすぐに減り始めた",
    "shots": [
     {
-     "t": 1,
-     "px": 1844
+     "wm": "story/footage/wm/wm_Apollo_13_Mailbox_at_Mission_Control_jpg.jpg",
+     "label": "郵便受けと呼ばれた道具（1970年4月15日）",
+     "sepia": false,
+     "crop": [
+      0.35,
+      0.35,
+      0.95,
+      0.95
+     ]
     }
    ],
    "beat": 1.0,
@@ -878,8 +910,9 @@
    "sub": "外されたマッティングリーさんも地上で戦っていた",
    "shots": [
     {
-     "t": 6,
-     "px": 8256
+     "wm": "story/footage/wm/wm_Eugene_F_Kranz_at_his_console_at_the_NASA_Mission_Control_Ce.jpg",
+     "label": "管制センターの操作台（1965年）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -891,8 +924,8 @@
    "sub": "冷え切った司令船を　少ない電気で目覚めさせる手順を考え続けたといわれている",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Eugene_F_Kranz_at_his_console_at_the_NASA_Mission_Control_Ce.jpg",
-     "label": "管制センターの操作台（1965年）",
+     "wm": "story/footage/wm/wm_Bill_Tindall_left_and_Gene_Kranz_in_Mission_Control_during_A.jpg",
+     "label": "管制センターの技術者たち（1969年）",
      "sepia": false
     }
    ],
@@ -905,8 +938,8 @@
    "sub": "乗れなかった仲間が3人の帰り道を支えていたんだ",
    "shots": [
     {
-     "t": 14,
-     "px": 18492
+     "t": 9,
+     "px": 1844
     }
    ],
    "beat": 1.5,
@@ -927,7 +960,7 @@
    "sources": [],
    "chapter": "第六章|沈黙の時間|1970年4月17日　南太平洋",
    "card_shot": {
-    "px": 204006,
+    "px": 153976,
     "t": 2
    }
   },
@@ -937,8 +970,9 @@
    "sub": "まず壊れた機械船を切り離した　3人は　それを見て息をのんだ",
    "shots": [
     {
-     "t": 14,
-     "px": 7093
+     "wm": "story/footage/wm/wm_View_of_damaged_Apollo_13_Service_Module_from_the_Lunar_Comm.jpg",
+     "label": "遠ざかる壊れた機械船（1970年4月17日）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -950,8 +984,8 @@
    "sub": "側面の板が1枚まるごと吹き飛んでいたんだ",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_AS13_60_8725_Apollo_13_Apollo_13_Mission_image_Distant_cresc.jpg",
-     "label": "アポロ13号から見た地球（1970年4月）",
+     "wm": "story/footage/wm/wm_Saturn_Apollo_Program_7010516_jpg.jpg",
+     "label": "側面が吹き飛んだ機械船（1970年4月17日）",
      "sepia": false
     }
    ],
@@ -978,8 +1012,9 @@
    "sub": "旅の間に3人の体重は　合わせて14キログラムも減っていた",
    "shots": [
     {
-     "t": 9,
-     "px": 107138
+     "wm": "story/footage/wm/wm_Apollo_13_Astronauts_on_the_U_S_S_Iwo_Jima_GPN_2002_000054_j.jpg",
+     "label": "帰ってきた3人（1970年4月17日）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -992,7 +1027,7 @@
    "shots": [
     {
      "t": 1,
-     "px": 204006
+     "px": 150540
     }
    ],
    "beat": 0.0,
@@ -1004,8 +1039,8 @@
    "sub": "その間は無線がつながらなかった",
    "shots": [
     {
-     "t": 12,
-     "px": 171435
+     "t": 3,
+     "px": 88738
     }
    ],
    "beat": 0.0,
@@ -1017,8 +1052,8 @@
    "sub": "管制センターの人たちはじっと声を待った",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_RECOVERY_APOLLO_XIII_SPACECRAFT_S_C_MSC_S70_35472_jpg.jpg",
-     "label": "ヒューストンの管制センター（1970年4月）",
+     "wm": "story/footage/wm/wm_Eugene_F_Kranz_at_his_console_at_the_NASA_Mission_Control_Ce.jpg",
+     "label": "管制センターの操作台（1965年）",
      "sepia": false
     }
    ],
@@ -1057,8 +1092,8 @@
    "sub": "予定の時間をすぎても声は返ってこなかった",
    "shots": [
     {
-     "t": 15,
-     "px": 171435
+     "t": 12,
+     "px": 88738
     }
    ],
    "beat": 1.5,
@@ -1070,8 +1105,9 @@
    "sub": "管制センターは静まり返った",
    "shots": [
     {
-     "t": 6,
-     "px": 216832
+     "wm": "story/footage/wm/wm_Eugene_F_Kranz_at_his_console_at_the_NASA_Mission_Control_Ce.jpg",
+     "label": "管制センターの操作台（1965年）",
+     "sepia": false
     }
    ],
    "beat": 1.0,
@@ -1126,9 +1162,8 @@
    "sub": "3人は生きて帰ってきた",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Apollo_13_crew_recovery_after_splashdown_S70_35610_jpg.jpg",
-     "label": "着水したアポロ13号（1970年4月17日）",
-     "sepia": false
+     "t": 3,
+     "px": 169443
     }
    ],
    "beat": 2.0,
@@ -1198,8 +1233,8 @@
    "sub": "10週間後ヘイズさんの家には　4人目の子どもが生まれた",
    "shots": [
     {
-     "t": 1,
-     "px": 169443
+     "t": 5,
+     "px": 1844
     }
    ],
    "beat": 0.0,
@@ -1226,7 +1261,7 @@
    "shots": [
     {
      "wm": "story/footage/wm/wm_Replica_of_the_Presidential_Medal_of_Freedom_Award_s70_35562.jpg",
-     "label": "管制チームに贈られた大統領自由勲章（1970年）",
+     "label": "管制チームへの大統領自由勲章の表彰状（複製・1970年）",
      "sepia": false
     }
    ],
@@ -1266,8 +1301,8 @@
    "sub": "月には今も　ラヴェルさんが妻の名前をつけたあの山がある",
    "shots": [
     {
-     "t": 6,
-     "px": 6367
+     "t": 2,
+     "px": 7093
     }
    ],
    "beat": 1.0,

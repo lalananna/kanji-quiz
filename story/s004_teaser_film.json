@@ -93,8 +93,8 @@
    "sub": "船長の名前はジム・ラヴェル\n42歳だった",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_The_Gemini_12_prime_crew_enjoys_a_breakfast_jpg.jpg",
-     "label": "ジェミニ12号の朝食の席のラヴェルさんたち（1966年）",
+     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_jpg.jpg",
+     "label": "着陸船の中のラヴェルさん（1970年4月）",
      "sepia": false
     }
    ],
@@ -121,9 +121,9 @@
    "sub": "その夜宇宙船の中に\n大きな音が響いた",
    "shots": [
     {
-     "t": 1,
-     "px": 11721,
-     "br": -0.1
+     "wm": "story/footage/wm/wm_AS13_60_8725_Apollo_13_Apollo_13_Mission_image_Distant_cresc.jpg",
+     "label": "アポロ13号から見た遠い地球（1970年4月）",
+     "sepia": false
     }
    ],
    "beat": 1.5,
