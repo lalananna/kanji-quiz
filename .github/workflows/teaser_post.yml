@@ -70,21 +70,15 @@ jobs:
           PY
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$o" "${o%.mp4}.json" && git commit -qm "ティザーを置く" && git pull --rebase -q && git push
-      - name: YouTube ショート
-        env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          ANIME_KEY: ${{ secrets.ANIME_KEY }}
-        run: python3 tools/yt_api.py upload "docs/videos/${{ inputs.name }}.mp4" "${{ inputs.at }}"
-      - name: Instagram（Buffer）
+      - name: YouTube ショートとインスタ（どちらも Buffer。YouTube の1日の上限を本編に回すため）
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           PAGES_URL: https://lalananna.github.io/kanji-quiz
         run: |
           o=docs/videos/${{ inputs.name }}.mp4
           cp ig/meta.json "${o%.mp4}.json"
-          python3 tools/edo_post.py "$o" "${{ inputs.at }}" instagram
-          git checkout -- "${o%.mp4}.json"
+          python3 tools/edo_post.py "$o" "${{ inputs.at }}" youtube,instagram
+          git checkout -- "${o%.mp4}.json" || true
       - name: 記録
         if: ${{ always() }}
         run: |
