@@ -49,6 +49,13 @@ def commons(q, n, out):
     pages, cont = {}, {}
     for _ in range(4):                       # extmetadata は一度に全部返らないので続きを取る
         r = get(api + urllib.parse.urlencode({**p, **cont}))
+        for _w in range(3):                  # 混雑（ratelimited など）のときは待ってやり直す
+            if "error" not in r:
+                break
+            print("  commons error", q, r["error"].get("code"), flush=True); time.sleep(60)
+            r = get(api + urllib.parse.urlencode({**p, **cont}))
+        if not r.get("query"):
+            print("  commons no result", q, list(r.keys()), flush=True)
         for k, v in r.get("query", {}).get("pages", {}).items():
             if v.get("imageinfo") or k not in pages:
                 pages[k] = v
