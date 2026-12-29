@@ -1,0 +1,12 @@
+{
+ "ep": "story/s004_teaser_film.json",
+ "mp4": "s004_teaser_film.mp4",
+ "duration": 51.7,
+ "lufs": -14.4,
+ "fail": [],
+ "warn": [
+  "ほかの話と同じ映像 1 カット: 18492",
+  "声のノイズ：話し中 12-20kHz -53.5dB／間 -56.9dB"
+ ],
+ "ok": true
+}
