@@ -1910,5 +1910,15 @@
   "due": "2026-12-30T21:00:00+09:00",
   "title": "沈むタイタニック号で、最後まで弾き続けた8人の音楽家 #shorts",
   "gags": []
+ },
+ {
+  "id": "s004_film",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "A9_FyAlXXFk",
+  "due": "2026-12-30T12:00:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "月まで行って、帰れなくなった3人　アポロ13号 奇跡の生還【世界の泣ける実話】",
+  "status": "scheduled"
  }
 ]
