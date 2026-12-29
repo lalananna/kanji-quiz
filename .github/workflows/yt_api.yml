@@ -1,5 +1,7 @@
 name: YouTube に直接投稿（Buffer を通さない）
 on:
+  schedule:
+    - cron: "23 8 * * *"   # 毎日 17:23（日本時間）＝YouTube の1日の上限が戻った直後に、題材の需要を20件ずつ調べる
   workflow_dispatch:
     inputs:
       do:
@@ -26,10 +28,10 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           ANIME_KEY: ${{ secrets.ANIME_KEY }}
         run: |
-          if [ "${{ inputs.do }}" = "auth" ]; then python3 tools/yt_api.py auth; elif [ "${{ inputs.do }}" = "auth_start" ]; then python3 tools/yt_api.py auth_start; elif [ "${{ inputs.do }}" = "auth_finish" ]; then python3 tools/yt_api.py auth_finish; elif [ "${{ inputs.do }}" = "stats" ]; then python3 tools/yt_api.py stats; elif [ "${{ inputs.do }}" = "meta" ]; then python3 tools/yt_api.py meta "${{ inputs.file }}"; else python3 tools/yt_api.py upload "${{ inputs.file }}" "${{ inputs.at }}"; fi
+          if [ "${{ inputs.do || 'demand' }}" = "auth" ]; then python3 tools/yt_api.py auth; elif [ "${{ inputs.do || 'demand' }}" = "auth_start" ]; then python3 tools/yt_api.py auth_start; elif [ "${{ inputs.do || 'demand' }}" = "auth_finish" ]; then python3 tools/yt_api.py auth_finish; elif [ "${{ inputs.do || 'demand' }}" = "stats" ]; then python3 tools/yt_api.py stats; elif [ "${{ inputs.do || 'demand' }}" = "demand" ]; then python3 tools/yt_api.py demand "${{ inputs.file }}"; elif [ "${{ inputs.do || 'demand' }}" = "meta" ]; then python3 tools/yt_api.py meta "${{ inputs.file }}"; else python3 tools/yt_api.py upload "${{ inputs.file }}" "${{ inputs.at }}"; fi
       - name: 記録
         if: ${{ always() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add secrets_enc postlog.json story/yt_desc_orig 2>/dev/null; git commit -m "YouTube 直接投稿の記録" && git pull --rebase && git push || true
+          git add secrets_enc postlog.json story/yt_desc_orig story/demand.json story/plan.json 2>/dev/null; git commit -m "YouTube 直接投稿の記録" && git pull --rebase && git push || true

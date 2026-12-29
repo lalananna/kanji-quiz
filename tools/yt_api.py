@@ -242,5 +242,49 @@ def meta(only=""):
         _add_items(tok, pl, [f["id"] for f in cfg["films"] if k in f["cat"]])
 
 
+def demand(n="20"):
+    """題材の需要を調べる（2026-12-30）。YouTube で題材名を検索し、上位10本の再生数と、その投稿チャンネルの登録者数を見る。
+    再生数が登録者数の3倍以上（かつ1万回以上）の動画＝「伸びた動画」がある題材ほど需要がある。
+    検索は1回100単位使うので、まだ調べていない題材を n 件ずつ。結果は story/demand.json、予定表は需要順に並べ直す。"""
+    import re, statistics, math
+    tok = access_token()
+    plan = json.load(open("story/plan.json", encoding="utf-8"))
+    dem = json.load(open("story/demand.json", encoding="utf-8")) if os.path.exists("story/demand.json") else {}
+    todo = [t for t in plan["next"] if t["topic"] not in dem and not t.get("note")][:int(n)]
+    for t in todo:
+        q = re.split(r"[ （(]", t["topic"])[0]
+        r = api("GET", "https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=10&regionCode=JP&relevanceLanguage=ja&q="
+                + urllib.parse.quote(q), token=tok)
+        if r.get("_error"):
+            print("検索できない（1日の上限の可能性）", r.get("_error"), r.get("_body", "")[:120]); break
+        vids = [i["id"]["videoId"] for i in r.get("items", [])]
+        if not vids:
+            dem[t["topic"]] = {"q": q, "score": 0, "max": 0, "median": 0, "outliers": 0}; continue
+        v = api("GET", "https://www.googleapis.com/youtube/v3/videos?part=statistics,snippet&id=" + ",".join(vids), token=tok)["items"]
+        chs = list({x["snippet"]["channelId"] for x in v})
+        c = api("GET", "https://www.googleapis.com/youtube/v3/channels?part=statistics&id=" + ",".join(chs), token=tok)["items"]
+        subs = {x["id"]: int(x["statistics"].get("subscriberCount", 0) or 0) for x in c}
+        views = [int(x["statistics"].get("viewCount", 0)) for x in v]
+        out = [x["snippet"]["title"][:40] for x in v
+               if int(x["statistics"].get("viewCount", 0)) >= max(10000, 3 * subs.get(x["snippet"]["channelId"], 0))]
+        med = statistics.median(views) if views else 0
+        score = round(len(out) * 2 + math.log10(med + 1), 2)
+        dem[t["topic"]] = {"q": q, "score": score, "max": max(views or [0]), "median": int(med), "outliers": len(out), "examples": out[:3]}
+        print(f"{q:20s} 伸びた動画 {len(out)}本  中央値 {int(med):>9,}回  最大 {max(views or [0]):>10,}回  点 {score}", flush=True)
+    json.dump(dem, open("story/demand.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # 並べ直し：種類の順番（シャッフル）は保ったまま、同じ種類の中で需要の高い題材を先に出す
+    busy = [t for t in plan["next"] if t.get("note")]
+    rest = [t for t in plan["next"] if not t.get("note")]
+    order = [t["cat"] for t in rest]
+    pool = {}
+    for t in rest:
+        pool.setdefault(t["cat"], []).append(t)
+    for k in pool:
+        pool[k].sort(key=lambda t: -(dem.get(t["topic"], {}).get("score", 1.5)))
+    plan["next"] = busy + [pool[c].pop(0) for c in order]
+    json.dump(plan, open("story/plan.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("予定表を需要順に並べ直しました。次の5件:", [t["topic"][:20] for t in plan["next"][len(busy):len(busy) + 5]])
+
+
 if __name__ == "__main__":
-    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else "")}[sys.argv[1]]()
+    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "20")}[sys.argv[1]]()
