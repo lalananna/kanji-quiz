@@ -1,0 +1,163 @@
+{
+ "series": "世界の泣ける実話",
+ "sources": {
+  "wiki_mus": {
+   "name": "Wikipedia「Musicians of the Titanic」",
+   "url": "https://en.wikipedia.org/wiki/Musicians_of_the_Titanic"
+  },
+  "wiki_wh": {
+   "name": "Wikipedia「Wallace Hartley」",
+   "url": "https://en.wikipedia.org/wiki/Wallace_Hartley"
+  },
+  "npr": {
+   "name": "NPR「Remembering The Titanic's Intrepid Bandleader」(2012)",
+   "url": "https://www.npr.org/2012/04/13/150514628/remembering-the-titanics-intrepid-bandleader"
+  },
+  "cm": {
+   "name": "BBC Music Magazine (classical-music.com)「Titanic musicians」",
+   "url": "https://www.classical-music.com/articles/titanic-band"
+  },
+  "wiki_t": {
+   "name": "Wikipedia「Titanic」",
+   "url": "https://en.wikipedia.org/wiki/Titanic"
+  }
+ },
+ "film_title": "最後の演奏",
+ "film_subtitle": "タイタニック号の8人の音楽家",
+ "hashtags": "#タイタニック #タイタニック号 #歴史 #実話 #感動 #世界の泣ける実話",
+ "format": "short",
+ "title": "沈むタイタニック号で、最後まで弾き続けた8人の音楽家",
+ "title_after": -1,
+ "end_shot": {
+  "px": 2145,
+  "t": 4
+ },
+ "tagline": "続きは本編「最後の演奏」で。チャンネルの動画一覧からどうぞ。",
+ "lines": [
+  {
+   "say": "1912年4月15日、真夜中。北大西洋の、凍えるような海の上。",
+   "voice": "1912年4月15日、真夜中。北大西洋の、凍えるような海の上。",
+   "sub": "1912年4月15日真夜中\n北大西洋の凍えるような海の上",
+   "shots": [
+    {
+     "t": 1,
+     "px": 2145
+    }
+   ],
+   "beat": 0.0,
+   "sources": [
+    "wiki_mus",
+    "wiki_wh",
+    "npr",
+    "cm",
+    "wiki_t"
+   ],
+   "chapter": "||1912年4月15日 午前2時　北大西洋"
+  },
+  {
+   "say": "傾いていく大きな船の甲板で、音楽が流れていた。",
+   "voice": "傾いていく大きな船のかんぱんで、音楽が流れていた。",
+   "sub": "傾いていく大きな船の\n甲板で音楽が流れていた",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Boat_Deck_of_Titanic_jpg.jpg",
+     "label": "タイタニック号の甲板（1912年4月）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "弾いていたのは、船の音楽家たちだった。",
+   "voice": "弾いていたのは、船の音楽家たちだった。",
+   "sub": "弾いていたのは\n船の音楽家たちだった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Titanic_Band_jpg.jpg",
+     "label": "タイタニック号の音楽家たち（1912年）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "救命ボートは、もうほとんど残っていなかった。",
+   "voice": "救命ボートは、もうほとんど残っていなかった。",
+   "sub": "救命ボートは\nもうほとんど残っていなかった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Titanic_lifeboat_jpg.jpg",
+     "label": "最後に降ろされた救命ボートの1そう（1912年4月15日）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "それでも、音楽家たちは、弾くのをやめなかった。",
+   "voice": "それでも、音楽家たちは、弾くのをやめなかった。",
+   "sub": "それでも音楽家たちは\n弾くのをやめなかった",
+   "shots": [
+    {
+     "px": 85285,
+     "t": 1
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  },
+  {
+   "say": "楽団のリーダーが持っていたバイオリンには、小さな銀の板がついていた。",
+   "voice": "楽団のリーダーが持っていたバイオリンには、小さな銀の板がついていた。",
+   "sub": "楽団のリーダーが\n持っていたバイオリンには\n小さな銀の板がついていた",
+   "shots": [
+    {
+     "t": 6,
+     "px": 85285
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "そこには、ある女性からの言葉が刻まれていたんだ。",
+   "voice": "そこには、ある女性からの言葉が刻まれていたんだ。",
+   "sub": "そこには\nある女性からの言葉が\n刻まれていたんだ",
+   "shots": [
+    {
+     "px": 1437,
+     "t": 1
+    }
+   ],
+   "beat": 1.5,
+   "sources": []
+  },
+  {
+   "say": "沈む船の上で、8人は最後まで弾き続けたんだ。",
+   "voice": "沈む船の上で、8人は最後まで弾き続けたんだ。",
+   "sub": "沈む船の上で\n8人は最後まで弾き続けたんだ",
+   "shots": [
+    {
+     "px": 2145,
+     "t": 2
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  }
+ ],
+ "readings_ok": [
+  "弾き:ビ",
+  "人:ジ",
+  "日:ビ"
+ ],
+ "title_shot": {
+  "px": 283533,
+  "t": 3,
+  "br": -0.25,
+  "sat": 0.6
+ }
+}

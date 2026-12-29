@@ -1,0 +1,14 @@
+{
+ "cues": [
+  {
+   "from_chapter": "",
+   "track": "sb_solace",
+   "start": 0.0
+  },
+  {
+   "from_say": "沈む船の上で、8",
+   "track": "sb_a-kind-of-hope",
+   "start": 265.0
+  }
+ ]
+}
