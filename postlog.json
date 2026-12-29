@@ -1929,5 +1929,15 @@
   "due": "2026-12-30T12:30:00+09:00",
   "title": "月の裏側で、帰れなくなった3人の宇宙飛行士 #shorts",
   "gags": []
+ },
+ {
+  "id": "s006_film",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "LhJuSgLCZn0",
+  "due": "2026-12-29T20:00:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "動物園の檻に入れられた青年　オタ・ベンガ【世界の泣ける実話】",
+  "status": "scheduled"
  }
 ]
