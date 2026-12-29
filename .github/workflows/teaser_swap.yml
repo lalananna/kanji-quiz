@@ -1,0 +1,56 @@
+name: 予約済みのインスタの動画を差し替える（枠はそのまま）
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "直したティザーを作った実行の番号"
+        required: true
+      name:
+        description: "保存名（docs/videos/ の中）"
+        required: true
+      post_id:
+        description: "差し替える Buffer の投稿 ID"
+        required: true
+      cover_ms:
+        description: "表紙のコマ（ミリ秒）"
+        default: "1000"
+permissions:
+  contents: write
+  actions: read
+jobs:
+  swap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: 自動チェックに合格した動画だけ
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          c=$(gh api repos/${{ github.repository }}/actions/runs/${{ inputs.run_id }} --jq .conclusion)
+          [ "$c" = "success" ] || { echo "::error::自動チェックに合格していない"; exit 1; }
+      - uses: actions/download-artifact@v4
+        with:
+          name: story-film
+          path: film
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - run: pip install -q cryptography
+        timeout-minutes: 10
+      - name: 動画を置く
+        run: |
+          f=$(ls film/*.mp4 | head -1)
+          cp "$f" "docs/videos/${{ inputs.name }}.mp4"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "docs/videos/${{ inputs.name }}.mp4" && git commit -qm "直したティザーを置く" && git pull --rebase -q && git push
+      - name: 差し替え
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          PAGES_URL: https://lalananna.github.io/kanji-quiz
+          COVER_MS: ${{ inputs.cover_ms }}
+        run: python3 tools/buffer_swap_video.py "docs/videos/${{ inputs.name }}.mp4" ${{ inputs.post_id }}
+      - name: 記録
+        if: ${{ always() }}
+        run: |
+          git add postlog.json && git commit -qm "差し替えを記録" || true
+          git pull --rebase -q && git push || true

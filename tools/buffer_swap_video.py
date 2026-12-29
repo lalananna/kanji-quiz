@@ -11,7 +11,7 @@ for pid in ids:
     ent = next((e for e in log if e.get("post_id") == pid), {})
     video = {"url": url}
     if ent.get("service") == "instagram":
-        video["metadata"] = {"thumbnailOffset": 0}
+        video["metadata"] = {"thumbnailOffset": int(os.environ.get("COVER_MS", "0"))}   # 表紙のコマ（ミリ秒）
     r = R.gql("""mutation E($input: EditPostInput!) { editPost(input: $input) {
         __typename ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }""",
               {"input": {"id": pid, "assets": [{"video": video}]}})
