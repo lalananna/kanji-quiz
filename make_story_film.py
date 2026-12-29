@@ -128,14 +128,17 @@ def denoise_ss(x, over=2.0, floor_db=-28.0):
     N, H = 1024, 256
     if len(x) < N * 4:
         return x
+    n0 = len(x)
+    x = _np.concatenate([_np.zeros(N), x, _np.zeros(N)])   # 端で音が大きくならないように
     win = _np.hanning(N)
     fr = [_np.fft.rfft(x[i:i + N] * win) for i in range(0, len(x) - N, H)]
     P = _np.array([_np.abs(f) ** 2 for f in fr])
     e = 10 * _np.log10(P.sum(1) + 1e-12)
-    q = P[e < _np.percentile(e, 12)]                 # いちばん静かな所＝雑音だけの所
+    inner = e[8:-8] if len(e) > 24 else e
+    q = P[8:-8][inner < _np.percentile(inner, 12)] if len(e) > 24 else P[e < _np.percentile(e, 12)]                 # いちばん静かな所＝雑音だけの所
     if len(q) < 3:
         return x
-    noise = _np.median(q, 0)
+    noise = q.mean(0)
     fl = 10 ** (floor_db / 10)
     y = _np.zeros(len(x) + N)
     wsum = _np.zeros(len(x) + N)
@@ -145,8 +148,8 @@ def denoise_ss(x, over=2.0, floor_db=-28.0):
         g = _np.sqrt(g)
         y[k * H:k * H + N] += _np.fft.irfft(f * g, N) * win
         wsum[k * H:k * H + N] += win ** 2
-    y = y[:len(x)] / _np.maximum(wsum[:len(x)], 1e-6)
-    return y.astype(_np.float32)
+    y = y[:len(x)] / _np.maximum(wsum[:len(x)], 1e-3)
+    return y[N:N + n0].astype(_np.float32)
 
 def ff_filter(x, af):
     t = tempfile.mkdtemp()
