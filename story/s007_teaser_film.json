@@ -110,9 +110,8 @@
    "sub": "この子たちは\nポーランドの孤児だった",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Polish_children_in_folk_clothing_jpg.jpg",
-     "label": "ポーランドの子どもたち（1932年）",
-     "sepia": false
+     "px": 111367,
+     "t": 1
     }
    ],
    "beat": 0.0,
