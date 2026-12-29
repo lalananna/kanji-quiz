@@ -1,0 +1,11 @@
+スタイル {'ノーマル': 1310138976, 'Calm': 1310138977, 'Far': 1310138978, 'Heavy': 1310138979, 'Mid': 1310138980, 'Shout': 1310138981, 'Surprise': 1310138982}
+t0_Heavy_raw                 谷(3-10k)  -38.7dB  帯域(3-10k)  -27.6dB  （200-1kHz 比）
+t0_Heavy_now                 谷(3-10k)  -35.1dB  帯域(3-10k)  -22.4dB  （200-1kHz 比）
+t0_Heavy_lp7k                谷(3-10k)  -42.3dB  帯域(3-10k)  -23.7dB  （200-1kHz 比）
+t0_Heavy_lp7k_soft           谷(3-10k)  -45.4dB  帯域(3-10k)  -28.5dB  （200-1kHz 比）
+t0_Heavy_lp6k_soft           谷(3-10k)  -48.4dB  帯域(3-10k)  -28.8dB  （200-1kHz 比）
+t1_Heavy_raw                 谷(3-10k)  -34.8dB  帯域(3-10k)  -25.1dB  （200-1kHz 比）
+t1_Heavy_now                 谷(3-10k)  -31.4dB  帯域(3-10k)  -20.6dB  （200-1kHz 比）
+t1_Heavy_lp7k                谷(3-10k)  -37.6dB  帯域(3-10k)  -22.0dB  （200-1kHz 比）
+t1_Heavy_lp7k_soft           谷(3-10k)  -41.9dB  帯域(3-10k)  -27.7dB  （200-1kHz 比）
+t1_Heavy_lp6k_soft           谷(3-10k)  -44.1dB  帯域(3-10k)  -27.9dB  （200-1kHz 比）
