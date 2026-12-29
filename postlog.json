@@ -1976,5 +1976,15 @@
   "due": "2026-12-30T22:00:00+09:00",
   "title": "シベリアに取り残された子どもたちを、日本が救った #shorts",
   "gags": []
+ },
+ {
+  "id": "s006_teaser",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "_J-JRq3ZJnk",
+  "due": "2026-12-29T23:59:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "1906年、動物園の檻に入れられた1人の青年 #shorts",
+  "status": "scheduled"
  }
 ]
