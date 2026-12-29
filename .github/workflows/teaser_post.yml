@@ -17,6 +17,9 @@ on:
       ep:
         description: "本編の台本（題名・タグ・紹介文を読む）"
         default: "story/s001_film.json"
+      title:
+        description: "ショートの題名（空なら本編台本の teaser_title）。1本の本編から別場面のショートを出すとき用"
+        default: ""
 permissions:
   contents: write
   actions: read
@@ -46,6 +49,7 @@ jobs:
         env:
           VID: ${{ inputs.video_id }}
           NAME: ${{ inputs.name }}
+          STITLE: ${{ inputs.title }}
         run: |
           f=$(ls film/*.mp4 | head -1)
           mkdir -p docs/videos
@@ -59,7 +63,7 @@ jobs:
           ep = json.load(open(sys.argv[3], encoding="utf-8"))
           url = "https://youtu.be/" + os.environ["VID"]
           tags = " ".join("#" + t for t in ep["tags"][:7])
-          title = ep["teaser_title"] + " #shorts"
+          title = (os.environ.get("STITLE") or ep["teaser_title"]) + " #shorts"
           desc = ep["tagline"] + "\n\n▶ 本編「" + ep["film_title"] + "」はこちら\n" + url + "\n\n" + tags
           m.update(title=title, description=desc, series="世界の泣ける実話", tags=ep["tags"] + ["shorts"])
           json.dump(m, open(sys.argv[2][:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

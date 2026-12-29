@@ -103,7 +103,19 @@ def main():
         L_ = ep["lines"]
         if not any(l.get("hush_before") for l in L_): F(None, "演出：山場の前の静寂（hush_before）が無い")
         if not any(l.get("slow") and l.get("big") for l in L_): F(None, "演出：決めの行（slow と big）が無い")
-        if not ep.get("outro_hold"): F(None, "演出：最後の余韻（outro_hold）が無い")
+        # 構成（2026-12-30 決定）：冒頭5秒で約束を回収／章末の予告／最後に次の1本と問いかけ／黒い余韻は使わない
+        if ep.get("outro_hold"): F(None, "構成：最後の黒い余韻（outro_hold）は使わない")
+        if not any(l.get("promise") for l in L_[:3]): F(None, "構成：最初の3行以内に、サムネと題名の約束を回収する行（|promise）が無い")
+        nch = sum(1 for l in L_ if l.get("chapter"))
+        nt = sum(1 for l in L_ if l.get("tease"))
+        if nt < max(2, nch - 2): F(None, f"構成：章末の予告（|tease）が {nt} か所しかない（章 {nch}）")
+        if not any(l.get("next") for l in L_[-4:]): F(None, "構成：最後に次の1本を勧める行（|next）が無い")
+        if not any(l.get("ask") for l in L_[-4:]): F(None, "構成：最後に答えやすい問いかけ（|ask）が無い")
+        y = ep.get("yt") or {}
+        for k in ("title", "head", "question", "next", "tags", "cat"):
+            if not y.get(k): F(None, f"構成：YouTube 用の設定 yt.{k} が無い")
+        if y.get("title") and ep.get("keyword") and not y["title"].startswith(ep["keyword"]): F(None, "題名：検索される名前（keyword）が題名の先頭に無い")
+        if y.get("title") and not y["title"].endswith("【世界の泣ける実話】"): F(None, "題名：シリーズ名は末尾に【世界の泣ける実話】")
         mj = ep_path.replace("_film.json", "_music.json")
         if os.path.exists(mj) and not any(c.get("gain", 1) > 1 for c in json.load(open(mj, encoding="utf-8"))["cues"]):
             F(None, "演出：山場で音楽を盛り上げる cue（gain）が無い")

@@ -46,6 +46,7 @@ for raw in open(src, encoding="utf-8"):
         if o.startswith("beat="): beat = float(o[5:])
         elif o.startswith("hush="): extra["hush_before"] = float(o[5:])   # 演出：山場の前の静寂
         elif o in ("slow", "big"): extra[o] = True                        # 演出：決めの行
+        elif o in ("promise", "tease", "next", "ask"): extra[o] = True     # 構成：冒頭の約束／章末の予告／次の1本／問いかけ（2026-12-30）
     o = old.get(say, {})
     voice = say
     for k, v in voice_map.items():

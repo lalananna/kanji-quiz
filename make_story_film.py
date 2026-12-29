@@ -410,8 +410,8 @@ def build(ep_path, out):
         ln["_t"] = (t, end)
         t = end
         if li == ep.get("title_after", -1):
-            segs.append({"kind": "title", "line": li, "t0": t, "t1": t + 7.0})
-            t += 7.0
+            segs.append({"kind": "title", "line": li, "t0": t, "t1": t + 3.5})   # 2026-12-30：7秒→3.5秒（ロゴ的な間は短く）
+            t += 3.5
     if ep.get("outro_hold") and not ep.get("format") == "short":
         segs.append({"kind": "black", "line": len(lines) - 1, "t0": t, "t1": t + float(ep["outro_hold"]), "outro": True})
         t += float(ep["outro_hold"])

@@ -30,17 +30,27 @@ def vbreak(sub):
             res.append(r)
     return "\n".join(res)
 
+# 2026-12-30：1本の本編から、別々の場面のショートを3本作る。
+#   RANGE=開始行-終わり行（本編の行番号） NAME=s008_teaser2 TITLE=ショートの題名 で、冒頭以外の場面からも作れる
+import os
 n = ep["title_after"] + 1
-lines = [dict(l) for l in ep["lines"][:n]]
+if os.environ.get("RANGE"):
+    a, b = map(int, os.environ["RANGE"].split("-"))
+    lines = [dict(l) for l in ep["lines"][a:b + 1]]
+    for l in lines:
+        for k in ("chapter", "chapter_title", "place", "hush_before"):
+            l.pop(k, None)
+else:
+    lines = [dict(l) for l in ep["lines"][:n]]
 hk = {"say": hook, "voice": hook, "sub": hook.rstrip("。").replace("、", "　", 1).replace("、", ""), "shots": [{"px": end_px, "t": 2}], "beat": 1.0, "sources": []}
 lines.append(hk)
 for l in lines:
     l["sub"] = vbreak(l["sub"])
     l.pop("card_shot", None)
 t = {k: ep[k] for k in ("series", "sources", "film_title", "film_subtitle", "hashtags")}
-t.update(format="short", title=ep["teaser_title"], title_after=-1, end_shot={"px": end_px, "t": 4},
+t.update(format="short", title=os.environ.get("TITLE") or ep["teaser_title"], title_after=-1, end_shot={"px": end_px, "t": 4},
          tagline=f"続きは本編「{ep['film_title']}」で。チャンネルの動画一覧からどうぞ。", lines=lines)
-dst = src.replace("_film.json", "_teaser_film.json")
+dst = src.replace("_film.json", "_teaser_film.json") if not os.environ.get("NAME") else os.path.join(os.path.dirname(src), os.environ["NAME"] + "_film.json")
 json.dump(t, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 mus = json.load(open(src.replace("_film.json", "_music.json"), encoding="utf-8"))["cues"][0]
 cues = [{"from_chapter": "", "track": mus["track"], "start": mus["start"]}]
