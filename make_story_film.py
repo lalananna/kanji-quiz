@@ -597,7 +597,8 @@ def build(ep_path, out):
     src = "\n".join(f"・{ep['sources'][s]['name']}\n　{ep['sources'][s]['url']}" for s in used if s in ep["sources"])
     mc = json.load(open(os.path.join(ROOT, "music", "credits.json")))
     music_cred = "\n".join(sorted({mc[c["track"]]["credit"] for c in cues}))
-    desc = (f"{ep['title']}\n{ep.get('tagline', '')}\n\n【チャプター】\n" + "\n".join(chap) +
+    note = f"\n\n{ep['desc_note']}" if ep.get("desc_note") else ""   # 相談窓口など、説明欄に足す一言
+    desc = (f"{ep['title']}\n{ep.get('tagline', '')}{note}\n\n【チャプター】\n" + "\n".join(chap) +
             f"\n\n【参考にした資料】\n{src}\n\n【映像】\n実写映像：Pixabay（Pixabay Content License）\n当時の写真：Wikimedia Commons（パブリックドメイン）\n"
             "※実写映像はイメージです（当時の実際の映像ではありません）。当時の写真には画面右上に説明を入れています。\n\n"
             f"【音楽】\n{music_cred}\n\n【ナレーション】\nAivisSpeech：阿井田 茂\n\n{ep.get('hashtags', '')}")
