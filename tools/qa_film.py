@@ -168,6 +168,14 @@ def main():
         # 語の間（話していて小さくなった所）。完全な無音は除く
         gap = (e < e.max() - 40) & (e > e.max() - 100)
         nz = (band(gap, 100, 20000) - band(sp, 100, 1000)) if gap.sum() > 20 else -99
+        # 話している最中の「ザー」（声の倍音の間を埋める雑音）。2026-12-29 指摘：今まで -31〜-35dB で耳につく。-40dB 以下に
+        N2 = 2048; fr2 = np.fft.rfftfreq(N2, 1 / sr)
+        S2 = np.array([np.abs(np.fft.rfft(x[i:i + N2] * np.hanning(N2))) ** 2 for i in range(0, len(x) - N2, 512)])
+        e2 = 10 * np.log10(S2.sum(1) + 1e-15); v2 = e2 > e2.max() - 25
+        b2 = S2[v2][:, (fr2 >= 3000) & (fr2 < 10000)]
+        valley = 10 * np.log10(np.percentile(b2, 20, axis=1).mean() + 1e-15) - 10 * np.log10(S2[v2][:, (fr2 >= 200) & (fr2 < 1000)].mean() + 1e-15)
+        if valley > -40: F(None, f"話している最中のザーという雑音が多い（倍音の間 3-10kHz が {valley:.1f}dB、-40dB 以下に）")
+        else: Wn(None, f"話し中の雑音（倍音の間）{valley:.1f}dB")
         if hf > -50: F(None, f"声の裏の高い音のノイズが多い（話し中 12-20kHz が {hf:.1f}dB、-50dB 以下に）")
         if nz > -55: F(None, f"声の間のノイズが多い（{nz:.1f}dB、-55dB 以下に）")
         Wn(None, f"声のノイズ：話し中 12-20kHz {hf:.1f}dB／間 {nz:.1f}dB") if hf <= -50 and nz <= -55 else None

@@ -26,9 +26,11 @@ FONT = lambda w, s: ImageFont.truetype(os.path.join(ROOT, "fonts", f"ShipporiMin
 # ノイズを先に取ってから整える：ノイズ除去 → 11kHz より上を切る → EQ → 圧縮（ノイズを持ち上げない設定）
 SLOW = 0.82           # 演出：山場の行（"slow": true）はゆっくり語る
 HOOK_T = 2.6          # 縦の冒頭に題名を出す秒数（1.0秒のコマをインスタの表紙にする）
-FILM_VOICE = ("afftdn=nr=18:nf=-50:tn=1,lowpass=f=11000:p=2,lowpass=f=11000:p=2,highpass=f=65,"
-              "equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=3500:t=q:w=1.5:g=1.5,"
-              "deesser=i=0.4:m=0.5:f=0.5,agate=threshold=0.008:ratio=3:attack=5:release=120,"
+# 2026-12-29 追記：話している最中にも「ザー」が残った（命のビザ・檻の中の青年）。声の倍音の間を埋める息のような音。
+# 7kHz より上を切り、4.5kHz 付近を少し下げ、歯擦音を強めに抑えると、倍音の間の雑音が約10dB 減る（tools/voice_noise_test2.py）
+FILM_VOICE = ("afftdn=nr=18:nf=-50:tn=1,lowpass=f=7000:p=2,lowpass=f=7000:p=2,highpass=f=65,"
+              "equalizer=f=120:t=q:w=0.8:g=3,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=4500:t=q:w=1.0:g=-3,"
+              "deesser=i=0.7:m=0.5:f=0.5,agate=threshold=0.008:ratio=3:attack=5:release=120,"
               "acompressor=threshold=-22dB:ratio=2.5:attack=10:release=200:makeup=2,alimiter=limit=0.95")
 
 
