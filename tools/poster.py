@@ -49,7 +49,8 @@ def text(xy, s, f, fill, sw=4):
 text((640, 52), "本 当 に あ っ た 物 語", F("Medium", 30), (238, 226, 200), 2)
 size = 170
 while F("SemiBold", size).getlength(cfg["title"]) > 1100: size -= 4
-text((640, 560), cfg["title"], F("SemiBold", size), (255, 255, 255), 5)
-text((640, 672), cfg["subtitle"], F("SemiBold", 50), (246, 206, 118), 3)
+# 2026-12-30：サムネの文字は1行10文字以内（スマホの縮小表示で読める大きさ）。2行目は使わない
+assert len(cfg["title"]) <= 10, f"サムネの文字が10文字を超えています: {cfg['title']}"
+text((640, 600), cfg["title"], F("SemiBold", size), (255, 255, 255), 6)
 img.convert("RGB").save(sys.argv[2], quality=93)
 print("ok", sys.argv[2])

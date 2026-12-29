@@ -174,5 +174,73 @@ def stats():
         print(json.dumps(x, ensure_ascii=False))
 
 
+def _my_playlists(tok):
+    r = api("GET", "https://www.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50", token=tok)
+    return {i["snippet"]["title"]: i["id"] for i in r.get("items", [])}
+
+
+def _playlist(tok, title, desc, have):
+    if title in have:
+        return have[title]
+    r = api("POST", "https://www.googleapis.com/youtube/v3/playlists?part=snippet,status", token=tok,
+            body={"snippet": {"title": title, "description": desc, "defaultLanguage": "ja"}, "status": {"privacyStatus": "public"}})
+    print("再生リストを作成", title, r.get("id") or r, flush=True)
+    if not r.get("id"):
+        sys.exit("再生リストを作れませんでした")
+    have[title] = r["id"]
+    return r["id"]
+
+
+def _add_items(tok, pl, vids):
+    r = api("GET", f"https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId={pl}", token=tok)
+    have = {i["contentDetails"]["videoId"] for i in r.get("items", [])}
+    for v in vids:
+        if v in have:
+            continue
+        x = api("POST", "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet", token=tok,
+                body={"snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": v}}})
+        print("  リストに追加", v, "OK" if x.get("id") else x, flush=True)
+
+
+def meta(only=""):
+    """story/yt_meta.json のとおりに、本編の題名・説明・タグ・サムネ・再生リストを整える（2026-12-30）。
+    説明欄は最初の説明を story/yt_desc_orig/ に残し、毎回そこから作り直す（何度実行しても重ならない）。"""
+    cfg = json.load(open("story/yt_meta.json", encoding="utf-8"))
+    tok = access_token()
+    have = _my_playlists(tok)
+    films = [f for f in cfg["films"] if not only or f["ep"] in only.split(",")]
+    series = _playlist(tok, cfg["series_playlist"], "本当にあった、胸を打つ話。公開順に並べています。", have)
+    cats = {k: _playlist(tok, t, "本当にあった話を、種類ごとにまとめています。", have) for k, t in cfg["category_playlists"].items()
+            if any(k in f["cat"] for f in cfg["films"])}
+    os.makedirs("story/yt_desc_orig", exist_ok=True)
+    for f in films:
+        r = api("GET", f"https://www.googleapis.com/youtube/v3/videos?part=snippet&id={f['id']}", token=tok)
+        if not r.get("items"):
+            print("見つからない", f["id"]); continue
+        sn = r["items"][0]["snippet"]
+        orig = f"story/yt_desc_orig/{f['id']}.txt"
+        if not os.path.exists(orig):
+            open(orig, "w", encoding="utf-8").write(sn.get("description", ""))
+        body = open(orig, encoding="utf-8").read().split("\n", 1)
+        body = body[1].lstrip("\n") if len(body) > 1 else ""
+        desc = (f"{f['head']}\n\n{f['question']}\n\n▶ 次に見てほしい1本：{f['next'][1]}\nhttps://youtu.be/{f['next'][0]}\n\n"
+                f"▶ 世界の泣ける実話（再生リスト）\nhttps://www.youtube.com/playlist?list={series}\n\n{body}")[:4900]
+        tags = list(dict.fromkeys(f["tags"] + (sn.get("tags") or [])))
+        while len(",".join(tags)) > 450:
+            tags.pop()
+        new = {"title": f["title"][:100], "description": desc, "categoryId": sn.get("categoryId", "27"), "tags": tags,
+               "defaultLanguage": sn.get("defaultLanguage", "ja"), "defaultAudioLanguage": sn.get("defaultAudioLanguage", "ja")}
+        u = api("PUT", "https://www.googleapis.com/youtube/v3/videos?part=snippet", token=tok, body={"id": f["id"], "snippet": new})
+        print(f["ep"], "題名と説明:", "OK" if u.get("id") else u, flush=True)
+        th = f"story/thumb/{f['ep']}_long.jpg"
+        if os.path.exists(th):
+            t = api("POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={f['id']}", token=tok,
+                    raw=open(th, "rb").read(), ctype="image/jpeg")
+            print(f["ep"], "サムネ:", "OK" if "items" in t else t, flush=True)
+    _add_items(tok, series, [f["id"] for f in cfg["films"]])
+    for k, pl in cats.items():
+        _add_items(tok, pl, [f["id"] for f in cfg["films"] if k in f["cat"]])
+
+
 if __name__ == "__main__":
-    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats}[sys.argv[1]]()
+    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else "")}[sys.argv[1]]()

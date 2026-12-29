@@ -73,7 +73,6 @@ def text(xy, s, f, fill, sw=4, glow=(0, 0, 0, 230)):
 text((640, 52), "本 当 に あ っ た 物 語", F("Medium", 30), (238, 226, 200), 2)
 size = 158
 while F("SemiBold", size).getlength("95年後の恩返し") > 1180: size -= 4
-text((610, 560), "95年後の恩返し", F("SemiBold", size), (255, 255, 255), 5)
-text((610, 672), "日本人215人を救ったトルコの飛行機", F("SemiBold", 50), (246, 206, 118), 3)
+text((610, 600), "95年後の恩返し", F("SemiBold", size), (255, 255, 255), 6)
 img.convert("RGB").save(out, quality=93)
 print("ok", out)
