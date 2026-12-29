@@ -61,8 +61,28 @@ jobs:
         run: |
           f=$(ls film/*.mp4 | head -1)
           python3 tools/yt_api.py upload "$f" "${{ inputs.at }}"
+      - name: 題名・説明・再生リストを整える（本編 JSON の "yt" を使う）
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          ANIME_KEY: ${{ secrets.ANIME_KEY }}
+        run: |
+          python3 - "${{ inputs.ep }}" <<'PY'
+          import json, sys, os
+          ep = json.load(open(sys.argv[1], encoding="utf-8")); y = ep.get("yt")
+          if not y:
+              print("yt の設定がないので飛ばす"); sys.exit(0)
+          name = os.path.basename(sys.argv[1]).split("_")[0]
+          log = json.load(open("postlog.json", encoding="utf-8"))
+          vid = [x for x in log if x.get("id") == f"{name}_film" and x.get("video_id")][-1]["video_id"]
+          cfg = json.load(open("story/yt_meta.json", encoding="utf-8"))
+          cfg["films"] = [f for f in cfg["films"] if f["ep"] != name] + [{"ep": name, "id": vid, **y}]
+          json.dump(cfg, open("story/yt_meta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open("/tmp/ep", "w").write(name)
+          PY
+          test -f /tmp/ep && python3 tools/yt_api.py meta "$(cat /tmp/ep)" || true
       - name: 記録
         if: ${{ always() }}
         run: |
           git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add postlog.json; git commit -m "本編を YouTube に予約" && git pull --rebase && git push || true
+          git add postlog.json story/yt_meta.json story/yt_desc_orig; git commit -m "本編を YouTube に予約" && git pull --rebase && git push || true
