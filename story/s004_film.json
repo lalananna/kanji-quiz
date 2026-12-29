@@ -6,7 +6,14 @@
    "sub": "1970年4月13日の夜　地球から　30万キロ以上も離れた宇宙",
    "shots": [],
    "beat": 0.0,
-   "sources": [],
+   "sources": [
+    "nasa_chrono",
+    "nasa_sp350",
+    "nasa_fail",
+    "history",
+    "wiki_en",
+    "pbs"
+   ],
    "chapter": "||1970年4月13日　月へ向かう宇宙船"
   },
   {
@@ -123,9 +130,9 @@
    "sources": []
   },
   {
-   "say": "月着陸船を操縦するヘイズさんも、スワイガートさんも、宇宙へ行くのは初めてだった。",
-   "voice": "月着陸船を操縦するヘイズさんも、スワイガートさんも、宇宙へ行くのは初めてだった。",
-   "sub": "月着陸船を操縦するヘイズさんも　スワイガートさんも宇宙へ行くのは初めてだった",
+   "say": "着陸船を操縦するヘイズさんも、スワイガートさんも、宇宙へ行くのは初めてだった。",
+   "voice": "着陸船を操縦するヘイズさんも、スワイガートさんも、宇宙へ行くのは初めてだった。",
+   "sub": "着陸船を操縦するヘイズさんも　スワイガートさんも宇宙へ行くのは初めてだった",
    "shots": [],
    "beat": 0.0,
    "sources": []
@@ -577,7 +584,7 @@
   },
   {
    "say": "その間は、無線がつながらなかった。",
-   "voice": "その間は、無線がつながらなかった。",
+   "voice": "そのあいだは、無線がつながらなかった。",
    "sub": "その間は無線がつながらなかった",
    "shots": [],
    "beat": 0.0,
@@ -752,5 +759,58 @@
    "slow": true
   }
  ],
- "title_after": 7
+ "title_after": 7,
+ "readings_ok": [
+  "中:ジ",
+  "袋:ブ",
+  "何:ニ"
+ ],
+ "series": "世界の泣ける実話",
+ "format": "film",
+ "title": "月まで行って、帰れなくなった3人　アポロ13号 奇跡の生還",
+ "film_title": "アポロ13号",
+ "film_subtitle": "月の裏側から、生きて帰る",
+ "tagline": "1970年、月へ向かう宇宙船で酸素タンクが爆発した。凍える小さな着陸船と、地上の仲間たち。3人は生きて地球へ帰れるのか。本当にあった、奇跡の生還の物語。",
+ "hashtags": "#アポロ13号 #宇宙 #NASA #歴史 #実話 #感動 #世界の泣ける実話",
+ "sources": {
+  "nasa_chrono": {
+   "name": "NASA「Detailed Chronology of Events Surrounding the Apollo 13 Accident」",
+   "url": "https://www.nasa.gov/history/detailed-chronology-of-events-surrounding-the-apollo-13-accident/"
+  },
+  "nasa_sp350": {
+   "name": "NASA SP-350「Apollo Expeditions to the Moon」13.5",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-5.html"
+  },
+  "nasa_fail": {
+   "name": "NASA「Apollo 13: The Successful Failure」",
+   "url": "https://www.nasa.gov/history/apollo-13-the-successful-failure/"
+  },
+  "history": {
+   "name": "HISTORY「Apollo 13」",
+   "url": "https://www.history.com/articles/apollo-13"
+  },
+  "wiki_en": {
+   "name": "Wikipedia「Apollo 13」",
+   "url": "https://en.wikipedia.org/wiki/Apollo_13"
+  },
+  "pbs": {
+   "name": "PBS NewsHour「James Lovell, commander of harrowing Apollo 13 moon mission, dies at 97」",
+   "url": "https://www.pbs.org/newshour/science/james-lovell-commander-of-harrowing-apollo-13-moon-mission-dies-at-97"
+  }
+ },
+ "teaser_title": "月の裏側で、帰れなくなった3人の宇宙飛行士",
+ "tags": [
+  "アポロ13号",
+  "宇宙",
+  "NASA",
+  "実話",
+  "感動"
+ ],
+ "outro_hold": 3,
+ "credits": [
+  "世界の泣ける実話",
+  "音楽　Scott Buckley（CC BY 4.0）",
+  "ナレーション　AivisSpeech：阿井田 茂"
+ ],
+ "readings": {}
 }
