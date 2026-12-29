@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""下書き（story/draft/sNNN_lines.txt）→ 台本 JSON。字幕は決まりに沿って自動で作る（。を消し、、は長い行で1つだけ空白に）
+"""下書き（行末の |beat=秒 |hush=秒 |slow |big で演出を指定）（story/draft/sNNN_lines.txt）→ 台本 JSON。字幕は決まりに沿って自動で作る（。を消し、、は長い行で1つだけ空白に）
   python3 tools/draft_to_film.py story/draft/s002_lines.txt story/s002_film.json [声の置き換え.json]
 すでに台本 JSON があれば、同じ文の shots / sub の手直しは引き継ぐ。"""
 import json, os, re, sys
@@ -41,15 +41,17 @@ for raw in open(src, encoding="utf-8"):
     if raw.startswith("#title"):
         title_after = len(lines) - 1; continue
     say, *opts = raw.split("|")
-    beat = 0.0
+    beat, extra = 0.0, {}
     for o in opts:
         if o.startswith("beat="): beat = float(o[5:])
+        elif o.startswith("hush="): extra["hush_before"] = float(o[5:])   # 演出：山場の前の静寂
+        elif o in ("slow", "big"): extra[o] = True                        # 演出：決めの行
     o = old.get(say, {})
     voice = say
     for k, v in voice_map.items():
         voice = voice.replace(k, v)
     ln = {"say": say, "voice": voice, "sub": o.get("sub") or make_sub(say), "shots": o.get("shots", []), "beat": beat,
-          "sources": o.get("sources", [])}
+          "sources": o.get("sources", []), **extra}
     if ch:
         ln["chapter"] = ch
         if o.get("card_shot"): ln["card_shot"] = o["card_shot"]
