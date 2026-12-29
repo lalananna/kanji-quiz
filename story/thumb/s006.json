@@ -1,0 +1,3 @@
+{"bg": "story/thumb/s006_cage.jpg", "bg_center": [0.5, 0.5], "bg_bright": 0.7, "bg_color": 0.6,
+ "photos": [{"file": "story/footage/wm/wm_Ota_Benga_at_1904_World_s_Fair_jpg.jpg", "w": 500, "pos": [760, 30], "fade": [90, 20, 20, 90], "sepia": true}],
+ "title": "檻の中の青年", "subtitle": "1906年 動物園で展示された人間"}

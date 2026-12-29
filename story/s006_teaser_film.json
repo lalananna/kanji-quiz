@@ -1,0 +1,170 @@
+{
+ "series": "世界の泣ける実話",
+ "sources": {
+  "wiki_en": {
+   "name": "Wikipedia「Ota Benga」",
+   "url": "https://en.wikipedia.org/wiki/Ota_Benga"
+  },
+  "wcs": {
+   "name": "WCS「Bronx Zoo statement on Ota Benga」(2020)",
+   "url": "https://www.wcs.org/"
+  },
+  "smith": {
+   "name": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/"
+  }
+ },
+ "film_title": "オタ・ベンガ",
+ "film_subtitle": "檻の中の名前",
+ "hashtags": "#オタベンガ #歴史 #実話 #人権 #世界の泣ける実話",
+ "format": "short",
+ "title": "1906年、動物園の檻に入れられた1人の青年",
+ "title_after": -1,
+ "end_shot": {
+  "px": 214622,
+  "t": 4
+ },
+ "tagline": "続きは本編「オタ・ベンガ」で。チャンネルの動画一覧からどうぞ。",
+ "lines": [
+  {
+   "say": "1906年9月。ニューヨークの動物園に、たくさんの人が押し寄せていた。",
+   "voice": "1906年9月。ニューヨークの動物園に、たくさんの人が押し寄せていた。",
+   "sub": "1906年9月\nニューヨークの動物園に\nたくさんの人が押し寄せていた",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Annual_report_New_York_Zoological_Society_1906_18431282595_j.jpg",
+     "label": "ニューヨーク動物園（1906年の年報より）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": [
+    "wiki_en"
+   ],
+   "chapter": "||1906年9月　アメリカ ニューヨーク"
+  },
+  {
+   "say": "お目当ては、サル舎の檻の中にいる「新しい展示」だった。",
+   "voice": "お目当ては、サル舎の檻の中にいる「新しい展示」だった。",
+   "sub": "お目当ては\nサル舎の檻の中にいる\n「新しい展示」だった",
+   "shots": [
+    {
+     "px": 51771,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": [
+    "wiki_en"
+   ]
+  },
+  {
+   "say": "人々は檻を指さして笑い、中をのぞき込んだ。",
+   "voice": "人々は檻を指さして笑い、中をのぞき込んだ。",
+   "sub": "人々は檻を指さして笑い\n中をのぞき込んだ",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Annual_report_New_York_Zoological_Society_1906_18245066529_j.jpg",
+     "label": "動物園のおりと建物（1906年の年報より）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": [
+    "wiki_en"
+   ]
+  },
+  {
+   "say": "檻の中にいたのは、サルではなかった。",
+   "voice": "檻の中にいたのは、サルではなかった。",
+   "sub": "檻の中にいたのは\nサルではなかった",
+   "shots": [
+    {
+     "px": 51772,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": [
+    "wiki_en"
+   ]
+  },
+  {
+   "say": "まだ若い、小柄な人間の男だったんだ。",
+   "voice": "まだ若い、小柄な人間の男だったんだ。",
+   "sub": "まだ若い\n小柄な人間の男だったんだ",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Ota_Benga_at_Bronx_Zoo_jpg.jpg",
+     "label": "動物園でのオタ・ベンガ（1906年）",
+     "sepia": false
+    }
+   ],
+   "beat": 1.0,
+   "sources": [
+    "wiki_en"
+   ]
+  },
+  {
+   "say": "檻の前の札には、名前と年齢と身長と体重が書かれていた。",
+   "voice": "檻の前の札には、名前と年齢と身長と体重が書かれていた。",
+   "sub": "檻の前の札には\n名前と年齢と身長と\n体重が書かれていた",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Ota_Benga_New_York_Times_report_1906_fragment_jpeg.jpg",
+     "label": "オタの展示を伝える新聞（1906年9月）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": [
+    "wiki_en"
+   ]
+  },
+  {
+   "say": "彼の名前は、オタ・ベンガ。アフリカのコンゴから連れてこられた青年だった。",
+   "voice": "彼の名前は、オタ・ベンガ。アフリカのコンゴから連れてこられた青年だった。",
+   "sub": "彼の名前はオタ・ベンガ\nアフリカのコンゴから\n連れてこられた青年だった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Ota_Benga_American_Museum_of_Natural_History_jpeg.jpg",
+     "label": "オタ・ベンガ（1906年）",
+     "sepia": false
+    }
+   ],
+   "beat": 1.0,
+   "sources": [
+    "wiki_en"
+   ]
+  },
+  {
+   "say": "なぜ彼は、檻の中にいたのか。",
+   "voice": "なぜ彼は、檻の中にいたのか。",
+   "sub": "なぜ彼は\n檻の中にいたのか",
+   "shots": [
+    {
+     "px": 189080,
+     "br": -0.15,
+     "t": 1
+    }
+   ],
+   "beat": 1.5,
+   "sources": [
+    "wiki_en"
+   ]
+  },
+  {
+   "say": "それは、家族を奪われ見せ物にされた、1人の青年の物語だった。",
+   "voice": "それは、家族を奪われ見せ物にされた、1人の青年の物語だった。",
+   "sub": "それは家族を奪われ\n見せ物にされた\n1人の青年の物語だった",
+   "shots": [
+    {
+     "px": 214622,
+     "t": 2
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  }
+ ]
+}
