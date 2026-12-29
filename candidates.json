@@ -1,0 +1,55 @@
+{
+ "pixabay": {},
+ "commons": {
+  "Apollo 13 liftoff": [],
+  "Apollo 13 prime crew portrait": [],
+  "James A. Lovell Jr. NASA portrait": [],
+  "Thomas K. Mattingly NASA portrait": [],
+  "AS13-59 service module": [],
+  "Apollo 13 Odyssey Aquarius": [],
+  "Apollo 13 mission control flight directors": [],
+  "Apollo 13 Saturn V launch pad 39A": [
+   {
+    "title": "File:Apollo 13 Saturn V on pad 39A after rollout.jpg",
+    "file": "wm_Apollo_13_Saturn_V_on_pad_39A_after_rollout_jpg.jpg",
+    "license": "Public domain",
+    "desc": "Apollo 13 Saturn V on pad 39A after rollout.",
+    "date": "1969-12-15",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_13_Saturn_V_on_pad_39A_after_rollout.jpg",
+    "w": 2592,
+    "h": 3328
+   },
+   {
+    "title": "File:Apollo 15 Countdown Demonstration Test.jpg",
+    "file": "wm_Apollo_15_Countdown_Demonstration_Test_jpg.jpg",
+    "license": "Public domain",
+    "desc": "The Apollo 15 Saturn V on Pad 39A during Countdown Demonstration Test.",
+    "date": "1971-07-13",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_Countdown_Demonstration_Test.jpg",
+    "w": 2235,
+    "h": 2775
+   },
+   {
+    "title": "File:Launch Apollo4.jpg",
+    "file": "wm_Launch_Apollo4_jpg.jpg",
+    "license": "Public domain",
+    "desc": "Apollo 4 lifts off from Pad 39A - the first flight of a Saturn V rocket",
+    "date": "2009-08-13",
+    "page": "https://commons.wikimedia.org/wiki/File:Launch_Apollo4.jpg",
+    "w": 798,
+    "h": 1024
+   },
+   {
+    "title": "File:KSC-71pc-0496 (71pc0496).jpg",
+    "file": "wm_KSC_71pc_0496_71pc0496_jpg.jpg",
+    "license": "Public domain",
+    "desc": "KENNEDY SPACE CENTER, FLA. - The Apollo 15 Saturn V Space Vehicle is seen from a camera located at the mobile launcher's 360-foot level at Launch Pad 39A during venting of the liquid oxygen during the 'wet' portion of the Countdown Demonstration Test today. Astronauts David R. Scott, Commander; Jame",
+    "date": "Taken on 13 July 1971",
+    "page": "https://commons.wikimedia.org/wiki/File:KSC-71pc-0496_(71pc0496).jpg",
+    "w": 2139,
+    "h": 3000
+   }
+  ],
+  "Apollo 8 Lovell": []
+ }
+}
