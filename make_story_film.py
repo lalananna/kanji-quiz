@@ -6,7 +6,7 @@
 - 文字：明朝体（Shippori Mincho）。字幕は下の黒帯、章は日付と場所の表示
 使い方: python3 make_story_film.py story/s001_film.json out/s001_film.mp4
 """
-import io, json, os, subprocess, sys, tempfile, urllib.parse, urllib.request, wave
+import io, json, os, re, subprocess, sys, tempfile, urllib.parse, urllib.request, wave
 
 import cv2
 import numpy as np
@@ -446,6 +446,16 @@ def build(ep_path, out):
     write_wav(wav, mix / max(1.0, np.abs(mix).max() / 0.98))
     wav2 = os.path.join(tmp, "mix2.wav")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), wav2], check=True)
+    # 1回の loudnorm は静かな所が多いと -14 に届かない（2026-12-29 ショートが -15.6）。測り直して足りない分だけ上げる
+    for _ in range(2):
+        ld = subprocess.run(["ffmpeg", "-hide_banner", "-i", wav2, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+        m = re.findall(r"I:\s+(-?\d+\.\d) LUFS", ld)
+        if not m or abs(float(m[-1]) + 14) <= 0.6:
+            break
+        g = -14 - float(m[-1])
+        wav3 = os.path.join(tmp, "mix3.wav")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", wav2, "-af", f"volume={g:.2f}dB,alimiter=limit=0.84:attack=5:release=80:level=false", "-ar", str(SR), wav3], check=True)
+        os.replace(wav3, wav2)
     # 4) 映像の割り当て（行の時間を、その行のカットで割る）
     plan = []
     for li, ln in enumerate(lines):
