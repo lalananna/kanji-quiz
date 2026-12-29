@@ -46,15 +46,13 @@ print("スタイル", styles, flush=True)
 res = []
 for ti, t in enumerate(TXT):
     for sname, sid in [(M.VOICE[1], styles[M.VOICE[1]])]:
-        raw = M.tts(t, sid, denoise=False)
+        raw = M.tts(t, sid)
         variants = {"raw": raw, "now": M.ff_filter(raw, M.FILM_VOICE)}
         if sname == M.VOICE[1]:
-            ss = M.tts(t, sid)
-            variants["ss"] = ss
-            variants["ss_now"] = M.ff_filter(ss, M.FILM_VOICE.replace("afftdn=nr=18:nf=-50:tn=1,", ""))
-            variants["ss_af_now"] = M.ff_filter(ss, M.FILM_VOICE)
-            variants["nr40"] = M.ff_filter(raw, M.FILM_VOICE.replace("nr=18:nf=-50", "nr=40:nf=-60"))
             variants["lp7k"] = M.ff_filter(raw, M.FILM_VOICE.replace("11000", "7000"))
+            B = M.FILM_VOICE.replace("11000", "7000").replace("equalizer=f=3500:t=q:w=1.5:g=1.5", "equalizer=f=4500:t=q:w=1.0:g=-3").replace("deesser=i=0.4", "deesser=i=0.7")
+            variants["lp7k_soft"] = M.ff_filter(raw, B)
+            variants["lp6k_soft"] = M.ff_filter(raw, B.replace("7000", "6000"))
         for k, x in variants.items():
             name = f"t{ti}_{sname}_{k}"
             M.write_wav(f"{OUT}/{name}.wav", x)

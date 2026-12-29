@@ -45,13 +45,13 @@ def speaker_id():
     raise RuntimeError("声のモデルが入っていません: " + VOICE[0])
 
 
-def tts(text, sid, pitch=0.0, inton=0.7, speed=0.92, denoise=True):
+def tts(text, sid, pitch=0.0, inton=0.7, speed=0.92, denoise=False):
     if os.environ.get("FAKE_TTS"):
         return np.zeros(int(SR * len(text) / 6), np.float32)
     q = json.loads(_req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid}", data=b"", method="POST"))
     tts.moras = "".join(m["text"] for ap in q["accent_phrases"] for m in ap["moras"])
     q.update(speedScale=speed, intonationScale=inton, tempoDynamicsScale=0.85, pitchScale=pitch,
-             prePhonemeLength=0.3, postPhonemeLength=0.3, outputSamplingRate=44100)   # 抑揚を抑えて落ち着いた語りに
+             prePhonemeLength=0.05, postPhonemeLength=0.05, outputSamplingRate=44100)   # 抑揚を抑えて落ち着いた語りに
     w = _req(f"/synthesis?speaker={sid}", data=json.dumps(q).encode(), method="POST")
     with wave.open(io.BytesIO(w)) as wf:
         sr = wf.getframerate()
