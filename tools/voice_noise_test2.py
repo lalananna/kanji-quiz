@@ -46,13 +46,13 @@ print("スタイル", styles, flush=True)
 res = []
 for ti, t in enumerate(TXT):
     for sname, sid in [(M.VOICE[1], styles[M.VOICE[1]])]:
-        raw = M.tts(t, sid)
+        raw = M.tts(t, sid, denoise=False)
         variants = {"raw": raw, "now": M.ff_filter(raw, M.FILM_VOICE)}
         if sname == M.VOICE[1]:
-            ss = M.denoise_ss(raw)
+            ss = M.tts(t, sid)
             variants["ss"] = ss
             variants["ss_now"] = M.ff_filter(ss, M.FILM_VOICE.replace("afftdn=nr=18:nf=-50:tn=1,", ""))
-            variants["ss3_now"] = M.ff_filter(M.denoise_ss(raw, over=3.0, floor_db=-32), M.FILM_VOICE.replace("afftdn=nr=18:nf=-50:tn=1,", ""))
+            variants["ss_af_now"] = M.ff_filter(ss, M.FILM_VOICE)
             variants["nr40"] = M.ff_filter(raw, M.FILM_VOICE.replace("nr=18:nf=-50", "nr=40:nf=-60"))
             variants["lp7k"] = M.ff_filter(raw, M.FILM_VOICE.replace("11000", "7000"))
         for k, x in variants.items():
