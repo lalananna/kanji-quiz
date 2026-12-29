@@ -61,3 +61,6 @@ ep["lines"] = lines
 ep["title_after"] = title_after
 json.dump(ep, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(len(lines), "行", "題名カード後:", title_after)
+miss = [i for i, l in enumerate(lines) if not l.get("shots")]
+if old and miss:   # 文を変えた行は映像の割り当てが引き継がれない（RULES 9）
+    print("注意：映像のない行", miss)
