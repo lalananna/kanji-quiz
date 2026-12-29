@@ -104,7 +104,7 @@ def synth_all(lines, sid, qa_dir=None):
             # それでも高い行は、長さを変えずに音の高さだけ少し下げる（最後の手段）
         for i, r in enumerate(res):
             if r["f0"] > base * 1.10:
-                k = min(1.12, r["f0"] / (base * 1.05))
+                k = min(1.3, r["f0"] / (base * 1.05))   # 短い問いかけ（お元気でしたか）は上がりやすい
                 y = ff_filter(r["a"], f"asetrate={int(SR / k)},aresample={SR},atempo={k:.4f}")
                 f = f0_median(y)
                 print(f"  声の高さを下げる 行{i}: {r['f0']:.0f}Hz → {f:.0f}Hz", flush=True)

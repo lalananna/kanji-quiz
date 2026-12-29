@@ -121,7 +121,7 @@ def main():
             if x["f0"] > base * 1.12:
                 F(x["i"], f"声が高い {x['f0']:.0f}Hz（本文 {base:.0f}Hz の {x['f0']/base:.2f} 倍）")
             for k, kana in {**READINGS, **ep.get("readings", {})}.items():
-                if k in x["voice"] and kana not in x["moras"]:
+                if re.search(r"(?<![0-9０-９])" + re.escape(k), x["voice"]) and kana not in x["moras"]:   # 「22人」の中の「2人」は数えない
                     F(x["i"], f"読み「{k}」が {kana} になっていない（モーラ: {x['moras'][:60]}）")
         # 文字起こしで照合（実際の音から読み違いを探す）
         try:
