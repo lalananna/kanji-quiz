@@ -59,22 +59,6 @@
    ]
   },
   {
-   "say": "人々は檻を指さして笑い、中をのぞき込んだ。",
-   "voice": "人々は檻を指さして笑い、中をのぞき込んだ。",
-   "sub": "人々は檻を指さして笑い\n中をのぞき込んだ",
-   "shots": [
-    {
-     "wm": "story/footage/wm/wm_Annual_report_New_York_Zoological_Society_1906_18245066529_j.jpg",
-     "label": "動物園のおりと建物（1906年の年報より）",
-     "sepia": false
-    }
-   ],
-   "beat": 0.0,
-   "sources": [
-    "wiki_en"
-   ]
-  },
-  {
    "say": "檻の中にいたのは、サルではなかった。",
    "voice": "檻の中にいたのは、サルではなかった。",
    "sub": "檻の中にいたのは\nサルではなかった",
