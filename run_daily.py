@@ -304,7 +304,7 @@ POSTS = """query P($org: OrganizationId!, $ch: [ChannelId!], $after: String) {
 
 def stats():
     """送信済みの投稿の成績を集める。Claude の毎週の改善はこれを見て行う。"""
-    log = {x["post_id"]: x for x in load(POSTLOG, [])}
+    log = {x["post_id"]: x for x in load(POSTLOG, []) if x.get("post_id")}  # YouTube 直接投稿の記録には post_id が無い
     orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
     out, chans = [], []
     for o in orgs:
