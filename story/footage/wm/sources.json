@@ -607,5 +607,33 @@
   "date": "LOC says this was taken between 1910 and 1915",
   "page": "https://commons.wikimedia.org/wiki/File:Mackay-Bennett_crew_circa_1910-1915.jpg",
   "desc": "Photo of the crew of the cable ship Mackay-Bennett.  This photo was taken between 1910 and 1915; many of those pictured were probably with the vessel when it was hired by the White Star Line in April 1912 to recover bodies from the Titanic."
+ },
+ "wm_James_Lovell_apollo_13_rot.jpg": {
+  "title": "File:James Lovell apollo 13.jpg",
+  "license": "Public domain",
+  "date": "1970-04",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Lovell_apollo_13.jpg",
+  "desc": "Astronaut James A. Lovell Jr., commander, is pictured at his position in the Lunar Module (LM). The Apollo 13 crew of astronauts Lovell; John L. Swigert Jr., command module pilot; and Fred W. Haise Jr., lunar module pilot, relied on the LM as a \"lifeboat\". The dependence on the LM was caused by an a"
+ },
+ "wm_Fred_Haise_1966_jpg.jpg": {
+  "title": "File:Fred Haise 1966.jpg",
+  "license": "Public domain",
+  "date": "1966",
+  "page": "https://commons.wikimedia.org/wiki/File:Fred_Haise_1966.jpg",
+  "desc": "Fred W. Haise Jr. was a research pilot and an astronaut for the National Aeronautics and Space Administration from 1959 to 1979. He began flying at the Lewis Research Center in Cleveland, OH (today the Glenn Research Center), in 1959. He became a research pilot at the NASA Flight Research Center (FR"
+ },
+ "wm_Fred_Haise_S69_62235_jpg.jpg": {
+  "title": "File:Fred Haise (S69-62235).jpg",
+  "license": "Public domain",
+  "date": "1969",
+  "page": "https://commons.wikimedia.org/wiki/File:Fred_Haise_(S69-62235).jpg",
+  "desc": "Fred W. Haise Jr. in 1969."
+ },
+ "wm_AS08_13_2329_jpg.jpg": {
+  "title": "File:AS08-13-2329.jpg",
+  "license": "Public domain",
+  "date": "1968-12-24",
+  "page": "https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg",
+  "desc": "The first Earthrise photographed by humans"
  }
 }

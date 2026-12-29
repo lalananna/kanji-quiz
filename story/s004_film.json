@@ -59,7 +59,7 @@
    "sub": "船長の名前はジム・ラヴェル　42歳だった",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_jpg.jpg",
+     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_rot.jpg",
      "label": "着陸船の中のラヴェルさん（1970年4月）",
      "sepia": false
     }
@@ -162,7 +162,7 @@
    "sub": "ラヴェルさんにとっては　これが4度目の宇宙の旅だった",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_jpg.jpg",
+     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_rot.jpg",
      "label": "着陸船の中のラヴェルさん（1970年4月）",
      "sepia": false
     }
@@ -246,8 +246,8 @@
    "sub": "地上ではヘイズさんの妻のメアリーさんが　4人目の子を身ごもっていた",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Lovell_and_Haise_geology_training_S70_20253_jpg.jpg",
-     "label": "訓練中のラヴェルさん（左）とヘイズさん（1970年1月）",
+     "wm": "story/footage/wm/wm_Fred_Haise_1966_jpg.jpg",
+     "label": "フレッド・ヘイズ（1966年）",
      "sepia": false
     }
    ],
@@ -282,8 +282,8 @@
    "sources": [],
    "chapter": "第二章|問題が起きた|1970年4月13日 夜　宇宙",
    "card_shot": {
-    "px": 7093,
-    "t": 2
+    "px": 18492,
+    "t": 12
    }
   },
   {
@@ -375,9 +375,8 @@
    "sub": "酸素が漏れていたんだ　電気を作る装置も　次々に止まっていった",
    "shots": [
     {
-     "t": 14,
-     "px": 139038,
-     "br": -0.1
+     "t": 2,
+     "px": 71431
     }
    ],
    "beat": 0.0,
@@ -435,9 +434,8 @@
    "sub": "その電池は最後に地球へ飛び込むときのために　残しておかなければならなかった",
    "shots": [
     {
-     "t": 10,
-     "px": 139038,
-     "br": -0.1
+     "t": 4,
+     "px": 107138
     }
    ],
    "beat": 0.0,
@@ -491,8 +489,9 @@
    "sub": "電気を少しでも残すため　暖房もほとんどの機械も切った",
    "shots": [
     {
-     "t": 3,
-     "px": 7093
+     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_rot.jpg",
+     "label": "着陸船の中のラヴェルさん（1970年4月）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -519,8 +518,10 @@
    "sub": "窓は曇り壁には水のつぶがついた",
    "shots": [
     {
-     "t": 1,
-     "px": 63747
+     "t": 4,
+     "px": 246894,
+     "zoom": 1.8,
+     "fy": 0.15
     }
    ],
    "beat": 0.0,
@@ -532,7 +533,7 @@
    "sub": "飲み水は　1人あたり1日に200ミリリットル　コップ1杯ほどしかなかった",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_jpg.jpg",
+     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_rot.jpg",
      "label": "着陸船の中のラヴェルさん（1970年4月）",
      "sepia": false
     }
@@ -546,8 +547,8 @@
    "sub": "ヘイズさんは水が足りないせいで　体をこわしてしまった",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_James_Lovell_apollo_13_jpg.jpg",
-     "label": "着陸船の中のラヴェルさん（1970年4月）",
+     "wm": "story/footage/wm/wm_Fred_Haise_S69_62235_jpg.jpg",
+     "label": "フレッド・ヘイズ（1969年）",
      "sepia": false
     }
    ],
@@ -560,8 +561,9 @@
    "sub": "凍えるような暗い船の中で3人はじっと耐えた",
    "shots": [
     {
-     "t": 10,
-     "px": 7093
+     "wm": "story/footage/wm/wm_Apollo_13_LM_undocking_AS13_59_8566_cropped_jpg.jpg",
+     "label": "着陸船アクエリアス（1970年4月）",
+     "sepia": false
     }
    ],
    "beat": 1.0,
@@ -789,8 +791,9 @@
    "sub": "でもその四角い缶は　着陸船の丸い穴に合わなかった",
    "shots": [
     {
-     "t": 1,
-     "px": 8256
+     "wm": "story/footage/wm/wm_APOLLO_13_LITHIUM_HYDROXIDE_CANISTER_jpg.jpg",
+     "label": "司令船の四角い缶（博物館・2010年撮影）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -802,8 +805,9 @@
    "sub": "このままでは3人は　自分の吐く息で命を落とすところだった",
    "shots": [
     {
-     "t": 12,
-     "px": 7093
+     "wm": "story/footage/wm/wm_APOLLO_13_LITHIUM_HYDROXIDE_CANISTER_jpg.jpg",
+     "label": "司令船の四角い缶（博物館・2010年撮影）",
+     "sepia": false
     }
    ],
    "beat": 1.0,
@@ -843,8 +847,9 @@
    "sub": "無線で作り方を1つずつ伝えた",
    "shots": [
     {
-     "t": 20,
-     "px": 171435
+     "wm": "story/footage/wm/wm_Bill_Tindall_left_and_Gene_Kranz_in_Mission_Control_during_A.jpg",
+     "label": "管制センターの技術者たち（1969年）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -910,9 +915,8 @@
    "sub": "外されたマッティングリーさんも地上で戦っていた",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Eugene_F_Kranz_at_his_console_at_the_NASA_Mission_Control_Ce.jpg",
-     "label": "管制センターの操作台（1965年）",
-     "sepia": false
+     "t": 6,
+     "px": 8256
     }
    ],
    "beat": 0.0,
@@ -924,8 +928,8 @@
    "sub": "冷え切った司令船を　少ない電気で目覚めさせる手順を考え続けたといわれている",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Bill_Tindall_left_and_Gene_Kranz_in_Mission_Control_during_A.jpg",
-     "label": "管制センターの技術者たち（1969年）",
+     "wm": "story/footage/wm/wm_Eugene_F_Kranz_at_his_console_at_the_NASA_Mission_Control_Ce.jpg",
+     "label": "管制センターの操作台（1965年）",
      "sepia": false
     }
    ],
@@ -1027,7 +1031,8 @@
    "shots": [
     {
      "t": 1,
-     "px": 150540
+     "px": 2336,
+     "br": -0.25
     }
    ],
    "beat": 0.0,
@@ -1120,7 +1125,8 @@
    "shots": [
     {
      "t": 1,
-     "px": 8451
+     "px": 8451,
+     "br": -0.25
     }
    ],
    "beat": 1.5,
@@ -1135,8 +1141,9 @@
    "sub": "スワイガートさんの声だった",
    "shots": [
     {
-     "t": 18,
-     "px": 171435
+     "wm": "story/footage/wm/wm_Jack_Swigert_jr_png.jpg",
+     "label": "ジャック・スワイガート（1970年）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -1163,7 +1170,8 @@
    "shots": [
     {
      "t": 3,
-     "px": 169443
+     "px": 169443,
+     "br": -0.25
     }
    ],
    "beat": 2.0,
@@ -1233,8 +1241,9 @@
    "sub": "10週間後ヘイズさんの家には　4人目の子どもが生まれた",
    "shots": [
     {
-     "t": 5,
-     "px": 1844
+     "wm": "story/footage/wm/wm_Fred_Haise_GPN_2000_001166_jpg.jpg",
+     "label": "フレッド・ヘイズ（1969年）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -1301,8 +1310,9 @@
    "sub": "月には今も　ラヴェルさんが妻の名前をつけたあの山がある",
    "shots": [
     {
-     "t": 2,
-     "px": 7093
+     "wm": "story/footage/wm/wm_AS08_13_2329_jpg.jpg",
+     "label": "アポロ8号から見た月（1968年12月）",
+     "sepia": false
     }
    ],
    "beat": 1.0,
