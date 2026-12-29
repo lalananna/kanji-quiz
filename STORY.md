@@ -62,5 +62,6 @@
 - 声：AivisSpeech「阿井田 茂 Heavy」。エンジンは 44.1kHz で出させ、ノイズ除去＋11kHz より上を切ってから整える（make_story_film.py の FILM_VOICE）。
   声の高さは1行ずつ測り、本文より12%以上高い行は自動で読み直す。
 - 映像：1920x1080、2.39:1 のレターボックス。字幕は明朝。ショートは 1080x1920。
+- footage_search.yml の Commons 検索は1つの spec に検索語を8個くらいまで（18個入れたら途中で止まり1時間以上返らなかった 2026-12-29）。Commons は短い英語の語（人名・"Apollo 13 launch" など）がよく当たる。
 - GitHub API で workflow_dispatch するときは "Content-Type: application/json"。
 - daily.yml・long.yml は止めたまま。Secrets・Buffer・SNS のアカウント設定に触れない。お金のかかることはしない。
