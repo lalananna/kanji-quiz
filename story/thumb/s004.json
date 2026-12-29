@@ -1,0 +1,4 @@
+{"bg": "story/footage/wm/wm_Apollo_13_passing_Moon_jpg.jpg", "bg_center": [0.5, 0.5], "bg_bright": 0.6, "bg_color": 0.6,
+ "photos": [{"file": "story/footage/wm/wm_Apollo_13_Astronauts_on_the_U_S_S_Iwo_Jima_GPN_2002_000054_j.jpg", "w": 420, "pos": [830, 60], "fade": [60, 30, 20, 80], "sepia": false},
+            {"file": "story/footage/wm/wm_Apollo_13_Earth_during_journey_home_jpg.jpg", "w": 300, "pos": [60, 70], "fade": [20, 40, 20, 60], "sepia": false}],
+ "title": "アポロ13号", "subtitle": "月の裏側から、生きて帰る"}

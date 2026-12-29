@@ -1,0 +1,155 @@
+{
+ "series": "世界の泣ける実話",
+ "sources": {
+  "nasa_chrono": {
+   "name": "NASA「Detailed Chronology of Events Surrounding the Apollo 13 Accident」",
+   "url": "https://www.nasa.gov/history/detailed-chronology-of-events-surrounding-the-apollo-13-accident/"
+  },
+  "nasa_sp350": {
+   "name": "NASA SP-350「Apollo Expeditions to the Moon」13.5",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-5.html"
+  },
+  "nasa_fail": {
+   "name": "NASA「Apollo 13: The Successful Failure」",
+   "url": "https://www.nasa.gov/history/apollo-13-the-successful-failure/"
+  },
+  "history": {
+   "name": "HISTORY「Apollo 13」",
+   "url": "https://www.history.com/articles/apollo-13"
+  },
+  "wiki_en": {
+   "name": "Wikipedia「Apollo 13」",
+   "url": "https://en.wikipedia.org/wiki/Apollo_13"
+  },
+  "pbs": {
+   "name": "PBS NewsHour「James Lovell, commander of harrowing Apollo 13 moon mission, dies at 97」",
+   "url": "https://www.pbs.org/newshour/science/james-lovell-commander-of-harrowing-apollo-13-moon-mission-dies-at-97"
+  }
+ },
+ "film_title": "アポロ13号",
+ "film_subtitle": "月の裏側から、生きて帰る",
+ "hashtags": "#アポロ13号 #宇宙 #NASA #歴史 #実話 #感動 #世界の泣ける実話",
+ "format": "short",
+ "title": "月の裏側で、帰れなくなった3人の宇宙飛行士",
+ "title_after": -1,
+ "end_shot": {
+  "px": 102250,
+  "t": 4
+ },
+ "tagline": "続きは本編「アポロ13号」で。チャンネルの動画一覧からどうぞ。",
+ "lines": [
+  {
+   "say": "1970年4月13日の夜。地球から、30万キロ以上も離れた宇宙。",
+   "voice": "1970年4月13日の夜。地球から、30万キロ以上も離れた宇宙。",
+   "sub": "1970年4月13日の夜\n地球から30万キロ以上も\n離れた宇宙",
+   "shots": [
+    {
+     "px": 18492,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": [
+    "nasa_chrono",
+    "nasa_sp350",
+    "nasa_fail",
+    "history",
+    "wiki_en",
+    "pbs"
+   ],
+   "chapter": "||1970年4月13日　月へ向かう宇宙船"
+  },
+  {
+   "say": "3人の男を乗せた宇宙船が、月に向かって飛んでいた。",
+   "voice": "3人の男を乗せた宇宙船が、月に向かって飛んでいた。",
+   "sub": "3人の男を乗せた宇宙船が\n月に向かって飛んでいた",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Apollo_13_LM_undocking_AS13_59_8566_cropped_jpg.jpg",
+     "label": "アポロ13号の着陸船アクエリアス（1970年4月）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "窓の外では、月が少しずつ大きくなっていた。",
+   "voice": "窓の外では、月が少しずつ大きくなっていた。",
+   "sub": "窓の外では月が\n少しずつ大きくなっていた",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_AS13_60_8707_22022460502_jpg.jpg",
+     "label": "アポロ13号から見た月（1970年4月）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "船長の名前は、ジム・ラヴェル。42歳だった。",
+   "voice": "船長の名前は、ジム・ラヴェル。42歳だった。",
+   "sub": "船長の名前はジム・ラヴェル\n42歳だった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_The_Gemini_12_prime_crew_enjoys_a_breakfast_jpg.jpg",
+     "label": "ジェミニ12号の朝食の席のラヴェルさんたち（1966年）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "そして今度は、あの月に、自分の足で降りるはずだった。",
+   "voice": "そして今度は、あの月に、自分の足で降りるはずだった。",
+   "sub": "そして今度はあの月に\n自分の足で降りるはずだった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Apollo_13_View_of_a_near_full_moon_jpg.jpg",
+     "label": "アポロ13号から見た月（1970年4月）",
+     "sepia": false
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  },
+  {
+   "say": "その夜、宇宙船の中に、大きな音が響いた。",
+   "voice": "その夜、宇宙船の中に、大きな音が響いた。",
+   "sub": "その夜宇宙船の中に\n大きな音が響いた",
+   "shots": [
+    {
+     "t": 1,
+     "px": 11721,
+     "br": -0.1
+    }
+   ],
+   "beat": 1.5,
+   "sources": []
+  },
+  {
+   "say": "地球から遠く離れた宇宙で、3人の命をかけた帰り道が始まった。",
+   "voice": "地球から遠く離れた宇宙で、3人の命をかけた帰り道が始まった。",
+   "sub": "地球から遠く離れた宇宙で\n3人の命をかけた\n帰り道が始まった",
+   "shots": [
+    {
+     "px": 102250,
+     "t": 2
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  }
+ ],
+ "readings_ok": [
+  "中:ジ",
+  "袋:ブ",
+  "何:ニ"
+ ],
+ "title_shot": {
+  "px": 102250,
+  "t": 3
+ }
+}

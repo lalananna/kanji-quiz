@@ -1,0 +1,14 @@
+{
+ "cues": [
+  {
+   "from_chapter": "",
+   "track": "sb_starfire",
+   "start": 0.0
+  },
+  {
+   "from_say": "地球から遠く離れ",
+   "track": "sb_undertow",
+   "start": 145.0
+  }
+ ]
+}
