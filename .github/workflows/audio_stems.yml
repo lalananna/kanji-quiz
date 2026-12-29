@@ -1,0 +1,39 @@
+name: 音の聞き分け用の切り出し
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "本編を作った実行の番号"
+        required: true
+      t:
+        description: "切り出す開始秒（空白区切り）"
+        default: "60 230"
+permissions:
+  contents: write
+  actions: read
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: story-film
+          path: film
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - run: timeout 300 sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg
+      - run: |
+          find film -maxdepth 3 | head -50
+          mkdir -p out
+          f=$(ls film/*.mp4 | grep -v teaser | head -1)
+          v=$(find film -name voice.wav | head -1)
+          for t in ${{ inputs.t }}; do
+            ffmpeg -loglevel error -y -ss $t -t 20 -i "$f" -vn -ac 2 -c:a libmp3lame -b:a 256k out/mix_$t.mp3
+            [ -n "$v" ] && ffmpeg -loglevel error -y -ss $t -t 20 -i "$v" -c:a libmp3lame -b:a 256k out/voice_$t.mp3 || true
+          done
+          ls -la out
+      - run: |
+          cd out && git init -q && git checkout -q -b audio-stems
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "切り出し" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" audio-stems
