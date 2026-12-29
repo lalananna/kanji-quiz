@@ -1986,5 +1986,15 @@
   "series": "世界の泣ける実話",
   "title": "1906年、動物園の檻に入れられた1人の青年 #shorts",
   "status": "scheduled"
+ },
+ {
+  "id": "s004_teaser",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "nTj4XcqmdJc",
+  "due": "2026-12-30T12:30:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "月の裏側で、帰れなくなった3人の宇宙飛行士 #shorts",
+  "status": "scheduled"
  }
 ]
