@@ -55,7 +55,7 @@
    "shots": [
     {
      "px": 51772,
-     "t": 1
+     "t": 7
     }
    ],
    "beat": 0.0,
@@ -279,8 +279,8 @@
    "shots": [
     {
      "px": 51772,
-     "t": 4,
-     "br": -0.2
+     "t": 9,
+     "br": -0.1
     }
    ],
    "beat": 0.0,
@@ -817,9 +817,9 @@
    }
   },
   {
-   "say": "黒人の牧師たちだった。",
-   "voice": "黒人の牧師たちだった。",
-   "sub": "黒人の牧師たちだった",
+   "say": "それは、黒人の牧師たちだった。",
+   "voice": "それは、黒人の牧師たちだった。",
+   "sub": "それは黒人の牧師たちだった",
    "shots": [
     {
      "px": 8413,
@@ -827,9 +827,7 @@
     }
    ],
    "beat": 0.0,
-   "sources": [
-    "wiki_en"
-   ]
+   "sources": []
   },
   {
    "say": "私たちの仲間を、サルと並べて見せるな。",
@@ -867,8 +865,8 @@
    "sub": "牧師たちは市長に申し入れ抗議を続けた",
    "shots": [
     {
-     "px": 53185,
-     "t": 1
+     "px": 25922,
+     "t": 2
     }
    ],
    "beat": 0.0,
@@ -898,8 +896,8 @@
    "sub": "ゴードン牧師はオタを引き取り　自分が世話をしていた孤児院に住まわせた",
    "shots": [
     {
-     "px": 230334,
-     "t": 1
+     "px": 909,
+     "t": 4
     }
    ],
    "beat": 0.0,
@@ -997,8 +995,9 @@
    "sub": "オタは町の神学校で読み書きを習い始めた",
    "shots": [
     {
-     "px": 130878,
-     "t": 1
+     "wm": "story/footage/wm/wm_Lewis_Hine_Colored_school_at_Anthoston_Kentucky_1916_jpg.jpg",
+     "label": "当時の黒人の学校（1916年）",
+     "sepia": false
     }
    ],
    "beat": 0.0,
@@ -1361,7 +1360,7 @@
    "sub": "そして名前があったんだ",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Ota_Benga_at_1904_World_s_Fair_jpg.jpg",
+     "wm": "story/footage/wm/wm_Ota_Benga_1904_jpg.jpg",
      "label": "オタ・ベンガ（1904年）",
      "sepia": false
     }
@@ -1378,8 +1377,8 @@
    "sub": "彼の名前はオタ・ベンガ",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Ota_Benga_American_Museum_of_Natural_History_jpeg.jpg",
-     "label": "オタ・ベンガ（1906年）",
+     "wm": "story/footage/wm/wm_Ota_Benga_at_1904_World_s_Fair_jpg.jpg",
+     "label": "オタ・ベンガ（1904年）",
      "sepia": false
     }
    ],
