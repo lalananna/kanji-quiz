@@ -10,14 +10,18 @@ src = sys.argv[1]
 out = sys.argv[2] if len(sys.argv) > 2 else "."
 os.makedirs(out, exist_ok=True)
 d = json.load(open(src, encoding="utf-8"))
-items = [("title", d.get("title", "")), ("head", d.get("head", "")), ("question", d.get("question", "")),
+import subprocess
+_name = os.path.basename(src)[:-5]
+_r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "screen_strings.py"), _name, "--check"], capture_output=True, text=True)
+screen_miss = [x for x in _r.stdout.splitlines() if x.strip()]
+items = [(f"画面「{k}」", v) for k, v in d.get("screen", {}).items()] + [("title", d.get("title", "")), ("head", d.get("head", "")), ("question", d.get("question", "")),
          ("next_reason", d.get("next_reason", ""))] + [(f"chapter{i+1}", c) for i, c in enumerate(d.get("chapters", []))] + \
         [(f"行{i}", t) for i, t in enumerate(d.get("lines", []))]
 names = set()
 np_ = os.path.join(os.path.dirname(src), "names.txt")
 if os.path.exists(np_):
     names = {w.strip() for w in open(np_, encoding="utf-8") if w.strip()}
-fails, warns = [], []
+fails, warns = list(screen_miss), []
 for k, t in items:
     if not t.strip():
         fails.append(f"{k}：空"); continue
