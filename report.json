@@ -1,0 +1,12 @@
+{
+ "ep": "story/s008_teaser_film.json",
+ "mp4": "s008_teaser_film.mp4",
+ "duration": 57.0,
+ "lufs": -14.4,
+ "fail": [],
+ "warn": [
+  "話し中の雑音（倍音の間）-42.3dB",
+  "声のノイズ：話し中 12-20kHz -59.2dB／間 -60.5dB"
+ ],
+ "ok": true
+}
