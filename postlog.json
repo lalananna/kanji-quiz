@@ -2006,5 +2006,24 @@
   "series": "世界の泣ける実話",
   "title": "ニコラス・ウィントン　669人の命を救った男に49年後に起きたこと【世界の泣ける実話】",
   "status": "scheduled"
+ },
+ {
+  "post_id": "6b34b77183506ddadd267fe4",
+  "id": "s008_teaser",
+  "series": "世界の泣ける実話",
+  "service": "instagram",
+  "due": "2026-12-31T12:30:00+09:00",
+  "title": "49年前に救われた子どもたちが、客席で立ち上がった #shorts",
+  "gags": []
+ },
+ {
+  "id": "s008_teaser",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "geKucf95aQ4",
+  "due": "2026-12-31T12:30:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "49年前に救われた子どもたちが、客席で立ち上がった #shorts",
+  "status": "scheduled"
  }
 ]
