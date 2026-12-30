@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - if: matrix.engine == 'kokoro_ja'
+        run: pip install -q torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q "kokoro>=0.9.4" "misaki[ja]" soundfile numpy && python3 -m unidic download || true
       - if: matrix.engine == 'kokoro'
         run: pip install -q torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q "kokoro>=0.9.4" soundfile numpy
       - if: matrix.engine == 'chatterbox'

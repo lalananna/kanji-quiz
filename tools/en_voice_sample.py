@@ -52,6 +52,13 @@ if engine == "kokoro":
                     a = np.concatenate([np.asarray(r.audio, np.float32) for r in pipe(t, voice=v, speed=speed)])
                     parts.append(a)
                 mix(parts, f"kokoro_{v}")
+elif engine == "kokoro_ja":                   # 英語の声（オニキスなど）に日本語を話させる（2026-12-30）
+    from kokoro import KPipeline
+    ja = [l.get("voice") or l["say"] for l in json.load(open("story/s008_film.json", encoding="utf-8"))["lines"][:7]]
+    pipe = KPipeline(lang_code="j")
+    for v, sp in (("am_onyx", 0.9), ("am_onyx", 0.8), ("bm_fable", 0.9), ("jm_kumo", 0.9)):
+        parts = [np.concatenate([np.asarray(r.audio, np.float32) for r in pipe(t, voice=v, speed=sp)]) for t in ja]
+        mix(parts, f"ja_{v}_{sp}")
 elif engine == "chatterbox":
     import torch
     from chatterbox.tts import ChatterboxTTS
