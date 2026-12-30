@@ -28,19 +28,22 @@ for k, t in items:
     if k.startswith("行"):
         if len(t) > 90: fails.append(f"{k}：90文字を超える（{len(t)}文字）「{t}」")
         if t[0].islower() and not t.startswith(("...", "…")): warns.append(f"{k}：小文字で始まる「{t}」")
-        if not re.search(r"[.!?…\"”')]$", t): warns.append(f"{k}：文末に句読点が無い「{t}」")
+        if not re.search(r"[.!?…\"”'):]$", t): warns.append(f"{k}：文末に句読点が無い「{t}」")
 try:
     import language_tool_python
     tool = language_tool_python.LanguageTool("en-US")
     for k, t in items:
         for m in tool.check(t):
-            bad = t[m.offset:m.offset + m.errorLength]
-            if m.ruleIssueType == "misspelling" and (bad in names or bad[:1].isupper()):
+            g = lambda *ns: next((getattr(m, n) for n in ns if hasattr(m, n)), None)   # 版によって名前が違う
+            off, ln_ = g("offset"), g("error_length", "errorLength")
+            rid, typ = g("rule_id", "ruleId"), g("rule_issue_type", "ruleIssueType")
+            bad = t[off:off + ln_]
+            if typ == "misspelling" and (bad in names or bad[:1].isupper()):
                 continue                       # 固有名詞（人名・地名）はつづり違いとしない
-            if m.ruleId in ("WHITESPACE_RULE", "EN_QUOTES", "DASH_RULE", "COMMA_PARENTHESIS_WHITESPACE"):
+            if rid in ("WHITESPACE_RULE", "EN_QUOTES", "DASH_RULE", "COMMA_PARENTHESIS_WHITESPACE"):
                 continue
-            msg = f"{k}：{m.ruleId}「{bad}」→ {', '.join(m.replacements[:3]) or '（候補なし）'}　{m.message}　｜{t}"
-            (fails if m.ruleIssueType in ("misspelling", "grammar") else warns).append(msg)
+            msg = f"{k}：{rid}「{bad}」→ {', '.join((g('replacements') or [])[:3]) or '（候補なし）'}　{g('message')}　｜{t}"
+            (fails if typ in ("misspelling", "grammar") else warns).append(msg)
     tool.close()
 except Exception as ex:
     fails.append(f"LanguageTool が動かない：{ex}")
