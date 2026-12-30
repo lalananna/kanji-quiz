@@ -218,10 +218,30 @@ def fit(txt, weight, size, maxw):
     return f
 
 
-def layer(ep, ln, sub, card_k, kind, W=None, H=None, note=""):
+def fit_en(txt, size, maxw):
+    """英語字幕：1行に収まる大きさにする"""
+    f = FONT("Regular", size)
+    while size > 20 and f.getlength(txt) > maxw:
+        size -= 2; f = FONT("Regular", size)
+    return f
+
+
+def wrap_en(d, txt, font, maxw):
+    """英語は単語の切れ目で折る"""
+    rows, cur = [], ""
+    for w_ in txt.split():
+        t = (cur + " " + w_).strip()
+        if d.textlength(t, font=font) > maxw and cur:
+            rows.append(cur); cur = w_
+        else:
+            cur = t
+    return rows + ([cur] if cur else [])
+
+
+def layer(ep, ln, sub, card_k, kind, W=None, H=None, note="", en=""):
     W, H = W or globals()["W"], H or globals()["H"]
     if H > W:
-        return layer_v(ep, ln, sub, card_k, kind, W, H)
+        return layer_v(ep, ln, sub, card_k, kind, W, H, en)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     if note:
@@ -234,10 +254,16 @@ def layer(ep, ln, sub, card_k, kind, W=None, H=None, note=""):
         lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(50)))
         for i, t in enumerate(rows):
             soft_text(lay, (W / 2, H / 2 + (i - (len(rows) - 1) / 2) * 92), t, f, shadow=240)
+        if en:                                  # 英語字幕（日本語の下、2026-12-30）
+            soft_text(lay, (W / 2, H / 2 + (len(rows) - 1) / 2 * 92 + 78), en, fit_en(en, 36, 1700), fill=(225, 225, 225, 255), shadow=240)
     elif sub:
         f = FONT("Medium", 42)
         rows = wrap(d, sub, f, 1700)
-        ys = [H - BAR / 2] if len(rows) == 1 else [H - BAR / 2 - 26, H - BAR / 2 + 28]
+        if en:                                  # 英語字幕を日本語の下に入れる。日本語は少し上へ
+            ys = [H - BAR / 2 - 20] if len(rows) == 1 else [H - BAR / 2 - 58, H - BAR / 2 - 12]
+            soft_text(lay, (W / 2, H - BAR / 2 + 32), en, fit_en(en, 30, 1760), fill=(205, 205, 205, 255), shadow=0)
+        else:
+            ys = [H - BAR / 2] if len(rows) == 1 else [H - BAR / 2 - 26, H - BAR / 2 + 28]
         for y, t in zip(ys, rows):
             soft_text(lay, (W / 2, y), t, f, shadow=0)
     if kind == "card" and card_k > 0:
@@ -293,7 +319,7 @@ def hook_layer(ep, a, W, H):
     return lay
 
 
-def layer_v(ep, ln, sub, card_k, kind, W, H):
+def layer_v(ep, ln, sub, card_k, kind, W, H, en=""):
     """縦（ショート・リール）：字幕は画面の中ほど下、上に小さく題。下の3割はアプリのボタンで隠れるので使わない"""
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
@@ -307,12 +333,16 @@ def layer_v(ep, ln, sub, card_k, kind, W, H):
                 cut = next((i for i in range(len(r) // 2, len(r)) if r[i - 1] in "　」、"), len(r) // 2)
                 rows.append(r[:cut].rstrip("　")); r = r[cut:].lstrip("　")
             rows.append(r)
-        top, bot = 1240 - 70, 1240 + (len(rows) - 1) * 84 + 70
+        fe = FONT("Regular", 36)
+        erows = wrap_en(d, en, fe, 960) if en else []
+        top, bot = 1240 - 70, 1240 + (len(rows) - 1) * 84 + 70 + len(erows) * 48
         band = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(band).rectangle([0, top, W, bot], fill=(0, 0, 0, 120))
         lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(40)))
         for i, t in enumerate(rows):
             soft_text(lay, (W / 2, 1240 + i * 84), t, f, shadow=230)
+        for i, t in enumerate(erows):           # 英語字幕（日本語の下）
+            soft_text(lay, (W / 2, 1240 + (len(rows) - 1) * 84 + 70 + i * 48), t, fe, fill=(225, 225, 225, 255), shadow=230)
     if kind == "card" and card_k > 0:
         place = (ln["chapter"].split("|") + ["", "", ""])[2]
         soft_text(lay, (W / 2, 1060), place, FONT("Regular", 44), fill=(240, 240, 240, int(255 * card_k)), shadow=220)
@@ -392,6 +422,16 @@ def build(ep_path, out):
         W, H, BAR = 1080, 1920, 0
     cues = json.load(open(ep_path.replace("_film.json", "_music.json"), encoding="utf-8"))["cues"]
     lines = ep["lines"]
+    _enp = os.path.join(os.path.dirname(ep_path), "en", os.path.basename(ep_path).split("_")[0] + ".json")
+    _fp = os.path.join(os.path.dirname(ep_path), os.path.basename(ep_path).split("_")[0] + "_film.json")
+    if os.path.exists(_enp) and os.path.exists(_fp):   # 英訳（story/en/sNNN.json）を各行に付ける。ショートは本編の同じ語りの行から
+        _en = json.load(open(_enp, encoding="utf-8")).get("lines", [])
+        _fl = json.load(open(_fp, encoding="utf-8"))["lines"]
+        if len(_en) == len(_fl):
+            _map = {l["say"]: t for l, t in zip(_fl, _en)}
+            for _l in lines:
+                if _l["say"] in _map:
+                    _l.setdefault("en", _map[_l["say"]])
     sid = None if os.environ.get("FAKE_TTS") else speaker_id()
     audios = synth_all(lines, sid, os.path.join(os.path.dirname(out) or ".", "qa_" + os.path.basename(out)[:-4]))
     # 1) 時間割り
@@ -606,7 +646,7 @@ def build(ep_path, out):
             hook_a = 1.0 if tt < HOOK_T - 0.5 else (HOOK_T - tt) / 0.5
         key = (li, sub, kind, round(ck, 1), p["shot"].get("label") if not seg else None, note, round(hook_a, 1))
         if key not in cache:
-            lay = layer(ep, ln, sub, ck, kind, note=note)
+            lay = layer(ep, ln, sub, ck, kind, note=note, en=(ln.get("en", "") if sub else ""))
             if p["shot"].get("label") and not seg:
                 lay.alpha_composite(label_layer(p["shot"]["label"]))
             if hook_a > 0:

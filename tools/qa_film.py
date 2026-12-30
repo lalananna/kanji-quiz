@@ -109,6 +109,9 @@ def main():
         nch = sum(1 for l in L_ if l.get("chapter"))
         nt = sum(1 for l in L_ if l.get("tease"))
         if nt < max(2, nch - 2): F(None, f"構成：章末の予告（|tease）が {nt} か所しかない（章 {nch}）")
+        enp = os.path.join(os.path.dirname(ep_path), "en", os.path.basename(ep_path).split("_")[0] + ".json")
+        if not os.path.exists(enp) or len(json.load(open(enp, encoding="utf-8")).get("lines", [])) != len(L_):
+            Wn(None, "英語字幕：story/en の英訳が無いか、行数が台本と合わない（日本語の下に英語を入れる 2026-12-30）")
         if not any(l.get("next") for l in L_[-4:]): F(None, "構成：最後に次の1本を勧める行（|next）が無い")
         if not any(l.get("ask") for l in L_[-4:]): F(None, "構成：最後に答えやすい問いかけ（|ask）が無い")
         y = ep.get("yt") or {}

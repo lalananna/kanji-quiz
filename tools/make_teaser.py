@@ -33,6 +33,12 @@ def vbreak(sub):
 # 2026-12-30：1本の本編から、別々の場面のショートを3本作る。
 #   RANGE=開始行-終わり行（本編の行番号） NAME=s008_teaser2 TITLE=ショートの題名 で、冒頭以外の場面からも作れる
 import os
+_enp = os.path.join(os.path.dirname(src), "en", os.path.basename(src).split("_")[0] + ".json")
+if os.path.exists(_enp):                       # 英語字幕（日本語の下に焼き込む）を本編の英訳から付ける
+    _en = json.load(open(_enp, encoding="utf-8")).get("lines", [])
+    if len(_en) == len(ep["lines"]):
+        for _l, _t in zip(ep["lines"], _en):
+            _l["en"] = _t
 n = ep["title_after"] + 1
 if os.environ.get("RANGE"):
     a, b = map(int, os.environ["RANGE"].split("-"))
@@ -42,7 +48,7 @@ if os.environ.get("RANGE"):
             l.pop(k, None)
 else:
     lines = [dict(l) for l in ep["lines"][:n]]
-hk = {"say": hook, "voice": hook, "sub": hook.rstrip("。").replace("、", "　", 1).replace("、", ""), "shots": [{"px": end_px, "t": 2}], "beat": 1.0, "sources": []}
+hk = {"say": hook, "voice": hook, "en": os.environ.get("HOOK_EN", ""), "sub": hook.rstrip("。").replace("、", "　", 1).replace("、", ""), "shots": [{"px": end_px, "t": 2}], "beat": 1.0, "sources": []}
 lines.append(hk)
 for l in lines:
     l["sub"] = vbreak(l["sub"])
