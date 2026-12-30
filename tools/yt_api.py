@@ -349,5 +349,16 @@ def captions(n="3"):
     json.dump(done, open(donep, "w"), ensure_ascii=False, indent=1)
 
 
+def meta_en():
+    """英語ファイル（story/en/<話>.json）があって、まだ英語の題名・説明を付けていない本編に付ける"""
+    cfg = json.load(open("story/yt_meta.json", encoding="utf-8"))
+    donep = "story/en/localized.json"
+    done = json.load(open(donep)) if os.path.exists(donep) else []
+    eps = [f["ep"] for f in cfg["films"] if f["ep"] not in done and os.path.exists(f"story/en/{f['ep']}.json")]
+    if eps:
+        meta(",".join(eps))
+        json.dump(done + eps, open(donep, "w"), ensure_ascii=False, indent=1)
+
+
 if __name__ == "__main__":
-    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "10"), "captions": lambda: captions(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "3")}[sys.argv[1]]()
+    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "10"), "meta_en": meta_en, "captions": lambda: captions(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "3")}[sys.argv[1]]()
