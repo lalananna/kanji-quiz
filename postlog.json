@@ -2044,5 +2044,24 @@
   "series": "世界の泣ける実話",
   "title": "列車の窓ごしに、母が手渡した腕時計 #shorts",
   "status": "scheduled"
+ },
+ {
+  "post_id": "6b34bb0e83506ddadd283685",
+  "id": "s008_teaser3",
+  "series": "世界の泣ける実話",
+  "service": "instagram",
+  "due": "2026-12-31T22:00:00+09:00",
+  "title": "250人の子どもを乗せるはずだった、出なかった列車 #shorts",
+  "gags": []
+ },
+ {
+  "id": "s008_teaser3",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "tT__74tb974",
+  "due": "2026-12-31T22:00:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "250人の子どもを乗せるはずだった、出なかった列車 #shorts",
+  "status": "scheduled"
  }
 ]
