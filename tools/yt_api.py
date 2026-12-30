@@ -246,10 +246,9 @@ def meta(only=""):
                "defaultLanguage": "ja", "defaultAudioLanguage": sn.get("defaultAudioLanguage", "ja")}
         body, part = {"id": f["id"], "snippet": new}, "snippet"
         enp = f"story/en/{f['ep']}.json"
-        if os.path.exists(enp):                   # 英語の題名・説明（英語の画面・英語の検索で出る）2026-12-30
-            body["localizations"] = {"en": {"title": json.load(open(enp, encoding="utf-8"))["title"][:100],
-                                            "description": en_desc(f, enp, open(orig, encoding="utf-8").read(), series)}}
-            part = "snippet,localizations"
+        # 2026-12-30 夕方：英語版を別に出すので、日本語版には英語の題名・説明を付けない（付いていれば消す）
+        body["localizations"] = {}
+        part = "snippet,localizations"
         u = api("PUT", f"https://www.googleapis.com/youtube/v3/videos?part={part}", token=tok, body=body)
         print(f["ep"], "題名と説明:", "OK" if u.get("id") else u, flush=True)
         th = f"story/thumb/{f['ep']}_long.jpg"

@@ -531,7 +531,10 @@ def build(ep_path, out):
     lines = ep["lines"]
     _enp = os.path.join(os.path.dirname(ep_path), "en", os.path.basename(ep_path).split("_")[0] + ".json")
     _fp = os.path.join(os.path.dirname(ep_path), os.path.basename(ep_path).split("_")[0] + "_film.json")
-    if os.path.exists(_enp) and os.path.exists(_fp):   # 英訳（story/en/sNNN.json）を各行に付ける。ショートは本編の同じ語りの行から
+    if not EN:                                  # 2026-12-30 夕方：日本語版には英語を入れない（英語版を別に出す）
+        for _l in lines:
+            _l.pop("en", None)
+    if EN and os.path.exists(_enp) and os.path.exists(_fp):   # 英訳（story/en/sNNN.json）を各行に付ける。ショートは本編の同じ語りの行から
         _en = json.load(open(_enp, encoding="utf-8")).get("lines", [])
         _fl = json.load(open(_fp, encoding="utf-8"))["lines"]
         ep["_screen"] = json.load(open(_enp, encoding="utf-8")).get("screen", {})

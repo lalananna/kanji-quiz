@@ -58,13 +58,8 @@ size = 170
 while F("SemiBold", size).getlength(cfg["title"]) > 1100: size -= 4
 # 2026-12-30：サムネの文字は1行10文字以内（スマホの縮小表示で読める大きさ）。2行目は使わない
 assert len(cfg["title"]) <= 10, f"サムネの文字が10文字を超えています: {cfg['title']}"
-if not cfg.get("en"): sys.exit("サムネに英語（\"en\"）がない")  # 2026-12-30 必須
-if cfg.get("en"):                       # 2026-12-30：英語も入れる（日本語の下に、スマホで読める大きさ）
-    text((640, 560), cfg["title"], F("SemiBold", size), (255, 255, 255), 6)
-    es = 64
-    while F("SemiBold", es).getlength(cfg["en"]) > 1150: es -= 2
-    text((640, 668), cfg["en"], F("SemiBold", es), (246, 214, 150), 4)
-else:
-    text((640, 600), cfg["title"], F("SemiBold", size), (255, 255, 255), 6)
+# 2026-12-30 夕方：日本語版のサムネは日本語だけ（英語は英語版のサムネ --en に使う。"en" は必須）
+if not cfg.get("en"): sys.exit("サムネに英語（\"en\"）がない（英語版のサムネに使う）")
+text((640, 600), cfg["title"], F("SemiBold", size), (255, 255, 255), 6)
 img.convert("RGB").save(sys.argv[2], quality=93)
 print("ok", sys.argv[2])
