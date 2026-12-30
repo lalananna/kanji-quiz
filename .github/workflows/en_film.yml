@@ -1,0 +1,55 @@
+name: 英語版を作る（画面・字幕・声・説明文すべて英語）
+on:
+  workflow_dispatch:
+    inputs:
+      ep:
+        description: "台本（例 story/s008_film.json や story/s008_teaser_film.json）"
+        default: "story/s008_teaser_film.json"
+      voice:
+        description: "英語の声（Kokoro の声の名前）"
+        default: "bm_george"
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: |
+          timeout 300 sudo apt-get update -qq || true
+          sudo apt-get install -y -qq ffmpeg espeak-ng
+          pip install -q -r requirements.txt opencv-python-headless requests "kokoro>=0.9.4" soundfile
+      - name: 素材の置き場
+        uses: actions/cache@v4
+        with:
+          path: .footage_cache
+          key: footage-${{ github.run_id }}
+          restore-keys: footage-
+      - name: 英語版を作る
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          FILM_LANG: en
+          EN_VOICE: ${{ inputs.voice }}
+        run: |
+          mkdir -p out; f="${{ inputs.ep }}"; n=$(basename "$f" .json)_en
+          python3 make_story_film.py "$f" "out/$n.mp4"
+      - name: 確認用の小さいコピーを en-film ブランチへ
+        run: |
+          f="${{ inputs.ep }}"; n=$(basename "$f" .json)_en
+          ffmpeg -loglevel error -i "out/$n.mp4" -vf "scale=-2:720" -c:v libx264 -crf 26 -preset veryfast -c:a aac -b:a 128k "/tmp/${n}_720p.mp4"
+          mkdir -p /tmp/p && cp "/tmp/${n}_720p.mp4" "out/$n.json" /tmp/p/
+          cd /tmp/p && git init -q && git checkout -q -b "en-film-$n"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "英語版 $n" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "en-film-$n"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: en-film
+          path: out/
+          retention-days: 30
+          compression-level: 0

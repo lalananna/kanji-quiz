@@ -24,6 +24,11 @@ VOICE = ("阿井田 茂", "Heavy")
 FONT = lambda w, s: ImageFont.truetype(os.path.join(ROOT, "fonts", f"ShipporiMincho-{w}.ttf"), s)
 # 音声合成の出力には高い音域に「サー」というノイズがある（2026-12-28 調査）。
 # ノイズを先に取ってから整える：ノイズ除去 → 11kHz より上を切る → EQ → 圧縮（ノイズを持ち上げない設定）
+# 2026-12-30：英語版（FILM_LANG=en）。画面の文字・字幕・声・説明文をすべて英語にする
+EN = os.environ.get("FILM_LANG") == "en"
+EN_VOICE = os.environ.get("EN_VOICE", "bm_george")
+EN_CHAIN = ("highpass=f=60,equalizer=f=120:t=q:w=1:g=2,equalizer=f=4500:t=q:w=1.5:g=-2,"
+            "deesser=i=0.5,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=200:makeup=2,alimiter=limit=0.95")
 SLOW = 0.82           # 演出：山場の行（"slow": true）はゆっくり語る
 HOOK_T = 2.6          # 縦の冒頭に題名を出す秒数（1.0秒のコマをインスタの表紙にする）
 # 2026-12-29 追記：話している最中にも「ザー」が残った（命のビザ・檻の中の青年）。声の倍音の間を埋める息のような音。
@@ -125,6 +130,53 @@ def synth_all(lines, sid, qa_dir=None):
 
 
 
+def synth_en(lines):
+    """英語版の声（Kokoro, Apache-2.0）。24kHz で作り、本編の 48kHz に直す"""
+    from kokoro import KPipeline
+    pipe = KPipeline(lang_code="b" if EN_VOICE.startswith("b") else "a")
+    res = []
+    for ln in lines:
+        a = np.concatenate([np.asarray(r.audio, np.float32) for r in pipe(ln["en_voice"], voice=EN_VOICE, speed=0.8 if ln.get("slow") else 0.9)])
+        p = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", "24000", "-ac", "1", "-i", "-", "-ar", str(SR),
+                            "-f", "f32le", "-ac", "1", "-"], input=a.tobytes(), capture_output=True, check=True)
+        res.append(np.frombuffer(p.stdout, np.float32).copy())
+    return res
+
+
+def to_english(ep, lines):
+    """台本を英語版に置き換える。英訳がない文字があれば止める"""
+    miss = []
+    def T(jp):
+        if not jp: return jp
+        e = TR(ep, jp)
+        if not e: miss.append(jp)
+        return e or jp
+    for ln in lines:
+        if not ln.get("en"):
+            miss.append(ln["say"])
+        ln["en_voice"] = ln.get("en", "")
+        ln["sub"] = ln.get("en", "")
+        ln["en"] = ""
+        if ln.get("chapter"):
+            num, name, place = (ln["chapter"].split("|") + ["", "", ""])[:3]
+            ln["_chap_jp"] = ln["chapter"]
+            ln["chapter"] = f"{chap_en(num) if num else ''}|{T(name)}|{T(place)}"
+        for sh in ln.get("shots", []):
+            if sh.get("label") and not sh.get("_en"):
+                sh["label"] = T(sh["label"]); sh["_en"] = 1
+    ef = ep.get("_enfile") or {}
+    if ep.get("format") != "short":             # 本編の題名は英訳ファイルの YouTube 用の題名から
+        ep["title"] = ef.get("title", "").split(" | ")[0] or T(ep["title"])
+        ep["tagline_en"] = ef.get("head", "") + ("\n\n" + ef["question"] if ef.get("question") else "")
+    for k in ("film_title", "film_subtitle") + (("title",) if ep.get("format") == "short" else ()):
+        if ep.get(k): ep[k] = T(ep[k])
+    ep["series"] = "Heartbreaking True Stories"
+    ep["credits"] = ["Heartbreaking True Stories", "Music　Scott Buckley (CC BY 4.0)", "Narration　Kokoro TTS"]
+    if miss:
+        sys.exit("英語版：英訳がない文字 " + " / ".join(miss[:10]))
+    ep["_screen"] = {}
+
+
 def denoise_ss(x, over=2.0, floor_db=-28.0):
     """音声合成の出力に、話している間もずっと乗っている「サー」（一定の雑音）を引き算で消す（2026-12-29）。
     文の前後と息つぎの静かな所から雑音の形を測り、全体から引く。"""
@@ -193,6 +245,8 @@ def soft_text(lay, xy, txt, font, fill=(255, 255, 255, 255), anchor="mm", shadow
 
 
 def wrap(d, txt, font, maxw):
+    if EN:
+        return wrap_en(d, txt, font, maxw)
     if "\n" in txt:                              # 台本で改行位置を決めた行
         return txt.split("\n")[:2]
     if d.textlength(txt, font=font) <= maxw:
@@ -207,6 +261,8 @@ def wrap(d, txt, font, maxw):
 
 
 def spaced(t):
+    if EN or t.isascii():
+        return t
     return " ".join(t)
 
 
@@ -265,7 +321,7 @@ def layer(ep, ln, sub, card_k, kind, W=None, H=None, note="", en=""):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     if note:
-        soft_text(lay, (60, BAR / 2), note + ("　Footage is illustrative" if TR(ep, "_on") else ""), FONT("Regular", 24), fill=(170, 170, 170, 255), anchor="lm", shadow=0)
+        soft_text(lay, (60, BAR / 2), ("Footage is illustrative" if EN else note + ("　Footage is illustrative" if TR(ep, "_on") else "")), FONT("Regular", 24), fill=(170, 170, 170, 255), anchor="lm", shadow=0)
     if sub and ln is not None and ln.get("big"):
         f = FONT("SemiBold", 66)
         rows = sub.split("\n") if "\n" in sub else wrap(d, sub, f, 1500)
@@ -347,7 +403,9 @@ def hook_layer(ep, a, W, H):
     ImageDraw.Draw(band).rectangle([0, 430, W, 900], fill=(0, 0, 0, int(150 * a)))
     lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(50)))
     rows = [r for r in ep["title"].replace("！", "！、").split("、") if r] if "、" in ep["title"] else [ep["title"]]
-    size = 84
+    if EN:
+        rows = wrap_en(d, ep["title"], FONT("SemiBold", 72), 960)
+    size = 72 if EN else 84
     while any(d.textlength(r, font=FONT("SemiBold", size)) > 980 for r in rows) and size > 50:
         size -= 2
     y0 = 665 - (len(rows) - 1) * (size + 26) / 2
@@ -366,10 +424,10 @@ def layer_v(ep, ln, sub, card_k, kind, W, H, en=""):
     """縦（ショート・リール）：字幕は画面の中ほど下、上に小さく題。下の3割はアプリのボタンで隠れるので使わない"""
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
-    soft_text(lay, (W / 2, 190), spaced("本当にあった物語") + ("　A TRUE STORY" if TR(ep, "_on") else ""), FONT("Medium", 34), fill=(235, 225, 205, 255), shadow=200)
-    soft_text(lay, (W / 2, 245), "映像はイメージです" + ("　Footage is illustrative" if TR(ep, "_on") else ""), FONT("Regular", 26), fill=(200, 200, 200, 255), shadow=200)
+    soft_text(lay, (W / 2, 190), "A TRUE STORY" if EN else spaced("本当にあった物語") + ("　A TRUE STORY" if TR(ep, "_on") else ""), FONT("Medium", 34), fill=(235, 225, 205, 255), shadow=200)
+    soft_text(lay, (W / 2, 245), "Footage is illustrative" if EN else "映像はイメージです" + ("　Footage is illustrative" if TR(ep, "_on") else ""), FONT("Regular", 26), fill=(200, 200, 200, 255), shadow=200)
     if sub:
-        f = FONT("SemiBold", 58)
+        f = FONT("SemiBold", 50 if EN else 58)
         rows = []
         for r in (sub.split("\n") if "\n" in sub else wrap(d, sub, f, 960)):          # まだ長い行は、さらに半分に
             while d.textlength(r, font=f) > 960:
@@ -398,8 +456,8 @@ def layer_v(ep, ln, sub, card_k, kind, W, H, en=""):
         if TR(ep, ep["film_title"]):
             soft_text(lay, (W / 2, 995), TR(ep, ep["film_title"]), fit_en(TR(ep, ep["film_title"]), 36, W * 0.9), fill=(225, 220, 205, a), shadow=230)
         if kind == "end":
-            soft_text(lay, (W / 2, 1120), "続きは本編で", FONT("SemiBold", 66), fill=(255, 255, 255, a), shadow=230)
-            soft_text(lay, (W / 2, 1210), "チャンネルの動画一覧からどうぞ", FONT("Regular", 38), fill=(225, 225, 225, a), shadow=230)
+            soft_text(lay, (W / 2, 1120), "Watch the full story" if EN else "続きは本編で", FONT("SemiBold", 66), fill=(255, 255, 255, a), shadow=230)
+            soft_text(lay, (W / 2, 1210), "on our channel" if EN else "チャンネルの動画一覧からどうぞ", FONT("Regular", 38), fill=(225, 225, 225, a), shadow=230)
             if TR(ep, "_on"):
                 soft_text(lay, (W / 2, 1275), "Watch the full story on our channel", FONT("Regular", 36), fill=(225, 225, 225, a), shadow=230)
     return lay
@@ -476,14 +534,18 @@ def build(ep_path, out):
     if os.path.exists(_enp) and os.path.exists(_fp):   # 英訳（story/en/sNNN.json）を各行に付ける。ショートは本編の同じ語りの行から
         _en = json.load(open(_enp, encoding="utf-8")).get("lines", [])
         _fl = json.load(open(_fp, encoding="utf-8"))["lines"]
-        ep["_screen"] = json.load(open(_enp, encoding="utf-8")).get("screen", {})   # 題名・章・場所・写真の説明などの英訳
+        ep["_screen"] = json.load(open(_enp, encoding="utf-8")).get("screen", {})
+        ep["_enfile"] = json.load(open(_enp, encoding="utf-8"))   # 題名・章・場所・写真の説明などの英訳
         if len(_en) == len(_fl):
             _map = {l["say"]: t for l, t in zip(_fl, _en)}
             for _l in lines:
                 if _l["say"] in _map:
                     _l.setdefault("en", _map[_l["say"]])
-    sid = None if os.environ.get("FAKE_TTS") else speaker_id()
-    audios = synth_all(lines, sid, os.path.join(os.path.dirname(out) or ".", "qa_" + os.path.basename(out)[:-4]))
+    if EN:
+        to_english(ep, lines)
+        audios = synth_en(lines)
+    sid = None if (EN or os.environ.get("FAKE_TTS")) else speaker_id()
+    if not EN: audios = synth_all(lines, sid, os.path.join(os.path.dirname(out) or ".", "qa_" + os.path.basename(out)[:-4]))
     # 1) 時間割り
     t = 1.5
     segs, voice = [], []
@@ -525,7 +587,7 @@ def build(ep_path, out):
     for st, a in voice:
         i = int(st * SR)
         vtrack[i:i + len(a)] += a
-    vtrack = ff_filter(vtrack[:n], FILM_VOICE)[:n] if not os.environ.get("FAKE_TTS") else vtrack[:n]
+    vtrack = ff_filter(vtrack[:n], EN_CHAIN if EN else FILM_VOICE)[:n] if not os.environ.get("FAKE_TTS") else vtrack[:n]
     qa_dir = os.path.join(os.path.dirname(out) or ".", "qa_" + os.path.basename(out)[:-4])
     if os.path.isdir(qa_dir):                    # 声だけの音（ノイズ検査用）
         write_wav(os.path.join(qa_dir, "voice.wav"), vtrack)
@@ -534,7 +596,7 @@ def build(ep_path, out):
     for c in cues:
         if "from_chapter" in c:
             li = next((i for i, l in enumerate(lines) if (c["from_chapter"] == "" and i == 0) or
-                       (c["from_chapter"] and l.get("chapter", "").startswith(c["from_chapter"] + "|"))), None)
+                       (c["from_chapter"] and l.get("_chap_jp", l.get("chapter", "")).startswith(c["from_chapter"] + "|"))), None)
             if li is None:
                 continue
             tt = 0.0 if li == 0 else lines[li]["_t"][0] - (6.5 if c["from_chapter"] else 0)
@@ -690,7 +752,7 @@ def build(ep_path, out):
             kind = "card"                       # 冒頭の左下表示
             u = tt - ln.get("_place_t", 0)
             ck = max(0.0, min(1.0, u / 1.0, (6.0 - u) / 1.0))
-        note = "映像はイメージです" if (li <= ep.get("title_after", -1) and not seg) else ""
+        note = ("Footage is illustrative" if EN else "映像はイメージです") if (li <= ep.get("title_after", -1) and not seg) else ""
         hook_a = 0.0
         if short and tt < HOOK_T:
             hook_a = 1.0 if tt < HOOK_T - 0.5 else (HOOK_T - tt) / 0.5
@@ -736,6 +798,14 @@ def build(ep_path, out):
             "※実写映像はイメージです（当時の実際の映像ではありません）。当時の写真には画面右上に説明を入れています。\n\n"
             f"【音楽】\n{music_cred}\n\n【ナレーション】\nAivisSpeech：阿井田 茂\n\n{ep.get('hashtags', '')}")
     meta = {"title": f"{ep['title']}【{ep['series']}】", "description": desc, "duration": total, "chapters": chap}
+    if EN:
+        chap = ["0:00 Intro"] + [f"{ts(s['t0'])} {lines[s['line']]['chapter'].split('|')[0]}: {lines[s['line']]['chapter'].split('|')[1]}" for s in segs if s["kind"] == "card"]
+        src = "\n".join(f"- {ep['sources'][s]['name']}\n  {ep['sources'][s]['url']}" for s in used if s in ep["sources"])
+        desc = (f"{ep['title']}\n{ep.get('tagline_en', '')}\n\nCHAPTERS\n" + "\n".join(chap) +
+                f"\n\nSOURCES\n{src}\n\nFOOTAGE\nLive-action footage: Pixabay (Pixabay Content License)\nHistorical photos: Wikimedia Commons (public domain)\n"
+                "Live-action footage is illustrative, not actual footage from the time. Historical photos are captioned at the top right.\n\n"
+                f"MUSIC\n{music_cred}\n\nNARRATION\nKokoro TTS (Apache-2.0)\n\n#truestory #history #heartbreaking")
+        meta = {"title": f"{ep['title']} | Heartbreaking True Stories", "description": desc, "duration": total, "chapters": chap}
     if short:
         meta["cover_ms"] = 1000                   # インスタの表紙：題名が出ている1.0秒のコマ
     json.dump(meta, open(out[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
