@@ -2025,5 +2025,24 @@
   "series": "世界の泣ける実話",
   "title": "49年前に救われた子どもたちが、客席で立ち上がった #shorts",
   "status": "scheduled"
+ },
+ {
+  "post_id": "6b34b8f5131484acae63e128",
+  "id": "s008_teaser2",
+  "series": "世界の泣ける実話",
+  "service": "instagram",
+  "due": "2026-12-31T18:30:00+09:00",
+  "title": "列車の窓ごしに、母が手渡した腕時計 #shorts",
+  "gags": []
+ },
+ {
+  "id": "s008_teaser2",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "DliD2nNJpCM",
+  "due": "2026-12-31T18:30:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "列車の窓ごしに、母が手渡した腕時計 #shorts",
+  "status": "scheduled"
  }
 ]
