@@ -210,6 +210,14 @@ def spaced(t):
     return " ".join(t)
 
 
+def fit(txt, weight, size, maxw):
+    """題名が画面からはみ出さない大きさにする（2026-12-30 s008：縦の題名「ニコラス・ウィントン」が切れた）"""
+    f = FONT(weight, size)
+    while size > 40 and f.getlength(txt) > maxw:
+        size -= 4; f = FONT(weight, size)
+    return f
+
+
 def layer(ep, ln, sub, card_k, kind, W=None, H=None, note=""):
     W, H = W or globals()["W"], H or globals()["H"]
     if H > W:
@@ -247,7 +255,7 @@ def layer(ep, ln, sub, card_k, kind, W=None, H=None, note=""):
             soft_text(lay, (110, H - BAR - 70), place, FONT("Regular", 40), fill=(240, 240, 240, a), anchor="lm", shadow=230)
     if kind == "title" and card_k > 0:
         a = int(255 * card_k)
-        soft_text(lay, (W / 2, H / 2 - 40), spaced(ep["film_title"]), FONT("SemiBold", 118), fill=(255, 255, 255, a))
+        soft_text(lay, (W / 2, H / 2 - 40), spaced(ep["film_title"]), fit(spaced(ep["film_title"]), "SemiBold", 118, W * 0.9), fill=(255, 255, 255, a))
         soft_text(lay, (W / 2, H / 2 + 72), ep["film_subtitle"], FONT("Regular", 36), fill=(235, 225, 200, a))
         soft_text(lay, (W / 2, H - BAR / 2), spaced(ep["series"]), FONT("Regular", 26), fill=(190, 190, 190, a), shadow=0)
     if kind == "credits":
@@ -310,7 +318,7 @@ def layer_v(ep, ln, sub, card_k, kind, W, H):
         soft_text(lay, (W / 2, 1060), place, FONT("Regular", 44), fill=(240, 240, 240, int(255 * card_k)), shadow=220)
     if kind in ("title", "end") and card_k > 0:
         a = int(255 * card_k)
-        soft_text(lay, (W / 2, 820), spaced(ep["film_title"]), FONT("SemiBold", 104), fill=(255, 255, 255, a), shadow=230)
+        soft_text(lay, (W / 2, 820), spaced(ep["film_title"]), fit(spaced(ep["film_title"]), "SemiBold", 104, W * 0.9), fill=(255, 255, 255, a), shadow=230)
         soft_text(lay, (W / 2, 935), ep["film_subtitle"], FONT("Regular", 40), fill=(244, 215, 150, a), shadow=230)
         if kind == "end":
             soft_text(lay, (W / 2, 1120), "続きは本編で", FONT("SemiBold", 66), fill=(255, 255, 255, a), shadow=230)
