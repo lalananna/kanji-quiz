@@ -81,8 +81,13 @@ jobs:
           open("/tmp/ep", "w").write(name)
           PY
           test -f /tmp/ep && python3 tools/yt_api.py meta "$(cat /tmp/ep)" || true
+          # 英語字幕（story/en/<話>.json があるとき）。時間は自動チェックの qa ブランチから
+          if test -f /tmp/ep && test -f "story/en/$(cat /tmp/ep).json"; then
+            e=$(cat /tmp/ep); mkdir -p story/timing
+            git fetch -q origin "qa-${e}_film" && git show "origin/qa-${e}_film:timing.json" > "story/timing/$e.json" && python3 tools/yt_api.py captions 1 || true
+          fi
       - name: 記録
         if: ${{ always() }}
         run: |
           git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add postlog.json story/yt_meta.json story/yt_desc_orig; git commit -m "本編を YouTube に予約" && git pull --rebase && git push || true
+          git add postlog.json story/yt_meta.json story/yt_desc_orig story/en story/timing; git commit -m "本編を YouTube に予約" && git pull --rebase && git push || true

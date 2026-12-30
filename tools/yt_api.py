@@ -229,8 +229,14 @@ def meta(only=""):
         while len(",".join(tags)) > 450:
             tags.pop()
         new = {"title": f["title"][:100], "description": desc, "categoryId": sn.get("categoryId", "27"), "tags": tags,
-               "defaultLanguage": sn.get("defaultLanguage", "ja"), "defaultAudioLanguage": sn.get("defaultAudioLanguage", "ja")}
-        u = api("PUT", "https://www.googleapis.com/youtube/v3/videos?part=snippet", token=tok, body={"id": f["id"], "snippet": new})
+               "defaultLanguage": "ja", "defaultAudioLanguage": sn.get("defaultAudioLanguage", "ja")}
+        body, part = {"id": f["id"], "snippet": new}, "snippet"
+        enp = f"story/en/{f['ep']}.json"
+        if os.path.exists(enp):                   # 英語の題名・説明（英語の画面・英語の検索で出る）2026-12-30
+            body["localizations"] = {"en": {"title": json.load(open(enp, encoding="utf-8"))["title"][:100],
+                                            "description": en_desc(f, enp, open(orig, encoding="utf-8").read(), series)}}
+            part = "snippet,localizations"
+        u = api("PUT", f"https://www.googleapis.com/youtube/v3/videos?part={part}", token=tok, body=body)
         print(f["ep"], "題名と説明:", "OK" if u.get("id") else u, flush=True)
         th = f"story/thumb/{f['ep']}_long.jpg"
         if os.path.exists(th):
@@ -286,5 +292,62 @@ def demand(n="20"):
     print("予定表を需要順に並べ直しました。次の5件:", [t["topic"][:20] for t in plan["next"][len(busy):len(busy) + 5]])
 
 
+def en_desc(f, enp, orig, series):
+    """英語の説明欄：英語の要約・問いかけ・次の1本・再生リスト・チャプター・資料・映像と音楽の表記（音楽の CC BY 表記は原文のまま）"""
+    import re
+    en = json.load(open(enp, encoding="utf-8"))
+    times = re.findall(r"^(\d+:\d\d) ", orig, re.M)
+    chap = "\n".join(f"{t} {c}" for t, c in zip(times, en.get("chapters", [])))
+    src = orig.split("【参考にした資料】")[1].split("【映像】")[0].strip() if "【参考にした資料】" in orig else ""
+    music = orig.split("【音楽】")[1].split("【")[0].strip() if "【音楽】" in orig else ""
+    return (f"{en['head']}\n\n{en['question']}\n\n▶ Watch next: {en['next_reason']}\nhttps://youtu.be/{f['next'][0]}\n\n"
+            f"▶ Playlist: Heartbreaking True Stories\nhttps://www.youtube.com/playlist?list={series}\n\n"
+            f"Chapters\n{chap}\n\nSources\n{src}\n\nFootage: Pixabay (Pixabay Content License) / Wikimedia Commons (public domain). "
+            f"Live-action footage is illustrative, not actual footage of the events.\n\nMusic\n{music}\n\n"
+            "Narration: AivisSpeech (Japanese). English subtitles available.")[:4900]
+
+
+def _srt_time(x):
+    ms = int(round(x * 1000)); h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); s_, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s_:02d},{ms:03d}"
+
+
+def captions(n="3"):
+    """英語字幕をまだ付けていない本編に付ける（1本 400 単位なので n 本ずつ）。時間は story/timing/<話>.json（作った時の各行の声の位置）"""
+    cfg = json.load(open("story/yt_meta.json", encoding="utf-8"))
+    donep = "story/en/captions_done.json"
+    done = json.load(open(donep)) if os.path.exists(donep) else []
+    tok = access_token(); k = 0
+    for f in cfg["films"]:
+        enp, tp = f"story/en/{f['ep']}.json", f"story/timing/{f['ep']}.json"
+        if f["id"] in done or not os.path.exists(enp) or not os.path.exists(tp):
+            continue
+        if k >= int(n):
+            break
+        en = json.load(open(enp, encoding="utf-8"))["lines"]
+        T = [l for l in json.load(open(tp, encoding="utf-8"))["lines"] if "v" in l]
+        if len(T) != len(en):
+            print(f["ep"], "字幕の行数が合わない", len(T), len(en)); continue
+        cues = []
+        for i, (l, txt) in enumerate(zip(T, en)):
+            a, b = l["v"]
+            nxt = T[i + 1]["v"][0] if i + 1 < len(T) else b + 1.5
+            b = min(max(b + 0.4, a + 1.2), nxt - 0.05)
+            cues.append(f"{i + 1}\n{_srt_time(a)} --> {_srt_time(b)}\n{txt}\n")
+        srt = "\n".join(cues).encode("utf-8")
+        bnd = "kqcapbnd"
+        meta_ = json.dumps({"snippet": {"videoId": f["id"], "language": "en", "name": "English", "isDraft": False}}).encode()
+        body = (f"--{bnd}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n".encode() + meta_ +
+                f"\r\n--{bnd}\r\nContent-Type: application/octet-stream\r\n\r\n".encode() + srt + f"\r\n--{bnd}--".encode())
+        r = api("POST", "https://www.googleapis.com/upload/youtube/v3/captions?part=snippet&uploadType=multipart", token=tok,
+                raw=body, ctype=f"multipart/related; boundary={bnd}")
+        print(f["ep"], "英語字幕:", "OK" if r.get("id") else r, flush=True)
+        if r.get("id"):
+            done.append(f["id"]); k += 1
+        elif r.get("_error") == 403 and "quota" in r.get("_body", ""):
+            break
+    json.dump(done, open(donep, "w"), ensure_ascii=False, indent=1)
+
+
 if __name__ == "__main__":
-    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "20")}[sys.argv[1]]()
+    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "10"), "captions": lambda: captions(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "3")}[sys.argv[1]]()

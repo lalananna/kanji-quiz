@@ -1,11 +1,11 @@
 name: YouTube に直接投稿（Buffer を通さない）
 on:
   schedule:
-    - cron: "23 8 * * *"   # 毎日 17:23（日本時間）＝YouTube の1日の上限が戻った直後に、題材の需要を20件ずつ調べる
+    - cron: "23 8 * * *"   # 毎日 17:23（日本時間）＝YouTube の1日の上限が戻った直後に、題材の需要を10件と、英語字幕を3本ずつ
   workflow_dispatch:
     inputs:
       do:
-        description: "auth（最初の1回の認可）または upload"
+        description: "upload／stats／demand／meta／captions／daily（auth は最初の1回の認可）"
         default: "upload"
       file:
         description: "docs/videos/edo_epNNN.mp4（upload のとき）"
@@ -23,15 +23,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install cryptography pillow numpy opencv-python-headless >/dev/null
+      - name: 作った時の各行の時間（英語字幕用）を集める
+        run: |
+          mkdir -p story/timing
+          for b in $(git ls-remote --heads origin 'qa-s*_film' | sed 's#.*refs/heads/##'); do
+            e=${b#qa-}; e=${e%_film}
+            git fetch -q origin "$b" && git show "origin/$b:timing.json" > "story/timing/$e.json" 2>/dev/null || rm -f "story/timing/$e.json"
+          done
+          ls story/timing
       - env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           ANIME_KEY: ${{ secrets.ANIME_KEY }}
         run: |
-          if [ "${{ inputs.do || 'demand' }}" = "auth" ]; then python3 tools/yt_api.py auth; elif [ "${{ inputs.do || 'demand' }}" = "auth_start" ]; then python3 tools/yt_api.py auth_start; elif [ "${{ inputs.do || 'demand' }}" = "auth_finish" ]; then python3 tools/yt_api.py auth_finish; elif [ "${{ inputs.do || 'demand' }}" = "stats" ]; then python3 tools/yt_api.py stats; elif [ "${{ inputs.do || 'demand' }}" = "demand" ]; then python3 tools/yt_api.py demand "${{ inputs.file }}"; elif [ "${{ inputs.do || 'demand' }}" = "meta" ]; then python3 tools/yt_api.py meta "${{ inputs.file }}"; else python3 tools/yt_api.py upload "${{ inputs.file }}" "${{ inputs.at }}"; fi
+          if [ "${{ inputs.do || 'daily' }}" = "auth" ]; then python3 tools/yt_api.py auth; elif [ "${{ inputs.do || 'daily' }}" = "auth_start" ]; then python3 tools/yt_api.py auth_start; elif [ "${{ inputs.do || 'daily' }}" = "auth_finish" ]; then python3 tools/yt_api.py auth_finish; elif [ "${{ inputs.do || 'daily' }}" = "stats" ]; then python3 tools/yt_api.py stats; elif [ "${{ inputs.do || 'daily' }}" = "demand" ]; then python3 tools/yt_api.py demand "${{ inputs.file }}"; elif [ "${{ inputs.do || 'daily' }}" = "meta" ]; then python3 tools/yt_api.py meta "${{ inputs.file }}"; elif [ "${{ inputs.do || 'daily' }}" = "captions" ]; then python3 tools/yt_api.py captions "${{ inputs.file }}"; elif [ "${{ inputs.do || 'daily' }}" = "daily" ]; then python3 tools/yt_api.py demand 10; python3 tools/yt_api.py captions 3; else python3 tools/yt_api.py upload "${{ inputs.file }}" "${{ inputs.at }}"; fi
       - name: 記録
         if: ${{ always() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add secrets_enc postlog.json story/yt_desc_orig story/demand.json story/plan.json 2>/dev/null; git commit -m "YouTube 直接投稿の記録" && git pull --rebase && git push || true
+          git add secrets_enc postlog.json story/yt_desc_orig story/demand.json story/plan.json story/en story/timing 2>/dev/null; git commit -m "YouTube 直接投稿の記録" && git pull --rebase && git push || true
