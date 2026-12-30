@@ -33,7 +33,7 @@ def music(dur):
 def mix(parts, name):
     gap = np.zeros(int(0.9 * SR), np.float32)
     v = np.concatenate(sum([[ff(p, CHAIN), gap] for p in parts], [np.zeros(int(1.2 * SR), np.float32)]))
-    m = music(len(v) / SR) * 0.10
+    m = music(len(v) / SR + 0.1)[: len(v)] * 0.10
     y = v * 0.9 + m
     y = ff(y, "loudnorm=I=-16:TP=-1.5:LRA=11")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-b:a", "160k",
