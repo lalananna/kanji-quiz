@@ -344,7 +344,7 @@ def captions(n="3"):
         print(f["ep"], "英語字幕:", "OK" if r.get("id") else r, flush=True)
         if r.get("id"):
             done.append(f["id"]); k += 1
-        elif r.get("_error") == 403 and "quota" in r.get("_body", ""):
+        elif r.get("_error") == 403:   # 上限、または字幕を上げる許可（youtube.force-ssl）が無い
             break
     json.dump(done, open(donep, "w"), ensure_ascii=False, indent=1)
 

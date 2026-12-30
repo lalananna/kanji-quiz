@@ -1,7 +1,7 @@
 name: YouTube に直接投稿（Buffer を通さない）
 on:
   schedule:
-    - cron: "23 8 * * *"   # 毎日 17:23（日本時間）＝YouTube の1日の上限が戻った直後に、題材の需要を10件と、英語字幕を3本ずつ
+    - cron: "23 8 * * *"   # 毎日 17:23（日本時間）＝YouTube の1日の上限が戻った直後に、英語の題名・説明の付け足しと、題材の需要を10件
   workflow_dispatch:
     inputs:
       do:
@@ -36,7 +36,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           ANIME_KEY: ${{ secrets.ANIME_KEY }}
         run: |
-          if [ "${{ inputs.do || 'daily' }}" = "auth" ]; then python3 tools/yt_api.py auth; elif [ "${{ inputs.do || 'daily' }}" = "auth_start" ]; then python3 tools/yt_api.py auth_start; elif [ "${{ inputs.do || 'daily' }}" = "auth_finish" ]; then python3 tools/yt_api.py auth_finish; elif [ "${{ inputs.do || 'daily' }}" = "stats" ]; then python3 tools/yt_api.py stats; elif [ "${{ inputs.do || 'daily' }}" = "demand" ]; then python3 tools/yt_api.py demand "${{ inputs.file }}"; elif [ "${{ inputs.do || 'daily' }}" = "meta" ]; then python3 tools/yt_api.py meta "${{ inputs.file }}"; elif [ "${{ inputs.do || 'daily' }}" = "meta_en" ]; then python3 tools/yt_api.py meta_en; elif [ "${{ inputs.do || 'daily' }}" = "captions" ]; then python3 tools/yt_api.py captions "${{ inputs.file }}"; elif [ "${{ inputs.do || 'daily' }}" = "daily" ]; then python3 tools/yt_api.py meta_en; python3 tools/yt_api.py demand 10; python3 tools/yt_api.py captions 3; else python3 tools/yt_api.py upload "${{ inputs.file }}" "${{ inputs.at }}"; fi
+          if [ "${{ inputs.do || 'daily' }}" = "auth" ]; then python3 tools/yt_api.py auth; elif [ "${{ inputs.do || 'daily' }}" = "auth_start" ]; then python3 tools/yt_api.py auth_start; elif [ "${{ inputs.do || 'daily' }}" = "auth_finish" ]; then python3 tools/yt_api.py auth_finish; elif [ "${{ inputs.do || 'daily' }}" = "stats" ]; then python3 tools/yt_api.py stats; elif [ "${{ inputs.do || 'daily' }}" = "demand" ]; then python3 tools/yt_api.py demand "${{ inputs.file }}"; elif [ "${{ inputs.do || 'daily' }}" = "meta" ]; then python3 tools/yt_api.py meta "${{ inputs.file }}"; elif [ "${{ inputs.do || 'daily' }}" = "meta_en" ]; then python3 tools/yt_api.py meta_en; elif [ "${{ inputs.do || 'daily' }}" = "captions" ]; then python3 tools/yt_api.py captions "${{ inputs.file }}"; elif [ "${{ inputs.do || 'daily' }}" = "daily" ]; then python3 tools/yt_api.py meta_en; python3 tools/yt_api.py demand 10; else python3 tools/yt_api.py upload "${{ inputs.file }}" "${{ inputs.at }}"; fi
       - name: 記録
         if: ${{ always() }}
         run: |
