@@ -1,0 +1,10 @@
+{
+ "bg": "story/footage/wm/wm_Praha_hlavn_n_dra_old_station_dome_jpg.jpg",
+ "bg_center": [0.5, 0.35],
+ "bg_bright": 0.38,
+ "bg_color": 0.6,
+ "photos": [
+  {"file": "story/footage/wm/wm_Nicholas_Winton_1909_2015_in_1938_by_the_Associated_Press_jp.jpg", "w": 620, "pos": [640, 30], "fade": [90, 20, 20, 110], "sepia": true}
+ ],
+ "title": "あの日の子どもたち"
+}
