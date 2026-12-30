@@ -147,6 +147,20 @@ def upload(mp4, when_s):
     json.dump(log, open("postlog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def when(vid, when_s):
+    """予約済みの動画の公開日時を変える（日本時間）"""
+    tok = access_token()
+    t = dt.datetime.fromisoformat(when_s).replace(tzinfo=JST).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    r = api("PUT", "https://www.googleapis.com/youtube/v3/videos?part=status", token=tok,
+            body={"id": vid, "status": {"privacyStatus": "private", "publishAt": t, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True}})
+    print("公開日時を変更", vid, r.get("status", {}).get("publishAt") or r, flush=True)
+    log = json.load(open("postlog.json", encoding="utf-8"))
+    for x in log:
+        if x.get("video_id") == vid:
+            x["due"] = dt.datetime.fromisoformat(when_s).replace(tzinfo=JST).isoformat()
+    json.dump(log, open("postlog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def stats():
     """自分のチャンネルの最近の動画の数字（再生・高評価・コメント・長さ・公開状態）を出す（読むだけ）"""
     tok = access_token()
@@ -361,4 +375,4 @@ def meta_en():
 
 
 if __name__ == "__main__":
-    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "10"), "meta_en": meta_en, "captions": lambda: captions(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "3")}[sys.argv[1]]()
+    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "10"), "meta_en": meta_en, "when": lambda: when(sys.argv[2], sys.argv[3]), "captions": lambda: captions(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "3")}[sys.argv[1]]()
