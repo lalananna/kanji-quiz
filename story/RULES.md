@@ -92,3 +92,4 @@
 - [auto] |promise（最初の3行以内）、|tease（章末）、|next と |ask（最後）、yt 設定が揃っていること（qa_film.py）
 - [auto] 最後の黒い余韻は使わない（qa_film.py）
 - [review] 題名とサムネで同じ言葉を繰り返さない。中身とずれた釣りにしない（約束は冒頭5秒で回収）
+- [auto] 英語字幕を日本語字幕の下に焼き込む。story/en/sNNN.json の lines が台本と同じ行数であること（qa_film.py が警告）（2026-12-30）
