@@ -63,11 +63,11 @@ def main():
             F(i, "声の年号はひらがなにしない（数字のまま。声が高く跳ねる）")
         # 幅（実際の改行と同じ処理で測る）
         if short:
-            rws = sub.split("\n") if "\n" in sub else M.wrap(d, sub, font, maxw)
+            rws, vf = M.v_sub(d, sub)          # 右のボタンに重ならない幅（make_story_film.V_MAXW）
             for r in rws:
-                w = d.textlength(r, font=font)
-                if w > maxw:
-                    F(i, f"縦の字幕がはみ出す（{w:.0f}px > {maxw}px）: {r}")
+                w = d.textlength(r, font=vf)
+                if w > M.V_MAXW:
+                    F(i, f"縦の字幕がボタンに重なる（{vf.size}pxの字でも {w:.0f}px > {M.V_MAXW}px）。改行か言い換え: {r}")
                 if len(r) == 1:
                     F(i, f"縦の字幕に1文字だけの行: {r}")
                 if r[:1] in "がにをはのとへでも" and len(r) > 1 and r[:2] not in ("日本", "二人"):

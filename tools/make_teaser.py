@@ -11,20 +11,21 @@ W = lambda s: d.textlength(s, font=font)
 PART = "をにはがでとのへもや"
 
 def vbreak(sub):
+    # 800px（58pxの字で）：縦の安全な幅 700px に、字を約51pxまで小さくすれば収まる（右のボタンに重ならない 2026-12-30）
     out = []
     for seg in sub.replace("\n", "　").split("　"):
         seg = seg.strip()
-        while seg and W(seg) > 900:
+        while seg and W(seg) > 800:
             # 真ん中に近い助詞の後で切る（1文字だけの行・助詞で始まる行を作らない）
             cands = [i + 1 for i, ch in enumerate(seg[:-2]) if ch in PART and i >= 2]
-            cands = [i for i in cands if W(seg[:i]) <= 900] or [len(seg) // 2]
+            cands = [i for i in cands if W(seg[:i]) <= 800] or [len(seg) // 2]
             i = min(cands, key=lambda i: abs(W(seg[:i]) - W(seg) / 2))
             out.append(seg[:i]); seg = seg[i:]
         if seg: out.append(seg)
     # 短すぎる行は前とつなぐ
     res = []
     for r in out:
-        if res and (len(r) <= 3 or len(res[-1]) <= 3) and W(res[-1] + r) <= 900:
+        if res and (len(r) <= 3 or len(res[-1]) <= 3) and W(res[-1] + r) <= 800:
             res[-1] += r
         else:
             res.append(r)

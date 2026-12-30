@@ -244,6 +244,22 @@ def soft_text(lay, xy, txt, font, fill=(255, 255, 255, 255), anchor="mm", shadow
     ImageDraw.Draw(lay).text(xy, txt, font=font, fill=fill, anchor=anchor)
 
 
+# 縦（ショート）の文字の安全な範囲：右側はアプリのボタン（高く評価・コメント・保存・共有）、
+# 縦長のスマホでは左右も約100pxずつ切れる。文字は x=130〜830 に収める（2026-12-30 持ち主の指摘：英語ショートで字幕とボタンが重なった）
+V_CX, V_MAXW = 480, 700
+
+
+def v_sub(d, sub):
+    """縦の字幕の行と文字の大きさ。日本語ははみ出すときまず文字を小さく（58→44）"""
+    size = 50 if EN else 58
+    base = sub.split("\n") if "\n" in sub else wrap(d, sub, FONT("SemiBold", size), V_MAXW if EN else 960)
+    if EN:
+        return base, FONT("SemiBold", size)
+    while size > 44 and any(d.textlength(r, font=FONT("SemiBold", size)) > V_MAXW for r in base):
+        size -= 2
+    return base, FONT("SemiBold", size)
+
+
 def wrap(d, txt, font, maxw):
     if EN:
         return wrap_en(d, txt, font, maxw)
@@ -383,9 +399,9 @@ def label_layer(text, W=None, H=None, en=""):
     W, H = W or globals()["W"], H or globals()["H"]
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if H > W:
-        soft_text(lay, (W / 2, 300), text, FONT("Regular", 34), fill=(225, 215, 195, 255), shadow=180)
+        soft_text(lay, (V_CX, 300), text, fit(text, "Regular", 34, V_MAXW), fill=(225, 215, 195, 255), shadow=180)
         if en:
-            soft_text(lay, (W / 2, 344), en, fit_en(en, 28, W * 0.9), fill=(210, 205, 190, 255), shadow=180)
+            soft_text(lay, (V_CX, 344), en, fit_en(en, 28, V_MAXW), fill=(210, 205, 190, 255), shadow=180)
         return lay
     if en:                                       # 写真の説明：日本語の下に英語
         soft_text(lay, (W - 60, BAR / 2 - 16), text, FONT("Regular", 26), fill=(205, 195, 175, 255), anchor="rm", shadow=0)
@@ -404,19 +420,19 @@ def hook_layer(ep, a, W, H):
     lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(50)))
     rows = [r for r in ep["title"].replace("！", "！、").split("、") if r] if "、" in ep["title"] else [ep["title"]]
     if EN:
-        rows = wrap_en(d, ep["title"], FONT("SemiBold", 72), 960)
+        rows = wrap_en(d, ep["title"], FONT("SemiBold", 72), V_MAXW)
     size = 72 if EN else 84
-    while any(d.textlength(r, font=FONT("SemiBold", size)) > 980 for r in rows) and size > 50:
+    while any(d.textlength(r, font=FONT("SemiBold", size)) > V_MAXW for r in rows) and size > 50:
         size -= 2
     y0 = 665 - (len(rows) - 1) * (size + 26) / 2
     for i, r in enumerate(rows):
-        soft_text(lay, (W / 2, y0 + i * (size + 26)), r, FONT("SemiBold", size),
+        soft_text(lay, (V_CX, y0 + i * (size + 26)), r, FONT("SemiBold", size),
                   fill=(255, 236, 190, int(255 * a)) if i == len(rows) - 1 else (255, 255, 255, int(255 * a)), shadow=240)
     et = TR(ep, ep["title"])
     if et:                                       # 英語の題名（日本語の下）
-        fe = FONT("Regular", 40); er = wrap_en(d, et, fe, 960)
+        fe = FONT("Regular", 40); er = wrap_en(d, et, fe, V_MAXW)
         for i, r in enumerate(er):
-            soft_text(lay, (W / 2, y0 + len(rows) * (size + 26) + 10 + i * 52), r, fe, fill=(235, 230, 215, int(255 * a)), shadow=240)
+            soft_text(lay, (V_CX, y0 + len(rows) * (size + 26) + 10 + i * 52), r, fe, fill=(235, 230, 215, int(255 * a)), shadow=240)
     return lay
 
 
@@ -427,39 +443,40 @@ def layer_v(ep, ln, sub, card_k, kind, W, H, en=""):
     soft_text(lay, (W / 2, 190), "A TRUE STORY" if EN else spaced("本当にあった物語") + ("　A TRUE STORY" if TR(ep, "_on") else ""), FONT("Medium", 34), fill=(235, 225, 205, 255), shadow=200)
     soft_text(lay, (W / 2, 245), "Footage is illustrative" if EN else "映像はイメージです" + ("　Footage is illustrative" if TR(ep, "_on") else ""), FONT("Regular", 26), fill=(200, 200, 200, 255), shadow=200)
     if sub:
-        f = FONT("SemiBold", 50 if EN else 58)
+        base, f = v_sub(d, sub)
         rows = []
-        for r in (sub.split("\n") if "\n" in sub else wrap(d, sub, f, 960)):          # まだ長い行は、さらに半分に
-            while d.textlength(r, font=f) > 960:
+        for r in base:                          # 小さくしても長い行は、さらに半分に
+            while d.textlength(r, font=f) > V_MAXW:
                 cut = next((i for i in range(len(r) // 2, len(r)) if r[i - 1] in "　」、"), len(r) // 2)
                 rows.append(r[:cut].rstrip("　")); r = r[cut:].lstrip("　")
             rows.append(r)
+        lh = round(f.size * 1.45)
         fe = FONT("Regular", 36)
-        erows = wrap_en(d, en, fe, 960) if en else []
-        top, bot = 1240 - 70, 1240 + (len(rows) - 1) * 84 + 70 + len(erows) * 48
+        erows = wrap_en(d, en, fe, V_MAXW) if en else []
+        top, bot = 1240 - 70, 1240 + (len(rows) - 1) * lh + 70 + len(erows) * 48
         band = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(band).rectangle([0, top, W, bot], fill=(0, 0, 0, 120))
         lay.alpha_composite(band.filter(ImageFilter.GaussianBlur(40)))
         for i, t in enumerate(rows):
-            soft_text(lay, (W / 2, 1240 + i * 84), t, f, shadow=230)
+            soft_text(lay, (V_CX, 1240 + i * lh), t, f, shadow=230)
         for i, t in enumerate(erows):           # 英語字幕（日本語の下）
-            soft_text(lay, (W / 2, 1240 + (len(rows) - 1) * 84 + 70 + i * 48), t, fe, fill=(225, 225, 225, 255), shadow=230)
+            soft_text(lay, (V_CX, 1240 + (len(rows) - 1) * lh + 70 + i * 48), t, fe, fill=(225, 225, 225, 255), shadow=230)
     if kind == "card" and card_k > 0:
         place = (ln["chapter"].split("|") + ["", "", ""])[2]
-        soft_text(lay, (W / 2, 1060), place, FONT("Regular", 44), fill=(240, 240, 240, int(255 * card_k)), shadow=220)
+        soft_text(lay, (V_CX, 1060), place, fit(place, "Regular", 44, V_MAXW), fill=(240, 240, 240, int(255 * card_k)), shadow=220)
         if TR(ep, place):
-            soft_text(lay, (W / 2, 1112), TR(ep, place), FONT("Regular", 34), fill=(220, 220, 220, int(255 * card_k)), shadow=220)
+            soft_text(lay, (V_CX, 1112), TR(ep, place), fit_en(TR(ep, place), 34, V_MAXW), fill=(220, 220, 220, int(255 * card_k)), shadow=220)
     if kind in ("title", "end") and card_k > 0:
         a = int(255 * card_k)
-        soft_text(lay, (W / 2, 820), spaced(ep["film_title"]), fit(spaced(ep["film_title"]), "SemiBold", 104, W * 0.9), fill=(255, 255, 255, a), shadow=230)
-        soft_text(lay, (W / 2, 935), ep["film_subtitle"], FONT("Regular", 40), fill=(244, 215, 150, a), shadow=230)
+        soft_text(lay, (V_CX, 820), spaced(ep["film_title"]), fit(spaced(ep["film_title"]), "SemiBold", 104, V_MAXW), fill=(255, 255, 255, a), shadow=230)
+        soft_text(lay, (V_CX, 935), ep["film_subtitle"], fit(ep["film_subtitle"], "Regular", 40, V_MAXW), fill=(244, 215, 150, a), shadow=230)
         if TR(ep, ep["film_title"]):
-            soft_text(lay, (W / 2, 995), TR(ep, ep["film_title"]), fit_en(TR(ep, ep["film_title"]), 36, W * 0.9), fill=(225, 220, 205, a), shadow=230)
+            soft_text(lay, (V_CX, 995), TR(ep, ep["film_title"]), fit_en(TR(ep, ep["film_title"]), 36, V_MAXW), fill=(225, 220, 205, a), shadow=230)
         if kind == "end":
-            soft_text(lay, (W / 2, 1120), "Watch the full story" if EN else "続きは本編で", FONT("SemiBold", 66), fill=(255, 255, 255, a), shadow=230)
-            soft_text(lay, (W / 2, 1210), "on our channel" if EN else "チャンネルの動画一覧からどうぞ", FONT("Regular", 38), fill=(225, 225, 225, a), shadow=230)
+            soft_text(lay, (V_CX, 1120), "Watch the full story" if EN else "続きは本編で", FONT("SemiBold", 66), fill=(255, 255, 255, a), shadow=230)
+            soft_text(lay, (V_CX, 1210), "on our channel" if EN else "チャンネルの動画一覧からどうぞ", FONT("Regular", 38), fill=(225, 225, 225, a), shadow=230)
             if TR(ep, "_on"):
-                soft_text(lay, (W / 2, 1275), "Watch the full story on our channel", FONT("Regular", 36), fill=(225, 225, 225, a), shadow=230)
+                soft_text(lay, (V_CX, 1275), "Watch the full story on our channel", fit_en("Watch the full story on our channel", 36, V_MAXW), fill=(225, 225, 225, a), shadow=230)
     return lay
 
 
