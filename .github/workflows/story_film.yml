@@ -36,6 +36,10 @@ jobs:
         run: |
           f="${{ inputs.ep }}"; n=$(basename "$f" .json); mkdir -p "out/qa_$n"
           python3 tools/ja_check.py "$f" "out/qa_$n"
+      - name: 英語字幕のチェック（LanguageTool・字幕の決まり）
+        run: |
+          f="${{ inputs.ep }}"; n=$(basename "$f" .json); e=story/en/${n%%_*}.json
+          if [ -f "$e" ]; then pip install -q language_tool_python && python3 tools/en_check.py "$e" "out/qa_$n"; else echo "英訳なし"; fi
       - name: 素材の置き場（前に取った映像を使い回して Pixabay の混雑を避ける）
         uses: actions/cache@v4
         with:

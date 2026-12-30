@@ -1,0 +1,24 @@
+name: 英語字幕のチェックだけ（動画は作らない）
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "英訳ファイル（空白区切り。空なら story/en の全部）"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q language_tool_python
+      - run: |
+          mkdir -p rep
+          fs="${{ inputs.files }}"; [ -z "$fs" ] && fs=$(ls story/en/s*.json)
+          for f in $fs; do n=$(basename "$f" .json); python3 tools/en_check.py "$f" "rep/$n" || true; cp rep/$n/en_report.md rep/$n.md; done
+      - run: |
+          cd rep && git init -q && git checkout -q -b en-check
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "英語字幕のチェック" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" en-check
