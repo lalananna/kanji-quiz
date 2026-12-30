@@ -1,0 +1,139 @@
+{
+ "series": "世界の泣ける実話",
+ "sources": [
+  {
+   "name": "アメリカ合衆国ホロコースト記念博物館（USHMM）Holocaust Encyclopedia",
+   "url": "https://encyclopedia.ushmm.org/content/en/article/nicholas-winton-and-the-rescue-of-children-from-czechoslovakia-1938-1939"
+  },
+  {
+   "name": "Holocaust Memorial Day Trust「Sir Nicholas Winton」",
+   "url": "https://hmd.org.uk/resource/sir-nicholas-winton/"
+  },
+  {
+   "name": "Holocaust Educational Trust「Nicholas Winton, our hero」",
+   "url": "https://www.het.org.uk/news-and-events/blog/entry/holocaust-memorial-day-2016-nicholas-winton-our-hero"
+  },
+  {
+   "name": "USC Shoah Foundation「We Remember Sir Nicholas Winton」",
+   "url": "https://sfi.usc.edu/news/2015/07/32786-we-remember-sir-nicholas-winton"
+  },
+  {
+   "name": "USC Shoah Foundation「Remembering Vera Gissing」",
+   "url": "https://sfi.usc.edu/news/2022/03/33011-remembering-vera-gissing"
+  },
+  {
+   "name": "NPR（ジョン・フィールドセンドさんの話）",
+   "url": "https://www.npr.org/transcripts/478371863"
+  },
+  {
+   "name": "AP／The Times of Israel（2015年7月2日）",
+   "url": "https://www.timesofisrael.com/wintons-rescue-of-jewish-children-revealed-after-50-years/"
+  },
+  {
+   "name": "The Irish Times（2015年7月1日）",
+   "url": "https://www.irishtimes.com/news/world/uk/sir-nicholas-winton-britain-s-schindler-dies-aged-106-1.2269899"
+  }
+ ],
+ "film_title": "ニコラス・ウィントン",
+ "film_subtitle": "立ち上がった、あの日の子どもたち",
+ "hashtags": "#ニコラスウィントン #キンダートランスポート #歴史 #実話 #感動 #世界の泣ける実話",
+ "format": "short",
+ "title": "列車の窓ごしに、母が手渡した腕時計",
+ "title_after": -1,
+ "end_shot": {
+  "px": 3639,
+  "t": 4
+ },
+ "tagline": "続きは本編「ニコラス・ウィントン」で。チャンネルの動画一覧からどうぞ。",
+ "lines": [
+  {
+   "say": "ニコラスの名簿の子どもたちは、列車でイギリスへ向かうことになった。",
+   "voice": "ニコラスの名簿の子どもたちは、列車でイギリスへ向かうことになった。",
+   "sub": "ニコラスの名簿の子どもたちは\n列車でイギリスへ\n向かうことになった",
+   "shots": [
+    {
+     "px": 188828,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "その中に、7歳と10歳の兄弟がいた。1人の名は、ハンス。",
+   "voice": "その中に、7歳と10歳の兄弟がいた。1人の名は、ハンス。",
+   "sub": "その中に\n7歳と10歳の兄弟がいた\n1人の名はハンス",
+   "shots": [
+    {
+     "px": 66704,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "出発の前、父親は2人を座らせて言った。お前たちは、長い旅に出るんだ。",
+   "voice": "出発の前、父親は2人を座らせて言った。お前たちは、長い旅に出るんだ。",
+   "sub": "出発の前、父親は\n2人を座らせて言った\nお前たちは\n長い旅に出るんだ",
+   "shots": [
+    {
+     "px": 1971,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "駅のホームで、母親は列車の窓ごしに、自分の腕時計を手渡した。",
+   "voice": "駅のホームで、母親は列車の窓ごしに、自分の腕時計を手渡した。",
+   "sub": "駅のホームで母親は\n列車の窓ごしに\n自分の腕時計を手渡した",
+   "shots": [
+    {
+     "px": 28035,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "私たちを、忘れないように。母親はそう言ったという。",
+   "voice": "私たちを、忘れないように。母親はそう言ったという。",
+   "sub": "私たちを忘れないように\n母親はそう言ったという",
+   "shots": [
+    {
+     "px": 75702,
+     "t": 1
+    }
+   ],
+   "beat": 2.0,
+   "sources": [],
+   "slow": true
+  },
+  {
+   "say": "6年後、両親から最後の手紙が届いた。続きは本編「ニコラス・ウィントン」で。",
+   "voice": "6年後、両親から最後の手紙が届いた。続きは本編「ニコラス・ウィントン」で。",
+   "sub": "6年後\n両親から最後の手紙が届いた\n続きは本編\n「ニコラス・ウィントン」で",
+   "shots": [
+    {
+     "px": 3639,
+     "t": 2
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  }
+ ],
+ "readings_ok": [
+  "時計:ド",
+  "私:",
+  "赤:セキ",
+  "一:ッ",
+  "所:ジ",
+  "日:ビ",
+  "人:ジ"
+ ],
+ "readings": {}
+}

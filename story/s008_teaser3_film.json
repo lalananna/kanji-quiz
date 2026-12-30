@@ -1,0 +1,155 @@
+{
+ "series": "世界の泣ける実話",
+ "sources": [
+  {
+   "name": "アメリカ合衆国ホロコースト記念博物館（USHMM）Holocaust Encyclopedia",
+   "url": "https://encyclopedia.ushmm.org/content/en/article/nicholas-winton-and-the-rescue-of-children-from-czechoslovakia-1938-1939"
+  },
+  {
+   "name": "Holocaust Memorial Day Trust「Sir Nicholas Winton」",
+   "url": "https://hmd.org.uk/resource/sir-nicholas-winton/"
+  },
+  {
+   "name": "Holocaust Educational Trust「Nicholas Winton, our hero」",
+   "url": "https://www.het.org.uk/news-and-events/blog/entry/holocaust-memorial-day-2016-nicholas-winton-our-hero"
+  },
+  {
+   "name": "USC Shoah Foundation「We Remember Sir Nicholas Winton」",
+   "url": "https://sfi.usc.edu/news/2015/07/32786-we-remember-sir-nicholas-winton"
+  },
+  {
+   "name": "USC Shoah Foundation「Remembering Vera Gissing」",
+   "url": "https://sfi.usc.edu/news/2022/03/33011-remembering-vera-gissing"
+  },
+  {
+   "name": "NPR（ジョン・フィールドセンドさんの話）",
+   "url": "https://www.npr.org/transcripts/478371863"
+  },
+  {
+   "name": "AP／The Times of Israel（2015年7月2日）",
+   "url": "https://www.timesofisrael.com/wintons-rescue-of-jewish-children-revealed-after-50-years/"
+  },
+  {
+   "name": "The Irish Times（2015年7月1日）",
+   "url": "https://www.irishtimes.com/news/world/uk/sir-nicholas-winton-britain-s-schindler-dies-aged-106-1.2269899"
+  }
+ ],
+ "film_title": "ニコラス・ウィントン",
+ "film_subtitle": "立ち上がった、あの日の子どもたち",
+ "hashtags": "#ニコラスウィントン #キンダートランスポート #歴史 #実話 #感動 #世界の泣ける実話",
+ "format": "short",
+ "title": "250人の子どもを乗せるはずだった、出なかった列車",
+ "title_after": -1,
+ "end_shot": {
+  "px": 192357,
+  "t": 4
+ },
+ "tagline": "続きは本編「ニコラス・ウィントン」で。チャンネルの動画一覧からどうぞ。",
+ "lines": [
+  {
+   "say": "1939年7月1日。いちばん大きな列車が、241人の子どもを乗せてプラハを出た。",
+   "voice": "1939年7月1日。いちばん大きな列車が、241人の子どもを乗せてプラハを出た。",
+   "sub": "1939年7月1日\nいちばん大きな列車が\n241人の子どもを\n乗せてプラハを出た",
+   "shots": [
+    {
+     "px": 3639,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "飛行機と列車で、合わせて8回。救われた子どもは、669人になった。",
+   "voice": "飛行機と列車で、合わせて8回。救われた子どもは、669人になった。",
+   "sub": "飛行機と列車で\n合わせて8回\n救われた子どもは669人になった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Nicholas_Winton_1909_2015_in_1938_by_the_Associated_Press_jp.jpg",
+     "label": "ニコラス・ウィントン（1938年）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "そして9月の初め、約250人の子どもを乗せる、次の列車が出る予定だった。",
+   "voice": "そして9月の初め、約250人の子どもを乗せる、つぎの列車が出る予定だった。",
+   "sub": "そして9月の初め\n約250人の子どもを乗せる\n次の列車が出る予定だった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Praha_hlavn_n_dra_old_station_dome_jpg.jpg",
+     "label": "プラハ中央駅の古い駅舎（現在）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "でも、その列車は出発できなかった。",
+   "voice": "でも、その列車は出発できなかった。",
+   "sub": "でもその列車は出発できなかった",
+   "shots": [
+    {
+     "px": 14345,
+     "t": 1
+    }
+   ],
+   "beat": 1.5,
+   "sources": [],
+   "slow": true
+  },
+  {
+   "say": "1939年9月。戦争が始まり、国境が閉ざされたんだ。",
+   "voice": "1939年9月。戦争が始まり、国境が閉ざされたんだ。",
+   "sub": "1939年9月\n戦争が始まり\n国境が閉ざされたんだ",
+   "shots": [
+    {
+     "px": 14727,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "その列車に乗るはずだった約250人のうち、戦争を生きのびた子はほとんどいなかった。",
+   "voice": "その列車に乗るはずだった約250人のうち、戦争を生きのびた子はほとんどいなかった。",
+   "sub": "その列車に乗るはずだった\n約250人のうち\n戦争を生きのびた子は\nほとんどいなかった",
+   "shots": [
+    {
+     "px": 59518,
+     "t": 1
+    }
+   ],
+   "beat": 2.0,
+   "sources": [],
+   "slow": true
+  },
+  {
+   "say": "この列車を用意した男の名は、ニコラス・ウィントン。続きは本編で。",
+   "voice": "この列車を用意した男の名は、ニコラス・ウィントン。続きは本編で。",
+   "sub": "この列車を用意した男の名は\nニコラス・ウィントン\n続きは本編で",
+   "shots": [
+    {
+     "px": 192357,
+     "t": 2
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  }
+ ],
+ "readings_ok": [
+  "時計:ド",
+  "私:",
+  "赤:セキ",
+  "一:ッ",
+  "所:ジ",
+  "日:ビ",
+  "人:ジ"
+ ],
+ "readings": {}
+}

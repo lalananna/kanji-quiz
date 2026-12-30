@@ -1,0 +1,168 @@
+{
+ "series": "世界の泣ける実話",
+ "sources": [
+  {
+   "name": "アメリカ合衆国ホロコースト記念博物館（USHMM）Holocaust Encyclopedia",
+   "url": "https://encyclopedia.ushmm.org/content/en/article/nicholas-winton-and-the-rescue-of-children-from-czechoslovakia-1938-1939"
+  },
+  {
+   "name": "Holocaust Memorial Day Trust「Sir Nicholas Winton」",
+   "url": "https://hmd.org.uk/resource/sir-nicholas-winton/"
+  },
+  {
+   "name": "Holocaust Educational Trust「Nicholas Winton, our hero」",
+   "url": "https://www.het.org.uk/news-and-events/blog/entry/holocaust-memorial-day-2016-nicholas-winton-our-hero"
+  },
+  {
+   "name": "USC Shoah Foundation「We Remember Sir Nicholas Winton」",
+   "url": "https://sfi.usc.edu/news/2015/07/32786-we-remember-sir-nicholas-winton"
+  },
+  {
+   "name": "USC Shoah Foundation「Remembering Vera Gissing」",
+   "url": "https://sfi.usc.edu/news/2022/03/33011-remembering-vera-gissing"
+  },
+  {
+   "name": "NPR（ジョン・フィールドセンドさんの話）",
+   "url": "https://www.npr.org/transcripts/478371863"
+  },
+  {
+   "name": "AP／The Times of Israel（2015年7月2日）",
+   "url": "https://www.timesofisrael.com/wintons-rescue-of-jewish-children-revealed-after-50-years/"
+  },
+  {
+   "name": "The Irish Times（2015年7月1日）",
+   "url": "https://www.irishtimes.com/news/world/uk/sir-nicholas-winton-britain-s-schindler-dies-aged-106-1.2269899"
+  }
+ ],
+ "film_title": "ニコラス・ウィントン",
+ "film_subtitle": "立ち上がった、あの日の子どもたち",
+ "hashtags": "#ニコラスウィントン #キンダートランスポート #歴史 #実話 #感動 #世界の泣ける実話",
+ "format": "short",
+ "title": "客席の人たちが立ち上がった。49年前に救われた子どもたちだった",
+ "title_after": -1,
+ "end_shot": {
+  "px": 192357,
+  "t": 4
+ },
+ "tagline": "続きは本編「ニコラス・ウィントン」で。チャンネルの動画一覧からどうぞ。",
+ "lines": [
+  {
+   "say": "1988年2月。イギリスのテレビ番組の客席に、78歳の男が座っていた。",
+   "voice": "1988年2月。イギリスのテレビ番組の客席に、78歳の男が座っていた。",
+   "sub": "1988年2月\nイギリスのテレビ番組の客席に\n78歳の男が座っていた",
+   "shots": [
+    {
+     "px": 190007,
+     "t": 2
+    }
+   ],
+   "beat": 0.0,
+   "sources": [],
+   "chapter": "||1988年2月　イギリス ロンドン"
+  },
+  {
+   "say": "司会者が客席に呼びかけた。この人に命を救われた方は、立ってください。",
+   "voice": "司会者が客席に呼びかけた。この人に命を救われた方は、立ってください。",
+   "sub": "司会者が客席に呼びかけた\nこの人に命を救われた方は\n立ってください",
+   "shots": [
+    {
+     "px": 246231,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "まわりの人たちが立ち上がった。49年前に彼が救った、あの日の子どもたちだった。",
+   "voice": "まわりの人たちが立ち上がった。49年前に彼が救った、あの日の子どもたちだった。",
+   "sub": "まわりの人たちが立ち上がった\n49年前に彼が救った\nあの日の子どもたちだった",
+   "shots": [
+    {
+     "px": 90048,
+     "t": 2
+    }
+   ],
+   "beat": 1.5,
+   "sources": [],
+   "promise": true,
+   "slow": true
+  },
+  {
+   "say": "男の名は、ニコラス・ウィントン。669人の子どもの命を救った男だ。",
+   "voice": "男の名は、ニコラス・ウィントン。669人の子どもの命を救った男だ。",
+   "sub": "男の名は\nニコラス・ウィントン\n669人の子どもの命を救った男だ",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Nicholas_Winton_1909_2015_in_1938_by_the_Associated_Press_jp.jpg",
+     "label": "ニコラス・ウィントン（1938年）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "彼は、そのことを何十年も、ほとんど誰にも語らないまま生きてきた。",
+   "voice": "彼は、そのことを何十年も、ほとんど誰にも語らないまま生きてきた。",
+   "sub": "彼はそのことを何十年も\nほとんど誰にも\n語らないまま生きてきた",
+   "shots": [
+    {
+     "px": 6129,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "そして、彼が亡くなった日には、ある不思議な重なりがあった。",
+   "voice": "そして、彼が亡くなった日には、ある不思議なかさなりがあった。",
+   "sub": "そして彼が亡くなった日には\nある不思議な重なりがあった",
+   "shots": [
+    {
+     "px": 63252,
+     "t": 1
+    }
+   ],
+   "beat": 0.0,
+   "sources": []
+  },
+  {
+   "say": "それは、この話の最後に明かそう。",
+   "voice": "それは、この話の最後に明かそう。",
+   "sub": "それはこの話の最後に明かそう",
+   "shots": [
+    {
+     "px": 142723,
+     "t": 1
+    }
+   ],
+   "beat": 1.5,
+   "sources": []
+  },
+  {
+   "say": "その答えは、本編「ニコラス・ウィントン」で。",
+   "voice": "その答えは、本編「ニコラス・ウィントン」で。",
+   "sub": "その答えは\n本編「ニコラス・ウィントン」で",
+   "shots": [
+    {
+     "px": 192357,
+     "t": 2
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  }
+ ],
+ "readings_ok": [
+  "時計:ド",
+  "私:",
+  "赤:セキ",
+  "一:ッ",
+  "所:ジ",
+  "日:ビ",
+  "人:ジ"
+ ],
+ "readings": {}
+}
