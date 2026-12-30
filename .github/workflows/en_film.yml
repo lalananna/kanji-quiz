@@ -24,7 +24,7 @@ jobs:
       - run: |
           timeout 300 sudo apt-get update -qq || true
           sudo apt-get install -y -qq ffmpeg espeak-ng
-          pip install -q -r requirements.txt opencv-python-headless requests "kokoro>=0.9.4" soundfile
+          pip install -q torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q -r requirements.txt opencv-python-headless requests "kokoro>=0.9.4" soundfile
       - name: 素材の置き場
         uses: actions/cache@v4
         with:
