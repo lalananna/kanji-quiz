@@ -1996,5 +1996,15 @@
   "series": "世界の泣ける実話",
   "title": "月の裏側で、帰れなくなった3人の宇宙飛行士 #shorts",
   "status": "scheduled"
+ },
+ {
+  "id": "s008_film",
+  "service": "youtube",
+  "via": "youtube_api",
+  "video_id": "9QnQSpoqC9Q",
+  "due": "2026-12-31T20:00:00+09:00",
+  "series": "世界の泣ける実話",
+  "title": "ニコラス・ウィントン　669人の命を救った男に49年後に起きたこと【世界の泣ける実話】",
+  "status": "scheduled"
  }
 ]
