@@ -21,7 +21,7 @@ jobs:
           python-version: "3.11"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
       - if: matrix.engine == 'kokoro'
-        run: pip install -q torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q "kokoro>=0.9.4" soundfile numpy
+        run: pip install -q torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q "kokoro>=0.9.4" soundfile numpy
       - if: matrix.engine == 'chatterbox'
         run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q chatterbox-tts numpy
       - run: set -o pipefail; python3 tools/en_voice_sample.py ${{ matrix.engine }} 2>&1 | tail -40
