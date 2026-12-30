@@ -47,7 +47,13 @@ def text(xy, s, f, fill, sw=4):
     img.alpha_composite(g.filter(ImageFilter.GaussianBlur(7)))
     ImageDraw.Draw(img).text(xy, s, font=f, fill=fill, anchor="mm", stroke_width=sw, stroke_fill=(25, 15, 8))
 
-text((640, 52), "本 当 に あ っ た 物 語", F("Medium", 30), (238, 226, 200), 2)
+EN_ONLY = "--en" in sys.argv                # 英語版の動画のサムネ（英語だけ）
+text((640, 52), "A  TRUE  STORY" if EN_ONLY else "本 当 に あ っ た 物 語", F("Medium", 30), (238, 226, 200), 2)
+if EN_ONLY:
+    es = 120
+    while F("SemiBold", es).getlength(cfg["en"]) > 1180: es -= 4
+    text((640, 610), cfg["en"], F("SemiBold", es), (255, 255, 255), 6)
+    img.convert("RGB").save(sys.argv[2], quality=93); print("ok", sys.argv[2]); sys.exit(0)
 size = 170
 while F("SemiBold", size).getlength(cfg["title"]) > 1100: size -= 4
 # 2026-12-30：サムネの文字は1行10文字以内（スマホの縮小表示で読める大きさ）。2行目は使わない

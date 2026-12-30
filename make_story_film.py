@@ -805,7 +805,10 @@ def build(ep_path, out):
                 f"\n\nSOURCES\n{src}\n\nFOOTAGE\nLive-action footage: Pixabay (Pixabay Content License)\nHistorical photos: Wikimedia Commons (public domain)\n"
                 "Live-action footage is illustrative, not actual footage from the time. Historical photos are captioned at the top right.\n\n"
                 f"MUSIC\n{music_cred}\n\nNARRATION\nKokoro TTS (Apache-2.0)\n\n#truestory #history #heartbreaking")
-        meta = {"title": f"{ep['title']} | Heartbreaking True Stories", "description": desc, "duration": total, "chapters": chap}
+        meta = {"title": f"{ep['title']} | Heartbreaking True Stories", "description": desc, "duration": total, "chapters": chap,
+                "lang": "en", "tags": ["true story", "history", "heartbreaking", "emotional", "documentary", "WWII", "Heartbreaking True Stories"]}
+        if short:
+            meta["cover_ms"] = 1000
     if short:
         meta["cover_ms"] = 1000                   # インスタの表紙：題名が出ている1.0秒のコマ
     json.dump(meta, open(out[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

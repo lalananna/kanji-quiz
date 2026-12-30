@@ -113,7 +113,7 @@ def upload(mp4, when_s):
     else:
         status["privacyStatus"] = "public"
     body = {"snippet": {"title": meta["title"][:100], "description": meta.get("description", "")[:4900],
-                        "categoryId": "27", "defaultLanguage": "ja", "defaultAudioLanguage": "ja",
+                        "categoryId": "27", "defaultLanguage": meta.get("lang", "ja"), "defaultAudioLanguage": meta.get("lang", "ja"),
                         "tags": meta.get("tags") or ["江戸時代", "雑学", "歴史", "江戸の常識"]}, "status": status}
     size = os.path.getsize(mp4)
     init = api("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
