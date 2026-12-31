@@ -69,4 +69,15 @@ jobs:
       - name: 記録を保存
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add postlog.json && git commit -qm "英語版の予約投稿を記録" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          # 同時に別の記録が入って postlog.json がぶつかったら、最新を取り直して今回の1件だけ足し直す（2026-12-30 s007 英語版の記録が消えた）
+          python3 -c "import json;json.dump(json.load(open('postlog.json',encoding='utf-8'))[-1],open('/tmp/new_entry.json','w',encoding='utf-8'),ensure_ascii=False)"
+          git add postlog.json && git commit -qm "英語版の予約投稿を記録"
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase && git push -q; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 -c "import json;p='postlog.json';l=json.load(open(p,encoding='utf-8'));e=json.load(open('/tmp/new_entry.json',encoding='utf-8'));l+=[e] if e not in l else [];json.dump(l,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=1)"
+            git add postlog.json && git commit -qm "英語版の予約投稿を記録" || exit 0
+            sleep 5
+          done
+          echo "::error::投稿の記録を保存できませんでした（動画は予約済み）"; exit 1
