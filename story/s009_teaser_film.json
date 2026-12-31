@@ -1,0 +1,153 @@
+{
+ "series": "世界の泣ける実話",
+ "sources": [
+  {
+   "name": "ガラパゴス保護協会（Galapagos Conservancy）「Lonesome George」",
+   "url": "https://www.galapagos.org/about_galapagos/lonesome-george/"
+  },
+  {
+   "name": "チャールズ・ダーウィン財団「Remembering Lonesome George」",
+   "url": "https://www.darwinfoundation.org/en/news/blog/remembering-lonesome-george-lessons-from-a-vanishing-species"
+  },
+  {
+   "name": "Mongabay（2012年6月 飼育係ファウスト・リェレナさんの話）",
+   "url": "https://news.mongabay.com/2012/06/with-the-death-of-the-worlds-rarest-creature-ranger-loses-his-best-friend-lonesome-george/"
+  },
+  {
+   "name": "ナショナル ジオグラフィック（2012年6月25日）",
+   "url": "https://www.nationalgeographic.com/animals/article/120625-lonesome-george-tortoise-last-extinct-galapagos-science-animals"
+  },
+  {
+   "name": "イェール大学（2012年11月15日）",
+   "url": "https://news.yale.edu/2012/11/15/dna-tests-show-lonesome-george-may-not-have-been-last-his-species"
+  },
+  {
+   "name": "アメリカ自然史博物館（展示の案内）",
+   "url": "https://amnh.org/about/press-center/iconic-tortoise-lonesome-george-on-exhibit"
+  },
+  {
+   "name": "NPR（2015年3月2日 剥製の話）",
+   "url": "https://www.npr.org/2015/03/02/390153383/science-based-artist-gives-celebrity-tortoise-a-second-life"
+  },
+  {
+   "name": "RTÉ（2017年2月18日 ガラパゴスへの帰還）",
+   "url": "https://www.rte.ie/news/2017/0218/853606-lonesome-george-galapagos-islands"
+  }
+ ],
+ "film_title": "ロンサム・ジョージ",
+ "film_subtitle": "首を伸ばして、待っていた",
+ "hashtags": "#ロンサムジョージ #ガラパゴス #ゾウガメ #実話 #感動 #世界の泣ける実話",
+ "format": "short",
+ "title": "世界に1頭だけ残ったゾウガメが、首を伸ばして迎えた男",
+ "title_after": -1,
+ "end_shot": {
+  "px": 135780,
+  "t": 4
+ },
+ "tagline": "続きは本編「ロンサム・ジョージ」で。チャンネルの動画一覧からどうぞ。",
+ "lines": [
+  {
+   "say": "2012年6月24日の朝。ガラパゴス諸島で、1頭のゾウガメが動かなくなっていた。",
+   "voice": "2012年6月24日の朝。ガラパゴス諸島で、1頭のゾウガメが動かなくなっていた。",
+   "sub": "2012年6月24日の朝\nガラパゴス諸島で\n1頭のゾウガメが\n動かなくなっていた",
+   "shots": [
+    {
+     "px": 199001,
+     "t": 2
+    }
+   ],
+   "beat": 0.0,
+   "sources": [],
+   "chapter": "||2012年6月24日　ガラパゴス諸島 サンタクルス島",
+   "en": "On the morning of June 24, 2012, a giant tortoise in the Galapagos Islands lay motionless."
+  },
+  {
+   "say": "彼は、世界にたった1頭だけ残った、ピンタ島のゾウガメだった。",
+   "voice": "彼は、世界にたった1頭だけ残った、ピンタ島のゾウガメだった。",
+   "sub": "彼は世界に\nたった1頭だけ残った\nピンタ島のゾウガメだった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Galapagos_Geochelone_nigra_porteri_jpg.jpg",
+     "label": "サンタクルス島のゾウガメ（イメージ）"
+    }
+   ],
+   "beat": 0.0,
+   "sources": [],
+   "promise": true,
+   "en": "He was the last Pinta Island tortoise left anywhere in the world."
+  },
+  {
+   "say": "仲間の見つからないまま、40年。彼は、ずっとひとりで生きてきたんだ。",
+   "voice": "仲間の見つからないまま、40年。彼は、ずっとひとりで生きてきたんだ。",
+   "sub": "仲間の見つからないまま40年\n彼はずっとひとりで\n生きてきたんだ",
+   "shots": [
+    {
+     "px": 15728,
+     "t": 3,
+     "label": "ゾウガメの映像はイメージです"
+    }
+   ],
+   "beat": 1.5,
+   "sources": [],
+   "promise": true,
+   "slow": true,
+   "en": "For 40 years, no other tortoise of his kind turned up. He spent all those years alone."
+  },
+  {
+   "say": "人は彼を、ロンサム・ジョージと呼んだ。ひとりぼっちのジョージ、という意味だ。",
+   "voice": "人は彼を、ロンサム・ジョージと呼んだ。ひとりぼっちのジョージ、という意味だ。",
+   "sub": "人は彼を\nロンサム・ジョージと呼んだ\nひとりぼっちのジョージ\nという意味だ",
+   "shots": [
+    {
+     "px": 81165,
+     "t": 2
+    }
+   ],
+   "beat": 0.0,
+   "sources": [],
+   "en": "People called him Lonesome George."
+  },
+  {
+   "say": "でも彼には、30年近く会いに来てくれた、1人の飼育係がいた。",
+   "voice": "でも彼には、30年近く会いに来てくれた、1人の飼育係がいた。",
+   "sub": "でも彼には\n30年近く会いに来てくれた\n1人の飼育係がいた",
+   "shots": [
+    {
+     "px": 90154,
+     "t": 5
+    }
+   ],
+   "beat": 0.0,
+   "sources": [],
+   "en": "But for nearly 30 years, one keeper came to see him."
+  },
+  {
+   "say": "そしてこの話の最後には、ジョージが死んだあとに見つかった、ある希望がある。",
+   "voice": "そしてこの話の最後には、ジョージが死んだあとに見つかった、ある希望がある。",
+   "sub": "そしてこの話の最後には\nジョージが死んだあとに\n見つかったある希望がある",
+   "shots": [
+    {
+     "px": 1917,
+     "t": 5
+    }
+   ],
+   "beat": 1.5,
+   "sources": [],
+   "en": "And at the end of this story, there is a hope that came to light only after George died."
+  },
+  {
+   "say": "その答えは、本編「ロンサム・ジョージ」で。",
+   "voice": "その答えは、本編「ロンサム・ジョージ」で。",
+   "en": "The answer is in the full film, \"Lonesome George.\"",
+   "sub": "その答えは\n本編「ロンサム・ジョージ」で",
+   "shots": [
+    {
+     "px": 135780,
+     "t": 2
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  }
+ ]
+}

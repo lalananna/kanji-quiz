@@ -1,0 +1,14 @@
+{
+ "cues": [
+  {
+   "from_chapter": "",
+   "track": "sb_moonlight",
+   "start": 0.0
+  },
+  {
+   "from_say": "その答えは、本編",
+   "track": "sb_a-kind-of-hope",
+   "start": 0.0
+  }
+ ]
+}
