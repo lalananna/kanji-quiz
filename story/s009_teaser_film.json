@@ -136,10 +136,10 @@
    "en": "And at the end of this story, there is a hope that came to light only after George died."
   },
   {
-   "say": "その答えは、本編「ロンサム・ジョージ」で。",
-   "voice": "その答えは、本編の、ロンサム・ジョージで。",
-   "en": "The answer is in the full film, \"Lonesome George.\"",
-   "sub": "その答えは\n本編「ロンサム・ジョージ」で",
+   "say": "ジョージが死んだ年の秋、思いがけない知らせが届いた。",
+   "voice": "ジョージが死んだ年の秋、思いがけない知らせが届いた。",
+   "en": "In the fall of the year George died, unexpected news arrived.",
+   "sub": "ジョージが死んだ年の秋\n思いがけない知らせが届いた",
    "shots": [
     {
      "px": 135780,
@@ -147,6 +147,15 @@
     }
    ],
    "beat": 1.0,
+   "sources": []
+  },
+  {
+   "say": "続きは本編「ロンサム・ジョージ」で。",
+   "voice": "続きは本編、ロンサム・ジョージで。",
+   "en": "Watch the full story: \"Lonesome George.\"",
+   "sub": "",
+   "shots": [],
+   "end_voice": true,
    "sources": []
   }
  ],
