@@ -161,6 +161,28 @@ def when(vid, when_s):
     json.dump(log, open("postlog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def analytics(days="28"):
+    """YouTube アナリティクス（2027-01-01）：動画ごとの再生時間・平均視聴時間・維持率・登録者の増減と、流入元。
+    結果は analytics.json に保存（push はワークフロー側）"""
+    tok = access_token()
+    end = dt.date.today(); start = end - dt.timedelta(days=int(days))
+    base = "https://youtubeanalytics.googleapis.com/v2/reports?"
+    q = lambda **k: api("GET", base + urllib.parse.urlencode({"ids": "channel==MINE", "startDate": str(start), "endDate": str(end), **k}), token=tok)
+    out = {"start": str(start), "end": str(end)}
+    out["videos"] = q(dimensions="video", metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,likes,shares",
+                      sort="-views", maxResults="50")
+    out["traffic"] = q(dimensions="insightTrafficSourceType", metrics="views,estimatedMinutesWatched", sort="-views")
+    out["country"] = q(dimensions="country", metrics="views,estimatedMinutesWatched", sort="-views", maxResults="10")
+    for k in ("videos", "traffic", "country"):
+        r = out[k]
+        if r.get("_error"):
+            print(k, "失敗", r.get("_error"), str(r.get("_body"))[:300], flush=True)
+        else:
+            r.pop("_headers", None)
+            print(k, "OK", len(r.get("rows", [])), "行", flush=True)
+    json.dump(out, open("analytics.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def stats():
     """自分のチャンネルの最近の動画の数字（再生・高評価・コメント・長さ・公開状態）を出す（読むだけ）"""
     tok = access_token()
@@ -374,4 +396,4 @@ def meta_en():
 
 
 if __name__ == "__main__":
-    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "10"), "meta_en": meta_en, "when": lambda: when(sys.argv[2], sys.argv[3]), "captions": lambda: captions(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "3")}[sys.argv[1]]()
+    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "analytics": lambda: analytics(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "28"), "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "10"), "meta_en": meta_en, "when": lambda: when(sys.argv[2], sys.argv[3]), "captions": lambda: captions(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "3")}[sys.argv[1]]()
