@@ -566,6 +566,11 @@ def build(ep_path, out):
         audios = synth_en(lines)
     sid = None if (EN or os.environ.get("FAKE_TTS")) else speaker_id()
     if not EN: audios = synth_all(lines, sid, os.path.join(os.path.dirname(out) or ".", "qa_" + os.path.basename(out)[:-4]))
+    # 2026-12-31：ショートの締めの一言（「続きは本編『題名』で」）は、最後のカードの上で声だけ流す（字幕と内容を重ねない）
+    end_audio = None
+    if short and lines and lines[-1].get("end_voice"):
+        end_audio = audios[-1]
+        lines = lines[:-1]; audios = audios[:-1]
     # 1) 時間割り
     t = 1.5
     segs, voice = [], []
@@ -599,6 +604,9 @@ def build(ep_path, out):
     total = credits_t0 + 14.0
     if short:                                   # ショートは最後に「続きは本編で」
         el = ep.get("end_len", 6.0)
+        if end_audio is not None:
+            voice.append((t + 0.8, end_audio))
+            el = max(el, 0.8 + len(end_audio) / SR + 2.0)
         segs.append({"kind": "end", "line": len(lines) - 1, "t0": t, "t1": t + el})
         credits_t0 = total = t + el
     # 2) 声（映画品質に整音）

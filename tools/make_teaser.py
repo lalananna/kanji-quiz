@@ -51,8 +51,14 @@ else:
     lines = [dict(l) for l in ep["lines"][:n]]
 hk = {"say": hook, "voice": hook, "en": os.environ.get("HOOK_EN", ""), "sub": hook.rstrip("。").replace("、", "　", 1).replace("、", ""), "shots": [{"px": end_px, "t": 2}], "beat": 1.0, "sources": []}
 lines.append(hk)
+# 2026-12-31：締めの一言は最後のカード（題名と「続きは本編で」）の上で声だけ流す。引きの1文は題名を言わず、続きが気になる中身にする
+_scr = json.load(open(_enp, encoding="utf-8")).get("screen", {}) if os.path.exists(_enp) else {}
+_ten = _scr.get(ep["film_title"], "")
+lines.append({"say": f"続きは本編「{ep['film_title']}」で。", "voice": f"続きは本編、{ep.get('film_title_yomi', ep['film_title'])}で。",
+              "en": f'Watch the full story: "{_ten}."' if _ten else "Watch the full story on our channel.",
+              "sub": "", "shots": [], "end_voice": True, "sources": []})
 for l in lines:
-    l["sub"] = vbreak(l["sub"])
+    l["sub"] = vbreak(l["sub"]) if l["sub"] else ""
     l.pop("card_shot", None)
 t = {k: ep[k] for k in ("series", "sources", "film_title", "film_subtitle", "hashtags")}
 t.update(format="short", title=os.environ.get("TITLE") or ep["teaser_title"], title_after=-1, end_shot={"px": end_px, "t": 4},
