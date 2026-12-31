@@ -36,11 +36,11 @@ cands = cands[:3]
 print("光の粒の候補:", json.dumps([{k: c[k] for k in ("id", "tags", "user")} for c in cands], ensure_ascii=False), flush=True)
 
 dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src]).decode())
-GRADE = ("eq=contrast=1.07:saturation=1.22:gamma=1.03,"
-         "colorbalance=rs=-0.05:gs=0.0:bs=0.07:rm=0.02:bm=-0.02:rh=0.07:gh=0.02:bh=-0.06,"
-         "vignette=angle=PI/5")
+GRADE = ("eq=contrast=1.1:saturation=1.3,"
+         "colorbalance=rs=-0.06:gs=-0.02:bs=0.10:rm=-0.04:gm=-0.02:bm=0.06:rh=0.12:gh=0.02:bh=-0.08,"
+         "curves=all='0/0 0.25/0.2 0.75/0.82 1/1',vignette=angle=PI/6")
 # 最初の1.5秒は明るさを上げる（題名の後ろの暗い帯を和らげ、絵を見せる）。0.6秒かけて元に戻す
-OPEN = "eq=brightness=0.06:gamma=1.18:enable='lt(t,1.5)',eq=brightness=0.03:gamma=1.08:enable='between(t,1.5,2.1)'"
+OPEN = "eq=brightness=0.04:gamma=1.12:enable='lt(t,1.5)',eq=brightness=0.02:gamma=1.05:enable='between(t,1.5,2.1)'"
 
 for i, c in enumerate(cands):
     pf = os.path.join(outd, f"particles_{c['id']}.mp4")
@@ -48,8 +48,8 @@ for i, c in enumerate(cands):
     out = os.path.join(outd, f"after_{i + 1}_{c['id']}.mp4")
     fc = (f"[0:v]{OPEN},{GRADE}[base];"
           f"[1:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
-          f"eq=saturation=0.6:contrast=1.3:brightness=-0.08,format=yuv420p,setpts=PTS*1.35,trim=duration={dur:.2f}[p];"
-          f"[base][p]blend=all_mode=screen:all_opacity=0.32,format=yuv420p[v]")
+          f"hue=s=0,eq=contrast=2.2:brightness=-0.22,format=rgb24,colorchannelmixer=rr=1.0:gg=0.82:bb=0.5,format=yuv420p,setpts=PTS*1.35,trim=duration={dur:.2f}[p];"
+          f"[base][p]blend=all_mode=screen:all_opacity=0.30,format=yuv420p[v]")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-stream_loop", "-1", "-i", pf, "-filter_complex", fc,
                     "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-c:a", "copy",
                     "-t", f"{dur:.2f}", out], check=True)
