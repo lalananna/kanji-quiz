@@ -156,12 +156,14 @@ def main():
                     z = _np.zeros(int(sr0 * 0.6), "<i2"); w1.writeframes(_np.concatenate([z, y0, z]).tobytes())
                 segs, _ = model.transcribe(pad, language="ja", beam_size=5, vad_filter=False, condition_on_previous_text=False)
                 text = "".join(s.text for s in segs)
-                r = difflib.SequenceMatcher(None, norm(x["sub"]), norm(text)).ratio()
-                asr.append({"i": x["i"], "sub": x["sub"], "heard": text, "match": round(r, 2)})
+                # 字幕の無い行（最後のカードで声だけ言う「続きは本編で」2026-12-31）は台本の文と比べる
+                ref = x["sub"] or (ep["lines"][x["i"]]["say"] if x["i"] < len(ep["lines"]) else "")
+                r = difflib.SequenceMatcher(None, norm(ref), norm(text)).ratio()
+                asr.append({"i": x["i"], "sub": ref, "heard": text, "match": round(r, 2)})
                 if r < 0.5:
-                    F(x["i"], f"聞き取りと台本が大きく違う（一致 {r:.0%}）声が壊れている恐れ。台本「{norm(x['sub'])}」／聞こえた「{text}」")
+                    F(x["i"], f"聞き取りと台本が大きく違う（一致 {r:.0%}）声が壊れている恐れ。台本「{norm(ref)}」／聞こえた「{text}」")
                 elif r < 0.8:
-                    Wn(x["i"], f"聞き取りと台本が違う（一致 {r:.0%}）台本「{norm(x['sub'])}」／聞こえた「{text}」 モーラ「{x['moras']}」")
+                    Wn(x["i"], f"聞き取りと台本が違う（一致 {r:.0%}）台本「{norm(ref)}」／聞こえた「{text}」 モーラ「{x['moras']}」")
             json.dump(asr, open(os.path.join(qa, "asr.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         except ImportError:
             Wn(None, "faster-whisper が無いので文字起こし照合をしていない")
