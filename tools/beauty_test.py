@@ -46,9 +46,9 @@ for i, c in enumerate(cands):
     pf = os.path.join(outd, f"particles_{c['id']}.mp4")
     open(pf, "wb").write(get(c["url"], True))
     out = os.path.join(outd, f"after_{i + 1}_{c['id']}.mp4")
-    fc = (f"[0:v]{OPEN},{GRADE}[base];"
+    fc = (f"[0:v]{OPEN},{GRADE},format=gbrp[base];"
           f"[1:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
-          f"hue=s=0,eq=contrast=2.2:brightness=-0.22,format=rgb24,colorchannelmixer=rr=1.0:gg=0.82:bb=0.5,format=yuv420p,setpts=PTS*1.35,trim=duration={dur:.2f}[p];"
+          f"hue=s=0,eq=contrast=2.2:brightness=-0.22,format=rgb24,colorchannelmixer=rr=1.0:gg=0.82:bb=0.5,format=gbrp,setpts=PTS*1.35,trim=duration={dur:.2f}[p];"
           f"[base][p]blend=all_mode=screen:all_opacity=0.30,format=yuv420p[v]")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-stream_loop", "-1", "-i", pf, "-filter_complex", fc,
                     "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-c:a", "copy",
