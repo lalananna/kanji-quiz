@@ -40,7 +40,15 @@ def px_file(pid, vertical):
                     raise
                 time.sleep(int(e.headers.get("Retry-After") or 0) or 10 * (i + 1))
     UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) kanji-quiz/1.0", "Referer": "https://pixabay.com/"}
-    meta = json.loads(fetch(urllib.request.Request("https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": key, "id": pid}), headers=UA), 60))
+    for _try in range(3):                   # 2027-01-01：まれに 404 が返る。やり直して、それでも駄目ならどの映像かを書いて止める
+        try:
+            meta = json.loads(fetch(urllib.request.Request("https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": key, "id": pid}), headers=UA), 60))
+            break
+        except urllib.error.HTTPError as e:
+            print(f"Pixabay の映像 {pid} が取れない（{e.code}）", flush=True)
+            if _try == 2:
+                raise
+            time.sleep(20)
     v = meta["hits"][0]["videos"]
     order = ["large", "medium", "small"] if vertical else ["medium", "large", "small"]
     for k in order:
