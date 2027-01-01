@@ -26,6 +26,8 @@ def dark(im):
 
 cand = {}
 for sc, qs in ep["scenes"].items():
+    if sc in ep.get("pick", {}):
+        continue
     seen, items = set(), []
     for q in qs:
         url = "https://pixabay.com/api/?" + urllib.parse.urlencode({"key": KEY, "q": q, "image_type": "photo", "orientation": "horizontal",

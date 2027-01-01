@@ -42,21 +42,6 @@
    "dark ocean storm waves",
    "rough sea dark clouds"
   ],
-  "inn": [
-   "old wooden house night rain",
-   "abandoned japanese house",
-   "old house dark night"
-  ],
-  "desk": [
-   "old book candle dark",
-   "antique guest book",
-   "old diary ink"
-  ],
-  "corridor": [
-   "dark corridor wooden",
-   "old hallway dark",
-   "japanese corridor night"
-  ],
   "room": [
    "tatami room dark",
    "old japanese room",
@@ -77,64 +62,94 @@
    "vintage telephone dark",
    "old phone"
   ],
+  "port": [
+   "japanese fishing village",
+   "japanese fishing port",
+   "fishing boats harbor night",
+   "japan island village"
+  ],
+  "inn": [
+   "japanese traditional house night",
+   "japanese old wooden house",
+   "japanese house rain",
+   "ryokan entrance"
+  ],
+  "desk": [
+   "japanese calligraphy brush ink",
+   "ink brush paper",
+   "old japanese notebook",
+   "japanese writing brush"
+  ],
+  "corridor": [
+   "japanese wooden corridor",
+   "engawa japanese house",
+   "shoji corridor",
+   "japanese house hallway"
+  ],
   "stairs": [
-   "dark wooden stairs",
-   "old staircase dark",
-   "stairs darkness"
+   "japanese wooden staircase",
+   "old japanese house stairs",
+   "wooden stairs japan"
   ],
   "door": [
-   "old door dark",
-   "door ajar darkness",
-   "creepy door"
+   "shoji door dark",
+   "fusuma sliding door",
+   "japanese sliding door night",
+   "shoji night"
   ]
  },
  "lines": [
   {
    "scene": "sea",
    "who": "語り",
-   "text": "台風が来ると分かっていたら、あの島へは渡らなかった。",
+   "text": "台風が来ると分かっていたら、あの島には渡らなかった。",
    "se": "storm"
   },
   {
    "scene": "sea",
    "who": "語り",
-   "text": "最後の連絡船が出たのは、夕方の五時。僕の乗った船が、その日最後の船になった。"
+   "text": "最後の連絡船が出たのは夕方の五時。僕が乗ったのが、その日の最終便になった。"
+  },
+  {
+   "scene": "port",
+   "who": "語り",
+   "text": "港には人の気配がなかった。漁船はどれも太い綱でつながれ、波に揺られてきしんでいた。"
   },
   {
    "scene": "inn",
    "who": "語り",
-   "text": "宿は一軒しかなかった。港から坂を上った先の、汐見荘という古い民宿だ。",
+   "text": "島に宿は一軒しかない。港から坂を上ったところにある、汐見荘という古い民宿だ。",
    "se": "rain"
   },
   {
    "scene": "inn",
    "who": "主人",
-   "text": "……いらっしゃい。今夜はもう、船は出ませんよ。"
+   "text": "……いらっしゃい。今夜はもう船は出ませんよ。"
   },
   {
    "scene": "desk",
    "who": "語り",
-   "text": "出迎えたのは、無口な主人だった。帳場には、分厚い宿帳が開いたまま置かれていた。"
+   "text": "出迎えたのは無口な主人だった。帳場には、分厚い宿帳が開いたまま置かれていた。"
   },
   {
    "scene": "desk",
    "who": "主人",
-   "text": "お名前を。……お客さんで、今夜は三人目だ。"
+   "text": "お名前を。……今夜のお客さんは、あなたで三人目だ。"
   },
   {
    "scene": "desk",
    "who": "語り",
-   "text": "宿帳には、僕の前に二つの名前があった。一つは、美咲という女性の名前。"
+   "text": "宿帳には、僕の前に二つの名前が書かれていた。ひとつは美咲という女性の名前。"
   },
   {
    "scene": "desk",
    "who": "語り",
-   "text": "もう一つは、墨がにじんで、読めなかった。"
+   "text": "もうひとつは墨がにじんでいて、どうしても読めなかった。"
   },
   {
    "scene": "desk",
    "who": "主人",
-   "text": "二階の、奥の部屋を使ってください。……夜中は、部屋から出ないほうがいい。"
+   "text": "二階の奥の部屋を使ってください。……それと、夜中は部屋から出ないほうがいい。"
   },
   {
    "scene": "desk",
@@ -144,35 +159,35 @@
   {
    "scene": "desk",
    "who": "主人",
-   "text": "……床が、古いもんでね。",
+   "text": "……床が古いもんでね。",
    "pause": 0.8
   },
   {
    "scene": "corridor",
    "who": "語り",
-   "text": "案内された部屋は、二階の一番奥だった。廊下を歩くたびに、床板が鳴った。",
+   "text": "案内された部屋は二階のいちばん奥だった。廊下を歩くたびに、床板がきしんだ。",
    "se": "creak"
   },
   {
    "scene": "corridor",
    "who": "語り",
-   "text": "廊下の突き当たりに、黒い人影が立っている気がした。目をこらすと、それはただの、柱の影だった。"
+   "text": "突き当たりに誰かが立っている気がした。目をこらすと、それはただの柱の影だった。"
   },
   {
    "scene": "window",
    "who": "語り",
-   "text": "風の音が強くなっていく。窓ガラスが、誰かが叩いているように揺れた。",
+   "text": "風はどんどん強くなっていく。窓ガラスが、誰かに叩かれているように揺れた。",
    "se": "knock"
   },
   {
    "scene": "window",
    "who": "語り",
-   "text": "窓の外は真っ暗で、波の音だけが、すぐそこまで迫っているように聞こえた。"
+   "text": "外は真っ暗で、波の音だけがすぐそこまで迫っているように聞こえた。"
   },
   {
    "scene": "room",
    "who": "語り",
-   "text": "夕食の席で、もう一人の客と顔を合わせた。"
+   "text": "夕食の席で、もうひとりの客と顔を合わせた。"
   },
   {
    "scene": "room",
@@ -182,48 +197,47 @@
   {
    "scene": "room",
    "who": "僕",
-   "text": "ええ。……あなたも？"
+   "text": "ええ。あなたもですか？"
   },
   {
    "scene": "room",
    "who": "美咲",
-   "text": "私、この島の出身なんです。二十年ぶりに、帰ってきました。"
+   "text": "私はこの島の生まれなんです。二十年ぶりに帰ってきました。"
   },
   {
    "scene": "room",
    "who": "僕",
-   "text": "里帰り、ですか。"
+   "text": "里帰りですか。"
   },
   {
    "scene": "room",
    "who": "美咲",
-   "text": "……母が、この宿で働いていたんです。二十年前の、台風の夜まで。"
+   "text": "母が、この宿で働いていたんです。二十年前の、台風の夜まで。"
   },
   {
    "scene": "room",
    "who": "語り",
-   "text": "彼女はそれ以上、何も言わなかった。そして少し間をおいて、声をひそめた。",
-   "pause": 0.6
+   "text": "彼女はそれ以上なにも言わなかった。しばらくして、声をひそめてこう続けた。"
   },
   {
    "scene": "room",
    "who": "美咲",
-   "text": "実は、昨日から、おかしいんです。この宿のお客さんは、私一人のはずなのに。"
+   "text": "実は昨日からおかしいんです。この宿のお客さんは、私ひとりのはずなのに。"
   },
   {
    "scene": "room",
    "who": "僕",
-   "text": "でも、宿帳には、三人目だって……"
+   "text": "でも、宿帳には僕が三人目だと……"
   },
   {
    "scene": "room",
    "who": "美咲",
-   "text": "三人目は、あなたでしょう。じゃあ、二人目は、誰？"
+   "text": "三人目はあなたでしょう。じゃあ、二人目は誰なんですか？"
   },
   {
    "scene": "room",
    "who": "語り",
-   "text": "僕は、墨のにじんだ名前を、思い出していた。"
+   "text": "墨のにじんだ名前が、頭から離れなかった。"
   },
   {
    "scene": "room",
@@ -234,7 +248,7 @@
   {
    "scene": "black",
    "who": "語り",
-   "text": "明かりが、一斉に消えた。",
+   "text": "明かりが一斉に消えた。",
    "se": "blackout"
   },
   {
@@ -245,7 +259,7 @@
   {
    "scene": "candle",
    "who": "語り",
-   "text": "主人は慣れた手つきで、ろうそくに火をつけた。揺れる炎が、三人の影を、壁に大きく映した。"
+   "text": "主人は慣れた手つきでろうそくに火をともした。揺れる炎が、三人の影を壁に大きく映し出した。"
   },
   {
    "scene": "candle",
@@ -256,7 +270,7 @@
   {
    "scene": "candle",
    "who": "語り",
-   "text": "壁の影は、四つあった。",
+   "text": "壁に映った影は、四つあった。",
    "se": "hit"
   },
   {
@@ -288,8 +302,13 @@
   {
    "scene": "phone",
    "who": "語り",
-   "text": "帳場で、黒電話が鳴った。停電で、電話は使えないはずなのに。",
+   "text": "その瞬間、帳場の黒電話がけたたましく鳴り出した。",
    "se": "ring"
+  },
+  {
+   "scene": "phone",
+   "who": "語り",
+   "text": "停電しているのに。電話が使えるはずはないのに。"
   },
   {
    "scene": "phone",
@@ -299,34 +318,34 @@
   {
    "scene": "phone",
    "who": "語り",
-   "text": "主人の声は、かすかに震えていた。それでも電話は、鳴り続けた。十回。二十回。",
-   "se": "ring"
+   "text": "主人の声はかすかに震えていた。それでも電話は鳴りやまない。十回、二十回と。",
+   "se": "ring2"
   },
   {
    "scene": "phone",
    "who": "語り",
-   "text": "僕は、受話器を取った。",
+   "text": "僕は受話器を取った。",
    "se": "pickup"
   },
   {
    "scene": "phone",
    "who": "電話の声",
-   "text": "……そちらに、もう一人、泊まっていますよね。"
+   "text": "……そちらに、もうひとり泊まっていますよね。"
   },
   {
    "scene": "phone",
    "who": "僕",
-   "text": "……誰ですか？"
+   "text": "……どなたですか？"
   },
   {
    "scene": "phone",
    "who": "電話の声",
-   "text": "二階の、一番奥の部屋です。……あなたの部屋ですよ。"
+   "text": "二階のいちばん奥の部屋です。……あなたの部屋ですよ。"
   },
   {
    "scene": "phone",
    "who": "語り",
-   "text": "電話は、そこで切れた。",
+   "text": "電話はそこで切れた。",
    "se": "hangup"
   },
   {
@@ -337,24 +356,24 @@
   {
    "scene": "stairs",
    "who": "語り",
-   "text": "僕は、ろうそくを手に、階段を上った。一段上がるごとに、ぎし、ぎしと、音が鳴る。",
+   "text": "僕はろうそくを手に階段を上った。一段上るごとに、ぎしり、ぎしりと音が鳴る。",
    "se": "creak"
   },
   {
    "scene": "stairs",
    "who": "語り",
-   "text": "……その音が、僕の足音より、一つ多い気がした。",
+   "text": "その音が、僕の足音よりひとつ多い気がした。",
    "se": "creak2"
   },
   {
    "scene": "door",
    "who": "語り",
-   "text": "廊下の突き当たり。僕の部屋の扉が、少しだけ開いていた。"
+   "text": "廊下の突き当たり。僕の部屋の戸が、ほんの少しだけ開いていた。"
   },
   {
    "scene": "door",
    "who": "語り",
-   "text": "出るときに、確かに閉めたはずだった。扉の隙間から、かすかに、声がする。"
+   "text": "出るときに、たしかに閉めたはずだった。戸のすき間から、かすかに声が聞こえる。"
   },
   {
    "scene": "door",
@@ -365,20 +384,15 @@
   {
    "scene": "door",
    "who": "語り",
-   "text": "その声は、僕の声と、まったく同じだった。",
+   "text": "その声は、僕の声とまったく同じだった。",
    "se": "hit"
   }
  ],
  "pick": {
   "sea": 7461792,
-  "inn": 5931413,
-  "desk": 1052014,
-  "corridor": 2607927,
   "room": 5632318,
   "window": 1850684,
   "candle": 2038736,
-  "phone": 4911938,
-  "stairs": 7036013,
-  "door": 1852985
+  "phone": 4911938
  }
 }

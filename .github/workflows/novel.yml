@@ -20,8 +20,10 @@ jobs:
       - env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
+          mkdir -p /tmp/nv && (git fetch -q origin novel-images && git --work-tree=/tmp/nv checkout origin/novel-images -- . && git reset -q || true)
+          rm -f /tmp/nv/sheet_*.jpg
           python3 tools/novel_images.py "${{ inputs.ep }}" /tmp/nv
-          cd /tmp/nv && mkdir -p full && mv [a-z]*_[0-9]*.jpg full/ && git init -q && git checkout -q -b novel-images
+          cd /tmp/nv && rm -rf .git && mkdir -p full && mv [a-z]*_[0-9]*.jpg full/ && git init -q && git checkout -q -b novel-images
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -qm "サウンドノベルの写真の候補" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-images
   render:
