@@ -27,7 +27,7 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -qm "サウンドノベルの写真の候補" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-images
   render:
-    if: inputs.step == 'render' || inputs.step == 'voices' || inputs.step == 'accent'
+    if: inputs.step == 'render' || inputs.step == 'voices' || inputs.step == 'accent' || inputs.step == 'abtest'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     services:
@@ -53,6 +53,11 @@ jobs:
           mkdir -p /tmp/ac && cp /tmp/accent_now.json /tmp/ac/ && cd /tmp/ac && git init -q && git checkout -q -b novel-accent
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -qm "今のアクセント" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-accent
+      - if: inputs.step == 'abtest'
+        run: |
+          python3 tools/novel_abtest.py "${{ inputs.ep }}" && cd /tmp/ab && git init -q && git checkout -q -b novel-ab
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "アクセントの聞き比べ" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-ab
       - if: inputs.step == 'voices'
         run: |
           python3 tools/novel_voices.py /tmp/vo && cd /tmp/vo && git init -q && git checkout -q -b novel-voices

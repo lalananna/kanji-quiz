@@ -43,8 +43,11 @@ def ff(x, af, sr_in=SR):
     return np.frombuffer(p.stdout, np.float32).copy()
 
 
-def tts(text, c):
+def tts(text, c, kana=None):
     q = json.loads(_req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid(c['model'], c['style'])}", data=b"", method="POST"))
+    if kana:                                   # 2027-01-02：校閲で直したアクセント（アクセント記号つきカナ）で読ませる
+        q["accent_phrases"] = json.loads(_req(f"/accent_phrases?text={urllib.parse.quote(kana)}&speaker={sid(c['model'], c['style'])}&is_kana=true",
+                                              data=b"", method="POST"))
     q.update(speedScale=c.get("speed", 0.92), intonationScale=c.get("inton", 0.9), prePhonemeLength=0.05, postPhonemeLength=0.08,
              outputSamplingRate=44100)
     w = _req(f"/synthesis?speaker={sid(c['model'], c['style'])}", data=json.dumps(q).encode(), method="POST")
@@ -209,8 +212,8 @@ cast, pick = ep["cast"], ep["pick"]
 bgs = {sc: grade(os.path.join(IMG, f"{sc}_{pid}.jpg")) for sc, pid in pick.items()}
 voice_track, segs, t = [], [], 4.5                              # 最初の4.5秒は題名
 for ln in ep["lines"]:
-    a = tts(ln["text"], cast[ln["who"]])
-    st = t + (1.9 if ln.get("se") == "ring" else 0.35)
+    a = tts(ln["text"], cast[ln["who"]], ln.get("kana"))
+    st = t + (1.9 if ln.get("se") == "ring" else (0.8 if ln["text"].startswith("……") else 0.35))
     dur = len(a) / SR
     segs.append({**ln, "t0": t, "v0": st, "v1": st + dur, "t1": st + dur + 0.55 + ln.get("pause", 0)})
     voice_track.append((st, a))
