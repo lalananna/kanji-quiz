@@ -179,7 +179,8 @@ def frame(bg, k, zoom, text, shown, who, shake=0):
         f = FONT("Medium", 46)
         y = H - 320
         if who not in ("語り",):
-            d.text((150, y), who, font=FONT("Medium", 32), fill=(190, 200, 215, 255)); y += 52
+            name = "僕" if who == "囁き" else ("？？？" if who == "電話の声" else who)
+            d.text((150, y), f"【{name}】", font=FONT("SemiBold", 38), fill=(214, 196, 150, 255)); y += 58
         s = text[:shown]
         rows, row = [], ""
         for ch in s:
@@ -212,7 +213,8 @@ cast, pick = ep["cast"], ep["pick"]
 bgs = {sc: grade(os.path.join(IMG, f"{sc}_{pid}.jpg")) for sc, pid in pick.items()}
 voice_track, segs, t = [], [], 4.5                              # 最初の4.5秒は題名
 for ln in ep["lines"]:
-    a = tts(ln["text"], cast[ln["who"]], ln.get("kana"))
+    c = dict(cast[ln["who"]], **({"style": ln["style"]} if ln.get("style") else {}))
+    a = tts(ln["text"], c, ln.get("kana"))
     st = t + (1.9 if ln.get("se") == "ring" else (0.8 if ln["text"].startswith("……") else 0.35))
     dur = len(a) / SR
     segs.append({**ln, "t0": t, "v0": st, "v1": st + dur, "t1": st + dur + 0.55 + ln.get("pause", 0)})

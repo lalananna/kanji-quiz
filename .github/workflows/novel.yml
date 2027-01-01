@@ -40,10 +40,10 @@ jobs:
           timeout 300 sudo apt-get update -qq || true
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
           pip install -q pillow numpy
-      - name: 声の準備（ACML 1.0：にせ・阿井田 茂・まお・fumifumi）
+      - name: 声の準備（ACML 1.0）
         run: |
           for i in $(seq 1 60); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
-          for u in 6d11c6c2-f4a4-4435-887e-23dd60f8b8dd 47e53151-a378-46f3-abee-ce13aa07feb1 a59cb814-0083-4369-8542-f51a29e72af7 71e72188-2726-4739-9aa9-39567396fb2a 0c032c2d-272a-4030-a75c-74dc6f7662ad 3bef4d35-124e-4ddd-93d3-75f292732195 22e8ed77-94fe-4ef2-871f-a86f94e9a579; do
+          for u in 6d11c6c2-f4a4-4435-887e-23dd60f8b8dd 47e53151-a378-46f3-abee-ce13aa07feb1 a59cb814-0083-4369-8542-f51a29e72af7 71e72188-2726-4739-9aa9-39567396fb2a 0c032c2d-272a-4030-a75c-74dc6f7662ad 3bef4d35-124e-4ddd-93d3-75f292732195 22e8ed77-94fe-4ef2-871f-a86f94e9a579 1b2830f4-8cf1-4184-a0d9-3a1bace3a844; do
             curl -sf -X POST http://127.0.0.1:10101/aivm_models/install -F "url=https://api.aivis-project.com/v1/aivm-models/$u/download?model_type=AIVMX" && echo "入れた $u"
           done
           curl -s http://127.0.0.1:10101/speakers | python3 -c "import json,sys;[print(s['name'],[x['name'] for x in s['styles']]) for s in json.load(sys.stdin)]"
