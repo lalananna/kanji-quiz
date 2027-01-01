@@ -54,11 +54,12 @@ def tts(text, c):
         if wf.getnchannels() == 2:
             x = x.reshape(-1, 2).mean(1)
     fx = c.get("fx")
-    chain = "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=150:makeup=2"
+    CLEAN = "afftdn=nr=18:nf=-50:tn=1,lowpass=f=7500,highpass=f=70,deesser=i=0.6,"   # 2027-01-02：声の後ろの「ザー」を消す
+    chain = CLEAN + "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=150:makeup=2"
     if fx == "phone":
-        chain = "highpass=f=450,lowpass=f=3000,acrusher=bits=10:mix=0.35,acompressor=threshold=-24dB:ratio=4:makeup=4"
+        chain = CLEAN + "highpass=f=450,lowpass=f=3000,acompressor=threshold=-24dB:ratio=4:makeup=4"
     elif fx == "whisper":
-        chain = "lowpass=f=5000,highpass=f=200,aecho=0.8:0.7:60|140:0.35|0.2,volume=0.7"
+        chain = CLEAN + "lowpass=f=5000,highpass=f=200,aecho=0.8:0.7:60|140:0.35|0.2,volume=0.7"
     x = ff(x, chain, sr)
     nz = np.where(np.abs(x) > 0.01)[0]
     if len(nz):
@@ -109,13 +110,15 @@ def se(kind):
         boom = np.sin(2 * np.pi * 42 * t) * np.exp(-t / 0.8)
         cl = sum(np.sin(2 * np.pi * f * t) for f in (1760, 1864, 2217)) / 3 * np.exp(-t / 1.4) * 0.35
         return ff((boom + cl).astype(np.float32), "aecho=0.8:0.6:120|260:0.3|0.2")
-    if kind == "ring":
+    if kind in ("ring", "ring2"):
         out = []
-        for k in range(2):
-            n = int(SR * 1.0); t = np.arange(n) / SR
-            bell = (np.sin(2 * np.pi * 820 * t) + 0.6 * np.sin(2 * np.pi * 1650 * t)) * (np.sin(2 * np.pi * 16 * t) > 0)
-            out += [bell.astype(np.float32) * 0.35, np.zeros(int(SR * 1.2), np.float32)]
-        return ff(np.concatenate(out), "bandpass=f=1100:w=900")
+        for k in range(2 if kind == "ring" else 3):
+            n = int(SR * 1.1); t = np.arange(n) / SR
+            ham = (np.sin(2 * np.pi * 18 * t) > 0).astype(np.float32)          # 小槌が二つの鐘を交互に打つ
+            bell = (np.sin(2 * np.pi * 1020 * t) + 0.7 * np.sin(2 * np.pi * 1290 * t) + 0.35 * np.sin(2 * np.pi * 2540 * t)) * ham
+            bell += (np.sin(2 * np.pi * 1020 * t) * 0.5) * (1 - ham)
+            out += [(bell / 2.2).astype(np.float32), np.zeros(int(SR * 0.9), np.float32)]
+        return ff(np.concatenate(out), "highpass=f=500,aecho=0.6:0.4:35:0.25") * 1.6
     if kind == "pickup":
         n = int(SR * 0.25); t = np.arange(n) / SR
         return (noise(n) * np.exp(-t / 0.02) * 0.5).astype(np.float32)
@@ -134,7 +137,7 @@ def ambience(n, storm):
     """雨風（場面で強弱）と、低い持続音"""
     t = np.arange(n) / SR
     wind = ff(noise(n, "brown"), "lowpass=f=600,highpass=f=40") * (0.35 + 0.25 * np.sin(2 * np.pi * 0.07 * t) + 0.15 * np.sin(2 * np.pi * 0.19 * t))
-    rain = ff(noise(n), "highpass=f=1500,lowpass=f=7000") * 0.08
+    rain = ff(noise(n), "highpass=f=1500,lowpass=f=6000") * 0.025
     drone = (np.sin(2 * np.pi * 55 * t) * 0.6 + np.sin(2 * np.pi * 82.6 * t) * 0.35 + np.sin(2 * np.pi * 110.7 * t) * 0.15)
     drone *= 0.5 + 0.5 * np.sin(2 * np.pi * 0.05 * t) ** 2
     return (wind * 0.22 + rain) * storm + drone.astype(np.float32) * 0.05
@@ -159,12 +162,12 @@ def grade(path):
 GRAIN = [Image.fromarray(np.clip(128 + rng.normal(0, 22, (H // 2, W // 2)), 0, 255).astype(np.uint8)).resize((W, H)) for _ in range(6)]
 
 
-def frame(bg, k, zoom, text, shown, who):
+def frame(bg, k, zoom, text, shown, who, shake=0):
     if bg is None:
         base = Image.new("RGB", (W, H), (0, 0, 0))
     else:
         w, h = int(W * zoom), int(H * zoom)
-        cx, cy = bg.width / 2, bg.height / 2
+        cx, cy = bg.width / 2 + rng.uniform(-shake, shake), bg.height / 2 + rng.uniform(-shake, shake)
         base = bg.crop((int(cx - w / 2), int(cy - h / 2), int(cx + w / 2), int(cy + h / 2))).resize((W, H), Image.BILINEAR)
         base = Image.blend(base, Image.merge("RGB", [GRAIN[k % 6]] * 3), 0.07)
     if text:
@@ -207,7 +210,7 @@ bgs = {sc: grade(os.path.join(IMG, f"{sc}_{pid}.jpg")) for sc, pid in pick.items
 voice_track, segs, t = [], [], 4.5                              # 最初の4.5秒は題名
 for ln in ep["lines"]:
     a = tts(ln["text"], cast[ln["who"]])
-    st = t + 0.35
+    st = t + (1.9 if ln.get("se") == "ring" else 0.35)
     dur = len(a) / SR
     segs.append({**ln, "t0": t, "v0": st, "v1": st + dur, "t1": st + dur + 0.55 + ln.get("pause", 0)})
     voice_track.append((st, a))
@@ -226,6 +229,7 @@ for s in segs:
     storm[int(s["t0"] * SR):int(s["t1"] * SR)] = lvl
 storm = np.convolve(storm, np.ones(SR // 2) / (SR // 2), "same").astype(np.float32)
 bed = ambience(N, storm)
+LOUD = []
 for s in segs:
     if s.get("se"):
         x = se(s["se"]); i = int((s["t0"] + (0.0 if s["se"] in ("blackout", "hit", "ring", "pickup") else 0.2)) * SR)
@@ -233,8 +237,18 @@ for s in segs:
             i = int(s["v1"] * SR)
         if s["se"] == "hangup":
             i = int(s["v1"] * SR)
-        bed[i:i + len(x)] += x[:N - i] * 0.9
-mix += bed
+        bed[i:i + len(x)] += x[:N - i] * (0.0 if s["se"] in ("ring", "ring2", "hit", "blackout") else 0.9)
+        if s["se"] in ("ring", "ring2", "hit", "blackout"):
+            LOUD.append((i, x))
+# 声が入っている間は環境音を下げる（声の後ろに雑音が残らないように）
+venv = np.zeros(N, np.float32)
+for st, a in voice_track:
+    i = int(st * SR); venv[i:i + len(a)] = 1
+venv = np.convolve(venv, np.ones(SR // 5) / (SR // 5), "same")
+se_track = np.zeros(N, np.float32)
+mix += bed * (1 - 0.65 * venv)
+for i, x in LOUD:
+    mix[i:i + len(x)] += x[:N - i] * 1.1
 mix = ff(mix, "loudnorm=I=-16:TP=-1.5:LRA=11")[:N]
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "aac", "-b:a", "192k",
                 os.path.join(OUT, "audio.m4a")], input=mix.tobytes(), check=True)
@@ -242,6 +256,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-
 parts = []
 card([(ep["title"], 120, 400, (230, 230, 238)), (ep["subtitle"], 48, 580, (170, 180, 200))], int(4.5 * FPS), os.path.join(OUT, "parts", "p000.mp4"))
 parts.append("p000.mp4")
+JOLTS = [(s["t0"], 28) for s in segs if s.get("se") in ("ring",)] + [(s["v1"], 22) for s in segs if s.get("se") == "hit"]
 # 場面ごとに1本ずつ書き出す
 blocks = []
 for s in segs:
@@ -266,7 +281,11 @@ for bi, b in enumerate(blocks):
         shown = shown if cur["who"] == "語り" else (shown + 1 if shown else 0)
         if cur.get("flash") or (b["scene"] == "black"):
             pass
-        im = frame(bg, k, zoom * 1.12, txt, shown, cur["who"])
+        sh = 0
+        for (et, amp) in JOLTS:                       # 驚かせる所で画面を揺らす
+            if 0 <= tt - et < 0.45:
+                sh = amp * (1 - (tt - et) / 0.45)
+        im = frame(bg, k, zoom * 1.12, txt, shown, cur["who"], sh)
         p.stdin.write(im.tobytes())
     p.stdin.close(); p.wait(); parts.append(os.path.basename(path))
     print("場面", b["scene"], f"{t1 - t0:.1f}秒", flush=True)
