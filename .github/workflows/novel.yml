@@ -74,6 +74,12 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -qm "声の聞き比べ" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-voices
       - if: inputs.step == 'render'
+        name: 小道具の絵（正しい日本語の宿帳・日記・鏡の文字）
+        run: |
+          curl -sSL -o /tmp/YujiSyuku.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/yujisyuku/YujiSyuku-Regular.ttf"
+          git fetch -q origin novel-images && mkdir -p /tmp/nv && git --work-tree=/tmp/nv checkout origin/novel-images -- . && git reset -q
+          python3 tools/novel_props.py /tmp/YujiSyuku.ttf /tmp/nv/full /tmp/props
+      - if: inputs.step == 'render'
         run: |
           git fetch -q origin novel-images && mkdir -p /tmp/nv && git --work-tree=/tmp/nv checkout origin/novel-images -- . && git reset -q
           python3 tools/sound_novel.py "${{ inputs.ep }}" /tmp/nv/full /tmp/out
