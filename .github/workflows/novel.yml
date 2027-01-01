@@ -25,7 +25,7 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -qm "サウンドノベルの写真の候補" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-images
   render:
-    if: inputs.step == 'render'
+    if: inputs.step == 'render' || inputs.step == 'voices'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     services:
@@ -41,14 +41,21 @@ jobs:
       - name: 声の準備（ACML 1.0：にせ・阿井田 茂・まお・fumifumi）
         run: |
           for i in $(seq 1 60); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
-          for u in 6d11c6c2-f4a4-4435-887e-23dd60f8b8dd 47e53151-a378-46f3-abee-ce13aa07feb1 a59cb814-0083-4369-8542-f51a29e72af7 71e72188-2726-4739-9aa9-39567396fb2a; do
+          for u in 6d11c6c2-f4a4-4435-887e-23dd60f8b8dd 47e53151-a378-46f3-abee-ce13aa07feb1 a59cb814-0083-4369-8542-f51a29e72af7 71e72188-2726-4739-9aa9-39567396fb2a 0c032c2d-272a-4030-a75c-74dc6f7662ad 3bef4d35-124e-4ddd-93d3-75f292732195 22e8ed77-94fe-4ef2-871f-a86f94e9a579; do
             curl -sf -X POST http://127.0.0.1:10101/aivm_models/install -F "url=https://api.aivis-project.com/v1/aivm-models/$u/download?model_type=AIVMX" && echo "入れた $u"
           done
           curl -s http://127.0.0.1:10101/speakers | python3 -c "import json,sys;[print(s['name'],[x['name'] for x in s['styles']]) for s in json.load(sys.stdin)]"
-      - run: |
+      - if: inputs.step == 'voices'
+        run: |
+          python3 tools/novel_voices.py /tmp/vo && cd /tmp/vo && git init -q && git checkout -q -b novel-voices
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "声の聞き比べ" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-voices
+      - if: inputs.step == 'render'
+        run: |
           git fetch -q origin novel-images && mkdir -p /tmp/nv && git --work-tree=/tmp/nv checkout origin/novel-images -- . && git reset -q
           python3 tools/sound_novel.py "${{ inputs.ep }}" /tmp/nv/full /tmp/out
-      - run: |
+      - if: inputs.step == 'render'
+        run: |
           cd /tmp/out && ffmpeg -loglevel error -y -i novel.mp4 -vf scale=-2:720 -c:v libx264 -crf 24 -preset veryfast -c:a aac -b:a 160k novel_720p.mp4 && rm -f novel.mp4 && rm -rf parts
           git init -q && git checkout -q -b novel-render
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
