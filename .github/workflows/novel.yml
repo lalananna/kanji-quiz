@@ -1,0 +1,55 @@
+name: サウンドノベル試作（投稿しない）
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "images（写真の候補集め）または render（動画を作る）"
+        default: "images"
+      ep:
+        default: "novel/n001.json"
+permissions:
+  contents: write
+jobs:
+  images:
+    if: inputs.step == 'images'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          python3 tools/novel_images.py "${{ inputs.ep }}" /tmp/nv
+          cd /tmp/nv && mkdir -p full && mv [a-z]*_[0-9]*.jpg full/ && git init -q && git checkout -q -b novel-images
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "サウンドノベルの写真の候補" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-images
+  render:
+    if: inputs.step == 'render'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    services:
+      aivis:
+        image: ghcr.io/aivis-project/aivisspeech-engine:cpu-latest
+        ports: ["10101:10101"]
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          timeout 300 sudo apt-get update -qq || true
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
+          pip install -q pillow numpy
+      - name: 声の準備（ACML 1.0：にせ・阿井田 茂・まお・fumifumi）
+        run: |
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
+          for u in 6d11c6c2-f4a4-4435-887e-23dd60f8b8dd 47e53151-a378-46f3-abee-ce13aa07feb1 a59cb814-0083-4369-8542-f51a29e72af7 71e72188-2726-4739-9aa9-39567396fb2a; do
+            curl -sf -X POST http://127.0.0.1:10101/aivm_models/install -F "url=https://api.aivis-project.com/v1/aivm-models/$u/download?model_type=AIVMX" && echo "入れた $u"
+          done
+          curl -s http://127.0.0.1:10101/speakers | python3 -c "import json,sys;[print(s['name'],[x['name'] for x in s['styles']]) for s in json.load(sys.stdin)]"
+      - run: |
+          git fetch -q origin novel-images && mkdir -p /tmp/nv && git --work-tree=/tmp/nv checkout origin/novel-images -- . && git reset -q
+          python3 tools/sound_novel.py "${{ inputs.ep }}" /tmp/nv/full /tmp/out
+      - run: |
+          cd /tmp/out && ffmpeg -loglevel error -y -i novel.mp4 -vf scale=-2:720 -c:v libx264 -crf 24 -preset veryfast -c:a aac -b:a 160k novel_720p.mp4 && rm -f novel.mp4 && rm -rf parts
+          git init -q && git checkout -q -b novel-render
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "サウンドノベル試作" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-render
