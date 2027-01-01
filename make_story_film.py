@@ -155,6 +155,8 @@ def to_english(ep, lines):
         if not ln.get("en"):
             miss.append(ln["say"])
         ln["en_voice"] = ln.get("en", "")
+        for _k, _v in ((ep.get("_enfile") or {}).get("voice") or {}).items():   # 英語の声だけ読み方を直す（字幕はそのまま）2027-01-01
+            ln["en_voice"] = ln["en_voice"].replace(_k, _v)
         ln["sub"] = ln.get("en", "")
         ln["en"] = ""
         if ln.get("chapter"):
