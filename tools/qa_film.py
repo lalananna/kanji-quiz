@@ -154,7 +154,11 @@ def main():
                 with _w.open(pad, "wb") as w1:
                     w1.setnchannels(1); w1.setsampwidth(2); w1.setframerate(sr0)
                     z = _np.zeros(int(sr0 * 0.6), "<i2"); w1.writeframes(_np.concatenate([z, y0, z]).tobytes())
-                segs, _ = model.transcribe(pad, language="ja", beam_size=5, vad_filter=False, condition_on_previous_text=False)
+                # 2027-01-01：faster-whisper の音声の読み込み（av）が環境によって壊れるので、16kHz の配列にして直接渡す
+                _y = _np.concatenate([z, y0, z]).astype(_np.float32) / 32768.0
+                _n = int(len(_y) * 16000 / sr0)
+                _a16 = _np.interp(_np.linspace(0, len(_y) - 1, _n), _np.arange(len(_y)), _y).astype(_np.float32)
+                segs, _ = model.transcribe(_a16, language="ja", beam_size=5, vad_filter=False, condition_on_previous_text=False)
                 text = "".join(s.text for s in segs)
                 # 字幕の無い行（最後のカードで声だけ言う「続きは本編で」2026-12-31）は台本の文と比べる
                 ref = x["sub"] or (ep["lines"][x["i"]]["say"] if x["i"] < len(ep["lines"]) else "")
