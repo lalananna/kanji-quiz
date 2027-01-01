@@ -443,7 +443,8 @@ def layer_v(ep, ln, sub, card_k, kind, W, H, en=""):
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     soft_text(lay, (W / 2, 190), "A TRUE STORY" if EN else spaced("本当にあった物語") + ("　A TRUE STORY" if TR(ep, "_on") else ""), FONT("Medium", 34), fill=(235, 225, 205, 255), shadow=200)
-    soft_text(lay, (W / 2, 245), "Footage is illustrative" if EN else "映像はイメージです" + ("　Footage is illustrative" if TR(ep, "_on") else ""), FONT("Regular", 26), fill=(200, 200, 200, 255), shadow=200)
+    if not any(sh.get("wm") for sh in (ln or {}).get("shots", [])):   # 当時・本人の写真の行では「映像はイメージです」を出さない（2027-01-01）
+        soft_text(lay, (W / 2, 245), "Footage is illustrative" if EN else "映像はイメージです" + ("　Footage is illustrative" if TR(ep, "_on") else ""), FONT("Regular", 26), fill=(200, 200, 200, 255), shadow=200)
     if sub:
         base, f = v_sub(d, sub)
         rows = []
@@ -493,6 +494,8 @@ class Photo:
         g = cv2.cvtColor(im, cv2.COLOR_RGB2GRAY)
         if shot.get("sepia", True):
             im = np.clip(cv2.merge([g, g, g]).astype(np.float32) * [1.07, 1.0, 0.86], 0, 255).astype(np.uint8)
+        if shot.get("dim"):                       # 大きな字幕を明るい写真の上に出すときに暗くする（2027-01-01）
+            im = np.clip(im.astype(np.float32) * float(shot["dim"]), 0, 255).astype(np.uint8)
         W, H = globals()["W"], globals()["H"]
         ph = H - 2 * BAR
         bg = cv2.resize(im, (W // 8, int(W // 8 * im.shape[0] / im.shape[1])))
@@ -782,7 +785,7 @@ def build(ep_path, out):
             kind = "card"                       # 冒頭の左下表示
             u = tt - ln.get("_place_t", 0)
             ck = max(0.0, min(1.0, u / 1.0, (6.0 - u) / 1.0))
-        note = ("Footage is illustrative" if EN else "映像はイメージです") if (li <= ep.get("title_after", -1) and not seg) else ""
+        note = ("Footage is illustrative" if EN else "映像はイメージです") if (li <= ep.get("title_after", -1) and not seg and not p["shot"].get("wm")) else ""   # 当時・本人の写真の上には出さない（2027-01-01 確認役の指摘）
         hook_a = 0.0
         if short and tt < HOOK_T:
             hook_a = 1.0 if tt < HOOK_T - 0.5 else (HOOK_T - tt) / 0.5
