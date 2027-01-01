@@ -4,7 +4,7 @@
   ・薄暗い実写の写真（Pixabay）に、小説の地の文とセリフを1字ずつ出す
   ・声は AivisSpeech（ACML 1.0 のモデル）。登場人物ごとに声を分ける
   ・雨風・持続音・効果音は、すべてこの場で合成する（外部の音源は使わない）"""
-import io, json, math, os, subprocess, sys, urllib.parse, urllib.request, wave
+import io, json, math, os, subprocess, sys, urllib.error, urllib.parse, urllib.request, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
@@ -50,7 +50,17 @@ def tts(text, c, kana=None):
                                               data=b"", method="POST"))
     q.update(speedScale=c.get("speed", 0.92), intonationScale=c.get("inton", 0.9), prePhonemeLength=0.05, postPhonemeLength=0.08,
              outputSamplingRate=44100)
-    w = _req(f"/synthesis?speaker={sid(c['model'], c['style'])}", data=json.dumps(q).encode(), method="POST")
+    try:
+        w = _req(f"/synthesis?speaker={sid(c['model'], c['style'])}", data=json.dumps(q).encode(), method="POST")
+    except urllib.error.HTTPError:
+        # 元の文とカナの拍数が合わないとき（「……」など）は、カナの読みそのものを文として渡す
+        plain = kana.replace("'", "").replace("/", "").replace("？", "？") if kana else text
+        q2 = json.loads(_req(f"/audio_query?text={urllib.parse.quote(plain)}&speaker={sid(c['model'], c['style'])}", data=b"", method="POST"))
+        for k in ("speedScale", "intonationScale", "prePhonemeLength", "postPhonemeLength", "outputSamplingRate"):
+            q2[k] = q[k]
+        q2["accent_phrases"] = q["accent_phrases"]
+        w = _req(f"/synthesis?speaker={sid(c['model'], c['style'])}", data=json.dumps(q2).encode(), method="POST")
+        print("　カナの読みで作り直し：", text[:20], flush=True)
     with wave.open(io.BytesIO(w)) as wf:
         sr = wf.getframerate()
         x = np.frombuffer(wf.readframes(wf.getnframes()), "<i2").astype(np.float32) / 32768
