@@ -3,65 +3,319 @@
  "subtitle": "第一夜",
  "note": "オリジナルのサウンドノベル試作（2027-01-02）。選択肢なし・未完の5分版。投稿しない。",
  "cast": {
-  "語り": {"model": "にせ", "style": "ノーマル", "speed": 0.92},
-  "僕": {"model": "にせ", "style": "ノーマル", "speed": 0.95},
-  "主人": {"model": "阿井田 茂", "style": "Heavy", "speed": 0.86},
-  "美咲": {"model": "まお", "style": "おちつき", "speed": 0.95},
-  "電話の声": {"model": "fumifumi", "style": "ノーマル", "speed": 0.82, "fx": "phone"},
-  "囁き": {"model": "にせ", "style": "ノーマル", "speed": 0.8, "fx": "whisper"}
+  "語り": {
+   "model": "にせ",
+   "style": "ノーマル",
+   "speed": 0.92
+  },
+  "僕": {
+   "model": "にせ",
+   "style": "ノーマル",
+   "speed": 0.95
+  },
+  "主人": {
+   "model": "阿井田 茂",
+   "style": "Heavy",
+   "speed": 0.86
+  },
+  "美咲": {
+   "model": "まお",
+   "style": "おちつき",
+   "speed": 0.95
+  },
+  "電話の声": {
+   "model": "fumifumi",
+   "style": "ノーマル",
+   "speed": 0.82,
+   "fx": "phone"
+  },
+  "囁き": {
+   "model": "にせ",
+   "style": "ノーマル",
+   "speed": 0.8,
+   "fx": "whisper"
+  }
  },
  "scenes": {
-  "sea": ["stormy sea night", "dark ocean storm waves", "rough sea dark clouds"],
-  "inn": ["old wooden house night rain", "abandoned japanese house", "old house dark night"],
-  "desk": ["old book candle dark", "antique guest book", "old diary ink"],
-  "corridor": ["dark corridor wooden", "old hallway dark", "japanese corridor night"],
-  "room": ["tatami room dark", "old japanese room", "empty room dark window"],
-  "window": ["rain window night dark", "storm window night", "raindrops window dark"],
-  "candle": ["candle dark", "candle flame darkness", "candle shadow wall"],
-  "phone": ["old rotary telephone", "vintage telephone dark", "old phone"],
-  "stairs": ["dark wooden stairs", "old staircase dark", "stairs darkness"],
-  "door": ["old door dark", "door ajar darkness", "creepy door"]
+  "sea": [
+   "stormy sea night",
+   "dark ocean storm waves",
+   "rough sea dark clouds"
+  ],
+  "inn": [
+   "old wooden house night rain",
+   "abandoned japanese house",
+   "old house dark night"
+  ],
+  "desk": [
+   "old book candle dark",
+   "antique guest book",
+   "old diary ink"
+  ],
+  "corridor": [
+   "dark corridor wooden",
+   "old hallway dark",
+   "japanese corridor night"
+  ],
+  "room": [
+   "tatami room dark",
+   "old japanese room",
+   "empty room dark window"
+  ],
+  "window": [
+   "rain window night dark",
+   "storm window night",
+   "raindrops window dark"
+  ],
+  "candle": [
+   "candle dark",
+   "candle flame darkness",
+   "candle shadow wall"
+  ],
+  "phone": [
+   "old rotary telephone",
+   "vintage telephone dark",
+   "old phone"
+  ],
+  "stairs": [
+   "dark wooden stairs",
+   "old staircase dark",
+   "stairs darkness"
+  ],
+  "door": [
+   "old door dark",
+   "door ajar darkness",
+   "creepy door"
+  ]
  },
  "lines": [
-  {"scene": "sea", "who": "語り", "text": "台風が来ると分かっていたら、あの島へは渡らなかった。", "se": "storm"},
-  {"scene": "sea", "who": "語り", "text": "最後の連絡船が出たのは、夕方の五時。僕の乗った船が、その日最後の船になった。"},
-  {"scene": "inn", "who": "語り", "text": "宿は一軒しかなかった。港から坂を上った先の、汐見荘という古い民宿だ。", "se": "rain"},
-  {"scene": "inn", "who": "主人", "text": "……いらっしゃい。今夜はもう、船は出ませんよ。"},
-  {"scene": "desk", "who": "語り", "text": "出迎えたのは、無口な主人だった。帳場には、分厚い宿帳が開いたまま置かれていた。"},
-  {"scene": "desk", "who": "主人", "text": "お名前を。……お客さんで、今夜は三人目だ。"},
-  {"scene": "desk", "who": "語り", "text": "宿帳には、僕の前に二つの名前があった。一つは、美咲という女性の名前。"},
-  {"scene": "desk", "who": "語り", "text": "もう一つは、墨がにじんで、読めなかった。"},
-  {"scene": "corridor", "who": "語り", "text": "案内された部屋は、二階の一番奥だった。廊下を歩くたびに、床板が鳴った。", "se": "creak"},
-  {"scene": "window", "who": "語り", "text": "風の音が強くなっていく。窓ガラスが、誰かが叩いているように揺れた。", "se": "knock"},
-  {"scene": "room", "who": "語り", "text": "夕食の席で、もう一人の客と顔を合わせた。"},
-  {"scene": "room", "who": "美咲", "text": "あなたも、最後の船で来たんですか？"},
-  {"scene": "room", "who": "僕", "text": "ええ。……あなたも？"},
-  {"scene": "room", "who": "美咲", "text": "私は、昨日から。……おかしいんです。昨日から、この宿のお客さんは、私一人のはずなのに。"},
-  {"scene": "room", "who": "僕", "text": "でも、宿帳には、三人目だって……"},
-  {"scene": "room", "who": "美咲", "text": "三人目は、あなたでしょう。じゃあ、二人目は、誰？"},
-  {"scene": "room", "who": "語り", "text": "僕は、墨のにじんだ名前を、思い出していた。"},
-  {"scene": "room", "who": "語り", "text": "そのときだった。", "pause": 1.2},
-  {"scene": "black", "who": "語り", "text": "明かりが、一斉に消えた。", "se": "blackout"},
-  {"scene": "candle", "who": "主人", "text": "……停電です。この島じゃ、よくあることで。"},
-  {"scene": "candle", "who": "語り", "text": "主人は慣れた手つきで、ろうそくに火をつけた。揺れる炎が、三人の影を、壁に大きく映した。"},
-  {"scene": "candle", "who": "語り", "text": "……三人？", "pause": 1.0},
-  {"scene": "candle", "who": "語り", "text": "壁の影は、四つあった。", "se": "hit"},
-  {"scene": "candle", "who": "美咲", "text": "……今の、見ました？"},
-  {"scene": "candle", "who": "語り", "text": "振り返ったときには、影は三つに戻っていた。"},
-  {"scene": "phone", "who": "語り", "text": "帳場で、黒電話が鳴った。停電で、電話は使えないはずなのに。", "se": "ring"},
-  {"scene": "phone", "who": "主人", "text": "……出なくていい。"},
-  {"scene": "phone", "who": "語り", "text": "主人の声は、かすかに震えていた。それでも電話は、鳴り続けた。十回。二十回。", "se": "ring"},
-  {"scene": "phone", "who": "語り", "text": "僕は、受話器を取った。", "se": "pickup"},
-  {"scene": "phone", "who": "電話の声", "text": "……そちらに、もう一人、泊まっていますよね。"},
-  {"scene": "phone", "who": "僕", "text": "……誰ですか？"},
-  {"scene": "phone", "who": "電話の声", "text": "二階の、一番奥の部屋です。……あなたの部屋ですよ。"},
-  {"scene": "phone", "who": "語り", "text": "電話は、そこで切れた。", "se": "hangup"},
-  {"scene": "stairs", "who": "美咲", "text": "……行くんですか？"},
-  {"scene": "stairs", "who": "語り", "text": "僕は、ろうそくを手に、階段を上った。一段上がるごとに、ぎし、ぎしと、音が鳴る。", "se": "creak"},
-  {"scene": "stairs", "who": "語り", "text": "……その音が、僕の足音より、一つ多い気がした。", "se": "creak2"},
-  {"scene": "door", "who": "語り", "text": "廊下の突き当たり。僕の部屋の扉が、少しだけ開いていた。"},
-  {"scene": "door", "who": "語り", "text": "出るときに、確かに閉めたはずだった。扉の隙間から、かすかに、声がする。"},
-  {"scene": "door", "who": "囁き", "text": "……おかえりなさい。", "pause": 1.5},
-  {"scene": "door", "who": "語り", "text": "その声は、僕の声と、まったく同じだった。", "se": "hit"}
- ]
+  {
+   "scene": "sea",
+   "who": "語り",
+   "text": "台風が来ると分かっていたら、あの島へは渡らなかった。",
+   "se": "storm"
+  },
+  {
+   "scene": "sea",
+   "who": "語り",
+   "text": "最後の連絡船が出たのは、夕方の五時。僕の乗った船が、その日最後の船になった。"
+  },
+  {
+   "scene": "inn",
+   "who": "語り",
+   "text": "宿は一軒しかなかった。港から坂を上った先の、汐見荘という古い民宿だ。",
+   "se": "rain"
+  },
+  {
+   "scene": "inn",
+   "who": "主人",
+   "text": "……いらっしゃい。今夜はもう、船は出ませんよ。"
+  },
+  {
+   "scene": "desk",
+   "who": "語り",
+   "text": "出迎えたのは、無口な主人だった。帳場には、分厚い宿帳が開いたまま置かれていた。"
+  },
+  {
+   "scene": "desk",
+   "who": "主人",
+   "text": "お名前を。……お客さんで、今夜は三人目だ。"
+  },
+  {
+   "scene": "desk",
+   "who": "語り",
+   "text": "宿帳には、僕の前に二つの名前があった。一つは、美咲という女性の名前。"
+  },
+  {
+   "scene": "desk",
+   "who": "語り",
+   "text": "もう一つは、墨がにじんで、読めなかった。"
+  },
+  {
+   "scene": "corridor",
+   "who": "語り",
+   "text": "案内された部屋は、二階の一番奥だった。廊下を歩くたびに、床板が鳴った。",
+   "se": "creak"
+  },
+  {
+   "scene": "window",
+   "who": "語り",
+   "text": "風の音が強くなっていく。窓ガラスが、誰かが叩いているように揺れた。",
+   "se": "knock"
+  },
+  {
+   "scene": "room",
+   "who": "語り",
+   "text": "夕食の席で、もう一人の客と顔を合わせた。"
+  },
+  {
+   "scene": "room",
+   "who": "美咲",
+   "text": "あなたも、最後の船で来たんですか？"
+  },
+  {
+   "scene": "room",
+   "who": "僕",
+   "text": "ええ。……あなたも？"
+  },
+  {
+   "scene": "room",
+   "who": "美咲",
+   "text": "私は、昨日から。……おかしいんです。昨日から、この宿のお客さんは、私一人のはずなのに。"
+  },
+  {
+   "scene": "room",
+   "who": "僕",
+   "text": "でも、宿帳には、三人目だって……"
+  },
+  {
+   "scene": "room",
+   "who": "美咲",
+   "text": "三人目は、あなたでしょう。じゃあ、二人目は、誰？"
+  },
+  {
+   "scene": "room",
+   "who": "語り",
+   "text": "僕は、墨のにじんだ名前を、思い出していた。"
+  },
+  {
+   "scene": "room",
+   "who": "語り",
+   "text": "そのときだった。",
+   "pause": 1.2
+  },
+  {
+   "scene": "black",
+   "who": "語り",
+   "text": "明かりが、一斉に消えた。",
+   "se": "blackout"
+  },
+  {
+   "scene": "candle",
+   "who": "主人",
+   "text": "……停電です。この島じゃ、よくあることで。"
+  },
+  {
+   "scene": "candle",
+   "who": "語り",
+   "text": "主人は慣れた手つきで、ろうそくに火をつけた。揺れる炎が、三人の影を、壁に大きく映した。"
+  },
+  {
+   "scene": "candle",
+   "who": "語り",
+   "text": "……三人？",
+   "pause": 1.0
+  },
+  {
+   "scene": "candle",
+   "who": "語り",
+   "text": "壁の影は、四つあった。",
+   "se": "hit"
+  },
+  {
+   "scene": "candle",
+   "who": "美咲",
+   "text": "……今の、見ました？"
+  },
+  {
+   "scene": "candle",
+   "who": "語り",
+   "text": "振り返ったときには、影は三つに戻っていた。"
+  },
+  {
+   "scene": "phone",
+   "who": "語り",
+   "text": "帳場で、黒電話が鳴った。停電で、電話は使えないはずなのに。",
+   "se": "ring"
+  },
+  {
+   "scene": "phone",
+   "who": "主人",
+   "text": "……出なくていい。"
+  },
+  {
+   "scene": "phone",
+   "who": "語り",
+   "text": "主人の声は、かすかに震えていた。それでも電話は、鳴り続けた。十回。二十回。",
+   "se": "ring"
+  },
+  {
+   "scene": "phone",
+   "who": "語り",
+   "text": "僕は、受話器を取った。",
+   "se": "pickup"
+  },
+  {
+   "scene": "phone",
+   "who": "電話の声",
+   "text": "……そちらに、もう一人、泊まっていますよね。"
+  },
+  {
+   "scene": "phone",
+   "who": "僕",
+   "text": "……誰ですか？"
+  },
+  {
+   "scene": "phone",
+   "who": "電話の声",
+   "text": "二階の、一番奥の部屋です。……あなたの部屋ですよ。"
+  },
+  {
+   "scene": "phone",
+   "who": "語り",
+   "text": "電話は、そこで切れた。",
+   "se": "hangup"
+  },
+  {
+   "scene": "stairs",
+   "who": "美咲",
+   "text": "……行くんですか？"
+  },
+  {
+   "scene": "stairs",
+   "who": "語り",
+   "text": "僕は、ろうそくを手に、階段を上った。一段上がるごとに、ぎし、ぎしと、音が鳴る。",
+   "se": "creak"
+  },
+  {
+   "scene": "stairs",
+   "who": "語り",
+   "text": "……その音が、僕の足音より、一つ多い気がした。",
+   "se": "creak2"
+  },
+  {
+   "scene": "door",
+   "who": "語り",
+   "text": "廊下の突き当たり。僕の部屋の扉が、少しだけ開いていた。"
+  },
+  {
+   "scene": "door",
+   "who": "語り",
+   "text": "出るときに、確かに閉めたはずだった。扉の隙間から、かすかに、声がする。"
+  },
+  {
+   "scene": "door",
+   "who": "囁き",
+   "text": "……おかえりなさい。",
+   "pause": 1.5
+  },
+  {
+   "scene": "door",
+   "who": "語り",
+   "text": "その声は、僕の声と、まったく同じだった。",
+   "se": "hit"
+  }
+ ],
+ "pick": {
+  "sea": 7461792,
+  "inn": 5931413,
+  "desk": 1052014,
+  "corridor": 2607927,
+  "room": 5632318,
+  "window": 1850684,
+  "candle": 2038736,
+  "phone": 4911938,
+  "stairs": 7036013,
+  "door": 1852985
+ }
 }
