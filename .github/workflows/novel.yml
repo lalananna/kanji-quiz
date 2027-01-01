@@ -39,7 +39,7 @@ jobs:
   render:
     if: inputs.step == 'render' || inputs.step == 'voices' || inputs.step == 'accent' || inputs.step == 'abtest'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 340
     services:
       aivis:
         image: ghcr.io/aivis-project/aivisspeech-engine:cpu-latest

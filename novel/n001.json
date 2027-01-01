@@ -96,6 +96,79 @@
    "fusuma sliding door",
    "japanese sliding door night",
    "shoji night"
+  ],
+  "futon": [
+   "japanese futon dark room",
+   "futon tatami night",
+   "empty bed dark room"
+  ],
+  "mirror": [
+   "old mirror dark",
+   "antique mirror darkness",
+   "mirror dark room"
+  ],
+  "ghost": [
+   "creepy woman smile",
+   "scary woman long hair",
+   "horror woman face",
+   "ghost woman dark"
+  ],
+  "ghost2": [
+   "horror smile face",
+   "creepy grin",
+   "scary face dark",
+   "zombie woman"
+  ],
+  "bath": [
+   "old bathroom tiles dark",
+   "bathtub dark",
+   "japanese bath",
+   "old bathroom"
+  ],
+  "foggy": [
+   "foggy mirror",
+   "steam mirror writing",
+   "condensation glass hand"
+  ],
+  "album": [
+   "old photo album",
+   "vintage photographs",
+   "old family photo"
+  ],
+  "floor": [
+   "wooden floor boards dark",
+   "old floorboards",
+   "floor planks"
+  ],
+  "hand": [
+   "hand reaching darkness",
+   "scary hand",
+   "hand dark horror"
+  ],
+  "kimono": [
+   "old kimono",
+   "kimono dark",
+   "japanese doll"
+  ],
+  "dawn": [
+   "sunrise sea calm",
+   "dawn ocean",
+   "morning sea"
+  ],
+  "ferry": [
+   "ferry boat sea",
+   "ship deck sea",
+   "boat wake sea"
+  ],
+  "knife": [
+   "kitchen knife dark",
+   "knife shadow",
+   "old kitchen japanese"
+  ],
+  "lantern": [
+   "flashlight dark",
+   "lantern dark night",
+   "torch darkness"
   ]
  },
  "lines": [
