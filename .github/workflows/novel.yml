@@ -10,6 +10,16 @@ on:
 permissions:
   contents: write
 jobs:
+  listen:
+    if: inputs.step == 'listen'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg && pip install -q faster-whisper
+      - run: |
+          git fetch -q origin novel-render && git show origin/novel-render:novel_720p.mp4 > /tmp/n.mp4
+          python3 tools/novel_listen.py /tmp/n.mp4 "${{ inputs.ep }}"
   images:
     if: inputs.step == 'images'
     runs-on: ubuntu-latest
