@@ -48,7 +48,7 @@ def px_file(pid, vertical):
             print(f"Pixabay の映像 {pid} が取れない（{e.code}）", flush=True)
             if _try == 2:
                 raise
-            time.sleep(20)
+            __import__("time").sleep(20)
     v = meta["hits"][0]["videos"]
     order = ["large", "medium", "small"] if vertical else ["medium", "large", "small"]
     for k in order:
