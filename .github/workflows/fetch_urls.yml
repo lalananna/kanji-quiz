@@ -1,0 +1,27 @@
+name: 公開写真を取ってくる（パブリックドメインの確認用）
+on:
+  workflow_dispatch:
+    inputs:
+      list:
+        description: "URL の一覧ファイル（1行に1つ、保存名<TAB>URL）"
+        required: true
+      branch:
+        default: "fetched"
+permissions:
+  contents: write
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p out
+          while IFS=$'\t' read -r name url; do
+            [ -z "$url" ] && continue
+            curl -sfL -A "Mozilla/5.0 kanji-quiz" -o "out/$name" "$url" && echo "ok $name" || echo "ng $name"
+          done < "${{ inputs.list }}"
+          ls -la out
+      - run: |
+          cd out && git init -q && git checkout -q -b "${{ inputs.branch }}"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "取得" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "${{ inputs.branch }}"
