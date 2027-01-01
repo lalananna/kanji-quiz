@@ -24,8 +24,8 @@ def _req(path, data=None, method="GET"):
     return urllib.request.urlopen(r, timeout=900).read()
 
 
-SPK = json.loads(_req("/speakers"))
-for w, p_, acc in ep.get("dict", []):       # 読み間違いはユーザー辞書で直す
+SPK = [] if os.environ.get("NOVEL_FAKE") else json.loads(_req("/speakers"))
+for w, p_, acc in ([] if os.environ.get("NOVEL_FAKE") else ep.get("dict", [])):       # 読み間違いはユーザー辞書で直す
     try:
         _req("/user_dict_word?" + urllib.parse.urlencode({"surface": w, "pronunciation": p_, "accent_type": acc, "word_type": "COMMON_NOUN", "priority": 8}), data=b"", method="POST")
     except Exception as e:
@@ -93,10 +93,12 @@ def _safe_accent(q, kana, c):
 
 
 # ───────── 聞き起こし（声は人に見せる前に必ず確かめる） ─────────
-from faster_whisper import WhisperModel
-import fugashi, re, difflib
-WM = WhisperModel(os.environ.get("NOVEL_WHISPER", "medium"), device="cpu", compute_type="int8")
-TG = fugashi.Tagger()
+import re, difflib
+if not os.environ.get("NOVEL_FAKE"):
+    from faster_whisper import WhisperModel
+    import fugashi
+    WM = WhisperModel(os.environ.get("NOVEL_WHISPER", "medium"), device="cpu", compute_type="int8")
+    TG = fugashi.Tagger()
 KAN = "〇一二三四五六七八九"
 
 
@@ -134,6 +136,9 @@ REPORT = []
 
 def tts(text, c, kana=None, emo=None):
     """候補を順に作って聞き起こし、台本どおりに聞こえる版だけを使う"""
+    if os.environ.get("NOVEL_FAKE"):
+        REPORT.append({"text": text, "used": "試し", "heard": text, "match": 1.0})
+        return (np.sin(2 * np.pi * 220 * np.arange(int(SR * len(text) / 7)) / SR) * 0.2).astype(np.float32)
     text = re.sub(r"^…+", "", text)          # 2027-01-02：頭の「……」は読ませない（「あ」「え」という余計な声が入る）。間は時間で取る
     c = dict(c)
     if emo:
@@ -453,7 +458,7 @@ enc.stdin.close(); enc.wait()
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(OUT, "video.mp4"), "-i", os.path.join(OUT, "audio.m4a"), "-c:v", "copy", "-c:a", "copy",
                 "-shortest", os.path.join(OUT, "novel.mp4")], check=True)
 os.remove(os.path.join(OUT, "video.mp4"))
-allr = difflib.SequenceMatcher(None, yomi("".join(r["text"] for r in REPORT)), yomi("".join(r["heard"] for r in REPORT)), autojunk=False).ratio()
+allr = 1.0 if os.environ.get("NOVEL_FAKE") else difflib.SequenceMatcher(None, yomi("".join(r["text"] for r in REPORT)), yomi("".join(r["heard"] for r in REPORT)), autojunk=False).ratio()
 json.dump({"match": round(allr, 4), "lines": REPORT}, open(os.path.join(OUT, "listen_report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("完成", f"{total:.1f}秒", "聞き起こしの一致", f"{allr:.1%}")
 for r in REPORT:
