@@ -27,7 +27,7 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add . && git commit -qm "サウンドノベルの写真の候補" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-images
   render:
-    if: inputs.step == 'render' || inputs.step == 'voices'
+    if: inputs.step == 'render' || inputs.step == 'voices' || inputs.step == 'accent'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     services:
@@ -47,6 +47,12 @@ jobs:
             curl -sf -X POST http://127.0.0.1:10101/aivm_models/install -F "url=https://api.aivis-project.com/v1/aivm-models/$u/download?model_type=AIVMX" && echo "入れた $u"
           done
           curl -s http://127.0.0.1:10101/speakers | python3 -c "import json,sys;[print(s['name'],[x['name'] for x in s['styles']]) for s in json.load(sys.stdin)]"
+      - if: inputs.step == 'accent'
+        run: |
+          python3 tools/novel_accent.py "${{ inputs.ep }}" /tmp/accent_now.json
+          mkdir -p /tmp/ac && cp /tmp/accent_now.json /tmp/ac/ && cd /tmp/ac && git init -q && git checkout -q -b novel-accent
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "今のアクセント" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-accent
       - if: inputs.step == 'voices'
         run: |
           python3 tools/novel_voices.py /tmp/vo && cd /tmp/vo && git init -q && git checkout -q -b novel-voices
