@@ -25,6 +25,11 @@ def _req(path, data=None, method="GET"):
 
 
 SPK = json.loads(_req("/speakers"))
+for w, p_, acc in ep.get("dict", []):       # 読み間違いはユーザー辞書で直す
+    try:
+        _req("/user_dict_word?" + urllib.parse.urlencode({"surface": w, "pronunciation": p_, "accent_type": acc, "word_type": "COMMON_NOUN", "priority": 8}), data=b"", method="POST")
+    except Exception as e:
+        print("辞書に入らない", w, e)
 
 
 def sid(model, style):
@@ -43,31 +48,15 @@ def ff(x, af, sr_in=SR):
     return np.frombuffer(p.stdout, np.float32).copy()
 
 
-def tts(text, c, kana=None):
-    q = json.loads(_req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid(c['model'], c['style'])}", data=b"", method="POST"))
-    if kana:                                   # 2027-01-02：校閲で直したアクセント（アクセント記号つきカナ）で読ませる
-        q["accent_phrases"] = json.loads(_req(f"/accent_phrases?text={urllib.parse.quote(kana)}&speaker={sid(c['model'], c['style'])}&is_kana=true",
-                                              data=b"", method="POST"))
-    q.update(speedScale=c.get("speed", 0.92), intonationScale=c.get("inton", 0.9), prePhonemeLength=0.05, postPhonemeLength=0.08,
-             outputSamplingRate=44100)
-    try:
-        w = _req(f"/synthesis?speaker={sid(c['model'], c['style'])}", data=json.dumps(q).encode(), method="POST")
-    except urllib.error.HTTPError:
-        # 元の文とカナの拍数が合わないとき（「……」など）は、カナの読みそのものを文として渡す
-        plain = kana.replace("'", "").replace("/", "").replace("？", "？") if kana else text
-        q2 = json.loads(_req(f"/audio_query?text={urllib.parse.quote(plain)}&speaker={sid(c['model'], c['style'])}", data=b"", method="POST"))
-        for k in ("speedScale", "intonationScale", "prePhonemeLength", "postPhonemeLength", "outputSamplingRate"):
-            q2[k] = q[k]
-        q2["accent_phrases"] = q["accent_phrases"]
-        w = _req(f"/synthesis?speaker={sid(c['model'], c['style'])}", data=json.dumps(q2).encode(), method="POST")
-        print("　カナの読みで作り直し：", text[:20], flush=True)
+def _synth(q, c):
+    w = _req(f"/synthesis?speaker={sid(c['model'], c['style'])}", data=json.dumps(q).encode(), method="POST")
     with wave.open(io.BytesIO(w)) as wf:
         sr = wf.getframerate()
         x = np.frombuffer(wf.readframes(wf.getnframes()), "<i2").astype(np.float32) / 32768
         if wf.getnchannels() == 2:
             x = x.reshape(-1, 2).mean(1)
     fx = c.get("fx")
-    CLEAN = "afftdn=nr=18:nf=-50:tn=1,lowpass=f=7500,highpass=f=70,deesser=i=0.6,"   # 2027-01-02：声の後ろの「ザー」を消す
+    CLEAN = "afftdn=nr=18:nf=-50:tn=1,lowpass=f=7500,highpass=f=70,deesser=i=0.6,"   # 声の後ろの「ザー」を消す
     chain = CLEAN + "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=150:makeup=2"
     if fx == "phone":
         chain = CLEAN + "highpass=f=450,lowpass=f=3000,acompressor=threshold=-24dB:ratio=4:makeup=4"
@@ -78,6 +67,92 @@ def tts(text, c, kana=None):
     if len(nz):
         x = x[max(0, nz[0] - 1200): nz[-1] + 6000]
     return x / (np.abs(x).max() or 1) * 0.8
+
+
+def _query(text, c, speed):
+    q = json.loads(_req(f"/audio_query?text={urllib.parse.quote(text)}&speaker={sid(c['model'], c['style'])}", data=b"", method="POST"))
+    q.update(speedScale=speed, intonationScale=c.get("inton", 1.0), prePhonemeLength=0.05, postPhonemeLength=0.08, outputSamplingRate=44100)
+    return q
+
+
+def _safe_accent(q, kana, c):
+    """2027-01-02：区切り方は読み上げの仕組みのまま。同じ拍の区切りがあるときだけ「音が下がる位置」を直す"""
+    fixed = json.loads(_req(f"/accent_phrases?text={urllib.parse.quote(kana)}&speaker={sid(c['model'], c['style'])}&is_kana=true", data=b"", method="POST"))
+    pool = [("".join(m["text"] for m in f["moras"]), f["accent"]) for f in fixed]
+    n = 0
+    for ap in q["accent_phrases"]:
+        key = "".join(m["text"] for m in ap["moras"])
+        for k, (pk, acc) in enumerate(pool):
+            if pk == key:
+                if ap["accent"] != acc:
+                    ap["accent"] = acc; n += 1
+                pool.pop(k); break
+    return q, n
+
+
+# ───────── 聞き起こし（声は人に見せる前に必ず確かめる） ─────────
+from faster_whisper import WhisperModel
+import fugashi, re, difflib
+WM = WhisperModel(os.environ.get("NOVEL_WHISPER", "medium"), device="cpu", compute_type="int8")
+TG = fugashi.Tagger()
+KAN = "〇一二三四五六七八九"
+
+
+def _num(m):
+    n = int(m.group()); s = ""
+    if n >= 100: s += (KAN[n // 100] if n // 100 > 1 else "") + "百"; n %= 100
+    if n >= 10: s += (KAN[n // 10] if n // 10 > 1 else "") + "十"; n %= 10
+    if n: s += KAN[n]
+    return s or "〇"
+
+
+def yomi(t):
+    t = re.sub(r"[0-9]+", _num, t)
+    t = re.sub(r"[\s、。「」『』？！!?,.・…　]", "", t)
+    out = ""
+    for w in TG(t):
+        k = getattr(w.feature, "kana", None) or getattr(w.feature, "pron", None) or w.surface
+        out += k if k and k != "*" else w.surface
+    return out.replace("ー", "")
+
+
+def hear(x):
+    a16 = np.interp(np.linspace(0, len(x) - 1, int(len(x) * 16000 / SR)), np.arange(len(x)), x).astype(np.float32)
+    a16 = np.concatenate([np.zeros(9600, np.float32), a16, np.zeros(9600, np.float32)])
+    segs, _ = WM.transcribe(a16, language="ja", beam_size=5, vad_filter=False, condition_on_previous_text=False)
+    return "".join(s.text for s in segs)
+
+
+def score(text, heard):
+    return difflib.SequenceMatcher(None, yomi(text), yomi(heard), autojunk=False).ratio()
+
+
+REPORT = []
+
+
+def tts(text, c, kana=None):
+    """候補を順に作って聞き起こし、台本どおりに聞こえる版だけを使う"""
+    sp = c.get("speed", 0.92)
+    cands = []
+    if kana:
+        q, n = _safe_accent(_query(text, c, sp), kana, c)
+        if n: cands.append(("アクセント直し", q))
+    cands += [("元の読み", _query(text, c, sp)), ("少しゆっくり", _query(text, c, sp * 0.93))]
+    if kana:
+        q, n = _safe_accent(_query(text, c, sp * 0.93), kana, c)
+        if n: cands.append(("アクセント直し・ゆっくり", q))
+    best = None
+    for name, q in cands:
+        x = _synth(q, c)
+        hd = hear(x if c.get("fx") != "phone" else x)
+        sc = score(text, hd)
+        if best is None or sc > best[0]:
+            best = (sc, name, hd, x)
+        if sc >= 0.95:
+            break
+    REPORT.append({"text": text, "used": best[1], "heard": best[2], "match": round(best[0], 3)})
+    print(f"　聞き起こし {best[0]:.0%}（{best[1]}）「{best[2]}」", flush=True)
+    return best[3]
 
 
 # ───────── 音（合成） ─────────
@@ -310,4 +385,9 @@ parts.append("p999.mp4")
 open(os.path.join(OUT, "parts", "list.txt"), "w").write("".join(f"file '{x}'\n" for x in parts))
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(OUT, "parts", "list.txt"), "-i", os.path.join(OUT, "audio.m4a"),
                 "-c:v", "copy", "-c:a", "copy", "-shortest", os.path.join(OUT, "novel.mp4")], check=True)
-print("完成", f"{total:.1f}秒")
+allr = difflib.SequenceMatcher(None, yomi("".join(r["text"] for r in REPORT)), yomi("".join(r["heard"] for r in REPORT)), autojunk=False).ratio()
+json.dump({"match": round(allr, 4), "lines": REPORT}, open(os.path.join(OUT, "listen_report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("完成", f"{total:.1f}秒", "聞き起こしの一致", f"{allr:.1%}")
+for r in REPORT:
+    if r["match"] < 0.9:
+        print("  合わない文", f"{r['match']:.0%}", r["text"], "→", r["heard"])

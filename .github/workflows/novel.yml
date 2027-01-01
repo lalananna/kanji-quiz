@@ -49,7 +49,7 @@ jobs:
       - run: |
           timeout 300 sudo apt-get update -qq || true
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
-          pip install -q pillow numpy
+          pip install -q pillow numpy faster-whisper fugashi unidic-lite
       - name: 声の準備（ACML 1.0）
         run: |
           for i in $(seq 1 60); do curl -sf http://127.0.0.1:10101/version && break; sleep 5; done
