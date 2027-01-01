@@ -1,0 +1,17 @@
+name: 台本の Pixabay 映像がまだ取れるか確かめる
+on:
+  workflow_dispatch:
+    inputs:
+      eps:
+        description: "台本（空白区切り）"
+        required: true
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: python3 tools/px_check.py ${{ inputs.eps }}
