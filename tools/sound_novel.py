@@ -149,7 +149,7 @@ def tts(text, c, kana=None):
         sc = score(text, hd)
         if best is None or sc > best[0]:
             best = (sc, name, hd, x)
-        if sc >= 0.95:
+        if sc >= 0.97:
             break
     REPORT.append({"text": text, "used": best[1], "heard": best[2], "match": round(best[0], 3)})
     print(f"　聞き起こし {best[0]:.0%}（{best[1]}）「{best[2]}」", flush=True)
