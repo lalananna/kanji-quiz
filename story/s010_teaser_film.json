@@ -53,7 +53,7 @@
    "shots": [
     {
      "wm": "story/footage/wm/wm_dvids_3675026.jpg",
-     "label": "2017年8月15日　東白川村（米海兵隊撮影）"
+     "label": "2017年 東白川村（米海兵隊撮影）"
     }
    ],
    "beat": 0.0,
@@ -68,7 +68,7 @@
    "shots": [
     {
      "wm": "story/footage/wm/wm_dvids_3675023.jpg",
-     "label": "2017年8月15日　東白川村（米海兵隊撮影）"
+     "label": "2017年 東白川村（米海兵隊撮影）"
     }
    ],
    "beat": 1.0,
@@ -84,7 +84,7 @@
    "shots": [
     {
      "wm": "story/footage/wm/wm_dvids_3675037.jpg",
-     "label": "寄せ書きの日の丸（2017年 東白川村）"
+     "label": "寄せ書きの日の丸（2017年）"
     }
    ],
    "beat": 1.5,
@@ -92,34 +92,6 @@
    "promise": true,
    "slow": true,
    "en": "It was the signed flag his brother carried when he died on a Pacific island in 1944."
-  },
-  {
-   "say": "旗を持ってきたのは、93歳のアメリカ人だった。",
-   "voice": "旗を持ってきたのは、93歳のアメリカ人だった。",
-   "sub": "旗を持ってきたのは\n93歳のアメリカ人だった",
-   "shots": [
-    {
-     "wm": "story/footage/wm/wm_dvids_3675040.jpg",
-     "label": "2017年8月15日　東白川村（米海兵隊撮影）"
-    }
-   ],
-   "beat": 0.0,
-   "sources": [],
-   "en": "The man who brought it was a 93-year-old American."
-  },
-  {
-   "say": "兄と同じ島で戦った、アメリカの元海兵隊員だったんだ。",
-   "voice": "兄と同じしまで戦った、アメリカの元海兵隊員だったんだ。",
-   "sub": "兄と同じ島で戦った\nアメリカの元海兵隊員\nだったんだ",
-   "shots": [
-    {
-     "wm": "story/footage/wm/wm_Marines_march_through_Garapan_jpg.jpg",
-     "label": "サイパン島の海兵隊（1944年）"
-    }
-   ],
-   "beat": 1.0,
-   "sources": [],
-   "en": "He was a former U.S. Marine who had fought on the same island as the brother."
   },
   {
    "say": "そしてこの話の最後には、73年のあいだ、誰も知らなかった兄の最期がある。",
