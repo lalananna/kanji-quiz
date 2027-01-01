@@ -367,7 +367,7 @@ for ln in ep["lines"]:
     lead = 2.9 if ln.get("se") in ("ring", "ring2") else (3.2 if ln.get("se") == "ringall" else (0.8 if ln["text"].startswith("……") else 0.35))
     st = t + lead
     dur = len(a) / SR
-    tail = 0.55 + ln.get("pause", 0)
+    tail = ep.get("gap", 0.55) + ln.get("pause", 0)
     seg = {**ln, "t0": t, "v0": st, "v1": st + dur}
     if ln.get("flash"):
         seg["fl"] = (t + 0.15) if ln.get("flash_at") == "start" else (st + dur + 0.25)
