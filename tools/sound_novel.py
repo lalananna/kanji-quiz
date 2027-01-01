@@ -210,7 +210,8 @@ def card(lines_, n_frames, path):
 
 # ───────── 組み立て ─────────
 cast, pick = ep["cast"], ep["pick"]
-bgs = {sc: grade(os.path.join(IMG, f"{sc}_{pid}.jpg")) for sc, pid in pick.items()}
+import glob
+bgs = {sc: grade(sorted(glob.glob(os.path.join(IMG, f"*_{pid}.jpg")))[0]) for sc, pid in pick.items()}   # 候補は別の場面の一覧にあってもよい
 voice_track, segs, t = [], [], 4.5                              # 最初の4.5秒は題名
 for ln in ep["lines"]:
     c = dict(cast[ln["who"]], **({"style": ln["style"]} if ln.get("style") else {}))
