@@ -143,6 +143,7 @@ def tts(text, c, kana=None):
         q, n = _safe_accent(_query(text, c, sp * 0.93), kana, c)
         if n: cands.append(("アクセント直し・ゆっくり", q))
     best = None
+    cands = cands + cands                     # 同じ読み方でも作るたびに少し違うので、もう一巡試す
     for name, q in cands:
         x = _synth(q, c)
         hd = hear(x if c.get("fx") != "phone" else x)
