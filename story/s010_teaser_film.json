@@ -1,0 +1,162 @@
+{
+ "series": "世界の泣ける実話",
+ "sources": [
+  {
+   "name": "アメリカ海兵隊 岩国航空基地（DVIDS 2017年8月15日）",
+   "url": "https://www.dvidshub.net/news/244898/marine-returns-japanese-wwii-flag-original-family"
+  },
+  {
+   "name": "AP通信（Military Times 2017年8月15日）",
+   "url": "https://www.militarytimes.com/news/2017/08/15/wwii-marine-vet-returns-dead-japanese-soldiers-flag/"
+  },
+  {
+   "name": "AP通信（Fox News 2017年8月15日）",
+   "url": "https://www.foxnews.com/world/japanese-siblings-accept-wwii-soldiers-flag-from-us-veteran"
+  },
+  {
+   "name": "東白川村 村長のメッセージ（2017年9月）",
+   "url": "https://www.vill.higashishirakawa.gifu.jp/files/upload/5ab9d126-3f58-4be1-9b24-1a11ac100234.pdf"
+  },
+  {
+   "name": "PBS NewsHour（2017年8月17日）",
+   "url": "https://www.pbs.org/newshour/show/73-years-later-wwii-veteran-returns-fallen-soldiers-family-keepsake"
+  },
+  {
+   "name": "アメリカ退役軍人省（2021年7月1日）",
+   "url": "https://news.va.gov/90702/marvin-strombo-saving-grace/"
+  },
+  {
+   "name": "OBON Society（2020年6月30日）",
+   "url": "https://obonsociety.org/whatsnew/view/377188/another-missoula-wwii-hero-dies-marvin"
+  },
+  {
+   "name": "NPR（2023年7月29日 OBON Society の活動）",
+   "url": "https://www.npr.org/2023/07/29/1190933123/japan-soldier-flag-world-war-ii-returned"
+  }
+ ],
+ "film_title": "寄せ書きの日の丸",
+ "film_subtitle": "73年目の、帰り道",
+ "hashtags": "#寄せ書き日の丸 #サイパン #戦争 #実話 #感動 #世界の泣ける実話",
+ "format": "short",
+ "title": "73年前に戦死した兄の旗が、家族のもとへ帰ってきた",
+ "title_after": -1,
+ "end_shot": {
+  "px": 46571,
+  "t": 4
+ },
+ "tagline": "続きは本編「寄せ書きの日の丸」で。チャンネルの動画一覧からどうぞ。",
+ "lines": [
+  {
+   "say": "2017年8月15日。89歳の男が、1枚の古い旗に顔をうずめていた。",
+   "voice": "2017年8月15日。89歳の男が、1枚の古い旗に顔をうずめていた。",
+   "sub": "2017年8月15日\n89歳の男が\n1枚の古い旗に\n顔をうずめていた",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_dvids_3675026.jpg",
+     "label": "2017年8月15日　東白川村（米海兵隊撮影）"
+    }
+   ],
+   "beat": 0.0,
+   "sources": [],
+   "chapter": "||2017年8月15日　岐阜県",
+   "en": "On August 15, 2017, an 89-year-old man buried his face in an old flag."
+  },
+  {
+   "say": "兄さんの匂いがする。男は、そう言ったという。",
+   "voice": "にいさんの匂いがする。男は、そう言ったという。",
+   "sub": "兄さんの匂いがする\n男はそう言ったという",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_dvids_3675023.jpg",
+     "label": "2017年8月15日　東白川村（米海兵隊撮影）"
+    }
+   ],
+   "beat": 1.0,
+   "sources": [],
+   "promise": true,
+   "slow": true,
+   "en": "\"It smells like my big brother,\" he reportedly said."
+  },
+  {
+   "say": "それは73年前、南の島で死んだ兄が、胸元に入れていた寄せ書きの日の丸だった。",
+   "voice": "それは73年前、南の島で死んだ兄が、むなもとに入れていた寄せ書きの日の丸だった。",
+   "sub": "それは73年前\n南の島で死んだ兄が\n胸元に入れていた\n寄せ書きの日の丸だった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_dvids_3675037.jpg",
+     "label": "寄せ書きの日の丸（2017年 東白川村）"
+    }
+   ],
+   "beat": 1.5,
+   "sources": [],
+   "promise": true,
+   "slow": true,
+   "en": "It was the signed flag his brother carried when he died on a Pacific island in 1944."
+  },
+  {
+   "say": "旗を持ってきたのは、93歳のアメリカ人だった。",
+   "voice": "旗を持ってきたのは、93歳のアメリカ人だった。",
+   "sub": "旗を持ってきたのは\n93歳のアメリカ人だった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_dvids_3675040.jpg",
+     "label": "2017年8月15日　東白川村（米海兵隊撮影）"
+    }
+   ],
+   "beat": 0.0,
+   "sources": [],
+   "en": "The man who brought it was a 93-year-old American."
+  },
+  {
+   "say": "兄と同じ島で戦った、アメリカの元海兵隊員だったんだ。",
+   "voice": "兄と同じしまで戦った、アメリカの元海兵隊員だったんだ。",
+   "sub": "兄と同じ島で戦った\nアメリカの元海兵隊員\nだったんだ",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Marines_march_through_Garapan_jpg.jpg",
+     "label": "サイパン島の海兵隊（1944年）"
+    }
+   ],
+   "beat": 1.0,
+   "sources": [],
+   "en": "He was a former U.S. Marine who had fought on the same island as the brother."
+  },
+  {
+   "say": "そしてこの話の最後には、73年のあいだ、誰も知らなかった兄の最期がある。",
+   "voice": "そしてこの話の最後には、73年のあいだ、誰も知らなかった兄の最期がある。",
+   "sub": "そしてこの話の最後には\n73年のあいだ\n誰も知らなかった\n兄の最期がある",
+   "shots": [
+    {
+     "px": 192066,
+     "t": 4
+    }
+   ],
+   "beat": 1.5,
+   "sources": [],
+   "en": "At the end of this story, we learn how the brother died, which no one knew for 73 years."
+  },
+  {
+   "say": "戦争のあと、家族に届いた木の箱。中に入っていたのは、骨ではなかった。",
+   "voice": "戦争のあと、家族に届いた木の箱。中に入っていたのは、骨ではなかった。",
+   "en": "After the war, a wooden box arrived for the family. What was inside was not his remains.",
+   "sub": "戦争のあと\n家族に届いた木の箱\n中に入っていたのは\n骨ではなかった",
+   "shots": [
+    {
+     "px": 46571,
+     "t": 2
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  },
+  {
+   "say": "続きは本編「寄せ書きの日の丸」で。",
+   "voice": "続きは本編、寄せ書きの日の丸で。",
+   "en": "Watch the full story: \"The Signed Flag.\"",
+   "sub": "",
+   "shots": [],
+   "end_voice": true,
+   "sources": []
+  }
+ ]
+}

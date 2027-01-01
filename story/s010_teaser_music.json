@@ -1,0 +1,14 @@
+{
+ "cues": [
+  {
+   "from_chapter": "",
+   "track": "sb_solace",
+   "start": 0.0
+  },
+  {
+   "from_say": "戦争のあと、家族",
+   "track": "sb_the-long-dark",
+   "start": 60.0
+  }
+ ]
+}
