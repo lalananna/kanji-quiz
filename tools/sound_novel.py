@@ -132,12 +132,13 @@ REPORT = []
 
 def tts(text, c, kana=None):
     """候補を順に作って聞き起こし、台本どおりに聞こえる版だけを使う"""
+    text = re.sub(r"^…+", "", text)          # 2027-01-02：頭の「……」は読ませない（「あ」「え」という余計な声が入る）。間は時間で取る
     sp = c.get("speed", 0.92)
     cands = []
     if kana:
         q, n = _safe_accent(_query(text, c, sp), kana, c)
         if n: cands.append(("アクセント直し", q))
-    cands += [("元の読み", _query(text, c, sp)), ("少しゆっくり", _query(text, c, sp * 0.93))]
+    cands += [("元の読み", _query(text, c, sp)), ("少しゆっくり", _query(text, c, sp * 0.93)), ("少し速く", _query(text, c, sp * 1.06))]
     if kana:
         q, n = _safe_accent(_query(text, c, sp * 0.93), kana, c)
         if n: cands.append(("アクセント直し・ゆっくり", q))
