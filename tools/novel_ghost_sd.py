@@ -8,7 +8,7 @@ OUT = sys.argv[1]; GROUP = int(sys.argv[2]) if len(sys.argv) > 2 else 0
 os.makedirs(OUT, exist_ok=True)
 torch.set_num_threads(os.cpu_count() or 4)
 pipe = StableDiffusionXLPipeline.from_pretrained("stabilityai/stable-diffusion-xl-base-1.0", torch_dtype=torch.float32, use_safetensors=True)
-pipe.load_lora_weights("latent-consistency/lcm-lora-sdxl"); pipe.fuse_lora()
+pipe.load_lora_weights("latent-consistency/lcm-lora-sdxl", weight_name="pytorch_lora_weights.safetensors"); pipe.fuse_lora()
 pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config)
 pipe.set_progress_bar_config(disable=True)
 NEG = ("blonde, brown hair, western, european, caucasian, cartoon, anime, illustration, 3d render, cgi, painting, "

@@ -33,12 +33,17 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-sdxl-lcm-v1
       - name: 絵のAIを入れる（CPU用）
         run: pip install -q torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers==0.31.0 transformers==4.46.3 accelerate safetensors peft==0.13.2
       - name: 幽霊の絵を作る
         run: |
           if [ "${{ inputs.se_run }}" = "grin" ]; then export GRIN=1 CFG=2.0; fi
-          python3 tools/novel_ghost_sd.py /tmp/ghost ${{ matrix.g }}
+          sleep $(( ${{ matrix.g }} * 40 ))
+          for k in 1 2 3; do python3 tools/novel_ghost_sd.py /tmp/ghost ${{ matrix.g }} && break; echo "取り直し $k"; sleep 90; done
       - uses: actions/upload-artifact@v4
         with:
           name: novel-ghost-${{ matrix.g }}
