@@ -42,4 +42,4 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add secrets_enc postlog.json analytics.json research.json story/yt_desc_orig story/demand.json story/plan.json story/en story/timing 2>/dev/null; git commit -m "YouTube 直接投稿の記録" && git pull --rebase && git push || true
+          for f in secrets_enc postlog.json analytics.json research.json story/yt_desc_orig story/demand.json story/plan.json story/en story/timing; do [ -e "$f" ] && git add "$f"; done; git commit -m "YouTube 直接投稿の記録" && git pull --rebase && git push || true
