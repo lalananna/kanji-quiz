@@ -84,7 +84,7 @@
    "shots": [
     {
      "wm": "story/footage/wm/wm_Titanic_lifeboat_colorized_jpg.jpg",
-     "label": "タイタニック号の救命ボート（1912年4月15日）",
+     "label": "タイタニック号の救命ボート（1912年4月15日 カラー化）",
      "sepia": false
     }
    ],
@@ -182,8 +182,8 @@
    "sub": "東京の学校を出たあと鉄道の仕事についた",
    "shots": [
     {
-     "px": 207982,
-     "t": 3
+     "px": 112497,
+     "t": 5
     }
    ],
    "beat": 0.0,
@@ -287,8 +287,8 @@
    "sub": "船の名前はタイタニック号　これが初めての航海だった",
    "shots": [
     {
-     "px": 186070,
-     "t": 5
+     "wm": "story/footage/wm/wm_Titanic_leaving_Southampton_png.jpg",
+     "label": "サウサンプトンを出るタイタニック号（1912年4月10日）"
     }
    ],
    "beat": 0.0,
@@ -354,16 +354,16 @@
    "sub": "4月14日の夜　11時40分ごろ　タイタニック号は氷山にぶつかった",
    "shots": [
     {
-     "px": 207981,
-     "t": 5
+     "px": 212057,
+     "t": 2
     }
    ],
    "beat": 0.0,
    "sources": [],
    "chapter": "第二章|あと2人|1912年4月14日〜15日　北大西洋",
    "card_shot": {
-    "px": 207981,
-    "t": 5
+    "px": 212057,
+    "t": 8
    }
   },
   {
@@ -372,8 +372,8 @@
    "sub": "船は少しずつ傾き始めた",
    "shots": [
     {
-     "px": 186545,
-     "t": 4
+     "px": 16160,
+     "t": 6
     }
    ],
    "beat": 0.0,
@@ -424,8 +424,8 @@
    "sub": "甲板に残った人たちは　もう助からないと思い始めていた",
    "shots": [
     {
-     "px": 197500,
-     "t": 4
+     "wm": "story/footage/wm/wm_Boat_Deck_of_Titanic_jpg.jpg",
+     "label": "タイタニック号の甲板（1912年4月）"
     }
    ],
    "beat": 1.0,
@@ -438,7 +438,7 @@
    "shots": [
     {
      "wm": "story/footage/wm/wm_Titanic_lifeboat_jpg.jpg",
-     "label": "タイタニック号の救命ボート（1912年4月15日）"
+     "label": "タイタニック号の折りたたみ式救命ボート（1912年4月15日）"
     }
    ],
    "beat": 0.0,
@@ -450,8 +450,8 @@
    "sub": "1人の男がすぐにボートへ飛び乗った",
    "shots": [
     {
-     "px": 238346,
-     "t": 4
+     "wm": "story/footage/wm/wm_Lifeboats_on_Olympic_Boat_Deck_jpg.jpg",
+     "label": "姉妹船オリンピック号の救命ボート（1911年）"
     }
    ],
    "beat": 0.5,
@@ -477,8 +477,8 @@
    "sub": "ボートは凍えるような海へ降りていった",
    "shots": [
     {
-     "px": 236897,
-     "t": 6
+     "wm": "story/footage/wm/wm_TITANIC_life_boats_on_way_to_CARPATHIA_LCCN2001704327_tif.jpg",
+     "label": "タイタニック号の救命ボート（1912年4月15日）"
     }
    ],
    "beat": 0.0,
@@ -490,8 +490,8 @@
    "sub": "海の上で明かりのついた大きな船が　ゆっくりと傾いていった",
    "shots": [
     {
-     "px": 212057,
-     "t": 10
+     "wm": "story/footage/wm/wm_RMS_Titanic_4_jpg.jpg",
+     "label": "タイタニック号（1912年）"
     }
    ],
    "beat": 1.0,
@@ -503,8 +503,8 @@
    "sub": "午前2時20分ごろ　タイタニック号は　海の底へ消えた",
    "shots": [
     {
-     "px": 47615,
-     "t": 5
+     "px": 212057,
+     "t": 10
     }
    ],
    "beat": 1.0,
@@ -531,8 +531,8 @@
    "sub": "あの時　細野が何を見て何を思っていたのか",
    "shots": [
     {
-     "px": 186545,
-     "t": 6
+     "px": 83709,
+     "t": 8
     }
    ],
    "beat": 0.5,
@@ -726,8 +726,8 @@
    "sub": "日本の新聞や雑誌は生きて帰った細野を責めた",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Titanic_newspaper_boy_jpg.jpg",
-     "label": "タイタニック号の事故を伝える新聞（1912年 ロンドン）"
+     "px": 95608,
+     "t": 14
     }
    ],
    "beat": 0.0,
@@ -829,8 +829,8 @@
    "sub": "それでも細野は何も言い返さなかった",
    "shots": [
     {
-     "px": 64091,
-     "t": 10
+     "px": 329349,
+     "t": 14
     }
    ],
    "beat": 0.0,
@@ -1035,7 +1035,7 @@
    "shots": [
     {
      "wm": "story/footage/wm/wm_Titanic_lifeboat_jpg.jpg",
-     "label": "タイタニック号の救命ボート（1912年4月15日）"
+     "label": "タイタニック号の折りたたみ式救命ボート（1912年4月15日）"
     }
    ],
    "beat": 1.0,
@@ -1047,9 +1047,8 @@
    "sub": "手記の中に臆病者の姿はなかった",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Masabumi_Hosono_titanic_diary_jpg.jpg",
-     "label": "細野正文の手記（1912年）",
-     "dim": 0.7
+     "wm": "story/footage/wm/wm_Masabumi_Hosono_jpeg.jpg",
+     "label": "細野正文（1912年ごろ）"
     }
    ],
    "beat": 1.5,
@@ -1063,8 +1062,8 @@
    "sub": "ただ家族にもう一度会いたいと願った　1人の父親がいたんだ",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_Masabumi_Hosono_jpeg.jpg",
-     "label": "細野正文（1912年ごろ）",
+     "wm": "story/footage/wm/wm_Masabumi_Hosono_titanic_diary_jpg.jpg",
+     "label": "細野正文の手記（1912年）",
      "dim": 0.7
     }
    ],
@@ -1074,22 +1073,22 @@
    "big": true
   },
   {
-   "say": "細野の孫は、音楽家の細野晴臣だ。",
-   "voice": "ほそのの孫は、音楽家のほそのはるおみだ。",
-   "sub": "細野の孫は音楽家の細野晴臣だ",
+   "say": "細野の孫は、日本でよく知られた音楽家になった。",
+   "voice": "ほそのの孫は、日本でよく知られた音楽家になった。",
+   "sub": "細野の孫は　日本でよく知られた音楽家になった",
    "shots": [
     {
-     "px": 329349,
-     "t": 12
+     "px": 186070,
+     "t": 8
     }
    ],
    "beat": 0.0,
    "sources": []
   },
   {
-   "say": "晴臣は、この手記で、細野家に名誉が戻ったと語った。",
-   "voice": "はるおみは、このしゅきで、ほそのけに名誉が戻ったと語った。",
-   "sub": "晴臣はこの手記で細野家に名誉が戻ったと語った",
+   "say": "孫の細野晴臣は、この手記で、細野家に名誉が戻ったと語った。",
+   "voice": "孫のほそのはるおみは、このしゅきで、ほそのけに名誉が戻ったと語った。",
+   "sub": "孫の細野晴臣は　この手記で細野家に名誉が戻ったと語った",
    "shots": [
     {
      "px": 151868,
@@ -1105,8 +1104,8 @@
    "sub": "85年かかって細野の名誉は　やっと家族のもとに戻ってきたんだ",
    "shots": [
     {
-     "px": 186545,
-     "t": 10
+     "px": 186070,
+     "t": 15
     }
    ],
    "beat": 2.0,
@@ -1165,8 +1164,8 @@
    "sub": "生き残った男たちは　イギリスやアメリカでも責める目を向けられた",
    "shots": [
     {
-     "wm": "story/footage/wm/wm_TITANIC_life_boats_on_way_to_CARPATHIA_LCCN2001704327_tif.jpg",
-     "label": "タイタニック号の救命ボート（1912年4月15日）"
+     "wm": "story/footage/wm/wm_Titanic_newspaper_boy_jpg.jpg",
+     "label": "タイタニック号の事故を伝える新聞（1912年 ロンドン）"
     }
    ],
    "beat": 0.0,
@@ -1178,8 +1177,8 @@
    "sub": "2007年　1人の記者が当時の記事を調べ直した",
    "shots": [
     {
-     "px": 41121,
-     "t": 4
+     "wm": "story/footage/wm/wm_Titanic_NYT_jpg.jpg",
+     "label": "ニューヨーク・タイムズ（1912年4月16日）"
     }
    ],
    "beat": 0.0,
@@ -1275,7 +1274,7 @@
    "shots": [
     {
      "wm": "story/footage/wm/wm_Titanic_lifeboat_colorized_jpg.jpg",
-     "label": "タイタニック号の救命ボート（1912年4月15日）",
+     "label": "タイタニック号の救命ボート（1912年4月15日 カラー化）",
      "sepia": false
     }
    ],
