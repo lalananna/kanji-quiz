@@ -646,5 +646,157 @@
     39
    ]
   ]
+ },
+ "long_ja_traffic": {
+  "kind": "youtubeAnalytics#resultTable",
+  "columnHeaders": [
+   {
+    "name": "insightTrafficSourceType",
+    "columnType": "DIMENSION",
+    "dataType": "STRING"
+   },
+   {
+    "name": "views",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "estimatedMinutesWatched",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   }
+  ],
+  "rows": [
+   [
+    "SUBSCRIBER",
+    114,
+    49
+   ],
+   [
+    "RELATED_VIDEO",
+    100,
+    345
+   ],
+   [
+    "YT_CHANNEL",
+    18,
+    90
+   ],
+   [
+    "YT_SEARCH",
+    10,
+    9
+   ],
+   [
+    "NO_LINK_OTHER",
+    5,
+    0
+   ],
+   [
+    "YT_OTHER_PAGE",
+    1,
+    1
+   ],
+   [
+    "PLAYLIST",
+    1,
+    1
+   ]
+  ]
+ },
+ "long_ja_country": {
+  "kind": "youtubeAnalytics#resultTable",
+  "columnHeaders": [
+   {
+    "name": "country",
+    "columnType": "DIMENSION",
+    "dataType": "STRING"
+   },
+   {
+    "name": "views",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "estimatedMinutesWatched",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   }
+  ],
+  "rows": [
+   [
+    "JP",
+    142,
+    271
+   ]
+  ]
+ },
+ "long_en_traffic": {
+  "kind": "youtubeAnalytics#resultTable",
+  "columnHeaders": [
+   {
+    "name": "insightTrafficSourceType",
+    "columnType": "DIMENSION",
+    "dataType": "STRING"
+   },
+   {
+    "name": "views",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "estimatedMinutesWatched",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   }
+  ],
+  "rows": [
+   [
+    "SUBSCRIBER",
+    9,
+    0
+   ],
+   [
+    "YT_CHANNEL",
+    3,
+    12
+   ],
+   [
+    "RELATED_VIDEO",
+    3,
+    3
+   ],
+   [
+    "PLAYLIST",
+    2,
+    0
+   ],
+   [
+    "NO_LINK_OTHER",
+    1,
+    0
+   ]
+  ]
+ },
+ "long_en_country": {
+  "kind": "youtubeAnalytics#resultTable",
+  "columnHeaders": [
+   {
+    "name": "country",
+    "columnType": "DIMENSION",
+    "dataType": "STRING"
+   },
+   {
+    "name": "views",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   },
+   {
+    "name": "estimatedMinutesWatched",
+    "columnType": "METRIC",
+    "dataType": "INTEGER"
+   }
+  ],
+  "rows": []
  }
 }
