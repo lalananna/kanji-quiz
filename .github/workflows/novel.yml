@@ -50,7 +50,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get install -y -qq ffmpeg
       - name: 効果音を取る（効果音ラボ。動画の中でだけ使う。公開の場所には置かず、作業用の保管庫へ）
-        run: python3 tools/se_fetch.py /tmp/se && cat /tmp/se/index.json | python3 -c "import json,sys;[print(i.get('file'),i['name'],i.get('dur')) for i in json.load(sys.stdin)]" | head -400
+        run: python3 tools/se_fetch.py /tmp/se && cat /tmp/se/index.json | python3 -c "import json,sys;[print(i.get('file'),i['name'],i.get('dur')) for i in json.load(sys.stdin)]"
       - uses: actions/upload-artifact@v4
         with:
           name: novel-se
