@@ -20,6 +20,20 @@ jobs:
       - run: |
           git fetch -q origin novel-render && git show origin/novel-render:novel_720p.mp4 > /tmp/n.mp4
           python3 tools/novel_listen.py /tmp/n.mp4 "${{ inputs.ep }}"
+  se:
+    if: inputs.step == 'se'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg
+      - name: 効果音を取る（効果音ラボ。動画の中でだけ使う。公開の場所には置かず、作業用の保管庫へ）
+        run: python3 tools/se_fetch.py /tmp/se && cat /tmp/se/index.json | python3 -c "import json,sys;[print(i.get('file'),i['name'],i.get('dur')) for i in json.load(sys.stdin)]" | head -400
+      - uses: actions/upload-artifact@v4
+        with:
+          name: novel-se
+          path: /tmp/se
+          retention-days: 90
   images:
     if: inputs.step == 'images'
     runs-on: ubuntu-latest
