@@ -1,0 +1,12 @@
+{"cues": [
+ {"from_chapter": "", "track": "sb_the-long-dark", "start": 0, "role": "沈む船・あと2人・臆病者"},
+ {"from_chapter": "第一章", "track": "sb_reverie", "start": 0, "role": "ロシアへ・サウサンプトンの出航"},
+ {"from_chapter": "第二章", "track": "sb_permafrost", "start": 0, "role": "氷山・足りない席・あと2人"},
+ {"from_say": "午前2時20分ごろ", "track": "sb_shadows-and-dust", "start": 150, "gain": 1.2, "role": "沈没・1500人"},
+ {"from_chapter": "第三章", "track": "sb_in-dreams", "start": 0, "role": "カルパチア号・便箋の手記"},
+ {"from_chapter": "第四章", "track": "sb_undertow", "start": 0, "role": "臆病者と呼ばれる・沈黙の27年"},
+ {"from_chapter": "第五章", "track": "sb_solace", "start": 0, "role": "85年目・手記を公にする"},
+ {"from_say": "ただ、家族にもう一度会いたいと", "track": "sb_hymn-to-the-dawn", "start": 200, "gain": 1.3, "role": "1人の父親（山場）"},
+ {"from_chapter": "第六章", "track": "sb_hiraeth", "start": 0, "role": "空いた席・責められた男たち"},
+ {"from_say": "あの夜に飛び乗った男が", "track": "sb_phoenix", "start": 230, "gain": 1.3, "role": "家族への思い（締め）"}
+]}

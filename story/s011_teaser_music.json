@@ -1,0 +1,14 @@
+{
+ "cues": [
+  {
+   "from_chapter": "",
+   "track": "sb_the-long-dark",
+   "start": 0.0
+  },
+  {
+   "from_say": "85年後、家族が",
+   "track": "sb_hymn-to-the-dawn",
+   "start": 200.0
+  }
+ ]
+}

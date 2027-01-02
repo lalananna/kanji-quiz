@@ -1,0 +1,143 @@
+{
+ "series": "世界の泣ける実話",
+ "sources": [
+  {
+   "name": "Deseret News（1997年12月30日）",
+   "url": "https://www.deseret.com/1997/12/30/19354253/japan-never-forgave-one-survivor"
+  },
+  {
+   "name": "ウィキペディア英語版「Masabumi Hosono」",
+   "url": "https://en.wikipedia.org/wiki/Masabumi_Hosono"
+  },
+  {
+   "name": "Metropolis（細野正文の記事）",
+   "url": "https://metropolisjapan.com/sole-survivor/"
+  },
+  {
+   "name": "South China Morning Post（2023年）",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3229677/he-survived-sinking-titanic-and-japan-never-let-him-live-it-down"
+  },
+  {
+   "name": "文春オンライン（2023年8月30日）",
+   "url": "https://bunshun.jp/articles/-/65396"
+  }
+ ],
+ "film_title": "細野正文",
+ "film_subtitle": "タイタニック号の、ただ1人の日本人",
+ "hashtags": "#タイタニック #細野正文 #実話 #感動 #歴史 #世界の泣ける実話",
+ "format": "short",
+ "title": "タイタニック号から生きて帰った日本人を、待っていたもの",
+ "title_after": -1,
+ "end_shot": {
+  "px": 186545,
+  "t": 4
+ },
+ "tagline": "続きは本編「細野正文」で。チャンネルの動画一覧からどうぞ。",
+ "lines": [
+  {
+   "say": "1912年4月、沈んでいくタイタニック号で、船員が叫んだ。あと2人乗れる。",
+   "voice": "1912年4月、沈んでいくタイタニック号で、船員が叫んだ。あと2人乗れる。",
+   "sub": "1912年4月\n沈んでいくタイタニック号で\n船員が叫んだ\nあと2人乗れる",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Titanic_lifeboat_colorized_jpg.jpg",
+     "label": "タイタニック号の救命ボート（1912年4月15日）",
+     "sepia": false
+    }
+   ],
+   "beat": 0.5,
+   "sources": [],
+   "chapter": "||1912年4月15日　北大西洋",
+   "en": "April 1912. As the Titanic was sinking, a crewman shouted: \"Room for two more.\""
+  },
+  {
+   "say": "その声のあとに飛び乗ったのは、ただ1人の日本人の乗客だった。",
+   "voice": "その声のあとに飛び乗ったのは、ただ1人の日本人の乗客だった。",
+   "sub": "その声のあとに\n飛び乗ったのは\nただ1人の日本人の乗客だった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Masabumi_Hosono_jpeg.jpg",
+     "label": "細野正文（1912年ごろ）"
+    }
+   ],
+   "beat": 1.0,
+   "sources": [],
+   "promise": true,
+   "slow": true,
+   "en": "One of the men who jumped in at that call was the only Japanese passenger on board."
+  },
+  {
+   "say": "男は生きて帰った。でも日本で待っていたのは、臆病者という言葉だった。",
+   "voice": "男は生きて帰った。でも日本で待っていたのは、おくびょうものという言葉だった。",
+   "sub": "男は生きて帰った\nでも日本で待っていたのは\n臆病者という言葉だった",
+   "shots": [
+    {
+     "px": 217105,
+     "t": 4
+    }
+   ],
+   "beat": 1.5,
+   "sources": [],
+   "promise": true,
+   "slow": true,
+   "en": "He made it home alive. But in Japan, he was branded a coward."
+  },
+  {
+   "say": "男の名前は、細野正文。当時41歳の、鉄道の役人だった。",
+   "voice": "男の名前は、ほそのまさぶみ。当時41歳の、鉄道の役人だった。",
+   "sub": "男の名前は細野正文\n当時41歳の\n鉄道の役人だった",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Masabumi_Hosono_jpeg.jpg",
+     "label": "細野正文（1912年ごろ）",
+     "crop": [
+      0.1,
+      0.05,
+      0.9,
+      0.75
+     ]
+    }
+   ],
+   "beat": 0.0,
+   "sources": [],
+   "en": "His name was Masabumi Hosono, a 41-year-old railway official."
+  },
+  {
+   "say": "そしてこの話の最後には、85年のあいだ世に出なかった、1通の手記がある。",
+   "voice": "そしてこの話の最後には、85年のあいだ世に出なかった、1通のしゅきがある。",
+   "sub": "そしてこの話の最後には\n85年のあいだ世に出なかった\n1通の手記がある",
+   "shots": [
+    {
+     "wm": "story/footage/wm/wm_Hosono_diary_jp.jpg",
+     "label": "細野正文の手記（1912年）"
+    }
+   ],
+   "beat": 1.5,
+   "sources": [],
+   "en": "And at the end of this story is a handwritten account that went unseen for 85 years."
+  },
+  {
+   "say": "85年後、家族が公にした手記には、誰も知らなかったあの夜の姿があった。",
+   "voice": "85年後、家族が公にした手記には、誰も知らなかったあの夜の姿があった。",
+   "en": "85 years later, his family revealed what he had written about that night.",
+   "sub": "85年後\n家族が公にした手記には\n誰も知らなかった\nあの夜の姿があった",
+   "shots": [
+    {
+     "px": 186545,
+     "t": 2
+    }
+   ],
+   "beat": 1.0,
+   "sources": []
+  },
+  {
+   "say": "続きは本編「細野正文」で。",
+   "voice": "続きは本編、ほそのまさぶみで。",
+   "en": "Watch the full story: \"Masabumi Hosono.\"",
+   "sub": "",
+   "shots": [],
+   "end_voice": true,
+   "sources": []
+  }
+ ]
+}

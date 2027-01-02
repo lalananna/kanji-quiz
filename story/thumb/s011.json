@@ -1,0 +1,27 @@
+{
+ "bg": "story/footage/wm/wm_RMS_Titanic_3_cropped_to_ship_jpg.jpg",
+ "bg_center": [
+  0.4,
+  0.5
+ ],
+ "bg_bright": 0.55,
+ "bg_color": 0.0,
+ "photos": [
+  {
+   "file": "story/footage/wm/wm_Masabumi_Hosono_jpeg.jpg",
+   "w": 330,
+   "pos": [
+    900,
+    60
+   ],
+   "fade": [
+    60,
+    30,
+    20,
+    80
+   ]
+  }
+ ],
+ "title": "帰ったら臆病者",
+ "en": "Branded a Coward"
+}
