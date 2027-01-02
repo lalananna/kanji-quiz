@@ -183,6 +183,23 @@ def analytics(days="28"):
     json.dump(out, open("analytics.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def research(qs):
+    """2027-01-02：ジャンルの研究。検索上位（再生数順）の題名・再生数・長さ・高評価・コメントを research.json に"""
+    tok = access_token(); out = {}
+    for q in qs.split("|"):
+        r = api("GET", "https://www.googleapis.com/youtube/v3/search?" + urllib.parse.urlencode(
+            {"part": "snippet", "q": q, "type": "video", "order": "viewCount", "maxResults": 25, "regionCode": "JP", "relevanceLanguage": "ja"}), token=tok)
+        ids = [i["id"]["videoId"] for i in r.get("items", [])]
+        v = api("GET", "https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode(
+            {"part": "snippet,statistics,contentDetails", "id": ",".join(ids)}), token=tok) if ids else {}
+        out[q] = [{"id": x["id"], "title": x["snippet"]["title"], "channel": x["snippet"]["channelTitle"], "date": x["snippet"]["publishedAt"][:10],
+                   "dur": x["contentDetails"]["duration"], "views": int(x["statistics"].get("viewCount", 0)),
+                   "likes": int(x["statistics"].get("likeCount", 0)), "comments": int(x["statistics"].get("commentCount", 0)),
+                   "desc": x["snippet"]["description"][:200]} for x in v.get("items", [])]
+        print(q, len(out[q]), flush=True)
+    json.dump(out, open("research.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def stats():
     """自分のチャンネルの最近の動画の数字（再生・高評価・コメント・長さ・公開状態）を出す（読むだけ）"""
     tok = access_token()
@@ -396,4 +413,4 @@ def meta_en():
 
 
 if __name__ == "__main__":
-    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "analytics": lambda: analytics(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "28"), "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "10"), "meta_en": meta_en, "when": lambda: when(sys.argv[2], sys.argv[3]), "captions": lambda: captions(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "3")}[sys.argv[1]]()
+    {"auth": lambda: auth(), "auth_start": auth_start, "auth_finish": auth_finish, "upload": lambda: upload(sys.argv[2], sys.argv[3]), "stats": stats, "research": lambda: research(sys.argv[2]), "analytics": lambda: analytics(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "28"), "meta": lambda: meta(sys.argv[2] if len(sys.argv) > 2 else ""), "demand": lambda: demand(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "10"), "meta_en": meta_en, "when": lambda: when(sys.argv[2], sys.argv[3]), "captions": lambda: captions(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else "3")}[sys.argv[1]]()
