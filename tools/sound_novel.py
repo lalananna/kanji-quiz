@@ -61,7 +61,7 @@ def _synth(q, c):
     if fx == "phone":
         chain = CLEAN + "highpass=f=450,lowpass=f=3000,acompressor=threshold=-24dB:ratio=4:makeup=4"
     elif fx == "ghost":                        # 幽霊：低く、遠く、響く
-        chain = CLEAN + "asetrate=44100*0.9,aresample=44100,atempo=1.08,highpass=f=180,lowpass=f=5200,aecho=0.8:0.75:90|210|380:0.45|0.3|0.2,volume=0.9"
+        chain = CLEAN + "asetrate=44100*0.86,aresample=44100,atempo=1.1,tremolo=f=31:d=0.75,highpass=f=200,lowpass=f=4800,aecho=0.8:0.6:60|150:0.35|0.2,volume=0.95"
     elif fx == "whisper":
         chain = CLEAN + "lowpass=f=5000,highpass=f=200,aecho=0.8:0.7:60|140:0.35|0.2,volume=0.7"
     x = ff(x, chain, sr)
@@ -208,6 +208,32 @@ def bell_ring(sec=1.3):
         strike += rng.standard_normal(len(t)).astype(np.float32) * np.exp(-t / 0.004) * 0.6      # 打つ瞬間のカチッ
         i = int(k * SR / 21); out[i:i + len(t)] += strike.astype(np.float32)[:n - i]
     return ff(out / (np.abs(out).max() or 1), "highpass=f=400,acompressor=threshold=-14dB:ratio=3") * 0.95
+
+
+def croak(dur=1.8, seed=0, rate0=22, rate1=38):
+    """2027-01-02：女の幽霊の、喉の奥で鳴るような「ア゛ア゛ア゛…」。声帯のきしみ（ボーカルフライ）を合成して作る"""
+    rng = np.random.default_rng(seed); n = int(SR * dur); out = np.zeros(n + SR // 10, np.float32)
+    t = 0.0; k = 0
+    tt = np.arange(int(SR * 0.03)) / SR
+    while t < dur:
+        r = rate0 + (rate1 - rate0) * (t / dur)
+        i = int(t * SR)
+        a = (0.55 + 0.45 * rng.random()) * min(1.0, t / 0.35 + 0.15)
+        click = sum(g * np.sin(2 * np.pi * (f * (0.97 + 0.06 * rng.random())) * tt) * np.exp(-tt * d)
+                    for f, g, d in ((520, 1.0, 180), (880, 0.8, 220), (2450, 0.35, 380), (3300, 0.2, 500)))
+        out[i:i + len(click)] += (a * click).astype(np.float32)
+        t += (1.0 / r) * (0.75 + 0.5 * rng.random()); k += 1
+    breath = rng.standard_normal(len(out)).astype(np.float32)
+    out += ff(breath, "bandpass=f=1400:w=1800") * 0.06
+    fo = int(SR * 0.3); out[-fo:] *= np.linspace(1, 0, fo)
+    return out / (np.abs(out).max() or 1) * 0.85
+
+
+def tinnitus(dur=1.6, f=3150):
+    """キーンという耳鳴り。幽霊が出る直前の小さな違和感（わざとらしい大音量の代わり）"""
+    t = np.arange(int(SR * dur)) / SR
+    env = np.minimum(1, t / (dur * 0.7)) * np.minimum(1, (dur - t) / 0.12)
+    return (np.sin(2 * np.pi * f * t) * env * 0.5).astype(np.float32)
 
 
 SE_DIR = os.environ.get("NOVEL_SE", "/tmp/se")
@@ -408,7 +434,9 @@ for ln in ep["lines"]:
         segs.append({**ln, "scene": "card", "t0": t, "t1": t + dur}); t += dur
         continue
     c = dict(cast[ln["who"]], **({"style": ln["style"]} if ln.get("style") else {}))
-    a = np.zeros(int(SR * 1.2), np.float32) if ln.get("novoice") else tts(ln.get("say", ln["text"]), c, ln.get("kana"), ln.get("emo"))   # say：読み方を指定（佐伯＝さえき など）
+    a = np.zeros(int(SR * 1.2), np.float32) if ln.get("novoice") else tts(ln.get("say", ln["text"]), c, ln.get("kana"), ln.get("emo"))
+    if c.get("fx") == "ghost" and not os.environ.get("NOVEL_FAKE"):
+        a = np.concatenate([croak(1.3, seed=len(segs)) * 0.55, np.zeros(int(SR * 0.15), np.float32), a])   # say：読み方を指定（佐伯＝さえき など）
     lead = 2.9 if ln.get("se") in ("ring", "ring2") else (3.2 if ln.get("se") == "ringall" else (0.8 if ln["text"].startswith("……") else 0.35))
     st = t + lead
     dur = len(a) / SR
@@ -433,11 +461,12 @@ for st, a, pan in voice_track:
     gl, gr = (1 - max(0, pan)) , (1 + min(0, pan))
     L_[i:i + len(a)] += a * gl; R_[i:i + len(a)] += a * gr; venv[i:i + len(a)] = 1
 venv = np.convolve(venv, np.ones(SR // 5) / (SR // 5), "same")
-storm = np.full(N, 0.6, np.float32)
-LV = {"sea": 1.2, "port": 1.0, "inn": 1.0, "window": 1.1, "black": 0.0, "card": 0.15, "candle": 0.45, "phone": 0.4, "stairs": 0.35, "door": 0.3,
-      "dawn": 0.0, "ferry": 0.0, "island": 0.0, "photo1": 0.0, "photo2": 0.0, "floor": 0.2}
+storm = np.full(N, 0.06, np.float32)
+LV = {"sea": 1.0, "port": 0.9, "inn": 0.55, "window": 0.25, "dawn": 0.0, "ferry": 0.0, "island": 0.0}   # 2027-01-02：嵐は外だけ
 for s_ in segs:
-    lvl = 0.0 if s_.get("silent") else LV.get(s_["scene"], 0.5)
+    s_.setdefault("scene", None)
+for s_ in segs:
+    lvl = 0.0 if s_.get("silent") else LV.get(s_["scene"], 0.06)
     storm[int(s_["t0"] * SR):int(s_["t1"] * SR)] = lvl
 storm = np.convolve(storm, np.ones(SR // 3) / (SR // 3), "same").astype(np.float32)
 bed = ambience(N, storm) * (1 - 0.65 * venv)
@@ -448,16 +477,17 @@ for s_ in segs:                                                                 
 LOUD = []
 for s_ in segs:
     if s_.get("se"):
-        x = se(s_["se"]); i = int(s_["t0"] * SR) + (0 if s_["se"] in ("blackout", "ring", "ring2", "ringall", "pickup", "crash", "bang", "storm") else int(0.2 * SR))
+        x = tinnitus(1.4) * 0.14 if s_["se"] == "hit" else se(s_["se"]) * (0.5 if s_["se"] in ("bang", "bang3", "crash", "storm") else 1.0)
+        i = int(s_["t0"] * SR) + (0 if s_["se"] in ("blackout", "ring", "ring2", "ringall", "pickup", "crash", "bang", "storm") else int(0.2 * SR))
         if s_["se"] in ("hit", "hangup"):
             i = int(s_["v1"] * SR)
         (LOUD if s_["se"] in ("ring", "ring2", "ringall", "hit", "blackout", "bang", "bang3", "crash") else [(None, None)]).append((i, x))
         if s_["se"] not in ("ring", "ring2", "ringall", "hit", "blackout", "bang", "bang3", "crash"):
             bed[i:i + len(x)] += x[:N - i] * 0.9
     if s_.get("fl") and s_.get("flash") != "none":
-        LOUD.append((int(s_["fl"] * SR), se("scare") * 1.3))
-if ep.get("se_files", {}).get("title"):
-    LOUD.append((int(0.6 * SR), se("title") * 0.8))
+        fi = int(s_["fl"] * SR)
+        LOUD.append((max(0, fi - int(SR * 1.5)), tinnitus(1.5) * 0.12))
+        LOUD.append((fi, croak(1.6, seed=fi % 97) * 0.75))
 L_ += bed; R_ += bed
 for i, x in LOUD:
     if i is None: continue
