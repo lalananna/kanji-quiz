@@ -173,7 +173,27 @@ def analytics(days="28"):
                       sort="-views", maxResults="50")
     out["traffic"] = q(dimensions="insightTrafficSourceType", metrics="views,estimatedMinutesWatched", sort="-views")
     out["country"] = q(dimensions="country", metrics="views,estimatedMinutesWatched", sort="-views", maxResults="10")
-    for k in ("videos", "traffic", "country"):
+    # 2027-01-02 追加：本編（長い動画）だけの流入元と国（ショートから本編へ流れているかを見る）。日本語版と英語版を分ける
+    try:
+        log = json.load(open("postlog.json", encoding="utf-8"))
+    except Exception:
+        log = []
+    longs = {"ja": [], "en": []}
+    for p in log:
+        i, v = str(p.get("id", "")), p.get("video_id")
+        if v and p.get("service") == "youtube" and "teaser" not in i and (i.endswith("_film") or i.endswith("_film_en")):
+            lst = longs["en" if i.endswith("_en") else "ja"]
+            if v not in lst:
+                lst.append(v)
+    keys = []
+    for lang, vids in longs.items():
+        if not vids:
+            continue
+        f = "video==" + ",".join(vids[-200:])
+        out[f"long_{lang}_traffic"] = q(dimensions="insightTrafficSourceType", metrics="views,estimatedMinutesWatched", filters=f, sort="-views")
+        out[f"long_{lang}_country"] = q(dimensions="country", metrics="views,estimatedMinutesWatched", filters=f, sort="-views", maxResults="10")
+        keys += [f"long_{lang}_traffic", f"long_{lang}_country"]
+    for k in ("videos", "traffic", "country", *keys):
         r = out[k]
         if r.get("_error"):
             print(k, "失敗", r.get("_error"), str(r.get("_body"))[:300], flush=True)
