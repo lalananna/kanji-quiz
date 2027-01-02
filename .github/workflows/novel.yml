@@ -20,6 +20,23 @@ jobs:
       - run: |
           git fetch -q origin novel-render && git show origin/novel-render:novel_720p.mp4 > /tmp/n.mp4
           python3 tools/novel_listen.py /tmp/n.mp4 "${{ inputs.ep }}"
+  ghost:
+    if: inputs.step == 'ghost'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      matrix: { g: [0, 1, 2, 3] }
+    steps:
+      - uses: actions/checkout@v4
+      - name: 絵のAIを入れる（CPU用）
+        run: pip install -q torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers==0.31.0 transformers==4.46.3 accelerate safetensors peft==0.13.2
+      - name: 幽霊の絵を作る
+        run: python3 tools/novel_ghost_sd.py /tmp/ghost ${{ matrix.g }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: novel-ghost-${{ matrix.g }}
+          path: /tmp/ghost
+          retention-days: 90
   se:
     if: inputs.step == 'se'
     runs-on: ubuntu-latest
