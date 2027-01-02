@@ -135,6 +135,21 @@ REPORT = []
 
 
 def tts(text, c, kana=None, emo=None):
+    """2027-01-02：「…」は声に読ませない（文の途中も）。「…」で区切って別々に作り、無音の間でつなぐ"""
+    parts = [x for x in re.split(r"…+", text)]
+    if len(parts) <= 1:
+        return tts1(text, c, kana, emo)
+    out = []
+    for k, x in enumerate(parts):
+        x = x.strip("、。 　")
+        if k > 0 and out:
+            out.append(np.zeros(int(SR * 0.45), np.float32))
+        if re.search(r"[ぁ-んァ-ン一-龥A-Za-z0-9]", x):
+            out.append(tts1(x + ("" if x.endswith(("。", "？", "！", "?", "!")) else ("。" if k == len(parts) - 1 else "、")), c, None, emo))
+    return np.concatenate(out) if out else np.zeros(int(SR * 0.5), np.float32)
+
+
+def tts1(text, c, kana=None, emo=None):
     """候補を順に作って聞き起こし、台本どおりに聞こえる版だけを使う"""
     if os.environ.get("NOVEL_FAKE"):
         REPORT.append({"text": text, "used": "試し", "heard": text, "match": 1.0})
@@ -194,7 +209,20 @@ def bell_ring(sec=1.3):
     return ff(out / (np.abs(out).max() or 1), "highpass=f=400,acompressor=threshold=-14dB:ratio=3") * 0.95
 
 
+SE_DIR = os.environ.get("NOVEL_SE", "/tmp/se")
+def se_file(name, gain=1.0, start=0.0, dur=None):
+    fn = os.path.join(SE_DIR, name)
+    cmd = ["ffmpeg", "-v", "error", "-ss", str(start)] + (["-t", str(dur)] if dur else []) + ["-i", fn, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"]
+    x = np.frombuffer(subprocess.run(cmd, capture_output=True, check=True).stdout, np.float32).copy()
+    pk = np.abs(x).max() or 1.0
+    return x / pk * 0.9 * gain
+
+
 def se(kind):
+    f = ep.get("se_files", {}).get(kind)
+    if f and os.path.exists(os.path.join(SE_DIR, f["file"] if isinstance(f, dict) else f)):
+        f = f if isinstance(f, dict) else {"file": f}
+        return se_file(f["file"], f.get("gain", 1.0), f.get("start", 0.0), f.get("dur"))
     if kind in ("storm",):
         n = int(SR * 4); return ff(noise(n, "brown"), "lowpass=f=180") * env(n, 0.05, 1.2) * 1.2
     if kind in ("knock", "bang", "bang3"):

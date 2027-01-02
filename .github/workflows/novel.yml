@@ -7,6 +7,9 @@ on:
         default: "images"
       ep:
         default: "novel/n001.json"
+      se_run:
+        description: "効果音を取った回の番号（作業用の保管庫から読む）"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -112,6 +115,17 @@ jobs:
           curl -sSL -o /tmp/YujiSyuku.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/yujisyuku/YujiSyuku-Regular.ttf"
           git fetch -q origin novel-images && mkdir -p /tmp/nv && git --work-tree=/tmp/nv checkout origin/novel-images -- . && git reset -q
           python3 tools/novel_props.py /tmp/YujiSyuku.ttf /tmp/nv/full /tmp/props
+      - if: inputs.step == 'render' && inputs.se_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: novel-se
+          path: /tmp/se
+          run-id: ${{ inputs.se_run }}
+          github-token: ${{ github.token }}
+      - if: inputs.step == 'render'
+        name: 幽霊の絵（AIで作って選んだもの）を小道具に
+        run: |
+          for f in novel/ghost/*.jpg; do [ -e "$f" ] && cp "$f" /tmp/props/; done; ls /tmp/props
       - if: inputs.step == 'render'
         run: |
           git fetch -q origin novel-images && mkdir -p /tmp/nv && git --work-tree=/tmp/nv checkout origin/novel-images -- . && git reset -q
