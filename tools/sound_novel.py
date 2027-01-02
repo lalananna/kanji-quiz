@@ -363,7 +363,7 @@ for ln in ep["lines"]:
         segs.append({**ln, "scene": "card", "t0": t, "t1": t + dur}); t += dur
         continue
     c = dict(cast[ln["who"]], **({"style": ln["style"]} if ln.get("style") else {}))
-    a = tts(ln["text"], c, ln.get("kana"), ln.get("emo"))
+    a = tts(ln.get("say", ln["text"]), c, ln.get("kana"), ln.get("emo"))   # say：読み方を指定（佐伯＝さえき など）
     lead = 2.9 if ln.get("se") in ("ring", "ring2") else (3.2 if ln.get("se") == "ringall" else (0.8 if ln["text"].startswith("……") else 0.35))
     st = t + lead
     dur = len(a) / SR
