@@ -1596,7 +1596,8 @@
    "scene": "stairs",
    "who": "語り",
    "text": "ぎい。……ぎい。",
-   "se": "creak2"
+   "se": "creak2",
+   "novoice": true
   },
   {
    "scene": "stairs",

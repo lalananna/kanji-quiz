@@ -141,7 +141,7 @@ def tts(text, c, kana=None, emo=None):
         return tts1(text, c, kana, emo)
     out = []
     for k, x in enumerate(parts):
-        x = x.strip("、。 　")
+        x = x.strip("、。 　").lstrip("っッ、")
         if k > 0 and out:
             out.append(np.zeros(int(SR * 0.45), np.float32))
         if re.search(r"[ぁ-んァ-ン一-龥A-Za-z0-9]", x):
@@ -163,7 +163,8 @@ def tts1(text, c, kana=None, emo=None):
     if kana:
         q, n = _safe_accent(_query(text, c, sp), kana, c)
         if n: cands.append(("アクセント直し", q))
-    cands += [("元の読み", _query(text, c, sp)), ("少しゆっくり", _query(text, c, sp * 0.93)), ("少し速く", _query(text, c, sp * 1.06))]
+    cands += [("元の読み", _query(text, c, sp)), ("少しゆっくり", _query(text, c, sp * 0.93)), ("ゆっくり", _query(text, c, sp * 0.85)),
+              ("もっとゆっくり", _query(text, c, sp * 0.76))]   # 2027-01-02：1.5倍速で崩れる文は、その文だけ速さを落として聞き取れる版を使う
     if kana:
         q, n = _safe_accent(_query(text, c, sp * 0.93), kana, c)
         if n: cands.append(("アクセント直し・ゆっくり", q))
@@ -407,7 +408,7 @@ for ln in ep["lines"]:
         segs.append({**ln, "scene": "card", "t0": t, "t1": t + dur}); t += dur
         continue
     c = dict(cast[ln["who"]], **({"style": ln["style"]} if ln.get("style") else {}))
-    a = tts(ln.get("say", ln["text"]), c, ln.get("kana"), ln.get("emo"))   # say：読み方を指定（佐伯＝さえき など）
+    a = np.zeros(int(SR * 1.2), np.float32) if ln.get("novoice") else tts(ln.get("say", ln["text"]), c, ln.get("kana"), ln.get("emo"))   # say：読み方を指定（佐伯＝さえき など）
     lead = 2.9 if ln.get("se") in ("ring", "ring2") else (3.2 if ln.get("se") == "ringall" else (0.8 if ln["text"].startswith("……") else 0.35))
     st = t + lead
     dur = len(a) / SR
