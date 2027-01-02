@@ -222,7 +222,15 @@ def se(kind):
     f = ep.get("se_files", {}).get(kind)
     if f and os.path.exists(os.path.join(SE_DIR, f["file"] if isinstance(f, dict) else f)):
         f = f if isinstance(f, dict) else {"file": f}
-        return se_file(f["file"], f.get("gain", 1.0), f.get("start", 0.0), f.get("dur"))
+        x = se_file(f["file"], f.get("gain", 1.0), f.get("start", 0.0), f.get("dur"))
+        if f.get("dur"):
+            fo = min(int(SR * 0.4), len(x)); x[-fo:] *= np.linspace(1, 0, fo)      # 切った終わりは短く消す
+        if f.get("layers"):                                                      # 宿じゅうの電話など：ずらして重ねる
+            out = np.zeros(len(x) + int(SR * max(f["layers"])), np.float32)
+            for k, o in enumerate(f["layers"]):
+                i = int(SR * o); out[i:i + len(x)] += x * (0.85 ** k)
+            x = out / max(1.0, np.abs(out).max() / 0.9)
+        return x
     if kind in ("storm",):
         n = int(SR * 4); return ff(noise(n, "brown"), "lowpass=f=180") * env(n, 0.05, 1.2) * 1.2
     if kind in ("knock", "bang", "bang3"):
@@ -295,6 +303,14 @@ def se(kind):
 
 def ambience(n, storm):
     t = np.arange(n) / SR
+    af = ep.get("amb_files", {})
+    if af and all(os.path.exists(os.path.join(SE_DIR, v)) for v in af.values()):      # 2027-01-02：本物の風と雨の録音を敷く
+        def loop(name):
+            x = se_file(name, 1.0); x = x / (np.sqrt(np.mean(x ** 2)) + 1e-6)
+            return np.tile(x, n // len(x) + 1)[:n].astype(np.float32)
+        wind, rain = ff(loop(af["wind"]), "lowpass=f=1800") * 0.05, ff(loop(af["rain"]), "lowpass=f=5000") * 0.02
+        drone = (np.sin(2 * np.pi * 55 * t) * 0.6 + np.sin(2 * np.pi * 82.6 * t) * 0.35) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.05 * t) ** 2)
+        return (wind + rain) * storm + drone.astype(np.float32) * 0.04 * np.clip(storm + 0.4, 0.3, 1.2)
     wind = ff(noise(n, "brown"), "lowpass=f=600,highpass=f=40") * (0.35 + 0.25 * np.sin(2 * np.pi * 0.07 * t) + 0.15 * np.sin(2 * np.pi * 0.19 * t))
     rain = ff(noise(n), "highpass=f=1500,lowpass=f=6000") * 0.025
     drone = (np.sin(2 * np.pi * 55 * t) * 0.6 + np.sin(2 * np.pi * 82.6 * t) * 0.35 + np.sin(2 * np.pi * 110.7 * t) * 0.15)
@@ -439,6 +455,8 @@ for s_ in segs:
             bed[i:i + len(x)] += x[:N - i] * 0.9
     if s_.get("fl") and s_.get("flash") != "none":
         LOUD.append((int(s_["fl"] * SR), se("scare") * 1.3))
+if ep.get("se_files", {}).get("title"):
+    LOUD.append((int(0.6 * SR), se("title") * 0.8))
 L_ += bed; R_ += bed
 for i, x in LOUD:
     if i is None: continue

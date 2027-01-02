@@ -42,6 +42,30 @@ jobs:
           name: novel-ghost-${{ matrix.g }}
           path: /tmp/ghost
           retention-days: 90
+  ghostpub:
+    if: inputs.step == 'ghostpub'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: novel-ghost-*
+          merge-multiple: true
+          path: /tmp/g
+          run-id: ${{ inputs.se_run }}
+          github-token: ${{ github.token }}
+      - name: 見比べ用に縮めて作業用の枝へ
+        run: |
+          pip install -q pillow
+          python3 - <<'PY'
+          import glob, os
+          from PIL import Image, ImageDraw
+          fs = sorted(glob.glob("/tmp/g/*.png")); os.makedirs("/tmp/pub", exist_ok=True)
+          for f in fs:
+              Image.open(f).convert("RGB").save("/tmp/pub/" + os.path.basename(f)[:-4] + ".jpg", quality=88)
+          PY
+          cd /tmp/pub && git init -q && git checkout -q -b novel-ghost
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -qm "幽霊の絵の候補" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" novel-ghost
   se:
     if: inputs.step == 'se'
     runs-on: ubuntu-latest

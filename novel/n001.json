@@ -1842,5 +1842,106 @@
    0
   ]
  ],
- "gap": 0.5
+ "gap": 0.5,
+ "se_note": "効果音ラボ（商用可・クレジット不要・再配布禁止）。ファイルはリポジトリに置かず、作業用の保管庫から読む。",
+ "se_files": {
+  "ring": {
+   "file": "375_phone-black-ringtone1_mp3",
+   "dur": 5.5,
+   "gain": 1.0
+  },
+  "ring2": {
+   "file": "375_phone-black-ringtone1_mp3",
+   "dur": 9.0,
+   "gain": 1.0
+  },
+  "ringall": {
+   "file": "375_phone-black-ringtone1_mp3",
+   "dur": 7.0,
+   "gain": 0.9,
+   "layers": [
+    0,
+    0.17,
+    0.41
+   ]
+  },
+  "pickup": {
+   "file": "379_phone-receiver-pickup1_mp3",
+   "gain": 0.7
+  },
+  "hangup": {
+   "file": "376_phone-cut1_mp3",
+   "gain": 0.45
+  },
+  "creak": {
+   "file": "517_walk-flooring1_mp3",
+   "dur": 3.0,
+   "gain": 0.55
+  },
+  "creak2": {
+   "file": "532_walk-staircase-home-descend1_mp3",
+   "dur": 3.5,
+   "gain": 0.5
+  },
+  "hit": {
+   "file": "170_shock1_mp3",
+   "gain": 0.95
+  },
+  "scare": {
+   "file": "173_shock4_mp3",
+   "gain": 1.0
+  },
+  "storm": {
+   "file": "283_thunderstorm1_mp3",
+   "start": 2.0,
+   "dur": 6.0,
+   "gain": 0.9
+  },
+  "rain": {
+   "file": "262_rain1_mp3",
+   "dur": 6.0,
+   "gain": 0.35
+  },
+  "knock": {
+   "file": "557_wind-knock2_mp3",
+   "gain": 0.6
+  },
+  "blackout": {
+   "file": "966_lighting-off1_mp3",
+   "gain": 0.7
+  },
+  "crash": {
+   "file": "860_basin-fall1_mp3",
+   "gain": 1.0
+  },
+  "water": {
+   "file": "422_bath-addwater1_mp3",
+   "dur": 5.0,
+   "gain": 0.5
+  },
+  "bang": {
+   "file": "1046_wall-hit1_mp3",
+   "gain": 1.0
+  },
+  "bang3": {
+   "file": "460_door-dondon1_mp3",
+   "gain": 0.95,
+   "layers": [
+    0,
+    1.25
+   ]
+  },
+  "drag": {
+   "file": "914_drag1_mp3",
+   "gain": 0.7
+  },
+  "title": {
+   "file": "093_horror-title1_mp3",
+   "gain": 0.8
+  }
+ },
+ "amb_files": {
+  "wind": "295_wind1_mp3",
+  "rain": "263_rain2_mp3"
+ }
 }
